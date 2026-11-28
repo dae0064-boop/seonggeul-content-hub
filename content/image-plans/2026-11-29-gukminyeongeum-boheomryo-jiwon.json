@@ -1,0 +1,95 @@
+{
+ "slug": "2026-11-29-gukminyeongeum-boheomryo-jiwon",
+ "title": "국민연금 보험료 지원, 12개월 절반을 받는 조건 (80만 원 미만)",
+ "source": "11/29(일) 12:20 네이버 원고 — 생활보장 제도 소식(복지부 11/26 설명: 2027년 저소득 지역가입자 연금보험료 지원 100만 원 미만 확대 + 국민연금공단 지원 안내), 실사풍 (11/28 밤 2차)",
+ "note": "6장 = 대표사진 1 + 장면 3 + 정보 카드 2(check·quiz). 실사풍(생활보장). 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁 위 국민연금 고지서 봉투를 두 손으로 펼쳐 보는 모습 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a warm Korean apartment dining room in the evening. The hands of a Korean man in his 50s in a gray knit sweater holding an opened blank white official notice letter with its official notice envelope above a wooden dining table and pointing at it with one finger, a cup of tea and reading glasses nearby. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "brick",
+   "thumb_person": "50대 남성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "국민연금 보험료\n지원 받을까?"
+   },
+   "anchor": "official notice envelope",
+   "thumb_mood": "가리킴"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 가게 계산대 옆에서 장부를 정리하며 생각에 잠긴 50대 자영업자",
+   "prompt": "Camera and composition: medium shot at a small neighborhood shop counter. A Korean woman in her 50s in an apron sitting calmly beside the counter of a small neighborhood shop, writing in a blank ledger notebook with a thoughtful expression. Background: small cozy Korean neighborhood shop shelves softly blurred. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a small neighborhood shop counter",
+   "bg": "small cozy Korean neighborhood shop shelves softly blurred",
+   "anchor": "blank ledger notebook"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "국민연금 보험료 지원 조건을 묻고 답하는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "ask": "나도 대상일까?",
+    "title": "세 가지 모두",
+    "items": [
+     "기준소득월액",
+     "재산",
+     "종합소득"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 소파에서 휴대폰으로 연금 안내를 함께 보는 60대 부부",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean couple in their 60s in cozy cardigans sitting side by side on a living room sofa, calmly looking together at a smartphone screen showing only simple blank shapes. Background: warm Korean living room softly blurred. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "warm Korean living room softly blurred",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "국민연금 보험료 지원 내용을 묻는 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "연금 지원 O·X",
+    "items": [
+     "생애 12개월까지",
+     "직장인도 받아요",
+     "매달 고지에서 빼요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실 탁자 위 노트에 연금 계획을 적는 50대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands writing at a living room table in the evening. The hands of a Korean woman in her 50s writing calmly in a blank notebook on a wooden living room table under a warm lamp, a mug and a small potted plant nearby. Background: warm Korean living room in the evening softly blurred. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands writing at a living room table in the evening",
+   "bg": "warm Korean living room in the evening softly blurred",
+   "anchor": "blank notebook"
+  }
+ ]
+}
