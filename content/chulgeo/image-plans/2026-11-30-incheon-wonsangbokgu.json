@@ -1,0 +1,78 @@
+{
+  "slug": "2026-11-30-incheon-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "반쯤 걷어 낸 상가 내부 (대표사진)",
+      "scene": "an empty Korean shop interior halfway through restoration, a partition wall partly removed and floor tiles half lifted, a pry bar resting on the floor.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an empty Korean shop interior halfway through restoration, a partition wall partly removed and floor tiles half lifted, a pry bar resting on the floor. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "앞 가게 시설\n어디까지 걷나",
+        "look": "frame",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "칸막이와 바닥재가 남아 있는 빈 상가",
+      "scene": "a vacant small shop with leftover plywood partitions and worn floor finish, seen from the doorway.",
+      "prompt": "Camera and composition: a vacant small shop with leftover plywood partitions and worn floor finish, seen from the doorway. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "앞 가게 시설을 나누는 정리 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "앞 가게 시설 나누기",
+        "items": [
+          "내가 새로 한 것",
+          "앞 가게 것을 쓴 것",
+          "건물에 원래 있던 것"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 남아 있는 주방 덕트",
+      "scene": "a large stainless kitchen exhaust duct left hanging from the bare ceiling of an empty restaurant space.",
+      "prompt": "Camera and composition: a large stainless kitchen exhaust duct left hanging from the bare ceiling of an empty restaurant space. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "걷을 곳에 표시를 해 둔 상가 벽",
+      "scene": "a plain painted shop wall with blank tape marks showing which parts to remove.",
+      "prompt": "Camera and composition: a plain painted shop wall with blank tape marks showing which parts to remove. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "묶어 둔 폐기물 마대가 쌓인 상가 입구",
+      "scene": "tied white debris sacks stacked neatly beside a shop entrance glass door.",
+      "prompt": "Camera and composition: tied white debris sacks stacked neatly beside a shop entrance glass door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "보양재로 덮어 둔 상가 복도",
+      "scene": "a commercial building corridor floor and walls covered with protective boards and padding.",
+      "prompt": "Camera and composition: a commercial building corridor floor and walls covered with protective boards and padding. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "상가 평면에 철거 범위를 표시하는 손",
+      "scene": "a gloved hand pointing a pencil at a blank shop floor plan sketch on a clipboard.",
+      "prompt": "Camera and composition: a gloved hand pointing a pencil at a blank shop floor plan sketch on a clipboard. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
