@@ -36,7 +36,8 @@ function Wait-Quiet {
 #   먼저 시작한 reserve-dates 가 끝날 때까지 기다린다 (시작 시각이 더 이른 것만 기다려 서로 기다리는 일은 없다, 최대 5시간)
 $me = Get-CimInstance Win32_Process -Filter "ProcessId=$PID" -ErrorAction SilentlyContinue
 for ($k = 0; $k -lt 300; $k++) {
-  $older = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $_.CommandLine -match 'reserve-dates\.ps1' -and $me -and $_.CreationDate -lt $me.CreationDate })
+  # (2026-11-29) bash 같은 다른 셸이 이 스크립트를 띄우면 그 셸의 명령줄에도 reserve-dates.ps1 이 들어 있어 자기 부모를 기다렸다 — PowerShell 만, 부모는 빼고 센다
+  $older = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $_.Name -match '^(powershell|pwsh)' -and $_.ProcessId -ne $me.ParentProcessId -and $_.CommandLine -match 'reserve-dates\.ps1' -and $me -and $_.CreationDate -lt $me.CreationDate })
   if (-not $older.Count) { break }
   if ($k % 10 -eq 0) { Say "먼저 시작한 날짜 지정 예약이 끝나길 기다려요 ($($older.Count)개)" ; Share }
   Start-Sleep -Seconds 60
