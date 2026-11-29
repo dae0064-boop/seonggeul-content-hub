@@ -301,3 +301,21 @@ tags: 쉼표로 구분. 15개 이상
 
 [1]의 **타겟·목적**은 앞머리에 적지 않는다. 쓰기 전에 정하는 것이고
 지금 파서는 이 값을 쓰지 않는다. 남겨두고 싶으면 원고 밖 메모로 둔다.
+
+---
+
+## [부록] 블로그 외 — 영상 다운로드 명령어
+
+블로그 글쓰기 규칙과 무관한 개인 요청이다.
+
+사용자가 "영상 다운로드할거야"라고 하면 아래 명령어를 `powershell` 코드블록으로 보내준다.
+영상 주소를 같이 주면 "영상주소" 자리에 넣어서 보낸다 (`&t=...` 시작 시간 파라미터는 빼도 된다).
+
+```powershell
+yt-dlp --js-runtimes node -f "bv*+ba/b" --merge-output-format mp4 -P "$env:USERPROFILE\Downloads" "영상주소"
+```
+
+- 저장 위치: 다운로드 폴더 (1080p 이상 MP4, 소리 포함)
+- 필요한 것: yt-dlp, ffmpeg, node. 사용자 계정 dae00 PC에는 설치됨 (2026-11-28).
+  다른 컴퓨터에서 `yt-dlp`를 못 찾는다고 나오면 먼저 아래 두 개를 설치하라고 안내한다.
+  `winget install yt-dlp.yt-dlp` / `winget install Gyan.FFmpeg`
