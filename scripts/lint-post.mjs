@@ -200,6 +200,7 @@ const VARY2_SCENE_RE = /(면[\s,.]|면$|예를 들어|이맘때|이런 분|기 �
 const VARY2 = { greet: 2, close: 2, heads: 4, emphMin: 2, bracket: 5, titleType: 4, cardShape: 2, homefeed: 3, day: 10 };
 // 2026-11-14 사용자 "앞으로 블로그 조회수 홈판 유입되도록 시도해보자" — 11/23 원고부터 홈판형 하루 5편(검색형 5편), 상황 제목도 5편까지. 일요일 주간 보고에서 판정
 const HF5_FROM = '2026-11-23';
+const SEARCH_BR_FROM = '2026-11-30'; // 📅 11/29 주간 보고 — 검색형은 끝 괄호(숫자·기준) 제목, 괄호 없는 검색형 하루 1편까지
 const OLD_TAIL = /hospital waiting room, pharmacy counter, community center, home living room|do not add other large objects/i;
 const VAR = { theme: 1, place: 1, light: 3, evening: 2, shot: 2, mood: 2, faceTouch: 2, olds: 3, papers: 2 };
 const FACE_TOUCH = ['생각', '궁금'];
@@ -927,6 +928,10 @@ for (const file of files) {
     if (post.titleType && (n = same((p) => p.titleType === post.titleType)) > ttMax) errors.push(`같은 날(${dated}) 제목 모양 '${post.titleType}' ${n}편 — 같은 모양 ${ttMax}편까지 (질문·숫자·상황·비교)`);
     const brNum = (p) => { const tb = titleBracket(p.title || ''); return !!tb && /\d/.test(tb[1]); };
     if (brNum(post) && (n = same(brNum)) > VARY2.bracket) errors.push(`같은 날(${dated}) 끝 괄호 숫자 제목이 ${n}편 — 하루 ${VARY2.bracket}편까지 (나머지는 괄호 없이)`);
+    if (dated >= SEARCH_BR_FROM) {
+      const plainSearch = (p) => p.slot !== '홈판' && !titleBracket(p.title || '');
+      if (plainSearch(post) && (n = same(plainSearch)) > 1) errors.push(`같은 날(${dated}) 끝 괄호 없는 검색형 제목이 ${n}편 — 하루 1편까지. 검색형은 "메인 키워드, 질문 (숫자·기준)" 으로 (📅 11/29 주간 보고: 10위 안에 든 글 10편 중 9편이 끝 괄호 제목)`);
+    }
     const hf = same((p) => p.slot === '홈판');
     if (done ? hf !== hfN : hf > hfN) errors.push(`같은 날(${dated}) 홈판형(slot: 홈판) ${hf}편 — 하루 ${hfN}편 (나머지 ${VARY2.day - hfN}편은 검색형)`);
     const em = { A: 0, B: 0, C: 0 };
