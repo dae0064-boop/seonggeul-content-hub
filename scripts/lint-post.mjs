@@ -999,7 +999,8 @@ for (const file of files) {
           if (!/\?$/.test(tl[1].trim())) errors.push(`대표사진 둘째 줄 "${tl[1]}" 은 질문(?로 끝남)으로 씁니다 — 예: "하루 얼마?", "누가 받을까?"`);
           for (const l of tl) if (ns(l).length > 10) errors.push(`대표사진 한 줄 "${l}" 이 ${ns(l).length}자 — 10자 안쪽 (길면 글씨가 작아진다)`);
         }
-        if (/\d/.test(ov.title || '')) errors.push('대표사진 글씨에 숫자를 넣지 않습니다 (2026-10-02 사용자 — 숫자 꼬리표 없음)');
+        // 메인 키워드 자체가 숫자를 품은 말(F32 질병코드처럼 코드기준 칸)은 그 숫자는 세지 않는다 (2026-11-29)
+        if (/\d/.test((ov.title || '').split(post.mainKeyword || '\u0000').join(''))) errors.push('대표사진 글씨에 숫자를 넣지 않습니다 (2026-10-02 사용자 — 숫자 꼬리표 없음)');
         if (!v3 && !/close-up/i.test(t.prompt || '')) errors.push('대표사진 그림은 한 사람 얼굴 가까이입니다 — 1번 프롬프트에 standards/image-style.json thumbnail_closeup 문구를 넣으세요');
         if (/top third of the image as plain/i.test(t.prompt || '')) errors.push('대표사진 그림에 "위쪽 3분의 1 비우기"(thumbnail_space)를 쓰지 않습니다 — thumbnail_closeup 으로');
         // 대표사진마다 사람·색·표정·글씨가 달라 보이게 (2026-10-26 사용자 — 블로그 첫 화면이 모두 민트 목도리 성글이·크림색이라 눈에 안 띄었다)
