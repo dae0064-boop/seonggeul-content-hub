@@ -21,9 +21,12 @@ if ($gpName -ne 'explorer.exe') {
   New-Item -ItemType Directory -Force -Path (Split-Path $ranStamp) | Out-Null
   "$(Get-Date -Format 's') 시작" | Out-File $ranStamp -Encoding utf8
 }
+# (2026-11-29) 작업 스케줄러가 morning-once.vbs(wscript)로 띄우면 그 wscript 명령줄에도 auto-day.cmd 가 있어 자기 조상을 기다렸다 — 조상은 모두 뺀다
+$ancestors = @($PID); $cur = $PID
+for ($i = 0; $i -lt 8 -and $cur; $i++) { $cur = (Get-CimInstance Win32_Process -Filter "ProcessId=$cur" -ErrorAction SilentlyContinue).ParentProcessId; if ($cur) { $ancestors += $cur } }
 function Busy {
   Get-CimInstance Win32_Process -ErrorAction SilentlyContinue |
-    Where-Object { $_.ProcessId -ne $PID -and $_.ProcessId -ne $parent -and $_.CommandLine -and $_.CommandLine -match $pat }
+    Where-Object { $ancestors -notcontains $_.ProcessId -and $_.CommandLine -and $_.CommandLine -match $pat }
 }
 $limit = (Get-Date).AddMinutes(150)
 $said = $false
