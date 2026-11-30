@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-01-seoul-yakguk-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "약장을 반쯤 떼어 낸 약국 벽 (대표사진)",
+      "scene": "an emptied small Korean pharmacy shop with shelves removed from one wall and bare wall outlines visible, nobody inside.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an emptied small Korean pharmacy shop with shelves removed from one wall and bare wall outlines visible, nobody inside. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "약장·칸막이\n어떻게 뗄까",
+        "look": "frame",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽을 따라 길게 이어진 빈 약장",
+      "scene": "long empty white wall shelving units running along a pharmacy wall.",
+      "prompt": "Camera and composition: long empty white wall shelving units running along a pharmacy wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "약국 철거 범위 나누기 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "약국 철거 범위 나누기",
+        "items": [
+          "벽면 약장",
+          "계산대·상담대",
+          "조제실 칸막이",
+          "원상복구 범위"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "조제실을 나누던 칸막이와 유리창",
+      "scene": "an interior partition with a glass window separating a back room from the shop floor.",
+      "prompt": "Camera and composition: an interior partition with a glass window separating a back room from the shop floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥 보양재를 깐 빈 약국 매장",
+      "scene": "protective floor sheets laid across an empty pharmacy shop floor.",
+      "prompt": "Camera and composition: protective floor sheets laid across an empty pharmacy shop floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "떼어 낸 약장 판재를 묶어 둔 모습",
+      "scene": "removed shelf panels bundled and tied together on the floor.",
+      "prompt": "Camera and composition: removed shelf panels bundled and tied together on the floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "계산대를 떼어 낸 자리의 바닥",
+      "scene": "the floor area where a service counter was removed, with fixing marks.",
+      "prompt": "Camera and composition: the floor area where a service counter was removed, with fixing marks. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비운 약국 바닥을 위에서 본 모습",
+      "scene": "top-down view of an emptied pharmacy floor, swept clean.",
+      "prompt": "Camera and composition: top-down view of an emptied pharmacy floor, swept clean. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

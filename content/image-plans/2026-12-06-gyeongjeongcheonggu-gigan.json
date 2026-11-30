@@ -1,0 +1,100 @@
+{
+ "slug": "2026-12-06-gyeongjeongcheonggu-gigan",
+ "title": "경정청구 기간, 놓친 연말정산 공제 되찾는 4단계 (5년 이내)",
+ "source": "12/6(일) 08:20 금융 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "퇴근 뒤 식탁에서 지난 몇 해 원천징수영수증을 펼쳐 보는 30대 직장인의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a home dining table after work. The hands of a Korean office worker in their 30s spreading out several blank tax withholding receipts from past years next to a calculator. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "경정청구 기간\n언제까지?"
+   },
+   "anchor": "tax withholding receipts"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "경정청구 기간을 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "경정청구 기간",
+    "items": [
+     [
+      "5년",
+      "법정신고기한 뒤",
+      "공제 고치기"
+     ],
+     [
+      "3개월",
+      "늘린 세금 다툼",
+      "처분 안 날부터"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 소파에서 부모님 약봉투와 병원 영수증을 정리하는 40대 딸",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean woman in her 40s sorting her parents' medicine envelopes and blank hospital receipts into small piles. Background: a bright living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a bright living room in winter",
+   "anchor": "medicine envelopes"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "경정청구 방법을 4단계로 정리한 순서 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "경정청구 방법",
+    "sub": "한 해씩 차례로",
+    "items": [
+     "빠진 공제와 연도 찾기",
+     "증빙 서류 모으기",
+     "관할 세무서에 청구서 내기",
+     "결과 안내를 받고 확인하기"
+    ],
+    "memo": "오래된 해부터 먼저",
+    "hl": 1
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 계산대 앞에서 약제비 영수증을 다시 발급받는 50대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 50s receiving a reprinted blank pharmacy receipt from a pharmacist. Background: a clean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy",
+   "anchor": "pharmacy receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "세무서 민원실 창구에서 서류를 내고 안내를 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a public office counter. A Korean woman in her 50s handing a blank form across a tax office service counter while a clerk listens kindly. Background: a clean tax office civil service hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a public office counter",
+   "bg": "a clean tax office civil service hall",
+   "anchor": "tax office service counter"
+  }
+ ]
+}

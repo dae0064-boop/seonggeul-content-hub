@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-06-m54-jilbyeongkodeu",
+ "title": "M54 질병코드, 요통과 허리 삐끗 코드 차이 (M54.5·S33.5)",
+ "source": "12/6(일) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료실 창가에서 허리를 펴고 의사 설명에 고개를 끄덕이는 40대 직장인 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright orthopedic clinic consultation room by the window. A Korean office worker in his 40s standing straight with one hand on his lower back, listening to a doctor beside a spine model on the desk. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "teal",
+   "thumb_person": "40대 직장인 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "M54 질병코드\n뭐가 달라?"
+   },
+   "anchor": "spine model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "처방전 위쪽 질병분류기호 칸을 손가락으로 가리키는 손",
+   "prompt": "Camera and composition: close-up of hands on a desk. A finger pointing at the top box of a blank prescription sheet on a desk, next to a pen. Background: a plain light wooden desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a desk",
+   "bg": "a plain light wooden desk",
+   "anchor": "prescription sheet"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 대기실에서 허리를 받치고 앉아 순서를 기다리는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a waiting room. A Korean woman in her 50s sitting calmly with a small cushion behind her lower back, waiting her turn. Background: a clean orthopedic clinic waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a waiting room",
+   "bg": "a clean orthopedic clinic waiting room",
+   "anchor": "small cushion"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "요통 코드와 허리 삐끗 코드를 나란히 견준 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "허리 코드 차이",
+    "ask": "둘 다 허리 아닌가요?",
+    "heads": [
+     "M54.5 요통",
+     "S33.5 요추 염좌"
+    ],
+    "items": [
+     [
+      "질병 쪽으로 계산",
+      "다친 쪽으로 계산"
+     ],
+     [
+      "질병 실비",
+      "상해 실비"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아파트 거실에서 택배 상자를 들다 허리를 짚고 멈춘 40대 여성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 40s pausing calmly with one hand on her lower back after lifting a cardboard delivery box. Background: a bright apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a bright apartment living room",
+   "anchor": "cardboard delivery box"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집 서재 책상에서 처방전 여러 장을 날짜순으로 펼쳐 놓고 비교하는 30대 남성",
+   "prompt": "Camera and composition: medium shot at a home desk. A Korean man in his 30s laying out several blank prescription sheets in date order and comparing them. Background: a tidy home study. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a home desk",
+   "bg": "a tidy home study",
+   "anchor": "prescription sheets"
+  }
+ ]
+}

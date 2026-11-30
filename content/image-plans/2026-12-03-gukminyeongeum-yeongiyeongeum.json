@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-03-gukminyeongeum-yeongiyeongeum",
+ "title": "연금을 늦게 받겠다는 아버지, 국민연금 연기연금부터 계산해 보세요",
+ "source": "12/3(목) 21:00 금융 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 연금 안내문을 보며 결심한 듯 고개를 끄덕이는 60대 아버지 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a Korean family dining table in the evening. A Korean father in his early 60s holds a blank pension notice letter and looks determined, a cup of tea beside him. Expression: determined, nodding, sleeves rolled up. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "brick",
+   "thumb_person": "60대 아버지",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "국민연금 연기연금\n미루면 얼마?"
+   },
+   "anchor": "blank pension notice letter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "국민연금 연기연금 가산 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "연기연금 가산",
+    "items": [
+     [
+      "0.6%",
+      "1개월마다",
+      "늦춘 만큼"
+     ],
+     [
+      "7.2%",
+      "1년 미루면",
+      "연금액에 더해요"
+     ],
+     [
+      "36%",
+      "최대 5년",
+      "미룰 때"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 탁자 위 계산기와 빈 메모지에 숫자를 적어 보는 40대 아들의 손",
+   "prompt": "Camera and composition: close-up of hands on a living room table. Key object: calculator and blank memo pad. A Korean son in his 40s writes on a blank memo pad next to a calculator and a mug. Background: a warm Korean living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a living room table",
+   "bg": "a warm Korean living room in the evening",
+   "anchor": "calculator and blank memo pad"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "국민연금 연기연금을 고르기 전에 스스로 점검하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "연기연금 점검",
+    "items": [
+     "당장 생활비",
+     "유족연금 반영 안 됨",
+     "건강보험료"
+    ],
+    "result": "아래 세 가지를 꼭 보세요 👇"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "저녁 거실 소파에서 아버지와 딸이 휴대폰 화면을 함께 들여다보며 이야기하는 모습",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean father in his 60s and his daughter in her 30s look together at a smartphone with a blank screen and talk. Background: a cozy Korean living room with lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy Korean living room with lamp light",
+   "anchor": "smartphone with a blank screen"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 공원 산책길을 나란히 걷는 60대 부부의 뒷모습",
+   "prompt": "Camera and composition: wide shot from behind in a park. Key object: park walking path. A Korean couple in their 60s in warm coats walk side by side along a park path. Background: a quiet neighborhood park on a clear winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot from behind in a park",
+   "bg": "a quiet neighborhood park on a clear winter morning",
+   "anchor": "park walking path"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "2026-12-01-sonmok-goljeol-silbi",
+ "title": "손목 골절 실비, 깁스와 핀 수술 청구 차이 (S52.5)",
+ "source": "12/1(화) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료실 탁자 위에서 손목 보호대를 찬 손으로 영수증을 누르는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: an orthopedic clinic consultation table. A hand wearing a black wrist splint pressing down a blank receipt on the table while the other hand holds a pen. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "charcoal",
+   "thumb_person": "40대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "손목 골절 실비\n수술하면?"
+   },
+   "anchor": "black wrist splint"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "손목 골절 실비를 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "손목 골절 실비 숫자",
+    "items": [
+     [
+      "1회",
+      "같은 날",
+      "진찰·깁스·약값"
+     ],
+     [
+      "6시간",
+      "입원 기준",
+      "계속 머물면"
+     ],
+     [
+      "3년",
+      "청구 기한",
+      "모아서 내도"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 처치실에서 손목에 반깁스를 감아 주는 간호사와 40대 직장인",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean nurse wrapping a half cast around the wrist of a calm office worker in his 40s sitting on a treatment bed. Background: a clean orthopedic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean orthopedic treatment room",
+   "anchor": "half cast around the wrist"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "대학병원 정형외과 병동 침대에서 팔을 받침대에 올리고 쉬는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a hospital ward. A Korean man in his 50s resting calmly in a hospital bed with his bandaged arm raised on an arm support pillow. Background: a bright university hospital orthopedic ward. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital ward",
+   "bg": "a bright university hospital orthopedic ward",
+   "anchor": "arm support pillow"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "손목 골절 실비에서 헷갈리는 것을 O·X로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "손목 골절 실비 O·X",
+    "items": [
+     "상해 의료비로 다시 청구",
+     "같은 날이면 통원 1회",
+     "손목 골절은 질병 의료비"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "깁스를 푼 뒤 집 거실에서 손목을 천천히 돌려 보며 웃는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 30s gently rotating her wrist after her cast was removed, smiling while sitting on a sofa. Background: a bright living room with winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a bright living room with winter daylight",
+   "anchor": "wrist after her cast was removed"
+  }
+ ]
+}

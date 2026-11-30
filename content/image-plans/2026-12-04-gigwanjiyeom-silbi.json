@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-04-gigwanjiyeom-silbi",
+ "title": "기관지염 실비, 여러 번 다닌 진료비 한 번에 청구할까요 (청구 3년)",
+ "source": "12/4(금) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "식탁 위에 펼쳐 놓은 기침약 봉투와 진료 영수증, 체온계 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a home dining table. A paper pharmacy bag of cough medicine, two blank clinic receipts, a digital thermometer and a cup of warm tea neatly arranged. The pharmacy medicine bag is clearly visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "기관지염 실비\n모아서 낼까?"
+   },
+   "anchor": "pharmacy medicine bag"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 내과 진료실에서 청진기로 30대 여성의 숨소리를 듣는 의사",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean doctor listening to the breathing of a woman in her 30s with a stethoscope. Background: a neighborhood internal medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a neighborhood internal medicine clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "약국 카운터에서 처방받은 기침약을 건네받는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 40s receiving prescribed cough medicine from a pharmacist. The prescribed medicine bag is clearly visible. Background: a clean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy",
+   "anchor": "prescribed medicine bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "기관지염 실비에서 헷갈리는 세 가지를 맞혀 보는 O·X 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "기관지염 실비 O·X",
+    "items": [
+     "모아서 한 번에 내도 돼요",
+     "모아 내면 공제가 한 번이에요",
+     "청구 기한은 3년이에요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 식탁 위에서 휴대폰으로 영수증 사진을 찍어 올리는 30대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands only. The hands of a Korean woman in her 30s photographing blank receipts with a smartphone on a dining table. The smartphone over receipts is clearly visible. Background: a home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a home dining table",
+   "anchor": "smartphone over receipts"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 따뜻한 차를 마시며 창밖을 보는 30대 직장인",
+   "prompt": "Camera and composition: medium shot by a window. A Korean office worker in his 30s drinking warm tea and looking out the window on a winter morning. The cup of warm tea is clearly visible. Background: a warm apartment window in winter morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a warm apartment window in winter morning light",
+   "anchor": "cup of warm tea"
+  }
+ ]
+}

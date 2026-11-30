@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-02-balmok-yeomjwa-silbi",
+ "title": "발목 염좌 실비, 삐끗한 뒤 물리치료도 매번 청구될까요 (청구 3년)",
+ "source": "12/2(수) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 물리치료실 전체가 보이는 장면, 침대에 앉아 압박붕대 감은 발목을 가리키는 20대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a whole orthopedic clinic physical therapy room. A small Korean woman in her 20s sitting on a treatment bed and pointing at her ankle wrapped in an elastic compression bandage. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "brick",
+   "thumb_person": "20대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "발목 염좌 실비\n매번 될까?"
+   },
+   "anchor": "elastic compression bandage"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "발목 염좌 실비 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "발목 염좌 실비 순서",
+    "sub": "다친 날부터 청구까지",
+    "items": [
+     "엑스레이 영수증 챙기기",
+     "날짜별로 모으기",
+     "공제금액 빼기",
+     "3년 안에 청구"
+    ],
+    "memo": "계산은 날마다 따로",
+    "hl": 2
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 촬영실 앞 의자에 앉아 순서를 기다리는 20대 여성",
+   "prompt": "Camera and composition: medium shot in a hospital corridor. A calm Korean woman in her 20s with one ankle in a light bandage sitting on a chair in front of an X-ray room door. Background: a clean orthopedic clinic corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital corridor",
+   "bg": "a clean orthopedic clinic corridor",
+   "anchor": "X-ray room door"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 물리치료실 침대에서 발목에 온열 찜질을 받는 20대 여성",
+   "prompt": "Camera and composition: medium shot in a physical therapy room. A relaxed Korean woman in her 20s lying on a treatment bed with a hot pack on her ankle. Background: a bright physical therapy room with curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a physical therapy room",
+   "bg": "a bright physical therapy room with curtains",
+   "anchor": "hot pack"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "발목 염좌 실비 청구 전에 볼 것을 정리한 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "청구 전 확인",
+    "ask": "매번 청구돼요?",
+    "items": [
+     "다친 날짜",
+     "상해인지",
+     "비급여 치료"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "맑은 낮 공원 산책길을 운동화 신고 가볍게 걷는 20대 여성",
+   "prompt": "Camera and composition: wide shot of a park path. A Korean woman in her 20s in sneakers and a padded jacket walking lightly along a park path. Background: a calm city park with bare winter trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a park path",
+   "bg": "a calm city park with bare winter trees",
+   "anchor": "sneakers"
+  }
+ ]
+}

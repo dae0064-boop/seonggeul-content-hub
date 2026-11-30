@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-03-anyang-yoksil-partition",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "유리 파티션 옆에 놓인 공구 (대표사진)",
+      "scene": "close-up of a suction lifter, a utility knife and work gloves on a bathroom floor beside a glass shower partition.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a suction lifter, a utility knife and work gloves on a bathroom floor beside a glass shower partition. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "파티션만?\n타일까지?",
+        "look": "frame",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "욕실 한쪽에 세운 유리 샤워 파티션",
+      "scene": "a glass shower partition with a metal frame standing in a corner of a Korean bathroom.",
+      "prompt": "Camera and composition: a glass shower partition with a metal frame standing in a corner of a Korean bathroom. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "파티션만 vs 타일까지 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "파티션만 vs 타일까지",
+        "items": [
+          [
+            "파티션만",
+            "타일까지"
+          ],
+          [
+            "유리·틀·실리콘",
+            "욕실 전체 정리"
+          ],
+          [
+            "짧게 끝남",
+            "손댈 일 적음"
+          ],
+          [
+            "바로 사용 가능",
+            "며칠 못 씀"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "파티션 틀을 떼어 낸 뒤 드러난 타일 줄눈",
+      "scene": "wall tile grout lines and screw holes revealed after a partition frame was removed.",
+      "prompt": "Camera and composition: wall tile grout lines and screw holes revealed after a partition frame was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "샤워 공간 바닥의 낮은 턱과 배수구",
+      "scene": "a low curb and a floor drain in a shower area.",
+      "prompt": "Camera and composition: a low curb and a floor drain in a shower area. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 욕실 파티션을 찍는 손",
+      "scene": "a hand holding a smartphone photographing a glass shower partition.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing a glass shower partition. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "유리를 뗀 벽에 남은 실리콘 자국",
+      "scene": "silicone residue lines left on bathroom tiles after removing a glass panel.",
+      "prompt": "Camera and composition: silicone residue lines left on bathroom tiles after removing a glass panel. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "파티션을 떼고 넓어진 욕실을 위에서 본 모습",
+      "scene": "top-down view of a bathroom floor after the shower partition was removed.",
+      "prompt": "Camera and composition: top-down view of a bathroom floor after the shower partition was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

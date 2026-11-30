@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-04-ansan-geolle-mokgong",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "걸레받이를 반쯤 떼어 낸 방 벽 아래쪽 (대표사진)",
+      "scene": "the lower part of a room wall where the old baseboard has been half removed, the rest still attached, a pry bar resting nearby.",
+      "shot": "midway",
+      "prompt": "Camera and composition: the lower part of a room wall where the old baseboard has been half removed, the rest still attached, a pry bar resting nearby. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "걸레받이 목공\n바닥과 같이",
+        "look": "band",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽 아래 낡은 걸레받이와 마루 바닥",
+      "scene": "an old baseboard along a wall above a wooden floor in a Korean apartment room.",
+      "prompt": "Camera and composition: an old baseboard along a wall above a wooden floor in a Korean apartment room. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "걸레받이 목공 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "걸레받이 목공 순서",
+        "items": [
+          "걸레받이 떼기",
+          "바닥 철거",
+          "새 바닥 깔기",
+          "걸레받이 붙이기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장과 벽 사이 몰딩이 보이는 방 모서리",
+      "scene": "the corner of a room showing the crown molding between ceiling and wall.",
+      "prompt": "Camera and composition: the corner of a room showing the crown molding between ceiling and wall. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "새 바닥 위에 걸레받이 자재를 놓아 둔 모습",
+      "scene": "new baseboard boards laid on top of a newly installed floor.",
+      "prompt": "Camera and composition: new baseboard boards laid on top of a newly installed floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 방 벽 아래쪽을 찍는 손",
+      "scene": "a hand holding a smartphone photographing the bottom of a room wall.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing the bottom of a room wall. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "걸레받이를 떼어 내고 정리한 벽 아래",
+      "scene": "the bottom of a wall after the baseboard was removed, cleaned of nails and glue.",
+      "prompt": "Camera and composition: the bottom of a wall after the baseboard was removed, cleaned of nails and glue. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리를 마친 방 벽과 바닥이 만나는 곳",
+      "scene": "a tidy corner where a wall meets the floor.",
+      "prompt": "Camera and composition: a tidy corner where a wall meets the floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

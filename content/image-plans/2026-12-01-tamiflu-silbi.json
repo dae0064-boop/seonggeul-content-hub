@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-01-tamiflu-silbi",
+ "title": "타미플루 실비, 검사 없이 받은 약값도 청구되나요 (65세 이상)",
+ "source": "12/1(화) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "동네 약국 안에서 약사에게 약 봉투를 받아 드는 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright neighborhood pharmacy with shelves. A small Korean man in his 40s in a winter coat receiving a white paper medicine bag from a pharmacist at the counter, the whole pharmacy visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "olive",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "타미플루 실비\n검사 없이도?"
+   },
+   "anchor": "white paper medicine bag"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 내과 진료실에서 체온을 재고 설명을 듣는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean woman in her 60s having her temperature checked with an ear thermometer while a doctor explains calmly. Background: a neighborhood internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a neighborhood internal medicine clinic",
+   "anchor": "ear thermometer"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "부엌 식탁에서 약 봉투를 열어 복용분을 나눠 보는 40대 아빠",
+   "prompt": "Camera and composition: medium shot at a kitchen table. A Korean father in his 40s opening a paper medicine bag and sorting daily doses into small packets on the kitchen table. Background: a warm home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a kitchen table",
+   "bg": "a warm home kitchen",
+   "anchor": "paper medicine bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "타미플루 실비에서 헷갈리는 세 가지를 O·X로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "타미플루 실비 O·X",
+    "items": [
+     "진료비와 독감 약값을 합쳐",
+     "날짜가 다르면 묶음도 따로",
+     "예방접종 비용도 같이 되나요"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 식탁에서 의원 영수증과 약국 영수증을 나란히 놓고 사진을 찍는 손",
+   "prompt": "Camera and composition: close-up of hands over a dining table. Hands taking a smartphone photo of two blank receipts side by side on a wooden dining table. Background: a home dining table with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands over a dining table",
+   "bg": "a home dining table with soft daylight",
+   "anchor": "two blank receipts side by side"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 침대에서 담요를 덮고 쉬며 회복 중인 30대 직장인",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean office worker in his 30s resting in bed under a thick blanket with a glass of water on the nightstand, looking calm. Background: a cozy bedroom with winter morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a cozy bedroom with winter morning light",
+   "anchor": "glass of water on the nightstand"
+  }
+ ]
+}

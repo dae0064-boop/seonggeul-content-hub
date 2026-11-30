@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-06-pibuyangja-jaesan-gijun",
+ "title": "피부양자 재산 기준, 집값이 오르면 빠질 수 있나요 (과세표준 9억 원)",
+ "source": "12/6(일) 12:20 금융 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "흰 탁자 위에 재산세 고지서와 건강보험 안내문, 돋보기를 가지런히 놓은 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean white home table. A blank property tax notice, a blank health insurance letter, a magnifying glass and reading glasses neatly arranged. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "rose",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "피부양자 재산\n얼마부터?"
+   },
+   "anchor": "property tax notice"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "피부양자 재산 기준에서 남는 경우와 빠지는 경우를 나란히 견준 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "피부양자 재산 기준",
+    "ask": "집 있으면 빠져요?",
+    "heads": [
+     "남는 경우",
+     "빠지는 경우"
+    ],
+    "items": [
+     [
+      "5억 4천만 이하",
+      "9억 초과"
+     ],
+     [
+      "소득 1천만 이하",
+      "소득 1천만 초과"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "주민센터 민원 창구에서 재산세 고지서를 보여 주며 묻는 60대 여성과 딸",
+   "prompt": "Camera and composition: medium shot at a community center counter. A Korean woman in her 60s and her daughter showing a blank tax notice to a friendly clerk at a community center counter. Background: a bright community service center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a community center counter",
+   "bg": "a bright community service center",
+   "anchor": "tax notice"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "피부양자 재산 기준을 스스로 점검하는 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "피부양자 재산 기준",
+    "items": [
+     "재산세 과세표준",
+     "피부양자 소득요건",
+     "부부 두 분 모두"
+    ],
+    "result": "하나라도 넘으면 공단에 확인 👇"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "은행 창구 옆 상담 탁자에서 연금 입금 내역을 확인하는 70대 아버지와 아들",
+   "prompt": "Camera and composition: medium shot at a bank consultation table. A Korean father in his 70s and his adult son looking at a blank bankbook together at a bank side table. Background: a calm bank branch interior. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a bank consultation table",
+   "bg": "a calm bank branch interior",
+   "anchor": "bankbook"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 탁자에서 새로 온 건강보험료 고지서를 함께 읽는 50대 딸과 80대 어머니",
+   "prompt": "Camera and composition: medium shot at a living room table. A Korean daughter in her 50s and her mother in her 80s reading a blank health insurance premium notice together, calm and attentive. Background: a warm living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a warm living room in winter",
+   "anchor": "premium notice"
+  }
+ ]
+}

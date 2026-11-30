@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-05-seoul-sajingwan-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 작업등 아래 스튜디오 벽을 손보는 작업자 옆모습 (대표사진)",
+      "scene": "a small Korean photo studio with a curved white backdrop wall, the space lit by a work lamp.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a small Korean photo studio with a curved white backdrop wall, the space lit by a work lamp. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사진관 철거\n배경 벽은?",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "장비를 뺀 뒤 흰 배경 벽만 남은 스튜디오",
+      "scene": "an empty photo studio with only a white curved backdrop wall remaining.",
+      "prompt": "Camera and composition: an empty photo studio with only a white curved backdrop wall remaining. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "사진관 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "사진관 철거 순서",
+        "items": [
+          "장비·소품 먼저 빼기",
+          "전기 내리고 레일 떼기",
+          "배경 벽 잘라 걷기",
+          "암막·칸막이 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 길게 달린 조명 레일",
+      "scene": "long lighting rails mounted on the ceiling of a studio.",
+      "prompt": "Camera and composition: long lighting rails mounted on the ceiling of a studio. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "창가에 달린 두꺼운 암막 커튼",
+      "scene": "thick blackout curtains hanging by a window.",
+      "prompt": "Camera and composition: thick blackout curtains hanging by a window. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 건물 복도와 계단",
+      "scene": "a commercial building corridor and staircase.",
+      "prompt": "Camera and composition: a commercial building corridor and staircase. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "배경 벽과 칸막이를 걷어 낸 빈 공간",
+      "scene": "an empty space after the backdrop wall and partitions were removed.",
+      "prompt": "Camera and composition: an empty space after the backdrop wall and partitions were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "쓸어 두고 비운 스튜디오 바닥",
+      "scene": "a swept, empty studio floor.",
+      "prompt": "Camera and composition: a swept, empty studio floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

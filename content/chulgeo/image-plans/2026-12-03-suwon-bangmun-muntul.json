@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-03-suwon-bangmun-muntul",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "문짝을 뗀 방문 문틀 앞에 놓인 공구 (대표사진)",
+      "scene": "close-up of a pry bar, a screwdriver and work gloves on the floor in front of an empty wooden door frame.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a pry bar, a screwdriver and work gloves on the floor in front of an empty wooden door frame. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "문짝과 문틀\n2가지 순서"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "오래된 나무 방문이 달린 복도",
+      "scene": "an old wooden room door in a Korean apartment hallway.",
+      "prompt": "Camera and composition: an old wooden room door in a Korean apartment hallway. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "방문 철거 두 가지 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "방문 철거 두 가지",
+        "items": [
+          "경첩 풀고 문짝 분리",
+          "문틀 주변 마감 걷기",
+          "고정 끊고 문틀 빼기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "문틀을 떼어 낸 뒤 드러난 벽 속 틈",
+      "scene": "a wall opening with foam gaps exposed after a door frame was removed.",
+      "prompt": "Camera and composition: a wall opening with foam gaps exposed after a door frame was removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "문틀 주변 벽지가 찢어진 모습",
+      "scene": "torn wallpaper around a doorway after the frame was taken out.",
+      "prompt": "Camera and composition: torn wallpaper around a doorway after the frame was taken out. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 방문과 문틀을 찍는 손",
+      "scene": "a hand holding a smartphone photographing a room door and frame.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing a room door and frame. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "바닥에 눕혀 둔 떼어 낸 문짝들",
+      "scene": "several removed doors lying flat on the floor.",
+      "prompt": "Camera and composition: several removed doors lying flat on the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "문틀을 뗀 뒤 정리된 복도 바닥",
+      "scene": "a hallway floor cleaned up after door frames were removed.",
+      "prompt": "Camera and composition: a hallway floor cleaned up after door frames were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

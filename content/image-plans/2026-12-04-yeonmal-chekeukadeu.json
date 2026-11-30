@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-04-yeonmal-chekeukadeu",
+ "title": "12월 장보기 카드를 고르다 멈칫했다면, 연말정산 체크카드부터 따져 봐요",
+ "source": "12/4(금) 21:00 금융 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 체크카드와 신용카드를 들고 마주 보며 이야기하는 30대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an evening dining table. A Korean couple in their 30s facing each other and talking, each holding a plain payment card, a blank grocery receipt on the table. The two plain payment cards is clearly visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "charcoal",
+   "thumb_person": "30대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "연말정산 체크카드\n언제 유리할까?"
+   },
+   "anchor": "two plain payment cards"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "연말정산 체크카드와 신용카드 공제율을 나란히 견준 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "카드 공제율",
+    "ask": "뭐가 더 빠져요?",
+    "heads": [
+     "신용카드",
+     "체크카드"
+    ],
+    "items": [
+     [
+      "15%",
+      "30%"
+     ],
+     [
+      "25%를 채울 때까지",
+      "기준선을 넘긴 뒤"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "회사 휴게실에서 휴대폰으로 올해 카드 사용액을 확인하는 30대 직장인",
+   "prompt": "Camera and composition: medium shot in an office lounge. A Korean office worker in his 30s checking his smartphone in a company break room. Background: a bright office break room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an office lounge",
+   "bg": "a bright office break room",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집 거실 소파에서 노트북으로 홈택스 연말정산 미리보기 화면을 여는 30대 부부",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean couple in their 30s opening a laptop together on a living room sofa. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "laptop"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "마트 계산대 앞에서 장바구니를 들고 계산 순서를 기다리는 40대 부부",
+   "prompt": "Camera and composition: medium shot at a supermarket. A Korean couple in their 40s holding a shopping basket and waiting in line at a supermarket checkout. Background: a bright Korean supermarket checkout. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a supermarket",
+   "bg": "a bright Korean supermarket checkout",
+   "anchor": "shopping basket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울밤 식탁에서 가계부를 펼쳐 놓고 카드 영수증을 정리하는 30대 여성",
+   "prompt": "Camera and composition: close-up at a table. A Korean woman in her 30s organizing blank card receipts next to an open household account book at night. Background: a dining table under a warm lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up at a table",
+   "bg": "a dining table under a warm lamp",
+   "anchor": "household account book"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-04-daraekki-silbi",
+ "title": "눈가가 퉁퉁 부어 안과에 다녀온 날, 다래끼 실비도 될까요",
+ "source": "12/4(금) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안과 진료를 마치고 거실 소파에 앉아 눈가에 손을 대고 안심한 30대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa after an eye clinic visit. A Korean woman in her 30s in a soft rose sweater, a small white eye pad visible over one eye, looking relieved. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "burgundy",
+   "thumb_person": "30대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "다래끼 실비\n째도 될까?"
+   },
+   "anchor": "small white eye pad"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "다래끼 실비를 한눈에 보는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "다래끼 실비",
+    "title": "째고 온 날\n무엇부터?",
+    "ask": "째도 실비 돼요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "회사 근처 안과 진료실에서 세극등 앞에 턱을 대고 검사받는 30대 직장인",
+   "prompt": "Camera and composition: medium shot in an eye clinic. A Korean office worker in her 30s resting her chin on a slit lamp while an ophthalmologist examines her eye. Background: a clean eye clinic examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an eye clinic",
+   "bg": "a clean eye clinic examination room",
+   "anchor": "slit lamp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 약국에서 처방받은 안약과 연고 봉투를 건네받는 손",
+   "prompt": "Camera and composition: close-up of hands only. Hands receiving a small bag of prescribed eye drops and ointment across a pharmacy counter. The eye drops bottle is clearly visible. Background: a neighborhood pharmacy counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a neighborhood pharmacy counter",
+   "anchor": "eye drops bottle"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 책상 위에서 보험 증권 첫 장의 가입일을 손가락으로 짚어 보는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a home desk. A Korean man in his 40s pointing with one finger at the first page of an insurance policy booklet. Background: a tidy home desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a home desk",
+   "bg": "a tidy home desk",
+   "anchor": "insurance policy booklet"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 퇴근길 버스 정류장에서 목도리를 두르고 미소 짓는 30대 여성",
+   "prompt": "Camera and composition: medium shot at a bus stop. A Korean woman in her 30s wearing a scarf smiling at a bus stop on a winter evening after work. The winter scarf is clearly visible. Background: a city bus stop at winter dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a bus stop",
+   "bg": "a city bus stop at winter dusk",
+   "anchor": "winter scarf"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-06-tongpung-silbi",
+ "title": "아버지 엄지발가락이 퉁퉁 부었던 날, 통풍 실비 챙기는 법",
+ "source": "12/6(일) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실 소파에 앉은 60대 아버지가 붕대 감은 발을 가리키며 30대 아들과 웃으며 이야기하는 모습 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright living room sofa. A Korean father in his 60s in an olive cardigan sitting on a sofa and smiling gently, one foot wrapped in a white bandage resting on a cushion in the softly blurred foreground. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "olive",
+   "thumb_person": "60대 아버지",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "통풍 실비\n될까요?"
+   },
+   "anchor": "white bandage"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "통풍 실비를 한눈에 보는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "통풍 실비",
+    "title": "부은 날\n뭐부터?",
+    "ask": "아버지 실비 되나"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 내과 진료실에서 발을 올려 두고 의사에게 진찰받는 60대 아버지",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean man in his 60s seated with his foot resting on a small stool while a doctor examines it gently. Background: a neighborhood internal medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a neighborhood internal medicine clinic room",
+   "anchor": "small stool"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "내과 채혈실 의자에 앉아 팔을 걷고 요산 검사를 받는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a blood draw room. A Korean man in his 60s sitting calmly in a blood draw chair with his sleeve rolled up while a nurse prepares. Background: a clean clinic blood draw room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a blood draw room",
+   "bg": "a clean clinic blood draw room",
+   "anchor": "blood draw chair"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 통풍약 약봉투와 병원 영수증을 날짜별로 집게로 묶어 둔 모습",
+   "prompt": "Camera and composition: top-down view of a kitchen table. White medicine envelopes and blank clinic receipts clipped together in small bundles with binder clips. Background: a light wooden kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a kitchen table",
+   "bg": "a light wooden kitchen table",
+   "anchor": "binder clips"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 식탁에서 물을 따라 드리는 30대 아들과 웃는 60대 아버지",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean son in his 30s pouring a glass of water for his smiling father in his 60s at the dinner table. Background: a warm home dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm home dining room",
+   "anchor": "glass of water"
+  }
+ ]
+}

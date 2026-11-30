@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-03-j00-jilbyeongkodeu",
+ "title": "J00 질병코드, 감기 진료비 실비 청구할 때 무엇을 볼까요 (J00~J06)",
+ "source": "12/3(목) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "처방전을 받아 든 손 끝에 코드 칸을 가리키는 직장인의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a Korean neighborhood clinic counter. A worker's hand holds a blank prescription slip while one finger points at an empty code box on it, a cold medicine bag nearby. Expression: pointing at the key object with one finger and a friendly smile. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "teal",
+   "thumb_person": "30대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "J00 질병코드\n감기 실비는?"
+   },
+   "anchor": "blank prescription slip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "J00 질병코드와 감기 실비에서 헷갈리는 세 가지를 묻는 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "J00 질병코드 O·X",
+    "items": [
+     "J00은 급성 비인두염",
+     "코드는 청구에 맞춰 골라요",
+     "코드보다 공제가 먼저"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 이비인후과 진료실에서 목을 진찰받는 30대 여성",
+   "prompt": "Camera and composition: medium shot in an ENT examination room. Key object: ENT examination chair. A Korean woman in her 30s sits calmly while a doctor gently checks her throat with a small light. Background: a clean neighborhood ENT clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an ENT examination room",
+   "bg": "a clean neighborhood ENT clinic",
+   "anchor": "ENT examination chair"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 탁자 위에 놓인 처방전 두 장과 감기약 봉투, 따뜻한 차",
+   "prompt": "Camera and composition: still life on a living room table. Two blank prescription slips, a paper cold medicine bag and a cup of warm tea sit on a low table. Background: a cozy Korean living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "still life on a living room table",
+   "bg": "a cozy Korean living room on a winter afternoon",
+   "anchor": "paper cold medicine bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 계산대에 놓인 감기약 봉투와 카드를 내미는 손",
+   "prompt": "Camera and composition: close-up of hands at a pharmacy counter. Key object: bag of cold medicine on a pharmacy counter. A customer's hand offers a payment card next to a small bag of cold medicine on the counter. Background: a bright Korean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a pharmacy counter",
+   "bg": "a bright Korean neighborhood pharmacy",
+   "anchor": "bag of cold medicine on a pharmacy counter"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 목도리를 두르고 회복한 얼굴로 출근길에 나서는 30대 직장인",
+   "prompt": "Camera and composition: wide shot on a city sidewalk. Key object: warm winter scarf. A Korean office worker in their 30s wearing a warm scarf walks to work looking refreshed and healthy. Background: a quiet Korean street on a clear winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a city sidewalk",
+   "bg": "a quiet Korean street on a clear winter morning",
+   "anchor": "warm winter scarf"
+  }
+ ]
+}

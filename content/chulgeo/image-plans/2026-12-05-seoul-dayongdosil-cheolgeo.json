@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-05-seoul-dayongdosil-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "선반을 뗀 뒤 드러난 다용도실 배관 (대표사진)",
+      "scene": "close-up of exposed water pipes and wall anchors in a small Korean apartment utility room after the shelves were removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of exposed water pipes and wall anchors in a small Korean apartment utility room after the shelves were removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "다용도실 철거\n보일러 옆은?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "보일러와 세탁기, 선반이 함께 있는 다용도실",
+      "scene": "a small Korean apartment utility room with a wall-mounted boiler, a washing machine and metal shelves.",
+      "prompt": "Camera and composition: a small Korean apartment utility room with a wall-mounted boiler, a washing machine and metal shelves. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "다용도실 철거 전 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "다용도실 철거 전 확인",
+        "items": [
+          "남길 것: 보일러·배관",
+          "뗄 것: 선반·수납장",
+          "배수구 막아 두기",
+          "세탁기 미리 빼기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "보양재로 감싸 둔 벽걸이 보일러",
+      "scene": "a wall-mounted boiler wrapped in protective plastic sheeting in a utility room.",
+      "prompt": "Camera and composition: a wall-mounted boiler wrapped in protective plastic sheeting in a utility room. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "다용도실 바닥의 배수구 가까이",
+      "scene": "close-up of a floor drain in a tiled utility room floor.",
+      "prompt": "Camera and composition: close-up of a floor drain in a tiled utility room floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 다용도실을 찍는 손",
+      "scene": "a hand holding a smartphone photographing a utility room.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing a utility room. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "선반과 타일을 걷어 낸 다용도실 벽",
+      "scene": "a utility room wall after shelves and tiles were removed, tidy and clean.",
+      "prompt": "Camera and composition: a utility room wall after shelves and tiles were removed, tidy and clean. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리를 마친 다용도실 바닥",
+      "scene": "a swept, empty utility room floor.",
+      "prompt": "Camera and composition: a swept, empty utility room floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

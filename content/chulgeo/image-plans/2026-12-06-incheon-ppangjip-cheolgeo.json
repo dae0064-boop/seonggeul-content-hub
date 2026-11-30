@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-06-incheon-ppangjip-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "오븐을 뺀 자리 벽에 드러난 배선과 배관 (대표사진)",
+      "scene": "close-up of exposed electrical conduits and a capped exhaust connection on the back wall of a small bakery kitchen after the oven was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of exposed electrical conduits and a capped exhaust connection on the back wall of a small bakery kitchen after the oven was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "빵집 철거\n언제 부를까"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "빵집 뒤쪽 주방의 큰 제빵 오븐",
+      "scene": "a large commercial baking oven in the back kitchen of a small Korean bakery.",
+      "prompt": "Camera and composition: a large commercial baking oven in the back kitchen of a small Korean bakery. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "빵집 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "빵집 철거 순서",
+        "items": [
+          "오븐·발효기 반출",
+          "전기·물 차단",
+          "작업대·진열대 철거",
+          "배기 자리 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "밀가루 흔적이 남은 반죽 작업대",
+      "scene": "a stainless dough work table with traces of flour in a bakery kitchen.",
+      "prompt": "Camera and composition: a stainless dough work table with traces of flour in a bakery kitchen. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "탁자 위 임대 계약서와 입점 사진",
+      "scene": "a lease contract and blank printed photos on a table, no readable text.",
+      "prompt": "Camera and composition: a lease contract and blank printed photos on a table, no readable text. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 건물 앞 인도와 가게 입구",
+      "scene": "a street-side shop entrance and sidewalk in front of a commercial building.",
+      "prompt": "Camera and composition: a street-side shop entrance and sidewalk in front of a commercial building. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장비와 진열대를 걷어 낸 빈 가게",
+      "scene": "an empty shop after equipment and display cases were removed.",
+      "prompt": "Camera and composition: an empty shop after equipment and display cases were removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "쓸어 두고 비운 가게 바닥",
+      "scene": "a swept, empty shop floor.",
+      "prompt": "Camera and composition: a swept, empty shop floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-06-janggiyoyang-deunggeup-byeongyeong",
+ "title": "엄마 상태가 나빠지셨다면, 장기요양등급 변경신청부터 알아보세요",
+ "source": "12/6(일) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 보행기 옆에 앉아 차분히 설명하는 40대 딸의 얼굴 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a warm living room in the evening. A Korean woman in her 40s in a charcoal cardigan and her mother in her 70s sitting side by side and talking calmly, a walker standing softly blurred behind them. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "charcoal",
+   "thumb_person": "40대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "장기요양등급\n언제 바꿀까?"
+   },
+   "anchor": "walker"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "장기요양등급 변경신청 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "등급 변경신청 순서",
+    "sub": "상태가 바뀐 그때",
+    "items": [
+     "변경신청서 내기",
+     "의사소견서 제출하기",
+     "방문조사 받기",
+     "등급판정 결과 받기"
+    ],
+    "memo": "평소 모습 메모해 두기",
+    "hl": 2
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "침실에서 보행기를 잡고 천천히 일어나시는 70대 엄마와 옆에서 부축하는 딸",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean mother in her 70s slowly standing up holding a walker while her daughter supports her arm gently. Background: a bright tidy bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a bright tidy bedroom",
+   "anchor": "walker"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "국민건강보험공단 지사 창구에서 신청서를 내는 40대 딸",
+   "prompt": "Camera and composition: medium shot at a public office counter. A Korean woman in her 40s handing a blank application form to a clerk at a public insurance office counter. Background: a clean public insurance branch office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a public office counter",
+   "bg": "a clean public insurance branch office",
+   "anchor": "application form"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 내과 진료실에서 엄마와 딸이 의사에게 요즘 상태를 이야기하는 장면",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean mother in her 70s and her daughter talking with a kind doctor across a desk with a stethoscope on it. Background: a neighborhood internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a neighborhood internal medicine clinic",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 식탁에서 엄마의 하루 상태를 메모하는 40대 딸과 미소 짓는 70대 엄마",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean daughter in her 40s writing in a small notebook at the dining table while her mother in her 70s smiles beside her. Background: a warm home dining room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm home dining room in the evening",
+   "anchor": "small notebook"
+  }
+ ]
+}
