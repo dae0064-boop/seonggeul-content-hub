@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-02-bigwase-jonghap-jeochuk",
+  "title": "비과세종합저축 조건, 65세 넘으면 가입 한도 다 쓸까요 (5천만 원)",
+  "source": "12/2 티스토리 원고 15:00 (11/30 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "은행 대기실 같은 넓은 공간에서 서류를 들고 반갑게 웃는 70대 부부 (대표사진)",
+      "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). A wide view of a bright Korean bank lobby like a miniature diorama, a small Korean couple in their seventies holding a blank document and smiling at each other near the waiting seats. Expression: bright happy smile. Color theme: warm terracotta and cream tones with a soft gold accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "방·장소 전체, 사람은 작게",
+      "bg": "warm terracotta and cream tones with a soft gold accent",
+      "note": "대표",
+      "thumb_shot": "wide",
+      "thumb_theme": "burgundy",
+      "thumb_person": "70대 부부",
+      "thumb_mood": "반가움",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "burgundy",
+        "font": "jua",
+        "title": "비과세종합저축 조건\n우리 부모님도 될까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "비과세종합저축 한도와 가입 기한, 아끼는 세금을 숫자로 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "비과세종합저축 한눈에",
+        "items": [
+          [
+            "5천만",
+            "1명당 원금",
+            "금융회사 합계"
+          ],
+          [
+            "15.4%",
+            "떼지 않는 세금",
+            "이자·배당"
+          ],
+          [
+            "2028년",
+            "가입 기한",
+            "12월 31일까지"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "비과세종합저축 가입 전에 볼 것을 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "style": "memo",
+        "title": "가입 전에 볼 것",
+        "sub": "창구 가기 전 세 가지",
+        "items": [
+          "기초연금을 지금 받고 있는지",
+          "다른 조건이 있는지",
+          "세금우대종합저축"
+        ],
+        "memo": "원금 기준으로 합쳐요",
+        "hl": 1
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "은행 창구 앞 테이블에 놓인 신분증 케이스와 서류, 펜",
+      "prompt": "Camera and composition: an ID card case, documents and a pen on a bank counter table. A bank counter table with a closed card case, a few blank forms and a pen. Background color: soft rose and cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "an ID card case, documents and a pen on a bank counter table",
+      "bg": "soft rose and cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "bank counter documents pen",
+        "scene_en": "blank forms and a pen on a bank counter"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

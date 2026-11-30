@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-05-15se-miman-samangbohum",
+  "title": "15세 미만 사망보험, 어린이보험 사망보장은 왜 빠질까요 (상법 제732조)",
+  "source": "12/5 티스토리 원고 10:20 (11/30 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "거실에서 30대 엄마가 초등학생 아들에게 서류를 보여 주며 설명하는 두 사람 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). A Korean mother in her thirties sits on a living room floor cushion facing her elementary school son, showing him a blank document and explaining while he listens with interest. Expression: explaining with one hand open toward the viewer. Color theme: soft coral and ivory tones with a sage green accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "두 사람이 마주 보고 이야기",
+      "bg": "soft coral and ivory tones with a sage green accent",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "cobalt",
+      "thumb_person": "30대 엄마와 초등학생 아들",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "jua",
+        "title": "15세 미만 사망보험\n왜 안 될까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "15세 미만 사망보험을 맞게 아는지 묻는 O·X 퀴즈 카드",
+      "kind": "card",
+      "card": {
+        "type": "quiz",
+        "title": "아이 보험 O·X",
+        "items": [
+          "어린이보험엔 사망보장 없다",
+          "치료비 보장도 막혀 있다",
+          "남의 사망보험엔 동의 필요"
+        ],
+        "answers": [
+          "O",
+          "X",
+          "O"
+        ],
+        "where": "본문 중간"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "다른 사람 사망 보장을 드는 계약에서 확인할 것을 정리한 채팅 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "가족 사망보험 확인",
+        "ask": "가족 보험 들 때는요?",
+        "items": [
+          "피보험자 동의",
+          "서면으로 동의",
+          "전자서명 문서"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "식탁 위에 놓인 보험 청약서와 펜, 아이 그림이 담긴 액자",
+      "prompt": "Camera and composition: an application form, a pen and a small framed child's drawing on a dining table. A dining table with a blank application form, a pen and a small frame holding a colorful child's crayon drawing without any letters. Background color: cool sky blue and white. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "an application form, a pen and a small framed child's drawing on a dining table",
+      "bg": "cool sky blue and white",
+      "kind": "photo",
+      "photo": {
+        "query_en": "child drawing frame table",
+        "scene_en": "a child's crayon drawing in a frame on a table"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}
