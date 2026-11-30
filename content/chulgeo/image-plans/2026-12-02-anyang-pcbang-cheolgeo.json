@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-02-anyang-pcbang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "바닥 덮개 아래로 드러난 전선 묶음 (대표사진)",
+      "scene": "close-up of bundles of power and network cables revealed under opened floor covers in an emptied internet cafe.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of bundles of power and network cables revealed under opened floor covers in an emptied internet cafe. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "좌석 많은 매장\n확인 3가지",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "의자를 뺀 PC방 좌석 줄",
+      "scene": "a row of computer desks with the chairs removed in an internet cafe.",
+      "prompt": "Camera and composition: a row of computer desks with the chairs removed in an internet cafe. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "PC방 철거 전 확인 세 가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "PC방 철거 전 세 가지",
+        "items": [
+          "바닥 배선",
+          "좌석 칸막이",
+          "카운터·흡연실"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "줄지어 붙은 PC방 책상과 좌석 칸막이",
+      "scene": "long joined desks with small partitions between seats.",
+      "prompt": "Camera and composition: long joined desks with small partitions between seats. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "휴대폰으로 PC방 바닥 덮개를 찍는 손",
+      "scene": "a hand holding a smartphone photographing opened floor covers.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing opened floor covers. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "풀어서 묶어 둔 전선 다발",
+      "scene": "untangled cable bundles tied and piled on the floor.",
+      "prompt": "Camera and composition: untangled cable bundles tied and piled on the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "책상을 떼어 낸 바닥의 피스 자국",
+      "scene": "screw marks and glue marks on the floor where desks were removed.",
+      "prompt": "Camera and composition: screw marks and glue marks on the floor where desks were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비운 PC방 바닥을 위에서 본 모습",
+      "scene": "top-down view of an emptied internet cafe floor, swept clean.",
+      "prompt": "Camera and composition: top-down view of an emptied internet cafe floor, swept clean. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

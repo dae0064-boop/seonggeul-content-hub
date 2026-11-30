@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-03-bokjiyonggu-bohaenggi",
+ "title": "벽을 짚고 걸으시는 엄마, 복지용구 보행기부터 알아보세요",
+ "source": "12/3(목) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "부모님 댁 거실에서 엄마의 보행기 손잡이 높이를 맞춰 드리며 고개를 끄덕이는 50대 딸 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a Korean parents' apartment living room. A Korean daughter in her 50s smiles and nods while adjusting the handle of a wheeled walker for her mother, the walker clearly visible beside her. Expression: nodding with a reassuring smile, hands relaxed. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "50대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "복지용구 보행기\n두 개도 될까?"
+   },
+   "anchor": "wheeled walker"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "복지용구 보행기를 받을 수 있는지 스스로 점검하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "복지용구 보행기 점검",
+    "items": [
+     "장기요양 수급자",
+     "올해 남은 연간 한도",
+     "성인용보행기"
+    ],
+    "result": "아래 준비하는 순서를 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "아파트 현관 옆과 거실 창가에 하나씩 세워 둔 바퀴 달린 성인용보행기 두 대",
+   "prompt": "Camera and composition: wide interior shot of an apartment. Key object: two wheeled adult walkers. Two wheeled adult walkers stand ready, one by the front door and one by the living room window. Background: a tidy Korean apartment with warm floor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide interior shot of an apartment",
+   "bg": "a tidy Korean apartment with warm floor",
+   "anchor": "two wheeled adult walkers"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁 위에 펼쳐 놓은 복지용구 안내 책자와 계산기, 따뜻한 보리차 두 잔",
+   "prompt": "Camera and composition: top-down still life on a dining table. Key object: open welfare equipment guide booklet. An open blank welfare equipment guide booklet, a calculator and two cups of barley tea on a wooden table. Background: a warm Korean dining table in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down still life on a dining table",
+   "bg": "a warm Korean dining table in the afternoon",
+   "anchor": "open welfare equipment guide booklet"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "복지용구 사업소에서 직원이 보여 주는 보행기를 함께 살펴보는 엄마와 딸",
+   "prompt": "Camera and composition: medium shot in a showroom. Key object: wheeled walker in a showroom. A staff member shows a wheeled walker to a Korean mother in her 70s and her daughter, both looking interested. Background: a bright welfare equipment showroom with mobility aids. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a showroom",
+   "bg": "a bright welfare equipment showroom with mobility aids",
+   "anchor": "wheeled walker in a showroom"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 아파트 복도에서 보행기를 밀며 산책하는 엄마와 옆에서 걷는 딸",
+   "prompt": "Camera and composition: wide shot in an apartment corridor. Key object: wheeled walker in a corridor. A Korean mother in her 70s pushes a wheeled walker slowly while her daughter walks beside her smiling. Background: a sunlit apartment corridor in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an apartment corridor",
+   "bg": "a sunlit apartment corridor in winter",
+   "anchor": "wheeled walker in a corridor"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "slug": "2026-12-03-angyeong-uiryobi-gongje",
+ "title": "안경 의료비 공제, 렌즈 값도 들어갈까요 (1명당 연 50만 원)",
+ "source": "12/3(목) 08:20 금융 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안경점 진열대 앞 작은 탁자에 놓인 새 안경과 안경닦이, 빈 영수증 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Key object: new eyeglasses. Setting: a small wooden table in a Korean optical shop. New eyeglasses, a folded lens cloth, a glasses case and a blank receipt are neatly arranged, seen from directly above. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "navy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "안경 의료비 공제\n렌즈도 될까?"
+   },
+   "anchor": "new eyeglasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "안경 의료비 공제 기준 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "안경 의료비 공제",
+    "items": [
+     [
+      "1명당",
+      "연 한도 따로",
+      "안경·렌즈 합계"
+     ],
+     [
+      "3%",
+      "총급여 문턱",
+      "의료비 합계로"
+     ],
+     [
+      "15%",
+      "넘은 부분",
+      "세금에서 빠져요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "회사 책상 위에서 안경을 쓴 30대 직장인이 연말정산 서류를 넘기는 손",
+   "prompt": "Camera and composition: close-up of hands at an office desk. Key object: eyeglasses on an office desk. A Korean office worker in their 30s wearing eyeglasses turns pages of blank tax settlement forms; only hands, glasses on the desk edge and papers are in focus. Background: a bright Korean office with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at an office desk",
+   "bg": "a bright Korean office with soft daylight",
+   "anchor": "eyeglasses on an office desk"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 안경점 계산대에서 카드로 결제하고 빈 영수증을 받는 40대 엄마의 손",
+   "prompt": "Camera and composition: close-up of hands at an optical shop counter. Key object: children's eyeglasses on a shop counter. A Korean mother in her 40s pays with a card and receives a blank receipt next to a new pair of children's glasses. Background: a neighborhood optical shop with frames on the wall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at an optical shop counter",
+   "bg": "a neighborhood optical shop with frames on the wall",
+   "anchor": "children's eyeglasses on a shop counter"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에 나란히 놓인 아이 안경과 부모님 돋보기, 안경집 세 개",
+   "prompt": "Camera and composition: still life on a living room table. Key object: reading glasses and child eyeglasses. A child's colorful eyeglasses, a pair of reading glasses and three glasses cases lined up on a low table. Background: a tidy Korean living room with winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "still life on a living room table",
+   "bg": "a tidy Korean living room with winter daylight",
+   "anchor": "reading glasses and child eyeglasses"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 현관에서 새 안경을 쓰고 학교 가는 아이에게 손을 흔드는 엄마",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "안경 공제 챙길 것",
+    "ask": "렌즈도 되나요?",
+    "items": [
+     "시력보정용인지",
+     "간소화에 없으면 안경점 영수증",
+     "결제한 사람"
+    ]
+   }
+  }
+ ]
+}

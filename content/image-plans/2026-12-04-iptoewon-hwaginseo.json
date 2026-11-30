@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-04-iptoewon-hwaginseo",
+ "title": "엄마 퇴원하는 날 원무과 앞에서, 입퇴원확인서는 이렇게 챙겨요",
+ "source": "12/4(금) 17:40 주변 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병원 원무과 창구에서 퇴원 서류 봉투를 두 손으로 받아 드는 딸의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a hospital administration counter on discharge day. The two hands of a Korean woman in her 40s receiving a plain document envelope across the counter. The discharge document envelope is clearly visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "forest",
+   "thumb_person": "40대 딸의 손",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "입퇴원확인서\n꼭 받을까?"
+   },
+   "anchor": "discharge document envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "퇴원 서류를 챙기는 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "퇴원 서류 챙기는 순서",
+    "sub": "원무과 창구 앞에서",
+    "items": [
+     "퇴원 영수증",
+     "진료비 세부내역서",
+     "입퇴원확인서",
+     "진단명 기재 요청"
+    ],
+    "memo": "퇴원 수속 때 한 번에",
+    "hl": 3
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병원 원무과 직원이 진료비 세부내역서를 출력해 건네는 장면",
+   "prompt": "Camera and composition: medium shot at a hospital counter. A hospital clerk handing over printed blank itemized bills across the administration counter. The printed itemized bills is clearly visible. Background: a clean hospital administration office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a hospital counter",
+   "bg": "a clean hospital administration office",
+   "anchor": "printed itemized bills"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "퇴원하는 날 원무과에서 챙길 서류를 정리한 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "퇴원 서류 체크",
+    "ask": "뭘 떼 달라고 해요?",
+    "items": [
+     "퇴원 영수증",
+     "진료비 세부내역서",
+     "입퇴원확인서"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "대학병원 원무과 대기석에서 엄마 신분증과 가족관계 서류를 확인하는 40대 딸의 손",
+   "prompt": "Camera and composition: close-up of hands only. The hands of a Korean woman in her 40s checking her mother's ID card and a family document in a hospital waiting area. The ID card and documents is clearly visible. Background: a university hospital waiting area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a university hospital waiting area",
+   "anchor": "ID card and documents"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집 식탁 위에서 퇴원 서류 봉투를 열어 휴대폰으로 사진을 찍는 손",
+   "prompt": "Camera and composition: close-up of hands only. Hands opening a discharge document envelope and photographing it with a smartphone on a home dining table. The document envelope and smartphone is clearly visible. Background: a home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a home dining table",
+   "anchor": "document envelope and smartphone"
+  }
+ ]
+}

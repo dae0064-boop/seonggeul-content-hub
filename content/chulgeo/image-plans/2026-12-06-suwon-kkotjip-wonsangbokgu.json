@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-06-suwon-kkotjip-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "꽃집 작업대 위에 놓인 철거 공구 (대표사진)",
+      "scene": "demolition tools resting on the work counter of an empty small flower shop, lit by a work lamp.",
+      "shot": "tools",
+      "prompt": "Camera and composition: demolition tools resting on the work counter of an empty small flower shop, lit by a work lamp. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "꽃집 원상복구\n어디까지?",
+        "look": "frame",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "화분을 뺀 뒤 선반만 남은 꽃집",
+      "scene": "a small flower shop with empty shelves after the plants were moved out.",
+      "prompt": "Camera and composition: a small flower shop with empty shelves after the plants were moved out. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "꽃집 원상복구 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "꽃집 원상복구 순서",
+        "items": [
+          "꽃 냉장고 반출",
+          "수도 잠그고 작업대",
+          "선반·부착물 떼기",
+          "바닥 물 자국 확인"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "꽃집 안쪽 싱크대가 달린 수도 작업대",
+      "scene": "a work counter with a sink and faucet in the back of a flower shop.",
+      "prompt": "Camera and composition: a work counter with a sink and faucet in the back of a flower shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "꽃집 바닥 타일에 남은 물 자국",
+      "scene": "water stains on the tiled floor of a small shop.",
+      "prompt": "Camera and composition: water stains on the tiled floor of a small shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 꽃집 내부를 찍는 손",
+      "scene": "a hand holding a smartphone photographing the inside of a small shop.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing the inside of a small shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "선반과 작업대를 걷어 낸 빈 가게",
+      "scene": "an empty small shop after shelves and counter were removed.",
+      "prompt": "Camera and composition: an empty small shop after shelves and counter were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "쓸어 두고 비운 작은 가게 바닥",
+      "scene": "a swept floor of an empty small shop.",
+      "prompt": "Camera and composition: a swept floor of an empty small shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

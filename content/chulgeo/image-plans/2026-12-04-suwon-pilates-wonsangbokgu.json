@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-04-suwon-pilates-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "필라테스 센터 바닥에 놓인 철거 공구 (대표사진)",
+      "scene": "demolition tools resting on the thick exercise flooring of an empty Korean pilates studio with a mirrored wall in the background.",
+      "shot": "tools",
+      "prompt": "Camera and composition: demolition tools resting on the thick exercise flooring of an empty Korean pilates studio with a mirrored wall in the background. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "필라테스\n원상복구 범위",
+        "look": "band",
+        "style": "pop",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "기구를 뺀 뒤 거울만 남은 운동 공간",
+      "scene": "an empty pilates studio after the equipment has been moved out, only the large wall mirrors remaining.",
+      "prompt": "Camera and composition: an empty pilates studio after the equipment has been moved out, only the large wall mirrors remaining. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "거울 벽 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "거울 벽 떼는 순서",
+        "items": [
+          "테이프로 거울 잡기",
+          "한 장씩 떼어 내기",
+          "뒤 합판·접착제",
+          "내리는 길 확인"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "두꺼운 운동용 바닥재를 걷는 모습",
+      "scene": "thick rubber exercise flooring being peeled back from the concrete floor of a studio.",
+      "prompt": "Camera and composition: thick rubber exercise flooring being peeled back from the concrete floor of a studio. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "휴대폰으로 운동 공간을 찍는 손",
+      "scene": "a hand holding a smartphone to photograph an empty exercise studio.",
+      "prompt": "Camera and composition: a hand holding a smartphone to photograph an empty exercise studio. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 복도에 보양재를 깔아 둔 모습",
+      "scene": "a commercial building corridor with protective sheets laid on the floor.",
+      "prompt": "Camera and composition: a commercial building corridor with protective sheets laid on the floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "거울과 바닥재를 걷어 낸 빈 상가",
+      "scene": "an empty commercial unit after mirrors and flooring were removed, bare walls and concrete floor.",
+      "prompt": "Camera and composition: an empty commercial unit after mirrors and flooring were removed, bare walls and concrete floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "비워 두고 쓸어 놓은 상가 바닥",
+      "scene": "a swept concrete floor of an empty shop unit.",
+      "prompt": "Camera and composition: a swept concrete floor of an empty shop unit. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

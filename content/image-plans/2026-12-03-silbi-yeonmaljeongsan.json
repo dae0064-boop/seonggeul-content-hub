@@ -1,0 +1,102 @@
+{
+ "slug": "2026-12-03-silbi-yeonmaljeongsan",
+ "title": "실비 연말정산, 쓴 해와 받은 해 어느 쪽에서 뺄까요 (지출한 해 기준)",
+ "source": "12/3(목) 12:20 금융 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "회사 책상 위에 놓인 병원 영수증 묶음과 계산기 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: an office desk in Korea. A stack of blank hospital receipts held by a clip stands large in the frame beside a desk calculator. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "cobalt",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "실비 연말정산\n어느 해에서?"
+   },
+   "anchor": "stack of blank hospital receipts"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "쓴 해와 받은 해 중 어디서 빼는지 견준 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "어느 해에서 뺄까?",
+    "ask": "작년 병원비 보험금은요?",
+    "heads": [
+     "맞는 방법",
+     "틀리기 쉬운 방법"
+    ],
+    "items": [
+     [
+      "쓴 해 의료비에서",
+      "받은 해 의료비에서"
+     ],
+     [
+      "실손 수령액 확인",
+      "보험금까지 공제에"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "12월 달력과 1월 달력이 나란히 걸린 거실 벽 앞 식탁 위 병원 영수증 봉투",
+   "prompt": "Camera and composition: medium still life by a wall. Key object: two blank wall calendars. Two blank wall calendars hang side by side above a dining table where a blank hospital receipt envelope lies. Background: a calm Korean apartment dining area in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium still life by a wall",
+   "bg": "a calm Korean apartment dining area in winter",
+   "anchor": "two blank wall calendars"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "실비 연말정산 때 실손보험금을 확인하는 순서 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "실손보험금 확인 순서",
+    "sub": "간소화 의료비 화면에서",
+    "items": [
+     "의료비 항목 열기",
+     "사람별 의료비 합계 보기",
+     "실손보험금 수령액 보기",
+     "수령액을 빼고 회사에 내기"
+    ],
+    "memo": "쓴 해에서 빼기",
+    "hl": 3
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "맞벌이 부부가 식탁에 노트북과 영수증 묶음을 놓고 마주 앉아 확인하는 모습",
+   "prompt": "Camera and composition: medium shot at a dining table. Key object: bundle of blank receipts and a laptop. A Korean couple in their 30s sit across a table with a laptop showing a blank screen and a bundle of blank receipts between them. Background: a bright Korean dining room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a bright Korean dining room in the evening",
+   "anchor": "bundle of blank receipts and a laptop"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실 소파에서 노트북으로 홈택스 화면을 보며 안도하는 40대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. Key object: laptop on a sofa. A Korean man in his 40s sits on a sofa with a laptop on his knees, the screen blank, looking relieved. Background: a warm Korean living room with a floor lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a warm Korean living room with a floor lamp",
+   "anchor": "laptop on a sofa"
+  }
+ ]
+}

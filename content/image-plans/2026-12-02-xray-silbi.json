@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-02-xray-silbi",
+ "title": "엑스레이 실비, 기침 때문에 찍은 흉부 사진도 청구될까요 (통원 1회)",
+ "source": "12/2(수) 10:00 흔한실비 검색형 — 생활보장, 실사풍 (장염 실비 30일 겹침으로 바꿈)",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상 위 빈 영수증과 청진기, 엑스레이 필름 봉투를 위에서 내려다본 장면 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean clinic desk. A blank X-ray film envelope, a stethoscope, a blank receipt and a pen neatly arranged. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "엑스레이 실비\n청구될까?"
+   },
+   "anchor": "blank X-ray film envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 내과 진료실에서 의사에게 기침 증상을 설명하는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic consultation room. A calm Korean woman in her 40s sitting by a doctor's desk and talking to a doctor in a white coat, a stethoscope on the desk. Background: a bright small neighborhood clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic consultation room",
+   "bg": "a bright small neighborhood clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "엑스레이 실비에 많이 헷갈리는 것을 O·X로 정리한 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "엑스레이 실비 O·X",
+    "items": [
+     "진찰·검사·약값은 하루로",
+     "건강검진 사진도 돼요",
+     "청구 기한은 3년"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "건강검진센터 복도에서 검진 가운을 입고 순서를 기다리는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a hallway. A calm Korean man in his 50s wearing a light health checkup gown sitting on a hallway bench and waiting. Background: a clean health checkup center hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hallway",
+   "bg": "a clean health checkup center hallway",
+   "anchor": "health checkup gown"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "저녁 식탁 위에서 휴대폰으로 영수증 사진을 찍어 앱에 올리는 손",
+   "prompt": "Camera and composition: close-up of hands at a dining table. Hands holding a smartphone above a blank paper receipt to take a photo of it. Background: a dining table under warm home light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a dining table",
+   "bg": "a dining table under warm home light",
+   "anchor": "blank paper receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "맑은 낮 공원 벤치에 앉아 따뜻한 차를 마시며 쉬는 40대 여성",
+   "prompt": "Camera and composition: medium wide shot on a park bench. A Korean woman in her 40s in a warm coat sitting on a park bench and holding a warm cup of tea. Background: a calm city park with bare winter trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium wide shot on a park bench",
+   "bg": "a calm city park with bare winter trees",
+   "anchor": "park bench"
+  }
+ ]
+}

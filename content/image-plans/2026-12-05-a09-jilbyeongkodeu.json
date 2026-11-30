@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-05-a09-jilbyeongkodeu",
+ "title": "A09 질병코드, 장염으로 적혀 있으면 실비 되나요 (A09.0·A09.9)",
+ "source": "12/5(토) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 탁자 위에 놓인 처방전과 약 봉투, 체온계를 위에서 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clinic table. A blank prescription form, a blank medicine paper bag and a digital thermometer neatly arranged on a clinic table. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "plum",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "A09 질병코드\n실비 될까?"
+   },
+   "anchor": "blank prescription form"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "A09 질병코드로 실비 되는 것을 정리한 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "A09 실비 되는 것",
+    "ask": "이 코드면 빠져요?",
+    "items": [
+     "같은 날 내과 진료비",
+     "처방 약값",
+     "다시 간 날의 진료비"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 내과 진료실에서 배를 짚으며 의사의 설명을 듣는 30대 직장인",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean office worker in his 30s holding his stomach gently while listening to an internal medicine doctor. Background: a neighborhood internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a neighborhood internal medicine clinic",
+   "anchor": "internal medicine doctor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집 식탁에서 휴대폰으로 내과 영수증과 약국 영수증을 찍는 40대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands at a dining table. The hands of a Korean woman in her 40s taking a photo of blank clinic receipts and pharmacy receipts with a smartphone. Background: a home dining table with daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a dining table",
+   "bg": "a home dining table with daylight",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "A09 질병코드를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "A09 질병코드 O·X",
+    "items": [
+     "위장염을 묶은 코드예요",
+     "진단서 발급비도 돼요",
+     "처방전에서 확인해요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 집 식탁에서 따뜻한 미음 그릇을 앞에 두고 쉬는 30대 부부",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean couple in their 30s resting at a dining table with a warm bowl of rice porridge in front of them. Background: a cozy home kitchen on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a cozy home kitchen on a winter evening",
+   "anchor": "bowl of rice porridge"
+  }
+ ]
+}

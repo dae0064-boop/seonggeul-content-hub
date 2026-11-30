@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-04-atopi-silbi",
+ "title": "밤마다 팔을 긁는 아이를 보며, 아토피 실비는 어디까지 될까요",
+ "source": "12/4(금) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 아이 팔에 연고를 발라 주며 미소 짓는 30대 엄마 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an evening living room. A Korean mother in her 30s smiling while applying ointment from a small tube onto her child's arm. The ointment tube is clearly visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "아토피 실비\n연고도 될까?"
+   },
+   "anchor": "ointment tube"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "아토피 실비 청구 전에 내 상황을 짚어 보는 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "아토피 실비 점검",
+    "items": [
+     "피부과 진료비",
+     "처방 연고",
+     "보습제 영수증"
+    ],
+    "result": "아래에서 하나씩 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 약국에서 처방받은 연고와 먹는 약 봉투를 받아 드는 30대 아빠",
+   "prompt": "Camera and composition: medium shot at a pharmacy. A Korean father in his 30s receiving a bag of prescribed ointment and oral medicine at a pharmacy counter. The ointment and medicine bag is clearly visible. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "ointment and medicine bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "욕실 선반 위에 놓인 보습제 통과 아기 수건, 겨울 아침 햇살",
+   "prompt": "Camera and composition: close-up still life on a shelf. A pump bottle of moisturizer and a soft baby towel on a bathroom shelf in winter morning sunlight. The moisturizer pump bottle is clearly visible. Background: a clean bathroom shelf. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up still life on a shelf",
+   "bg": "a clean bathroom shelf",
+   "anchor": "moisturizer pump bottle"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 식탁 위에서 피부과 영수증의 급여·비급여 칸을 손가락으로 짚어 보는 엄마의 손",
+   "prompt": "Camera and composition: close-up of hands only. A mother's finger pointing at the sections of a blank dermatology clinic receipt on a dining table. Background: a home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a home dining table",
+   "anchor": "clinic receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "주말 오후 공원 잔디밭에서 긴소매를 입고 뛰어노는 아이와 지켜보는 엄마",
+   "prompt": "Camera and composition: wide shot in a park. A child in long sleeves running on a park lawn while the mother watches on a weekend afternoon. Background: a park lawn on a mild winter day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a park",
+   "bg": "a park lawn on a mild winter day",
+   "anchor": "park lawn"
+  }
+ ]
+}

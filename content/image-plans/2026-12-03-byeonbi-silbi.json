@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-03-byeonbi-silbi",
+ "title": "며칠째 화장실을 못 간 아이, 소아과 변비 실비 챙기는 법",
+ "source": "12/3(목) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "소아과 진료를 마치고 아이와 마주 보며 웃는 30대 엄마 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a Korean pediatric clinic hallway with small colorful chairs. A Korean mother in her 30s kneels and smiles at her young child after the checkup, holding a small pharmacy medicine bag. Expression: bright happy smile. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "30대 엄마와 아이",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "변비 실비\n아이도 될까?"
+   },
+   "anchor": "pediatric clinic hallway"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "변비 실비를 한눈에 보는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "변비 실비",
+    "title": "소아과 진료비\n하루 한 번?",
+    "ask": "약값도 같이요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 약국 계산대에서 아이 약 봉투를 받아 드는 엄마의 손과 옆에 선 아이",
+   "prompt": "Camera and composition: close-up at a pharmacy counter at child height. A mother's hand takes a small children's medicine bag from the pharmacist while a young child in a winter jacket stands beside her. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up at a pharmacy counter at child height",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "children's medicine bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 소파에서 아이 보험 증권을 펼쳐 보는 엄마와 옆에서 그림책을 보는 아이",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean mother reads a blank insurance policy booklet while her child looks at a picture book next to her. Background: a cozy Korean living room with afternoon light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy Korean living room with afternoon light",
+   "anchor": "blank insurance policy booklet"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "냉장고 문에 자석으로 붙여 둔 날짜별 병원 영수증 봉투",
+   "prompt": "Camera and composition: close-up of a refrigerator door. Key object: receipt envelopes on a refrigerator door. Three small blank envelopes for clinic receipts are held by magnets on a white refrigerator door, with a child's drawing beside them. Background: a bright Korean kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a refrigerator door",
+   "bg": "a bright Korean kitchen",
+   "anchor": "receipt envelopes on a refrigerator door"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "맑은 아침 식탁에서 과일을 먹으며 웃는 아이와 그 모습을 보는 엄마",
+   "prompt": "Camera and composition: medium shot at a breakfast table. Key object: bowl of cut fruit. A smiling young Korean child eats cut fruit and a bowl of yogurt while the mother watches warmly. Background: a sunny kitchen dining table in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a breakfast table",
+   "bg": "a sunny kitchen dining table in the morning",
+   "anchor": "bowl of cut fruit"
+  }
+ ]
+}

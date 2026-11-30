@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-01-irp-seaekgongje-hando",
+ "title": "올해가 한 달 남았다면, IRP 세액공제 한도부터 확인해 보세요",
+ "source": "12/1(화) 21:00 금융 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "흐린 날 사무실 책상에서 달력의 12월 31일을 손가락으로 짚는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: an office desk on a cloudy day. A hand pointing with one finger at the last square of a blank December desk calendar, next to a laptop and a coffee mug. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "brick",
+   "thumb_person": "30대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "IRP 세액공제\n한도는 얼마?"
+   },
+   "anchor": "blank December desk calendar"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실 소파에서 노트북으로 연금계좌 납입 내역을 보며 이야기하는 30대 부부",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean couple in their 30s sitting on a sofa looking together at a laptop with a blank account screen and talking. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "laptop with a blank account screen"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "IRP 세액공제 한도를 채우기 전에 확인할 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "한도 채우기 전 체크",
+    "ask": "올해 몫 남았나요?",
+    "items": [
+     "올해 직접 낸 돈",
+     "12월 31일까지 낸 돈",
+     "퇴직금 이전분은 빼고"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "회사 휴게실에서 퇴직금 이전 내역을 휴대폰으로 확인하는 40대 직장인",
+   "prompt": "Camera and composition: medium shot in an office break room. A Korean office worker in his 40s standing by a window in a break room, checking a blank screen on his smartphone with a paper cup in hand. Background: a bright office break room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an office break room",
+   "bg": "a bright office break room",
+   "anchor": "paper cup"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "은행 상담 창구 앞 대기석에서 번호표를 들고 앉아 있는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a bank waiting area. A Korean man in his 50s sitting on a waiting bench holding a small blank queue ticket in a bank lobby. Background: a clean bank lobby with counters in soft focus. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bank waiting area",
+   "bg": "a clean bank lobby with counters in soft focus",
+   "anchor": "small blank queue ticket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "연말 저녁 식탁에서 따뜻한 차를 마시며 휴대폰을 내려놓고 웃는 30대 여성",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean woman in her 30s smiling with a cup of warm tea after putting her smartphone face down on the dining table. Background: a home dining room with warm year-end evening light and a small potted plant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a home dining room with warm year-end evening light and a small potted plant",
+   "anchor": "cup of warm tea"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-04-bokjiyonggu-hando",
+ "title": "아빠 보행기를 알아보는 날, 복지용구 연간 한도부터 봐 두세요",
+ "source": "12/4(금) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실에서 새 보행기를 잡고 서 보는 70대 아버지와 옆에서 받쳐 주는 40대 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an apartment living room. A Korean father in his 70s holding a new adult walker and his daughter in her 40s beside him, both smiling and talking. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "70대 아버지와 40대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "복지용구 연간 한도\n얼마 남았지?"
+   },
+   "anchor": "adult walker"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "복지용구 연간 한도를 한눈에 보는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "복지용구 한도",
+    "title": "보행기 전\n무엇부터?",
+    "ask": "한도 얼마 남았지"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "복지용구 사업소 매장에서 성인용 보행기 바퀴를 살펴보는 60대 아버지와 아들",
+   "prompt": "Camera and composition: medium shot in a store. A Korean father in his 60s and his adult son checking the wheels of an adult walker in a welfare equipment shop. The adult walker wheels is clearly visible. Background: a bright welfare equipment showroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a store",
+   "bg": "a bright welfare equipment showroom",
+   "anchor": "adult walker wheels"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "아버지 댁 욕실 문 옆에 안전손잡이를 다는 설치 기사의 손",
+   "prompt": "Camera and composition: close-up of hands only. The hands of an installer fixing a safety grab bar next to a bathroom door in an elderly father's home. Background: a clean apartment bathroom entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only",
+   "bg": "a clean apartment bathroom entrance",
+   "anchor": "safety grab bar"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아버지 댁 거실에서 사업소 직원이 전동침대 높이를 맞춰 보는 장면",
+   "prompt": "Camera and composition: medium shot in a living room. A welfare equipment staff member adjusting the height of an electric care bed in a father's living room. Background: a bright apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a bright apartment living room",
+   "anchor": "electric care bed"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 아파트 산책로에서 보행기를 밀며 천천히 걷는 70대 아버지와 딸",
+   "prompt": "Camera and composition: wide shot on a walking path. A Korean father in his 70s pushing a walker slowly along an apartment walking path with his daughter. The walker on a path is clearly visible. Background: an apartment complex walking path on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a walking path",
+   "bg": "an apartment complex walking path on a winter afternoon",
+   "anchor": "walker on a path"
+  }
+ ]
+}
