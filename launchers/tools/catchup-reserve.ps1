@@ -115,6 +115,8 @@ if ($t -gt 0) {
   & (Join-Path $PSScriptRoot 'tistory-day.ps1') -Reserve -RetryDrafts
   $did += "티스토리 $today $t편"
 }
+# 연예 블로그(skwon_, 2026-12-01): 아침 클라우드 작업이 늦게 합친 원고·실패한 글을 다시 예약한다 (ent-day 가 .done 으로 겹침을 막는다)
+if (-not $late) { try { & (Join-Path $PSScriptRoot 'ent-day.ps1') -NoShare; $did += '연예 블로그 확인' } catch { Note "연예 블로그 실패: $($_.Exception.Message)" } }
 # 요청이 있을 때만: 맛집 원고("직접 써 줘" 표시) 임시저장 · "심의 올려줘" 곰스 등록 — 요청이 없으면 몇 초 만에 끝난다 (2026-11-13 사용자)
 try { & (Join-Path $PSScriptRoot 'matjip-watch.ps1') } catch { Note "맛집 요청 확인 실패: $($_.Exception.Message)" }
 try { & (Join-Path $PSScriptRoot 'goms-request.ps1') } catch { Note "심의 요청 확인 실패: $($_.Exception.Message)" }

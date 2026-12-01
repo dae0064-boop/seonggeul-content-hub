@@ -84,7 +84,7 @@ const outDir = join(ROOT, "content", "images", plan.slug);
 
 // 카드 틀 대표사진에 넣을 메인 키워드·분류 — 같은 슬러그 원고에서 읽는다
 let postMeta = null, postDir = "", postRaw = "";
-for (const d of ["posts", "tistory", "chulgeo/posts"]) {
+for (const d of ["posts", "tistory", "chulgeo/posts", "ent/posts"]) {
   const md = join(ROOT, "content", d, `${plan.slug}.md`);
   if (existsSync(md)) { postRaw = readFileSync(md, "utf8"); postMeta = parsePost(postRaw); postDir = d; break; }
 }

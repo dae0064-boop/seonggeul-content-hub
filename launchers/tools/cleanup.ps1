@@ -9,7 +9,7 @@ Set-Location (Join-Path $PSScriptRoot '..\..')
 $today = (Get-Date).ToString('yyyy-MM-dd')
 $n = 0
 # 다와이철거(2026-10-26): 아직 저장소에 남은 철거 원고(못 올려 다음 날로 밀린 글)의 그림은 지우지 않는다 — 다시 만들면 돈이 든다
-$keep = @(Get-ChildItem 'content\chulgeo\posts\*.md' -ErrorAction SilentlyContinue | ForEach-Object { $_.BaseName })
+$keep = @(Get-ChildItem 'content\chulgeo\posts\*.md', 'content\ent\posts\*.md' -ErrorAction SilentlyContinue | ForEach-Object { $_.BaseName })
 Get-ChildItem 'content\images' -Directory | Where-Object { $_.Name -match '^(\d{4}-\d{2}-\d{2})-' -and $Matches[1] -lt $today -and $keep -notcontains $_.Name } |
   ForEach-Object { Remove-Item $_.FullName -Recurse -Force; $n++ }
 # 시험 그림(2026-10-26 사용자 — "테스트 이미지들도 다 삭제"): 실행기 style-test.cmd 와 함께 없앴다
