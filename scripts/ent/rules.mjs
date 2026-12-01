@@ -1,0 +1,30 @@
+/**
+ * 연예 이슈 블로그(skwon_) 공통 기준 — plan.mjs(그림 문장)와 lint.mjs(검사)가 같이 쓴다.
+ * 규칙 정본 설명: content/ent/README.md
+ */
+export const START = '2026-12-02';            // 첫 원고 날짜 (2026-12-01 사용자 — 하루 5편, 예약까지 자동)
+export const PER_DAY = 5;
+// 예약 시각 — 하루에 고르게 펼친다 (README 7: 한꺼번에 몰아 올리지 않음). 아침 07시대에 원고를 쓰고 아침 PC 가 예약한다
+export const SLOTS = ['11:30', '14:00', '17:00', '19:30', '21:30'];
+export const TITLE_TYPES = ['실명', '이름숨김', '비교', '나이반전', '궁금증'];
+export const TOPICS = ['스타·연예인', '방송', '드라마', '영화', '음악', '패션·미용'];
+export const IMAGES = 6;                       // 대표 1 + 본문 5 (강의: 5장 이상)
+export const CARDS = [1, 2];                   // 정보 카드 장수
+export const CHARS = [900, 1400];              // 본문 공백 제외
+export const HEADS = [5, 6];                   // 소제목 수 (그림 2~6 이 소제목 바로 다음)
+
+/** 글 전체 빛·분위기 — 계획서 "mood" */
+export const MOODS = {
+  stage: 'dramatic stage lighting with soft spotlights and gentle haze',
+  studio: 'clean bright TV studio lighting, soft and even',
+  night: 'night city mood with warm bokeh lights in the background',
+  daylight: 'soft natural daylight, calm and airy',
+  warm: 'warm golden indoor light, cozy tones',
+  cool: 'cool blue-toned light, calm and modern',
+};
+export const STYLE = (mood) => `Realistic editorial photograph taken with a full-frame camera, ${MOODS[mood] || MOODS.studio}, shallow depth of field, rich but natural colors, Korean setting.`;
+// 저작권·초상권 (README 5): 실존 인물 얼굴을 그리지 않는다 — 사람 자체를 넣지 않는다
+export const NO_PEOPLE = 'No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light.';
+export const NO_TEXT = 'Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.';
+export const THUMB = 'Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds.';
+export const THEMES = ['navy', 'forest', 'burgundy', 'cobalt', 'teal', 'plum', 'charcoal', 'brick', 'olive', 'rose'];
