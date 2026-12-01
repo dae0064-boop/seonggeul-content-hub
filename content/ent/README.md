@@ -103,7 +103,7 @@
 
 | 언제 | 어디서 | 무엇 |
 |---|---|---|
-| 매일 07:07 | 클라우드 Routine → `routines/ent-daily.md` | 그날 원고 5편 + 그림 계획서, `node scripts/ent/lint.mjs` 통과, main 에 합침 (연예 이슈는 하루만 지나도 늦어 **전날 밤이 아니라 그날 아침**에 쓴다) |
+| 매일 07:07 | 클라우드 Routine `trig_0125sEUzieCeHCUNta39kqKD` (출발점 대화가 새 작업 대화를 만듦) → `routines/ent-daily.md` | 그날 원고 5편 + 그림 계획서, `node scripts/ent/lint.mjs` 통과, main 에 합침 (연예 이슈는 하루만 지나도 늦어 **전날 밤이 아니라 그날 아침**에 쓴다) |
 | 09:00 | PC `auto-day.cmd` → `launchers/tools/ent-day.ps1` | 받아 오기 → 그림(low) → 9224 크롬(`blog3-chrome`)으로 예약발행. 처리 표시 Drive `run-locks/ent/<슬러그>.done` |
 | 13·16·19·22시 | PC 다시 예약(`catchup-reserve.ps1`) → `ent-day.ps1` | 늦게 합친 원고·실패한 글을 다시 (`.done` 있는 글은 건너뜀) |
 
