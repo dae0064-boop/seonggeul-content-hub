@@ -104,7 +104,7 @@
 | 언제 | 어디서 | 무엇 |
 |---|---|---|
 | 매일 07:07 | 클라우드 Routine `trig_0125sEUzieCeHCUNta39kqKD` (출발점 대화가 새 작업 대화를 만듦) → `routines/ent-daily.md` | 그날 원고 5편 + 그림 계획서, `node scripts/ent/lint.mjs` 통과, main 에 합침 (연예 이슈는 하루만 지나도 늦어 **전날 밤이 아니라 그날 아침**에 쓴다) |
-| 09:00 | PC `auto-day.cmd` → `launchers/tools/ent-day.ps1` | 받아 오기 → 그림(low) → 9224 크롬(`blog3-chrome`)으로 예약발행. 처리 표시 Drive `run-locks/ent/<슬러그>.done` |
+| PC 켤 때 · 잠금 풀 때 · 07:30~22:30 30분마다 (2026-12-01 사용자 "딱 9시 말고 켜면") | PC 작업 `SeonggeulEntWatch`(`ent-watch-setup.ps1`, 창 없음, 깨우지 않음) → `launchers/tools/ent-day.ps1` (09:00 `auto-day`·13·16·19·22시 다시 예약도 부름, 할 게 없으면 바로 끝) | 받아 오기 → 그림(low) → 9224 크롬(`blog3-chrome`)으로 예약발행. 처리 표시 Drive `run-locks/ent/<슬러그>.done` |
 | 13·16·19·22시 | PC 다시 예약(`catchup-reserve.ps1`) → `ent-day.ps1` | 늦게 합친 원고·실패한 글을 다시 (`.done` 있는 글은 건너뜀) |
 
 - 검사기 `scripts/ent/lint.mjs`, 그림 계획 `scripts/ent/plan.mjs`, 기준 값 `scripts/ent/rules.mjs` — 규칙을 바꾸면 이 문서와 같이 고친다.
