@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parsePost } from '../lib/parse-post.mjs';
 import { checkCard } from '../lib/overlay.mjs';
-import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, IMAGES, CARDS, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
+import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const POSTS = path.join(ROOT, 'content', 'ent', 'posts');
@@ -63,7 +63,8 @@ export function lintOne(file, others = []) {
   const facts = (meta.facts || '').split('|').map((s) => s.trim()).filter(Boolean);
   if (facts.length < 2) errors.push('facts: 확인한 출처 2개 이상을 " | " 로 (방송명·회차·방송일 / 공식 발표 / 언론사 2곳)');
   if (!TOPICS.includes(meta.topic)) errors.push(`topic: ${TOPICS.join('·')} 중 하나 (네이버 주제)`);
-  if (post.category) errors.push(`category 는 비워 둔다 — 블로그에 카테고리를 만들기 전까지 (README 0): ${post.category}`);
+  if (!CATEGORIES[post.category]) errors.push(`category: ${Object.keys(CATEGORIES).join(' · ')} 중 하나 (블로그 카테고리)`);
+  else if (TOPICS.includes(meta.topic) && !CATEGORIES[post.category].includes(meta.topic)) errors.push(`category ${post.category} 에는 topic ${CATEGORIES[post.category].join('·')} 중 하나`);
   const t = post.title || '';
   if (t.length < 20 || t.length > 32) errors.push(`제목 20~32자 (지금 ${t.length})`);
   if (HOOK_BANNED.test(t)) errors.push(`제목에 자극적인 말 금지 (${t.match(HOOK_BANNED)[0]}) — 궁금증은 내용으로 만든다`);
