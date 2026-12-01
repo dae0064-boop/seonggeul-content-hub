@@ -8,6 +8,8 @@ export const PER_DAY = 5;
 export const SLOTS = ['11:30', '14:00', '17:00', '19:30', '21:30'];
 export const TITLE_TYPES = ['실명', '이름숨김', '비교', '나이반전', '궁금증'];
 export const TOPICS = ['스타·연예인', '방송', '드라마', '영화', '음악', '패션·미용'];
+// 블로그 카테고리 (2026-12-01 사용자 "카테고리 만들어줘" — skwon_ 블로그에 만듦) → 어울리는 네이버 주제
+export const CATEGORIES = { '드라마': ['드라마'], '예능': ['방송'], '스타 패션': ['패션·미용'], '스타 소식': ['스타·연예인', '영화', '음악', '방송'] };
 export const IMAGES = 6;                       // 대표 1 + 본문 5 (강의: 5장 이상)
 export const CARDS = [1, 2];                   // 정보 카드 장수
 export const CHARS = [900, 1400];              // 본문 공백 제외
