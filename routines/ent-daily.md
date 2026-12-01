@@ -2,7 +2,7 @@
 
 > 🆕 **2026-12-01 사용자** — 연예 이슈 블로그(네이버 `skwon_`) 하루 5편, 예약발행까지 자동. 첫 원고 2026-12-02.
 > 성글벙글·철거와 **완전히 따로**다. 성글벙글 규칙(CLAUDE.md 글쓰기 규칙, memory/CLAUDE.md, lint-post.mjs)은 쓰지 않는다.
-> 연예 이슈는 하루만 지나도 늦다 — 그래서 전날 밤이 아니라 **그날 아침**에 쓰고, 아침 PC(09:00 `auto-day` → `ent-day.ps1`)와 13·16·19·22시 다시 예약 실행이 9224 크롬으로 예약한다.
+> 연예 이슈는 하루만 지나도 늦다 — 그래서 전날 밤이 아니라 **그날 아침**에 쓰고, PC 가 켜져 있으면 합쳐진 뒤 30분 안에(작업 `SeonggeulEntWatch` — 켤 때·잠금 풀 때·07:30~22:30 30분마다, 2026-12-01 사용자 "9시 말고 켜면") `ent-day.ps1` 이 9224 크롬으로 예약한다.
 
 0. `routines/README.md` "공통 시작"을 한다. 그다음 **`content/ent/README.md` 를 처음부터 끝까지 읽는다** (규칙 정본). 원고 틀은 `content/ent/template.md`, 기준 값은 `scripts/ent/rules.mjs`.
 1. 오늘 날짜(Asia/Seoul)를 D 라 한다. D 가 `rules.mjs` START 보다 앞이면 짧게 알리고 끝낸다.
@@ -27,5 +27,5 @@
    장면(scene)은 영어로 짧게, **사람·얼굴을 적지 않는다** — 무대 조명, 빈 스튜디오, 마이크, 트로피, 대본, 옷걸이의 옷, 꽃다발, 촬영지 풍경 같은 것. `mood` 는 stage·studio·night·daylight·warm·cool 중 하나(같은 날 섞기).
    `node scripts/ent/plan.mjs <계획서>` 로 title·prompt 를 채운다.
 7. `node scripts/build-post.mjs content/ent/posts/D-*.md` → `node scripts/ent/lint.mjs content/ent/posts/D-*.md` 가 모두 ✅ 일 때까지 고친다.
-8. `docs/STATUS.md` 맨 위 "마지막 갱신"에 한 줄(날짜, 쓴 편 메인 키워드). 커밋 → PR → `검사` 통과 → merge. **08:50 전에 합치는 것을 목표로** (PC 아침 실행 09:00).
+8. `docs/STATUS.md` 맨 위 "마지막 갱신"에 한 줄(날짜, 쓴 편 메인 키워드). 커밋 → PR → `검사` 통과 → merge. **빨리 합칠수록 빨리 예약된다** (PC 가 켜져 있으면 30분마다 확인).
 9. 사용자에게 짧게: 쓴 제목·예약 시각, 확인 못 해 버린 이슈가 있으면 한 줄, PR 링크. 네이버·OpenAI 에 접속하지 않고 "발행했다/예약했다"고 말하지 않는다.

@@ -2,7 +2,7 @@
 # 성글벙글(9222)·철거(9223)와 다른 네이버 계정이라 크롬도 따로 쓴다: 포트 9224, 프로필 %LOCALAPPDATA%\blog3-chrome
 # 규칙 정본: content\ent\README.md · 원고는 아침 클라우드 작업(routines\ent-daily.md)이 그날 쓴다.
 #
-#   powershell -ExecutionPolicy Bypass -File launchers\tools\ent-day.ps1           (auto-day.cmd · catchup-reserve.ps1 가 부른다)
+#   powershell -ExecutionPolicy Bypass -File launchers\tools\ent-day.ps1           (SeonggeulEntWatch 켤 때·30분마다 · auto-day.cmd · catchup-reserve.ps1 가 부른다)
 #   -DraftOnly                       예약 대신 임시저장만
 #   -Only <슬러그> -DraftOnly -Force  그 원고 하나만 임시저장 (날짜와 상관없이)
 #
