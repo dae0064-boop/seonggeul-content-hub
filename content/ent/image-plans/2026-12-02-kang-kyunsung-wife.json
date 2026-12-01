@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-02-kang-kyunsung-wife",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 옷걸이 가득한 신혼집 글자 카드",
+      "scene": "a cozy newlywed apartment living room with a clothing rack overflowing with jackets and shirts",
+      "prompt": "Scene: a cozy newlywed apartment living room with a clothing rack overflowing with jackets and shirts Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "옷으로 꽉 찬\n신혼집 반전",
+        "look": "frame",
+        "theme": "brick",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "햇살이 드는 연습실의 빈 거울",
+      "scene": "an empty dance practice room with a large wall mirror and wooden floor in morning sunlight",
+      "prompt": "Scene: an empty dance practice room with a large wall mirror and wooden floor in morning sunlight Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 동상이몽2 방송 정보",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "동상이몽2 방송 정보",
+        "items": [
+          "SBS 12월 1일 방송",
+          "강균성 부부 첫 등장",
+          "10월에 결혼한 신혼",
+          "만난 지 8개월에 결심"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "테이블 위에 놓인 결혼식 청첩장과 꽃",
+      "scene": "a wedding invitation card and a small bouquet on a light wooden table",
+      "prompt": "Scene: a wedding invitation card and a small bouquet on a light wooden table Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "따뜻한 조명의 거실 소파와 쿠션",
+      "scene": "a warm lit living room sofa with soft cushions and a knitted blanket",
+      "prompt": "Scene: a warm lit living room sofa with soft cushions and a knitted blanket Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정리 중인 옷장과 수납 상자",
+      "scene": "a half organized wardrobe with folded clothes and storage boxes on the floor",
+      "prompt": "Scene: a half organized wardrobe with folded clothes and storage boxes on the floor Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
