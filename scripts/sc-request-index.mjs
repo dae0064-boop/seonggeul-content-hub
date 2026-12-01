@@ -143,10 +143,42 @@ async function closeDialogs(page) {
     if (!clicked) return;
   }
 }
-async function searchBox(page) {
+// 2026-12-01 고장 고침: 크롬 창이 좁으면(폭 약 930px) 서치 콘솔이 맨 위 'URL 검사' 칸을 돋보기 단추 뒤로 접고,
+// 첫 화면에 '개요' 안내 풍선이 덮는다 → 칸을 못 찾아 멈췄다. 못 찾으면 ① 안내 창을 닫고 ② 화면을 넓히고 ③ 돋보기를 눌러 칸을 편다.
+// 2026-12-01 고장 고침: 요청 뒤 'Google 색인에서 데이터 가져오는 중 … 취소' 창이 오래 남아 화면을 덮으면
+// 다음 글의 검색칸 클릭이 10초 초과로 4편 연달아 실패했다 → 그 창이 사라질 때까지 90초 기다리고, 그래도 남으면 '취소'.
+async function waitBusy(page) {
+  const busy = page.getByText(/데이터 가져오는 중|Retrieving data/).first();
+  for (let i = 0; i < 45; i++) {
+    if (!(await busy.isVisible().catch(() => false))) return;
+    await sleep(2000);
+  }
+  const cancel = page.getByRole('button', { name: /취소|Cancel/ });
+  const n = await cancel.count().catch(() => 0);
+  for (let k = n - 1; k >= 0; k--) { const b = cancel.nth(k); if (await b.isVisible().catch(() => false)) await b.click({ timeout: 3000 }).catch(() => {}); }
+  await sleep(1500);
+}
+async function visibleBox(page) {
   for (const sel of SEARCH) {
     const el = page.locator(sel).first();
     if (await el.count() && await el.isVisible().catch(() => false)) return el;
+  }
+  return null;
+}
+async function searchBox(page) {
+  let el = await visibleBox(page);
+  if (el) return el;
+  await closeDialogs(page);
+  await page.setViewportSize({ width: 1400, height: 900 }).catch(() => {});
+  await sleep(1500);
+  if ((el = await visibleBox(page))) return el;
+  for (const name of [/URL 검사/, /검색/, /Inspect/i, /Search/i]) {
+    const b = page.getByRole('button', { name }).first();
+    if (await b.isVisible().catch(() => false)) {
+      await b.click({ timeout: 3000 }).catch(() => {});
+      await sleep(1200);
+      if ((el = await visibleBox(page))) return el;
+    }
   }
   return null;
 }
@@ -198,6 +230,7 @@ async function main() {
       try {
         // 열려 있는 창(앞 글 결과 창 등)을 닫고 검색칸에 주소 넣기
         await page.keyboard.press('Escape').catch(() => {});
+        await waitBusy(page);
         await closeDialogs(page);
         const box = await searchBox(page);
         if (!box) { report.failed.push({ u, why: 'no-search-box' }); say(`/${n} 검색칸을 못 찾음`); await shot(`fail-${n}`); continue; }

@@ -147,6 +147,7 @@ export function parsePost(raw) {
     coupang: (meta.coupang || '').trim(),   // 티스토리 쿠팡 파트너스 글 — 상품 키워드 (content/affiliate/coupang-links.tsv)
     brandconnect: (meta.brandconnect || '').trim(),
     topic: (meta.topic || '').trim(),   // 네이버 글 주제 (발행 패널 '주제') — 없으면 scripts/lib/naver-topic.mjs 규칙으로 고른다   // 네이버 쇼핑 커넥트 글 — 상품 키워드 (content/affiliate/brandconnect-links.tsv)
+    hub: meta.hub || '',                       // 티스토리 정리 글 (2026-12-07 원고부터 주 1편, related 8개까지)
     sourceUrls: meta.source_url ? meta.source_url.split('|').map((s) => s.trim()).filter(Boolean) : [],
     blocks,
     marks,

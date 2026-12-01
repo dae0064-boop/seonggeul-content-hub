@@ -68,6 +68,14 @@ export function toHtml(post, opts = {}) {
     }
     prev = b.type;
   }
+  // 1차 원문 링크 (2026-12-01 사용자 "개선안 적용해 줘" — 구글은 보험·세금·제도 글의 출처를 중요하게 본다): 원고 source_url 을
+  // 출처 줄("…확인한 정보를 바탕으로 정리했어요 / (YYYY년 M월 기준…)") 바로 아래에 보통 링크로. 글자 수 확인과 상관없는 끝 쪽이다
+  if (post.sourceUrls?.length) {
+    const links = `<p data-ke-size="size16"><b>▶ 원문 확인</b><br>${post.sourceUrls.map((u) => { let h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch {} return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(h)}</a>`; }).join('<br>')}</p>`;
+    const at = out.findIndex((x) => /확인한 정보를 바탕으로/.test(x));
+    if (at >= 0) { let k = at; if (out[k + 2] && /기준/.test(out[k + 2]) && !/확인한 정보를 바탕으로/.test(out[k + 2])) k += 2; out.splice(k + 1, 0, BLANK, links); }
+    else out.push(BLANK, links);
+  }
   // 함께 보면 좋은 글 (2026-11-03 사용자 승인) — 닫는 인사 아래, 같은 블로그 글로 가는 보통 링크 (scripts/lib/tistory-related.mjs)
   if (opts.related?.length) {
     out.push(BLANK);

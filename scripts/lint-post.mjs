@@ -417,6 +417,10 @@ const CLOSE_RE_OLD = /^이상 성글벙글의 .+ 포스팅이었습니다😎$/;
 // 2026-11-10 네이버 원고부터 새 인사 (2026-11-09 사용자 — 블로그명 "친근한 설계사의 보험 이야기", 별명 "친근한 설계사"로 바꿈.
 // 본문에는 설계사 신분을 넣지 않는다 — 정보글 규칙, 사용자가 "설계사 빼고 친근하게"를 고름). 티스토리는 그대로.
 const GREET2_FROM = '2026-11-10';
+// 🔎 티스토리 색인 개선 (2026-12-01 사용자 "개선안 적용해 줘" — 구글 색인 180/290 에서 2주째 멈춤, 검색 결과 첫머리가 모두 "포스팅으로 알아볼게요. 결론부터 말하면"):
+// 12/7 원고부터 티스토리는 ① 고정 인사 없이 첫 문장 다음 바로 본론 ② 틀에 박힌 말 금지 ③ 닫는 '구독 부탁' 줄은 넣지 않아도 된다 ④ 기관 자료 글은 source_url(1차 원문) 필수
+const TISTORY_VARY_FROM = '2026-12-07';
+const TISTORY_STOCK = /포스팅으로 (차례대로 )?알아볼게요|결론부터 말하면|먼저 결론이에요|결론부터 말씀드리면|매일매일 좋은 날을 나누는/;
 const OPEN_NEW = ['안녕하세요', '보험이 쉬워지는 이야기, 오늘도 시작할게요😊'];
 const CLOSE_RE_NEW = /^이상 친근한 보험 이야기, .+ 편이었습니다😎$/;
 const CLOSE_2_HINT = (newGreet) => newGreet ? '이상 친근한 보험 이야기, OO 편이었습니다😎' : '이상 성글벙글의 OO 포스팅이었습니다😎';
@@ -548,7 +552,8 @@ for (const file of files) {
   // 함께 보면 좋은 글 (2026-10-07 사용자 승인): 발행이 끝난 내 네이버 글 제목 1~2개. 발행 때 주소로 바뀐다
   if (post.related.length) {
     // 티스토리 (2026-11-03 사용자 승인): 발행된 티스토리 글 1~3개 — 색인 안 된 옛 글로 가는 길
-    const maxRel = tistory ? 3 : 2, ch = tistory ? 'tistory' : 'naver', chName = tistory ? '티스토리' : '네이버';
+    // 🔎 2026-12-07 원고부터 티스토리 정리 글(hub: yes, 주 1편)은 8개까지 — 흩어진 지난 글을 한곳에서 이어 준다
+    const maxRel = tistory ? (post.hub === 'yes' && dated >= TISTORY_VARY_FROM ? 8 : 3) : 2, ch = tistory ? 'tistory' : 'naver', chName = tistory ? '티스토리' : '네이버';
     if (post.related.length > maxRel) errors.push(`related 는 ${maxRel}개까지 (지금 ${post.related.length}개) — 정말 관련 있는 글만`);
     const done = publishedNaverTitles(ch);
     for (const t of post.related) {
@@ -586,9 +591,9 @@ for (const file of files) {
     const srcOne = texts.some((t) => SOURCE_ONE.test(t));
     const issuePost = !tistory && post.issue && dated >= ISSUE_FROM;
     if (issuePost && !post.sourceUrls.length) errors.push('이슈 글은 프런트매터 source_url 에 실제로 읽은 보도·발표 주소 1~2개를 적습니다 (언론사 기사·소속사·정부 보도자료)');
-    if (post.sourceUrls.length && tistory) errors.push('source_url 은 네이버 원고에만 씁니다 (티스토리는 아직 지원하지 않음)');
+    if (post.sourceUrls.length && tistory && dated < TISTORY_VARY_FROM) errors.push(`source_url 은 티스토리에 ${TISTORY_VARY_FROM} 원고부터 씁니다`);
     else if (post.sourceUrls.length && !srcOne) errors.push('source_url 은 출처 ①(기관 자료 — "…에서 확인한 정보를 바탕으로 정리했어요") 글에만 답니다');
-    else if (!tistory && srcOne && dated >= SOURCE_URL_FROM && !post.sourceUrls.length)
+    else if (srcOne && dated >= (tistory ? TISTORY_VARY_FROM : SOURCE_URL_FROM) && !post.sourceUrls.length)
       errors.push(`출처 ① 글은 프런트매터 source_url 에 실제로 확인한 원문 주소 1~2개를 적습니다 (${SOURCE_URL_FROM} 원고부터) — 확인한 원문 주소가 없으면 그 기관 이름을 출처로 쓰지 않습니다`);
     if (post.sourceUrls.length > 2) errors.push(`source_url 은 2개까지 (지금 ${post.sourceUrls.length}개)`);
     for (const u of post.sourceUrls) {
@@ -1192,6 +1197,7 @@ if (!tistory && dated >= CARE10_FROM && post.issue) errors.push(`${CARE10_FROM} 
     const greetOk = greet.length === 2 && greet[0] === OPEN[0] && greet[1] === OPEN[1];
     // 홈판형은 고정 인사 없이 바로 본론 (2026-11-01 사용자 — 11/2 원고부터 빼도 되고, 11/3 원고부터는 빼야 한다)
     const hfNoGreet = !tistory && post.slot === '홈판' && dated >= HOMEFEED4_FROM;
+    const tNoGreet = tistory && dated >= TISTORY_VARY_FROM;
     // 인사 6가지 (VARY2_FROM 원고부터) — greet 번호의 두 줄이 사실 한 문장 바로 다음, 6 은 인사 없이 바로 본론
     const sqz = (x) => String(x || '').replace(/\s+/g, '');
     const v2GreetOk = (n, b) => {
@@ -1211,6 +1217,7 @@ if (!tistory && dated >= CARE10_FROM && post.issue) errors.push(`${CARE10_FROM} 
         greetErr = `사실 한 문장 다음 덩어리가 인사 ${post.greet}번 "${VARY2_GREET_HINT(post.greet)}" 이어야 합니다${post.greet === '2' ? ' (○○ 자리는 메인 키워드 그대로)' : ''}`;
     } else if (!first || first.type !== 'p' || first.lines.length > 2 || first.lines[0].t === OPEN[0])
       firstErr = `첫 덩어리는 ${hfNoGreet ? '' : '고정 인사말 앞의 '}"확인된 사실 한 문장"(1~2줄)이어야 합니다 (2026-10-12 원고부터)${hfNoGreet ? '' : ` — 빈 줄 다음에 "${OPEN[0]} / ${OPEN[1]}"`}`;
+    else if (tNoGreet) { if (looksGreet(second)) greetErr = `티스토리는 ${TISTORY_VARY_FROM} 원고부터 고정 인사 없이 첫 문장 다음 바로 본론으로 씁니다 — "${second.lines.map((l) => l.t).join(' / ')}" 를 빼세요 (구글이 같은 틀 글로 보지 않게)`; }
     else if (!greetOk && !hfNoGreet)
       greetErr = `사실 한 문장 다음 덩어리가 고정 인사말 "${OPEN[0]} / ${OPEN[1]}" 이어야 합니다`;
     else if (greetOk && hfNoGreet && ruleDated >= HF_STYLE_FROM)
@@ -1322,12 +1329,13 @@ if (!tistory && dated >= CARE10_FROM && post.issue) errors.push(`${CARE10_FROM} 
       }
     }
   }
+  if (tistory && dated >= TISTORY_VARY_FROM) for (const t of texts) if (TISTORY_STOCK.test(t)) errors.push(`티스토리 ${TISTORY_VARY_FROM} 원고부터 틀에 박힌 말("${t.match(TISTORY_STOCK)[0]}")을 쓰지 않습니다 — 글마다 다른 말로 시작·정리: "${t}"`);
   if (tistory && dated >= "2026-11-06") {
     // 2026-11-06 원고부터 티스토리 마지막 줄은 고정 "이상 성글벙글의 OO 포스팅" 이 아니라 그 글의 키워드가 든 한 문장
     // (2026-11-06 사용자 — 애드센스 "가치가 별로 없는 콘텐츠": 150편이 같은 닫는 줄로 끝났다)
     const last = texts[texts.length - 1] || "";
     const kws = [post.mainKeyword, ...(post.subKeywords || [])].filter(Boolean).map((k) => plain(k));
-    if (texts[texts.length - 2] !== close1) errors.push(`마지막에서 두 번째 줄은 "${close1}" 이어야 합니다.`);
+    if (dated < TISTORY_VARY_FROM && texts[texts.length - 2] !== close1) errors.push(`마지막에서 두 번째 줄은 "${close1}" 이어야 합니다.`);
     if (CLOSE_RE.test(last)) errors.push(`티스토리 닫는 줄을 "이상 성글벙글의 OO 포스팅이었습니다😎" 로 쓰지 않습니다 — 그 글에만 맞는 한 문장으로 바꿉니다.`);
     else if (!kws.some((k) => k && plain(last).includes(k))) errors.push("마지막 줄에 이 글의 메인 또는 서브 키워드를 넣어 그 글에만 맞는 한 문장으로 끝냅니다.");
   } else if (vary2) {
