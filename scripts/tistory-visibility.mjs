@@ -25,10 +25,11 @@ const APPLY = has('--apply');
 const norm = (s) => String(s).replace(/\s+/g, ' ').trim();
 
 // 목록 파일의 'A.' 표에서 제목만 꺼낸다
+const SECTION = opt('--section', 'A'); // 2026-12-02 사용자 "C도 비공개" — 묶음을 고른다
 function aTitles(file) {
   const md = fs.readFileSync(file, 'utf8');
-  const sec = md.split(/^## /m).find((s) => s.startsWith('A.'));
-  if (!sec) throw new Error('목록에 "## A." 묶음이 없습니다');
+  const sec = md.split(/^## /m).find((s) => s.startsWith(SECTION + '.'));
+  if (!sec) throw new Error(`목록에 "## ${SECTION}." 묶음이 없습니다`);
   return sec.split('\n').filter((l) => /^\| 20\d\d-/.test(l)).map((l) => norm(l.split('|')[2]));
 }
 
@@ -65,7 +66,7 @@ try {
       else if (hit.length && hit.every((h) => !/RESERVED/.test(h.visibility))) { targets.push(...hit); dup.push(t); } // 같은 제목으로 두 번 올라간 지난 글 — 모두 같은 묶음
       else (hit.length ? dup : missing).push(t);
     }
-    console.log(`A 묶음 ${want.length}편 → 맞춘 글 ${targets.length}편 · 못 찾음 ${missing.length} · 같은 제목 여러 편 ${dup.length}`);
+    console.log(`${SECTION} 묶음 ${want.length}편 → 맞춘 글 ${targets.length}편 · 못 찾음 ${missing.length} · 같은 제목 여러 편 ${dup.length}`);
     for (const t of missing) console.log('  못 찾음:', t);
     for (const t of dup) console.log('  같은 제목 여러 편(모두 포함):', t);
   }
@@ -93,7 +94,7 @@ try {
       return m;
     });
     const ok = rows.filter((r) => after[r[0]] === TO).length;
-    const out = (LIST ? LIST.replace(/\.md$/, '') : 'content/tistory-prune/ids') + '-done.tsv';
+    const out = (LIST ? LIST.replace(/\.md$/, '') + (SECTION === 'A' ? '' : '-' + SECTION) : 'content/tistory-prune/ids') + '-done.tsv';
     fs.writeFileSync(out, 'id\ttitle\tbefore\thttp\tafter\n' + rows.map((r) => [...r, after[r[0]] || '?'].join('\t')).join('\n') + '\n');
     console.log(`${TO} 확인 ${ok}/${rows.length}편 — 기록 ${out}`);
     for (const r of rows.filter((r) => after[r[0]] !== TO)) console.log('  안 바뀜:', r[0], r[1], 'http', r[3]);
