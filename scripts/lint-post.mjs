@@ -117,7 +117,12 @@ const SEASON_FROM = '2026-11-06';
 const CARE10_FROM = '2026-11-10'; // 11/9 사용자가 생활보장 밖 카테고리를 모두 비공개로 → 하루 앞당김
 const SPLIT_CARE10 = { 생활정보: 0, 생활보장: 10 };
 const LANE_FROM = '2026-11-30'; // 📌 칸 배분 + 같은 부위 30일 (2026-11-23 사용자)
-const LANES = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 금융: 3 };
+const LANES_OLD = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 금융: 3 };
+// 🌨 2026-12-07 원고부터 금융 3칸 → 시즌 2 · 제도 1 (2026-12-02 사용자 — 목표 "총 조회수 + 보험 검색 유입", 10편 유지,
+//   조회 칸은 보험과 이어지는 생활 이슈로만). 근거: 금융 칸 11/30~12/1 블로그 탭 30위 안 0편·통합검색에도 안 보임.
+const LANE2_FROM = '2026-12-07';
+const LANES_NEW = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시즌: 2, 제도: 1 };
+const LANES_OF = (d) => (d >= LANE2_FROM ? LANES_NEW : LANES_OLD);
 const SPLIT_SEASON = { 생활정보: 10, 생활보장: 10 };
 const HF_SEASON = { 생활정보: 9, 생활보장: 6 };
 // 같은 날 같은 값 몇 편까지 (20편 날)
@@ -1146,14 +1151,19 @@ for (const file of files) {
   // 📌 2026-11-30 원고부터 칸 배분 (2026-11-23 사용자 — "보험 쪽으로 가되 거기서 잘 되는 방향", 상담 유도 없이 조회수):
 //   흔한 진료·계절 실비 4 · 잘 된 글 주변 1 · 질병코드·적용 기준 1 · 병원비·돌봄 1 · 금융(연금·대출·세금·공제) 3(밤 1 + 아침 2)
 if (!tistory && dated >= LANE_FROM && !post.extra) {
+  const LANES = LANES_OF(dated);
   if (!LANES[post.lane]) errors.push(`프런트매터 lane: 이 없거나 모르는 값입니다 ("${post.lane}") — ${Object.keys(LANES).join(' / ')} 중 하나 (routines/naver-daily.md 📌)`);
   else {
     const d0 = file.replace(/[^\\/]+$/, '') || './';
     const cnt = {};
     for (const f of daySibs(d0, dated)) { let l = ''; try { l = parsePost(fs.readFileSync(d0 + f, 'utf8')).lane; } catch {} if (l) cnt[l] = (cnt[l] || 0) + 1; }
-    for (const [l, n] of Object.entries(cnt)) if (LANES[l] && n > LANES[l]) errors.push(`${dated}: ${l} 칸이 ${n}편 — 하루 ${LANES[l]}편까지 (📌 ${LANE_FROM})`);
+    for (const [l, n] of Object.entries(cnt)) if (LANES[l] && n > LANES[l]) errors.push(`${dated}: ${l} 칸이 ${n}편 — 하루 ${LANES[l]}편까지 (📌 ${dated >= LANE2_FROM ? LANE2_FROM : LANE_FROM})`);
   }
-  if (post.lane === '금융' && /(가입하세요|갈아타세요|해지하세요|추천 상품|금리 비교)/.test(bodyOf(post))) errors.push('금융 칸 글에 가입·해지·상품 추천 말이 있습니다 — 계산·비교·조건 설명까지만');
+  if (post.lane === '시즌') {
+    const n = (bodyOf(post).match(/보험|실비|실손|배상|보상|청구/g) || []).length;
+    if (n < 5) errors.push(`시즌 칸 글인데 보험과 이어지는 말(보험·실비·배상·보상·청구)이 ${n}번뿐입니다 — 생활 이슈에서 내 보험으로 확인할 것까지 한 덩어리(소제목 하나 이상)로 이어 주세요 (🌨 ${LANE2_FROM})`);
+  }
+  if (/^(금융|시즌|제도)$/.test(post.lane || '') && /(가입하세요|갈아타세요|해지하세요|추천 상품|금리 비교)/.test(bodyOf(post))) errors.push('금융 칸 글에 가입·해지·상품 추천 말이 있습니다 — 계산·비교·조건 설명까지만');
 }
 if (!tistory && dated >= CARE10_FROM && post.issue) errors.push(`${CARE10_FROM} 원고부터 이슈·연예 글(issue:)은 쓰지 않습니다 — 보장과 이어지는 제도 소식은 생활보장 글로`);
 
