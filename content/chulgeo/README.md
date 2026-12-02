@@ -127,6 +127,7 @@
 - 장면 문장 끝에 붙이는 스타일 (정본):
   `Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.`
 - 사람은 뒷모습·손·안전모 쓴 옆모습 정도로 (특정인처럼 보이지 않게). 다친 사람·위험한 장면은 그리지 않는다.
+- **정보 카드 모양 = 밝은 '현장 작업지시서'** (2026-12-02 사용자 "철거 블로그 카드도 다른 걸로"): 콘크리트 모눈 종이 · 노랑·검정 공사 띠 · STEP 01 번호 칸 / 점검표 확인란 / 두 장 비교표. `scripts/lib/cards-chulgeo.mjs`, type 은 steps·check·compare (그 밖은 예전 채팅 카드). compare 는 heads 가 없으면 items 첫 줄이 머리줄. 견본 `content/chulgeo/card-samples/`. 아래 'Q&A 제목' 줄은 예전 채팅 카드에만 해당.
 - 정보 카드 위 제목은 `<주제> Q&A` (예 욕실철거 Q&A, 원상복구 Q&A — 2026-11-09 사용자, '성글벙글 Q&A' 아님). 메인 키워드에서 지역을 빼고 저절로 만들고, 다르게 하려면 카드에 `"qa": "인테리어"`(8자 안쪽).
 - 8장 모두 다른 장면(장소·구도). 비용: low 품질 8장 ≈ 하루 10편 80장 (11/11~).
 
