@@ -676,6 +676,16 @@ export async function renderCards(jobs) {
         await page.close();
         continue;
       }
+      // 연예 블로그 '방송 노트' 카드 (2026-12-02 사용자) — post-images 가 card.ent 를 넣는다
+      if (j.card.ent) {
+        const e = await import('./cards-ent.mjs');
+        await page.setContent(e.entCardHtml(size, j.card), { waitUntil: 'load' });
+        await page.evaluate(() => document.fonts.ready);
+        await page.evaluate(e.FIT_SCRIPT);
+        await page.screenshot({ path: j.dest, type: 'png' });
+        await page.close();
+        continue;
+      }
       await page.setContent(cardHtml(size, j.card), { waitUntil: 'load' });
       await page.evaluate(() => document.fonts.ready);
       // 칸을 넘는 글자는 넘지 않을 때까지 줄인다
