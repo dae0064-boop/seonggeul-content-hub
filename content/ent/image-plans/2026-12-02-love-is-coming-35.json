@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-02-love-is-coming-35",
+  "mood": "stage",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 결혼식장 꽃길 글자 카드",
+      "scene": "a wedding hall aisle lined with white flowers under soft spotlights",
+      "prompt": "Scene: a wedding hall aisle lined with white flowers under soft spotlights Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사흘 뒤 결혼\n그런데 소송?",
+        "look": "band",
+        "theme": "plum",
+        "font": "jua"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "꽃잎이 흩어진 빈 예식장 통로",
+      "scene": "an empty wedding hall aisle with scattered petals and rows of empty chairs",
+      "prompt": "Scene: an empty wedding hall aisle with scattered petals and rows of empty chairs Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 35회 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "35회 한눈에",
+        "items": [
+          "한결 지키려 결혼 결심",
+          "사흘 뒤 식 올리기로",
+          "결혼해도 불리하다는 말",
+          "친모의 소송 예고"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "거실 TV 앞 소파와 주말 저녁 조명",
+      "scene": "a living room with a sofa facing a television on a weekend evening, warm lamp light",
+      "prompt": "Scene: a living room with a sofa facing a television on a weekend evening, warm lamp light Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 남은 회차와 방송 시간",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "남은 회차",
+        "items": [
+          [
+            "50부작",
+            "전체 회차",
+            "주말드라마"
+          ],
+          [
+            "15회",
+            "35회 이후",
+            "남은 분량"
+          ],
+          [
+            "12월 5일",
+            "토요일 저녁 8시",
+            "36회 방송"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "달력 옆에 놓인 따뜻한 차 한 잔",
+      "scene": "a cup of warm tea next to a desk calendar on a wooden table",
+      "prompt": "Scene: a cup of warm tea next to a desk calendar on a wooden table Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
