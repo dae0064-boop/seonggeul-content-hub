@@ -23,7 +23,13 @@
    - 핵심 장면은 중간에. 내 생각(비방 아닌 감상) 1~2줄. 끝에 한 단어로 답할 질문 1줄 → 출처 줄(`방송: ○○ ○회 (YYYY-MM-DD 방송)` / `참고: ○○ 공식 발표`) → 해시태그는 프런트매터 `tags`.
    - `category:` 드라마 · 예능 · 스타 패션 · 스타 소식 중 하나 (블로그 카테고리), `topic:` 은 그 카테고리에 맞게 — 드라마→드라마 · 예능→방송 · 스타 패션→패션·미용 · 스타 소식→스타·연예인/영화/음악/방송 (`scripts/ent/rules.mjs` CATEGORIES).
    - `publish_at` = D 의 11:30 · 14:00 · 17:00 · 19:30 · 21:30 중 같은 날 다른 글이 안 쓴 자리 (늦게 합쳐지면 PC 가 남은 자리로 옮긴다).
-6. 그림 계획서 `content/ent/image-plans/<같은 슬러그>.json` — 6장 = 대표 1(overlay thumb, 두 줄·한 줄 10자 안쪽, **제목과 다른 2차 후킹**, `look`·`theme` 를 글마다 바꿈) + 장면 3~4 + 정보 카드 1~2(kind card — 방송일·회차·한 줄 요약, 출연작 연표 등).
+6. 그림 계획서 `content/ent/image-plans/<같은 슬러그>.json` — **📷 12/3 원고부터 실제 드라마·연예 사진 중심** (2026-12-02 사용자 "AI 사진 말고 드라마·연예 사진으로", README 5):
+   6장 = **실제 사진 3~4장**(`kind: "photo"`, 대표 1번 포함) + 정보 카드 1~2(kind card) + 남으면 사람 없는 AI 장면.
+   - 대표 1번: `kind: "photo"` + overlay thumb(두 줄·한 줄 10자 안쪽, **제목과 다른 2차 후킹**, `look`·`theme` 글마다 바꿈). 인물 글은 `photo: { person: ["영문 이름", "한글 이름"] }`, 프로그램 글은 `photo: { still: {...} }`.
+   - 장면 사진: `photo: { still: { page: "<방송사·OTT 공식 포토갤러리 주소>", match: ["회차·인물 말"], owner: "tvN", program: "프로그램 이름" } }` — WebSearch 로 그 프로그램 공식 홈페이지 포토 주소를 찾는다(STILL_HOSTS 안). 못 찾으면 `still: { youtube_search: { query: "프로그램 회차", must: ["프로그램 이름"] }, owner, program }` (방송사 공식 채널 영상 표지). 방송사 장면 사진은 3장까지.
+   - 인물 사진: `photo: { person: [...] }` (위키미디어 공용에서 그 사람 혼자 나온 자유 이용 사진을 PC 가 찾음).
+   - 사진 칸마다 원고 `[이미지 N]` 바로 다음 줄에 `[사진 출처 N]`. 사진 칸에도 `scene` 을 적는다 — 사진을 못 받으면 그 장면 AI 그림(사람 없음)으로 대신한다.
+   - 뉴스·기사 사진, SNS 사진, 실존 인물 얼굴 AI 그림은 여전히 금지.
    장면(scene)은 영어로 짧게, **사람·얼굴을 적지 않는다** — 무대 조명, 빈 스튜디오, 마이크, 트로피, 대본, 옷걸이의 옷, 꽃다발, 촬영지 풍경 같은 것. `mood` 는 stage·studio·night·daylight·warm·cool 중 하나(같은 날 섞기).
    `node scripts/ent/plan.mjs <계획서>` 로 title·prompt 를 채운다.
 7. `node scripts/build-post.mjs content/ent/posts/D-*.md` → `node scripts/ent/lint.mjs content/ent/posts/D-*.md` 가 모두 ✅ 일 때까지 고친다.
