@@ -11,6 +11,9 @@ export const TOPICS = ['스타·연예인', '방송', '드라마', '영화', '�
 // 블로그 카테고리 (2026-12-01 사용자 "카테고리 만들어줘" — skwon_ 블로그에 만듦) → 어울리는 네이버 주제
 export const CATEGORIES = { '드라마': ['드라마'], '예능': ['방송'], '스타 패션': ['패션·미용'], '스타 소식': ['스타·연예인', '영화', '음악', '방송'] };
 export const IMAGES = 6;                       // 대표 1 + 본문 5 (강의: 5장 이상)
+export const PHOTOS = [3, 4];                  // 실제 사진(kind: photo) 장수 — 대표 1 포함 (2026-12-02 사용자 "AI 사진 말고 드라마·연예 사진으로")
+export const PHOTOS_FROM = '2026-12-03';      // 이 날짜 원고부터 실제 사진 규칙
+export const STILLS_MAX = 3;                   // 방송사 장면 사진은 3장까지 (인용 — 글이 주인공)
 export const CARDS = [1, 2];                   // 정보 카드 장수
 export const CHARS = [900, 1400];              // 본문 공백 제외
 export const HEADS = [5, 6];                   // 소제목 수 (그림 2~6 이 소제목 바로 다음)

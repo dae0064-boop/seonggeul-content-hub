@@ -11,7 +11,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parsePost } from '../lib/parse-post.mjs';
 import { checkCard } from '../lib/overlay.mjs';
-import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
+import { stillHostOk } from '../lib/broadcast-still.mjs';
+import { soloOk } from '../lib/official-photo.mjs';
+import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const POSTS = path.join(ROOT, 'content', 'ent', 'posts');
@@ -25,7 +27,7 @@ const HOOK_BANNED = /충격|경악|발칵|난리|폭로|소름|헉|대박|논란
 // 사생활 추측·비방 (README 3 ③)
 const GOSSIP = /열애설|불화설|이혼설|결별설|사생활|찌라시|루머에 따르면|카더라|성형 ?의혹|얼굴이 변했|살이 쪘|역겹|못생|한물간/;
 // 저작권 (README 5) — 원고에 이런 사진을 쓰겠다고 적지 않는다
-const PHOTO_BANNED = /방송 ?캡처|기사 ?사진|인스타(그램)? ?사진|SNS ?사진|화면 ?캡처|사진 출처/;
+const PHOTO_BANNED = /방송 ?캡처|기사 ?사진|인스타(그램)? ?사진|SNS ?사진|화면 ?캡처|사진 출처(?!\s*\d+\])/;
 
 const noSpace = (s) => String(s || '').replace(/\s/g, '');
 const count = (hay, needle) => (needle ? hay.split(needle).length - 1 : 0);
@@ -47,7 +49,7 @@ function shingles(s, n = 10) {
 
 export function lintOne(file, others = []) {
   const errors = [], warns = [];
-  const { post, meta, slug } = load(file);
+  const { raw, post, meta, slug } = load(file);
   const date = /^(\d{4}-\d{2}-\d{2})-/.exec(slug)?.[1];
   if (!date) errors.push('파일 이름은 <날짜>-<영문 슬러그>.md');
 
@@ -166,13 +168,33 @@ export function lintOne(file, others = []) {
       const spot = imgs.find((b) => b.n === im.n);
       if (spot && spot.lines[0].t !== im.title) errors.push(`[이미지 ${im.n}] 설명과 계획서 title 이 다름 — plan.mjs 를 다시 돌린다`);
       if (im.kind === 'card') { const bad = checkCard(im.card); if (bad.length) errors.push(`${im.n}번 카드: ${bad.join(' / ')}`); continue; }
+      if (im.kind === 'photo') {
+        const ph = im.photo || {}, st = ph.still;
+        const person = [].concat(ph.person || []).filter(Boolean);
+        if (!st && !person.length) errors.push(`${im.n}번 사진: photo.still(방송사 공식 장면) 또는 photo.person(그 사람 이름들, 혼자 나온 자유 이용 사진)을 적는다`);
+        if (st) {
+          if (st.youtube && !/^[\w-]{11}$/.test(String(st.youtube))) errors.push(`${im.n}번 still.youtube 는 방송사 공식 채널 영상 ID 11자리`);
+          if (st.youtube_search && (!st.youtube_search.query || !(st.youtube_search.must || []).length)) errors.push(`${im.n}번 still.youtube_search 에 query 와 must 를 적는다`);
+          if (!st.youtube && !st.youtube_search && !stillHostOk(st.page)) errors.push(`${im.n}번 still.page 는 방송사·OTT 공식 사이트만 (broadcast-still.mjs STILL_HOSTS): ${st.page || '없음'}`);
+          if (!st.owner || !st.program) errors.push(`${im.n}번 still 에 owner(방송사)·program(프로그램)을 적는다 — 출처 줄에 들어간다`);
+        }
+        for (const f of [].concat(ph.file || [])) if (!soloOk(String(f).replace(/^File:/, ''), person)) errors.push(`${im.n}번 photo.file "${f}" — 그 사람 혼자 나온 사진이 아님`);
+        if (ph.page) errors.push(`${im.n}번 photo.page 는 쓰지 않는다 (언론사·기사 사진 금지)`);
+        if (!new RegExp(`^\\[이미지 ${im.n}\\][^\\n]*\\r?\\n\\[사진 출처 ${im.n}\\]\\s*$`, 'm').test(raw)) errors.push(`${im.n}번 사진: 원고 [이미지 ${im.n}] 바로 다음 줄에 "[사진 출처 ${im.n}]" (발행 때 출처 글자로 바뀜)`);
+      }
       const p = im.prompt || '';
       if (!/No people, faces/.test(p)) errors.push(`${im.n}번 그림에 사람 금지 문장이 없음 — plan.mjs`);
       if (!/Do not draw any written words/.test(p)) errors.push(`${im.n}번 그림에 글자 금지 문장이 없음 — plan.mjs`);
       if (/\b(woman|man|girl|boy|actor|actress|singer|idol|person|people|face|celebrity)\b/i.test(im.scene || '')) errors.push(`${im.n}번 장면(scene)에 사람을 적지 않는다 (실존 인물 얼굴 금지 — README 5): ${im.scene}`);
     }
+    const photos = pi.filter((im) => im.kind === 'photo');
+    const photoRule = slug.slice(0, 10) >= PHOTOS_FROM;
+    if (photoRule && (photos.length < PHOTOS[0] || photos.length > PHOTOS[1])) errors.push(`실제 사진(kind: photo) ${PHOTOS.join('~')}장 — 대표사진 포함 (지금 ${photos.length}, 2026-12-02 사용자 "AI 사진 말고 드라마·연예 사진으로")`);
+    if (photos.filter((im) => im.photo?.still).length > STILLS_MAX) errors.push(`방송사 장면 사진은 ${STILLS_MAX}장까지`);
+    for (const m of raw.matchAll(/^\[사진 출처 (\d+)\]/gm)) if (!photos.some((im) => im.n === Number(m[1]))) errors.push(`[사진 출처 ${m[1]}] 줄이 있는데 계획서 ${m[1]}번이 kind: photo 가 아님`);
     const first = pi.find((im) => im.n === 1);
-    if (first?.kind === 'card' || first?.overlay?.kind !== 'thumb') errors.push('1번은 그림 + overlay thumb (대표사진 — 글자 카드형)');
+    if (photoRule && first?.kind !== 'photo') errors.push('1번(대표사진)은 실제 사진(kind: photo) + overlay thumb');
+    if (first?.kind === 'card' || first?.overlay?.kind !== 'thumb') errors.push('1번은 사진 + overlay thumb (대표사진 글씨)');
     else {
       const tl = String(first.overlay.title || '').split('\n');
       thumb = tl.join(' ');

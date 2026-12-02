@@ -33,6 +33,9 @@ for (const f of files) {
   plan.images = plan.images.map((im) => {
     const out = { n: im.n, file: `${String(im.n).padStart(2, '0')}.png`, title: spots[im.n] || im.title || '' };
     if (im.kind === 'card') return { ...out, kind: 'card', card: im.card };
+    // 실제 사진 (2026-12-02 사용자 "AI 사진 말고 드라마·연예 사진으로") — 방송사 공식 장면 사진(still) 또는 그 사람 혼자 나온 자유 이용 사진(person·file).
+    // 못 받으면 scene 으로 사람 없는 AI 그림을 대신 만든다 (그래서 prompt 도 채운다)
+    if (im.kind === 'photo') { out.kind = 'photo'; out.photo = im.photo; }
     out.scene = im.scene || '';
     out.prompt = [`Scene: ${out.scene}`, im.overlay?.kind === 'thumb' ? THUMB : '', STYLE(plan.mood), NO_PEOPLE, NO_TEXT].filter(Boolean).join(' ');
     if (im.overlay) out.overlay = im.overlay;
