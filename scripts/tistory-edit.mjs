@@ -112,6 +112,18 @@ if (has('--unlink')) {
     results.push({ ...r, title: x.title });
     console.log(`${r.ok ? '✅' : '❌'} ${x.id} ${x.title.slice(0, 30)} — ${r.why}`);
   }
+} else if (opt('--dump')) {
+  // 본문 내려받기 (보강 전 확인용) — --dump 296,251 --out <폴더>
+  const out = opt('--out', 'dumps/tistory-edit'); fs.mkdirSync(out, { recursive: true });
+  for (const id of opt('--dump').split(',')) {
+    const p = await ctx.newPage();
+    try {
+      await p.goto(`https://${BLOG}.tistory.com/manage/newpost/${id}?type=post&returnURL=ENTRY`, { waitUntil: 'networkidle', timeout: 60000 });
+      await p.waitForFunction(() => window.tinymce?.activeEditor?.getContent()?.length > 100, null, { timeout: 30000 });
+      fs.writeFileSync(`${out}/${id}.html`, await p.evaluate(() => window.tinymce.activeEditor.getContent()));
+      console.log('내려받음', id);
+    } finally { await p.close().catch(() => {}); }
+  }
 } else if (opt('--id') && opt('--html')) {
   const x = posts.find((q) => q.id === opt('--id'));
   if (!x) throw new Error('그 번호의 글이 없습니다');
