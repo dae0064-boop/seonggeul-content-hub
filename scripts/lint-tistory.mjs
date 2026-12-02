@@ -130,7 +130,8 @@ for (const file of files) {
   // 📌 2026-11-30 원고부터 하루 3편 = 구글 틈새 2 · 다음 사전 1 (2026-11-23 사용자 "멈추지 않고 좋은 방향" → "구글에서 검색 자주 되는 걸로" → 이대로 적용)
   {
     const day = path.basename(file).slice(0, 10);
-    const T_LANES = { 구글틈새: 2, 다음사전: 1 };
+    // 💰 2026-12-07 원고부터 다음사전 2 · 구글틈새 1 (2026-12-02 사용자 — 애드센스 우선, 방문이 거의 다 다음 검색)
+    const T_LANES = day >= '2026-12-07' ? { 구글틈새: 1, 다음사전: 2 } : { 구글틈새: 2, 다음사전: 1 };
     if (day >= '2026-11-30') {
       const lane = post.lane;
       if (!T_LANES[lane]) errors.push(`프런트매터 lane: 이 없거나 모르는 값입니다 ("${lane}") — 구글틈새 / 다음사전 (routines/tistory-daily.md 📌)`);
