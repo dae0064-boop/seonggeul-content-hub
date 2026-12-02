@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-10-siheung-semyeondae-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "세면대를 떼어 낸 욕실 벽의 배관 (대표사진)",
+      "scene": "a bathroom wall where the washbasin was removed, showing the water supply and drain pipes coming out of the tiles.",
+      "shot": "detail",
+      "prompt": "Camera and composition: a bathroom wall where the washbasin was removed, showing the water supply and drain pipes coming out of the tiles. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "세면대만?\n하부장까지?",
+        "look": "frame",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "하부장 위에 올려진 세면대와 수전",
+      "scene": "a washbasin sitting on a bathroom vanity cabinet with a faucet.",
+      "prompt": "Camera and composition: a washbasin sitting on a bathroom vanity cabinet with a faucet. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "세면대 철거 범위 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "세면대만 vs 하부장까지",
+        "items": [
+          [
+            "세면대만",
+            "하부장까지"
+          ],
+          [
+            "같은 자리에 새로",
+            "바닥 자국 드러남"
+          ],
+          [
+            "벽 배관 높이 확인",
+            "새 장 크기 먼저"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽에서 나온 급수관과 배수관",
+      "scene": "water supply pipes and a drain pipe sticking out of a tiled bathroom wall.",
+      "prompt": "Camera and composition: water supply pipes and a drain pipe sticking out of a tiled bathroom wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "세면대 뒤쪽 벽 타일에 남은 자국",
+      "scene": "silicone marks and screw holes left on bathroom wall tiles behind a removed basin.",
+      "prompt": "Camera and composition: silicone marks and screw holes left on bathroom wall tiles behind a removed basin. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "수납장 안 물건을 비워 둔 욕실",
+      "scene": "an open, emptied bathroom vanity cabinet with nothing inside.",
+      "prompt": "Camera and composition: an open, emptied bathroom vanity cabinet with nothing inside. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 세면대 도기를 들어 올리는 모습",
+      "scene": "close-up of gloved hands lifting a white ceramic washbasin off the wall.",
+      "prompt": "Camera and composition: close-up of gloved hands lifting a white ceramic washbasin off the wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "세면대 자리가 비워진 깔끔한 욕실 벽",
+      "scene": "a clean bathroom wall with capped pipes where the basin used to be.",
+      "prompt": "Camera and composition: a clean bathroom wall with capped pipes where the basin used to be. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

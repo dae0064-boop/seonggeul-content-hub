@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-11-baegilhae-silbi",
+ "title": "백일해 실비, 검사만 받고 온 날도 청구될까요 (통원 1회)",
+ "source": "12/11(금) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "소아청소년과 진료실 책상 위 진료비 영수증과 마스크를 손가락으로 가리키는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. The face mask is clearly visible. Setting: a pediatric clinic desk. Close-up of a Korean mother's hand pointing at a blank clinic receipt next to a face mask on the desk. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "forest",
+   "thumb_person": "40대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "백일해 실비\n검사도 될까?"
+   },
+   "anchor": "face mask"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "백일해 실비 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "백일해 실비 숫자",
+    "items": [
+     [
+      "1주",
+      "기침이 이어지면",
+      "진료 권고"
+     ],
+     [
+      "91.9%",
+      "7~19세 비율",
+      "2024년 여름"
+     ],
+     [
+      "3년",
+      "청구 기한",
+      "모아서 청구"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "소아청소년과 처치실에서 코 안쪽 검체를 채취받는 초등학생과 곁의 아빠",
+   "prompt": "Camera and composition: medium shot in a clinic treatment room. The nasal swab is clearly visible. A Korean elementary school child sitting calmly while a nurse gently takes a nasal swab sample, the father standing beside. Background: a clean pediatric treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic treatment room",
+   "bg": "a clean pediatric treatment room",
+   "anchor": "nasal swab"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 앞에서 처방전 위쪽 칸을 손가락으로 짚어 보는 손",
+   "prompt": "Camera and composition: close-up of a hand outside a pharmacy. The blank prescription paper is clearly visible. A hand pointing at the top box of a blank prescription paper in front of a neighborhood pharmacy. Background: a Korean neighborhood pharmacy entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a hand outside a pharmacy",
+   "bg": "a Korean neighborhood pharmacy entrance",
+   "anchor": "blank prescription paper"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 아이 약봉투와 병원 영수증을 날짜순으로 집게에 끼워 둔 모습",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "청구 전 확인",
+    "ask": "검사비도 돼요?",
+    "items": [
+     "병원 영수증",
+     "약국 영수증",
+     "진료 날짜"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 소파에서 마스크를 쓴 채 쉬고 있는 아이에게 따뜻한 물을 건네는 엄마",
+   "prompt": "Camera and composition: medium shot in a living room. The cup of warm water is clearly visible. A Korean mother handing a cup of warm water to her child resting on a sofa with a mask on. Background: a cozy Korean living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a cozy Korean living room in winter",
+   "anchor": "cup of warm water"
+  }
+ ]
+}

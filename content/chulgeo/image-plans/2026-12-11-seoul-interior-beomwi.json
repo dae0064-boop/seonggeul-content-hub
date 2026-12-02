@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-11-seoul-interior-beomwi",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "일부만 철거가 진행된 아파트 거실 (대표사진)",
+      "scene": "high-angle view of an apartment living room floor where the flooring is removed in one half and still in place in the other half.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of an apartment living room floor where the flooring is removed in one half and still in place in the other half. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "다 뜯기?\n골라 뜯기?",
+        "look": "band",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "남기기로 한 새시와 붙박이장이 보이는 방",
+      "scene": "a room with a window frame and a built-in closet kept and covered.",
+      "prompt": "Camera and composition: a room with a window frame and a built-in closet kept and covered. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "인테리어 철거 범위 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "다 뜯기 vs 골라 뜯기",
+        "items": [
+          [
+            "다 뜯기",
+            "골라 뜯기"
+          ],
+          [
+            "마감 모두 걷기",
+            "주방·욕실만 등"
+          ],
+          [
+            "배관·전기 손보기",
+            "살면서도 가능"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "욕실만 철거하고 나머지는 그대로인 집",
+      "scene": "a home where only the bathroom was demolished and the rest untouched.",
+      "prompt": "Camera and composition: a home where only the bathroom was demolished and the rest untouched. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "철거 뒤 다음 공정 자재가 들어온 현장",
+      "scene": "new interior materials delivered to a demolished site.",
+      "prompt": "Camera and composition: new interior materials delivered to a demolished site. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "엘리베이터 앞에 깔린 보양재",
+      "scene": "protective sheets laid in front of an apartment elevator.",
+      "prompt": "Camera and composition: protective sheets laid in front of an apartment elevator. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "공구가 놓인 빈 거실 바닥",
+      "scene": "tools resting on an empty living room floor.",
+      "prompt": "Camera and composition: tools resting on an empty living room floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "범위대로 철거를 마친 깨끗한 집",
+      "scene": "a clean apartment after demolition within the planned scope.",
+      "prompt": "Camera and composition: a clean apartment after demolition within the planned scope. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

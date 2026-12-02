@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-09-ansan-dasedae-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "다세대 주택 현관 앞에 묶어 둔 마대 (대표사진)",
+      "scene": "tied debris sacks stacked by the front door of a unit in a Korean multi-family house.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks stacked by the front door of a unit in a Korean multi-family house. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "다세대 철거\n계단 반출",
+        "look": "band",
+        "style": "pop",
+        "theme": "charcoal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "좁고 꺾인 다세대 주택 계단",
+      "scene": "a narrow, turning staircase in a Korean multi-family house.",
+      "prompt": "Camera and composition: a narrow, turning staircase in a Korean multi-family house. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "계단 반출 요령 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "계단 반출 요령",
+        "items": [
+          "마대는 가볍게",
+          "긴 자재는 잘라서",
+          "난간·벽 덮기",
+          "집 안에 모아 두기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "다세대 주택 복도와 이웃집 현관",
+      "scene": "a shared hallway and neighboring front doors in a multi-family house.",
+      "prompt": "Camera and composition: a shared hallway and neighboring front doors in a multi-family house. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "장판과 벽지를 걷기 시작한 방",
+      "scene": "a room where flooring and wallpaper removal has started.",
+      "prompt": "Camera and composition: a room where flooring and wallpaper removal has started. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "집 안 상태를 살피는 작업자의 뒷모습",
+      "scene": "one worker seen from behind checking the inside of a home.",
+      "prompt": "Camera and composition: one worker seen from behind checking the inside of a home. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거를 마치고 깨끗하게 비운 방",
+      "scene": "a clean empty room after demolition.",
+      "prompt": "Camera and composition: a clean empty room after demolition. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정돈된 다세대 주택 현관",
+      "scene": "a tidy entrance of a multi-family house unit.",
+      "prompt": "Camera and composition: a tidy entrance of a multi-family house unit. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

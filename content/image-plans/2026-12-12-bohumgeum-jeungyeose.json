@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-12-bohumgeum-jeungyeose",
+  "title": "보험금 증여세, 보험료 납부자가 엄마면 자녀가 받은 1억은 얼마일까 (485만 원)",
+  "source": "12/12 티스토리 원고 15:00 (12/2 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "탁자 위에 놓인 보험증권 파일과 도장, 찻잔 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). An insurance policy folder, a wooden seal stamp and a cup of tea placed on a table, warm light. Color theme: terracotta and warm beige tones with a sage green accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "핵심 사물 하나 크게 (사람 없음)",
+      "bg": "terracotta and warm beige tones with a sage green accent",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "brick",
+      "thumb_person": "없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "brick",
+        "font": "jua",
+        "title": "보험금 증여세\n누가 냈나?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "보험금 증여세를 계약 구조별로 견준 채팅 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "누가 냈느냐로 갈려요",
+        "ask": "이 보험금은 증여예요?",
+        "heads": [
+          "증여로 봐요",
+          "증여 아님"
+        ],
+        "items": [
+          [
+            "어머니가 보험료를 내고",
+            "자녀가 자기 소득으로"
+          ],
+          [
+            "보험료 일부를",
+            "상속재산이 됨"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "보험금 증여세에 쓰는 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "1억 받은 성인 자녀",
+        "items": [
+          [
+            "1억",
+            "증여재산가액",
+            "어머니가 다 냄"
+          ],
+          [
+            "5천만",
+            "성인 공제",
+            "10년 합계"
+          ],
+          [
+            "485만",
+            "증여세",
+            "신고 3% 뺀 뒤"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "창가 책상 위에 놓인 서류 봉투와 계산기",
+      "prompt": "Camera and composition: a desk by a window with a document envelope and a calculator. A desk by a bright window with a plain document envelope and a calculator, no people, no text. Background color: brick red and beige. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a desk by a window with a document envelope and a calculator",
+      "bg": "brick red and beige",
+      "kind": "photo",
+      "photo": {
+        "query_en": "desk window envelope calculator",
+        "scene_en": "a desk by a window with a document envelope and a calculator"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

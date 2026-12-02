@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-13-janggiyoyang-uisasogyeonseo",
+ "title": "엄마 장기요양 신청서를 냈다면, 장기요양 의사소견서는 이렇게 챙겨요",
+ "source": "12/13(일) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "동네 내과 진료실에서 50대 아들이 80대 어머니 손을 잡고 함께 의사 설명을 듣는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bright neighborhood clinic consultation room. A Korean son in his 50s holding the hand of his mother in her 80s, both listening to a doctor, a blank referral form on the desk. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "plum",
+   "thumb_person": "80대 어머니와 50대 아들",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "장기요양 의사소견서\n비용은?"
+   },
+   "anchor": "referral form"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "공단 안내문과 의사소견서 발급의뢰서를 식탁 위에 펼쳐 놓고 보는 50대 아들",
+   "prompt": "Camera and composition: medium shot at a kitchen table. A Korean man in his 50s reading a blank official letter and a blank referral form spread on the table. Background: a home kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a kitchen table",
+   "bg": "a home kitchen table",
+   "anchor": "official letter"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "장기요양 의사소견서 받는 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "의사소견서 받는 순서",
+    "sub": "등급 신청 뒤",
+    "items": [
+     "발급의뢰서를 받는다",
+     "병원이나 한의원에 간다",
+     "의사가 진찰하고",
+     "소견서를 공단에 낸다"
+    ],
+    "memo": "의뢰서부터 챙기기",
+    "hl": 1
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "내과 접수대에서 발급의뢰서를 건네는 80대 어머니와 옆에 선 50대 딸",
+   "prompt": "Camera and composition: medium shot at a clinic reception. A Korean woman in her 80s handing a blank form to a receptionist while her daughter in her 50s stands beside her. Background: a neighborhood clinic reception desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception",
+   "bg": "a neighborhood clinic reception desk",
+   "anchor": "blank form"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 안방 침대 곁에 앉아 80대 어머니의 담요를 정리해 드리는 50대 딸",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean daughter in her 50s sitting by the bed and straightening a blanket for her mother in her 80s. Background: a quiet bedroom with a single bed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a quiet bedroom with a single bed",
+   "anchor": "single bed"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 거실에서 80대 어머니와 50대 아들이 따뜻한 차를 나눠 마시는 모습",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 80s and son in her 50s sharing tea cups of warm tea and smiling. Background: a living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a living room on a winter afternoon",
+   "anchor": "tea cups"
+  }
+ ]
+}

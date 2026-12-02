@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-07-guanwasa-silbi",
+ "title": "아침에 거울을 봤는데 입이 한쪽으로 돌아갔다면, 구안와사 실비 확인",
+ "source": "12/7(월) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 햇살이 드는 거실에서 고개를 끄덕이며 이야기를 듣는 60대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a sunny apartment living room on a winter morning. A Korean man in his 60s in a cardigan sitting by the window with a cup of tea, nodding as he listens to someone off frame, the whole room visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "60대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "구안와사 실비\n될까요?"
+   },
+   "anchor": "sitting by the window with a cup of tea"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "구안와사 실비 전에 확인할 것을 고르는 자가 점검 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "구안와사 점검",
+    "items": [
+     "본인 이름의 실손",
+     "한의원 영수증",
+     "통원 공제"
+    ],
+    "result": "하나씩 ✔ 하며 아래를 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "신경과 진료실에서 의사에게 얼굴 상태를 설명하는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a neurology clinic room. A Korean man in his 60s describing his symptoms to a doctor across a desk, one hand lightly touching his cheek. Background: a clean clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a neurology clinic room",
+   "bg": "a clean clinic consultation room",
+   "anchor": "lightly touching his cheek"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "한의원 대기실에서 순서를 기다리는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a traditional Korean medicine clinic waiting area. A Korean man in his 60s sitting on a wooden bench in a scarf, waiting his turn calmly. Background: a tidy waiting room with warm wood interior. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a traditional Korean medicine clinic waiting area",
+   "bg": "a tidy waiting room with warm wood interior",
+   "anchor": "sitting on a wooden bench"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 병원과 한의원 영수증을 나눠 클립으로 묶어 둔 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. Two separate bundles of receipts held with binder clips, one from a hospital and one from a clinic, no people. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "two separate bundles of receipts"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 공원 산책길에서 목도리를 하고 걷는 60대 남성",
+   "prompt": "Camera and composition: wide shot on a park walking path in the morning. A Korean man in his 60s walking slowly on a park path wearing a warm scarf wrapped around his neck and lower face. Background: a quiet winter park with bare trees and morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a park walking path in the morning",
+   "bg": "a quiet winter park with bare trees and morning sunlight",
+   "anchor": "warm scarf wrapped around his neck"
+  }
+ ]
+}

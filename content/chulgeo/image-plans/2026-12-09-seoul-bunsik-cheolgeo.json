@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-09-seoul-bunsik-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "좁은 분식집 주방 바닥에 놓인 철거 공구 (대표사진)",
+      "scene": "close-up of a hammer, pry bar and work gloves on the floor of a narrow Korean snack shop kitchen.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a hammer, pry bar and work gloves on the floor of a narrow Korean snack shop kitchen. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "분식집 철거\n좁은 매장은?",
+        "look": "frame",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "골목 안 작은 분식집 입구",
+      "scene": "the entrance of a small snack shop in a narrow Korean alley.",
+      "prompt": "Camera and composition: the entrance of a small snack shop in a narrow Korean alley. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "조리대 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "조리대 철거 순서",
+        "items": [
+          "가스·전기 끊기",
+          "튀김기·기구 빼기",
+          "상판 떼기",
+          "몸통과 물받이 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "테이블과 의자를 한쪽으로 치운 작은 홀",
+      "scene": "a tiny snack shop dining area with tables and chairs pushed to one side.",
+      "prompt": "Camera and composition: a tiny snack shop dining area with tables and chairs pushed to one side. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽 메뉴판을 떼어 낸 분식집 벽",
+      "scene": "a snack shop wall after the menu boards were removed, marks left behind.",
+      "prompt": "Camera and composition: a snack shop wall after the menu boards were removed, marks left behind. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "조리대를 뺀 자리의 바닥 배수구",
+      "scene": "a floor drain exposed where a cooking counter was removed in a small shop.",
+      "prompt": "Camera and composition: a floor drain exposed where a cooking counter was removed in a small shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "마대를 정리해 둔 매장 입구 안쪽",
+      "scene": "debris sacks lined up neatly just inside a shop entrance.",
+      "prompt": "Camera and composition: debris sacks lined up neatly just inside a shop entrance. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "모두 비우고 정돈된 작은 분식집 매장",
+      "scene": "an emptied small snack shop, tidy and swept.",
+      "prompt": "Camera and composition: an emptied small snack shop, tidy and swept. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

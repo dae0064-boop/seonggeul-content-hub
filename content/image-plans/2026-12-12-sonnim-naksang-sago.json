@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-12-sonnim-naksang-sago",
+ "title": "가게 문 앞 얼음에 손님이 넘어진 저녁, 손님 낙상 사고는 누가 책임질까",
+ "source": "12/12(토) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "눈 내린 저녁 가게 입구 계단 옆에서 넘어진 손님을 부축하며 설명하는 40대 주인 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. The shop entrance is clearly visible. Setting: a small Korean neighborhood shop entrance on a snowy evening. A Korean shop owner in his 40s helping a customer in her 30s stand up by the icy entrance steps, explaining calmly, both faces visible. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "가게 주인과 손님",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "손님 낙상 사고\n누가 책임질까?"
+   },
+   "anchor": "shop entrance"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "매장 미끄럼 사고 한 줄 사실 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "손님 낙상 사고",
+    "title": "넘어진 저녁\n누가 책임?",
+    "ask": "문 앞 얼음에 미끄러졌어요"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "가게 입구 계단에 미끄럼 방지 매트를 깔고 모래를 뿌리는 40대 주인",
+   "prompt": "Camera and composition: medium shot at a shop entrance. The anti-slip mat is clearly visible. A Korean shop owner in his 40s laying an anti-slip mat on the entrance steps and sprinkling sand. Background: a small Korean shop front in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a shop entrance",
+   "bg": "a small Korean shop front in winter",
+   "anchor": "anti-slip mat"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "넘어진 자리의 얼음과 계단을 휴대폰으로 사진 찍는 40대 가게 주인",
+   "prompt": "Camera and composition: close-up at a shop entrance. The icy entrance steps is clearly visible. A Korean shop owner in his 40s taking a photo of icy entrance steps with a smartphone. Background: a small shop entrance in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up at a shop entrance",
+   "bg": "a small shop entrance in winter",
+   "anchor": "icy entrance steps"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "가게 카운터에서 노트북으로 보험 증권 화면을 살펴보는 50대 사장님",
+   "prompt": "Camera and composition: medium shot at a shop counter. The laptop is clearly visible. A Korean shop owner in his 50s checking an insurance policy screen on a laptop at the counter. Background: a cozy small shop interior. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a shop counter",
+   "bg": "a cozy small shop interior",
+   "anchor": "laptop"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "손님 낙상 사고 되는 경우와 확인할 경우를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "손님 낙상 사고",
+    "ask": "제 가게 보험으로 될까요?",
+    "heads": [
+     "되는 경우",
+     "확인할 경우"
+    ],
+    "items": [
+     [
+      "가게가 관리하는 입구",
+      "상관없는 먼 길"
+     ],
+     [
+      "배상 담보 있음",
+      "배상 담보 없음"
+     ]
+    ]
+   }
+  }
+ ]
+}

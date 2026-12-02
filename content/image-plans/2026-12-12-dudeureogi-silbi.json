@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-12-dudeureogi-silbi",
+ "title": "저녁 먹고 온몸이 가려워진 남편, 두드러기 실비 챙기는 순서",
+ "source": "12/12(토) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 팔에 올라온 붉은 자국을 보며 놀란 남편과 휴대폰을 든 아내 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. The forearm is clearly visible. Setting: a living room in the evening. A Korean husband in his 40s looking surprised at red marks on his forearm while his wife holds a smartphone beside him. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "charcoal",
+   "thumb_person": "40대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "두드러기 실비\n될까요?"
+   },
+   "anchor": "forearm"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 피부과 진료실에서 팔을 보여 주며 진찰받는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a dermatology clinic room. The dermatologist is clearly visible. A Korean man in his 40s showing his forearm to a dermatologist during an examination. Background: a bright dermatology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dermatology clinic room",
+   "bg": "a bright dermatology clinic room",
+   "anchor": "dermatologist"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "겨울 찬 바람 부는 길에서 볼과 손등이 붉어진 40대 여성이 목도리를 여미는 모습",
+   "prompt": "Camera and composition: medium shot on a winter street. The knitted scarf is clearly visible. A Korean woman in her 40s with slightly reddened cheeks and the backs of her hands, tightening her knitted scarf in a cold wind. Background: a Korean residential street in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a winter street",
+   "bg": "a Korean residential street in winter",
+   "anchor": "knitted scarf"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "두드러기 실비 해당 여부를 스스로 점검하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "두드러기 실비 점검",
+    "items": [
+     "피부과 진료",
+     "가려움 주사",
+     "약국 영수증"
+    ],
+    "result": "아래 내용을 보세요 👇"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에 날짜별로 집게에 끼운 피부과 영수증과 약봉투",
+   "prompt": "Camera and composition: top-down view of a living room table. The white medicine bag is clearly visible. Blank dermatology receipts and a white medicine bag clipped together by date. Background: a wooden living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a wooden living room table",
+   "anchor": "white medicine bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "다음 날 아침 식탁에서 가라앉은 팔을 보여 주며 웃는 남편과 아내",
+   "prompt": "Camera and composition: medium shot at a breakfast table. The breakfast table is clearly visible. A Korean husband in his 40s smiling and showing his calm forearm to his wife at the morning table. Background: a bright Korean kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a breakfast table",
+   "bg": "a bright Korean kitchen in the morning",
+   "anchor": "breakfast table"
+  }
+ ]
+}

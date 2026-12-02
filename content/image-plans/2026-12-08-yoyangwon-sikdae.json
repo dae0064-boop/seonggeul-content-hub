@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-08-yoyangwon-sikdae",
+ "title": "엄마 요양원 첫 달 청구서를 받아 든 아들이라면, 요양원 비용 줄부터 봐요",
+ "source": "12/8(화) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 조명 아래 요양원 상담실에서 엄마 옆에 앉아 설명하는 50대 아들 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a quiet consultation room in a nursing home in the evening. A Korean man in his 50s sitting beside his mother in her 80s, gently explaining a printed statement to her while she listens calmly. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "olive",
+   "thumb_person": "50대 아들과 80대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "요양원 비용\n왜 더 나와?"
+   },
+   "anchor": "gently explaining a printed statement"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "요양원 청구서에서 볼 줄을 정리한 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "청구서에서 볼 줄",
+    "ask": "청구서 어디 봐요?",
+    "items": [
+     "시설급여 본인부담",
+     "요양원 식대",
+     "상급침실",
+     "이미용비"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "저녁 식탁에서 청구서를 펼쳐 놓고 함께 보는 50대 아들과 80대 엄마",
+   "prompt": "Camera and composition: medium shot at a dining table in the evening. A Korean man in his 50s and his mother in her 80s looking together at a statement spread out on the table. Background: a warm home dining room with soft lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table in the evening",
+   "bg": "a warm home dining room with soft lamp light",
+   "anchor": "statement spread out on the table"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "요양원 2인실 창가 침대에 앉아 있는 80대 어르신",
+   "prompt": "Camera and composition: medium shot of a two-bed room by the window. A Korean senior woman in her 80s sitting on a neatly made bed by the window in a calm two-person room. Background: a clean nursing home room with soft curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot of a two-bed room by the window",
+   "bg": "a clean nursing home room with soft curtains",
+   "anchor": "neatly made bed by the window"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "요양원 상담실에서 계약서를 한 줄씩 읽는 50대 아들의 손",
+   "prompt": "Camera and composition: close-up of hands only at a consultation table. Hands of a Korean man in his 50s following lines of a printed contract with a pen. Background: a plain consultation table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only at a consultation table",
+   "bg": "a plain consultation table",
+   "anchor": "following lines of a printed contract"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 엄마 손을 잡고 웃으며 이야기 나누는 50대 아들",
+   "prompt": "Camera and composition: medium shot in a living room in the evening. A Korean man in his 50s holding his elderly mother's hand on the sofa, both smiling as they talk. Background: a cozy living room with warm lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room in the evening",
+   "bg": "a cozy living room with warm lamp light",
+   "anchor": "holding his elderly mother's hand"
+  }
+ ]
+}

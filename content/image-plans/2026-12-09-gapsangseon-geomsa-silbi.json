@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-09-gapsangseon-geomsa-silbi",
+ "title": "건강검진에서 갑상선 재검이 나왔다면, 갑상선 검사 실비부터 챙겨요",
+ "source": "12/9(수) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실에서 검진 결과지를 함께 보며 이야기 나누는 40대 딸과 60대 어머니 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Key subject: a health checkup result envelope with a blank sheet. Setting: a living room sofa. A Korean daughter in her 40s explaining a blank health checkup result sheet to her mother in her 60s, both sitting on a sofa. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "burgundy",
+   "thumb_person": "40대 딸과 60대 어머니",
+   "thumb_place": "거실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "ptd",
+    "title": "갑상선 검사 실비\n재검도 될까?"
+   },
+   "anchor": "a health checkup result envelope with a blank sheet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 내과 진료실에서 의사에게 결과지 설명을 듣는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic room. a doctor's desk with a blank result sheet and a thyroid model clearly in the scene. A Korean woman in her 60s listening calmly as a doctor points at a small thyroid anatomy model on the desk. Background: a bright neighborhood internal medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright neighborhood internal medicine clinic room",
+   "anchor": "a doctor's desk with a blank result sheet and a thyroid model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내과 채혈실 의자에서 팔을 걷고 피를 뽑는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a blood draw room. a blood draw chair with an armrest and small sample tubes clearly in the scene. A Korean woman in her 60s calmly sitting in a blood draw chair with her sleeve rolled up while a nurse prepares sample tubes. Background: a clean clinic blood draw room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a blood draw room",
+   "bg": "a clean clinic blood draw room",
+   "anchor": "a blood draw chair with an armrest and small sample tubes"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "갑상선 검사 실비 전에 확인할 자가 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "청구 전 체크",
+    "items": [
+     "재검으로 진료받았는지",
+     "처방전이 있는지",
+     "급여·비급여 칸을 봤는지",
+     "계약 가입 날짜를 봤는지"
+    ],
+    "result": "아래 질병코드 부분을 보세요 👇"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 갑상선 약봉투와 빈 처방전, 영수증을 나란히 둔 모습",
+   "prompt": "Camera and composition: top-down view of a kitchen table. a white medicine bag with a small pill organizer clearly in the scene. A white medicine bag, a weekly pill organizer, a blank prescription and a blank receipt neatly lined up. Background: a light wooden kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a kitchen table",
+   "bg": "a light wooden kitchen table",
+   "anchor": "a white medicine bag with a small pill organizer"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 공원 산책길에서 웃으며 걷는 60대 어머니와 딸",
+   "prompt": "Camera and composition: wide shot of a park path. a winter park walking path with bare trees clearly in the scene. A Korean mother in her 60s and her daughter walking arm in arm and smiling on a park path in winter coats. Background: a sunny winter park. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a park path",
+   "bg": "a sunny winter park",
+   "anchor": "a winter park walking path with bare trees"
+  }
+ ]
+}

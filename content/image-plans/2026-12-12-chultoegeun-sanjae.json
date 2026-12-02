@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-12-chultoegeun-sanjae",
+ "title": "출근길 빙판에서 미끄러진 날, 출퇴근 산재로 처리되는지부터 봐요",
+ "source": "12/12(토) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "눈 덮인 횡단보도에서 장갑 낀 손으로 시큰한 손목을 감싸 쥔 직장인의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. The icy sidewalk is clearly visible. Setting: a snowy crosswalk on a Korean city street in the morning. Close-up of a Korean office worker's gloved hands, one holding the other sore wrist, an icy sidewalk below. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "forest",
+   "thumb_person": "30대 직장인",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "출퇴근 산재\n될까요?"
+   },
+   "anchor": "icy sidewalk"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "출근길 미끄러짐 한 줄 사실 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "출근길 미끄러짐",
+    "title": "넘어진 날\n산재 될까?",
+    "ask": "걸어서 출근했어요"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "아침 출근길 약국 앞을 지나며 휴대폰으로 길을 확인하는 30대 여성",
+   "prompt": "Camera and composition: medium shot on a morning street. The pharmacy is clearly visible. A Korean woman in her 30s walking past a pharmacy and checking the route on her phone on the way to work. Background: a Korean commercial street in winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a morning street",
+   "bg": "a Korean commercial street in winter morning",
+   "anchor": "pharmacy"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 접수 창구에서 손목 보호대를 한 채 서류를 받는 30대 직장인",
+   "prompt": "Camera and composition: medium shot at an orthopedic clinic reception. The wrist brace is clearly visible. A Korean office worker in their 30s wearing a wrist brace receiving papers at the reception desk. Background: a bright clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an orthopedic clinic reception",
+   "bg": "a bright clinic reception",
+   "anchor": "wrist brace"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자 위에 진단서와 사고 장소 사진을 띄운 휴대폰을 나란히 둔 모습",
+   "prompt": "Camera and composition: top-down view of a living room table. The icy sidewalk is clearly visible. A blank medical certificate and a smartphone showing a photo of an icy sidewalk placed side by side. Background: a wooden living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a wooden living room table",
+   "anchor": "icy sidewalk"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실 소파에서 손목 보호대를 한 채 가족과 웃으며 차를 마시는 30대 직장인",
+   "prompt": "Camera and composition: medium shot in a living room in the evening. The sofa is clearly visible. A Korean office worker in their 30s wearing a wrist brace drinking tea and smiling with family on a sofa. Background: a warm Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room in the evening",
+   "bg": "a warm Korean living room",
+   "anchor": "sofa"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-13-janggiyoyang-boheomnyoyul",
+ "title": "장기요양보험료율, 2027년에 함께 바뀌는 5가지 (0.9994%)",
+ "source": "12/13(일) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 급여명세서를 펼쳐 놓고 펜으로 한 줄을 짚는 50대 직장인의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a home dining table in the evening. The hands of a Korean office worker in his 50s pointing a pen at one line of a blank pay slip beside a cup of tea. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "장기요양보험료율\n얼마나 오를까?"
+   },
+   "anchor": "pay slip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "장기요양보험료율 변화를 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "장기요양보험료율",
+    "items": [
+     [
+      "5.78%",
+      "오르는 비율",
+      "올해 대비"
+     ],
+     [
+      "13.90%",
+      "건강보험료 대비",
+      "장기요양보험료"
+     ],
+     [
+      "48회",
+      "1등급 방문요양",
+      "3시간 기준"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "2027년 장기요양 변화를 순서대로 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "2027년 바뀌는 것",
+    "sub": "순서대로",
+    "items": [
+     "재가급여 한도액",
+     "방문요양 횟수",
+     "방문간호 간호사 가산",
+     "낙상예방 재가환경지원"
+    ],
+    "memo": "부모님 등급부터 확인",
+    "hl": 3
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 소파에서 방문요양 보호사와 웃으며 이야기하는 80대 어머니",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 80s sitting on a sofa and chatting happily with a home care worker in a neat uniform. Background: a tidy apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a tidy apartment living room",
+   "anchor": "sofa"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아침 햇살 드는 방에서 요양보호사가 80대 아버지의 식사를 돕는 모습",
+   "prompt": "Camera and composition: medium shot in a bedroom. A home care worker gently helping a Korean man in his 80s eat a meal from a meal tray at a small table. Background: a bedroom with soft morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a bedroom with soft morning sunlight",
+   "anchor": "meal tray"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 거실에서 50대 딸이 80대 어머니에게 담요를 덮어 드리는 모습",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean daughter in her 50s tucking a warm blanket over her mother in her 80s sitting in an armchair, both smiling. Background: a warm living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room on a winter afternoon",
+   "anchor": "warm blanket"
+  }
+ ]
+}

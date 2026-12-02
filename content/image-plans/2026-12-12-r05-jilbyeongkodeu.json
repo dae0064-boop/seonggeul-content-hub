@@ -1,0 +1,91 @@
+{
+ "slug": "2026-12-12-r05-jilbyeongkodeu",
+ "title": "R05 질병코드, 기침으로만 적혀도 실비 될까요 (R00~R99)",
+ "source": "12/12(토) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상 위 처방전과 영수증, 기침약 약봉투를 위에서 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. The cough medicine bag is clearly visible. Setting: a clinic desk seen from above. A blank prescription, a blank clinic receipt and a cough medicine bag viewed from directly above, no people. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "rose",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "R05 질병코드\n실비 될까?"
+   },
+   "anchor": "cough medicine bag"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "내과 진료실에서 청진기로 진찰받으며 기침하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic examination room. The stethoscope is clearly visible. A Korean man in his 40s coughing into his elbow while a doctor listens with a stethoscope. Background: a bright internal medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic examination room",
+   "bg": "a bright internal medicine clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "기침 코드와 J코드 차이를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "기침 코드 차이",
+    "ask": "R이면 병이 아닌가요?",
+    "heads": [
+     "R05",
+     "J코드"
+    ],
+    "items": [
+     [
+      "증상 그대로",
+      "원인이 정해진 병"
+     ],
+     [
+      "질병 통원",
+      "질병 통원"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 탁자 위에 처방전과 진료비 영수증, 기침약 약봉투를 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a living room table. The cough medicine bag is clearly visible. A blank prescription, a blank clinic receipt and a cough medicine bag laid out neatly. Background: a wooden living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a wooden living room table",
+   "anchor": "cough medicine bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "휴대폰으로 보험 앱 청구 화면을 넘겨 보는 40대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands. The smartphone is clearly visible. Hands of a Korean woman in her 40s scrolling an insurance claim screen on a smartphone. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a cozy living room",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "영상의학과 앞 복도 의자에 앉아 순서를 기다리는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a hospital corridor. The radiology room is clearly visible. A Korean man in his 40s sitting on a corridor bench waiting in front of a radiology room. Background: a clean hospital corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital corridor",
+   "bg": "a clean hospital corridor",
+   "anchor": "radiology room"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-07-jeokgeum-ija-gyesanbeop",
+  "title": "적금 이자 계산법, 연 4% 적금에 월 50만 원이면 1년 이자는 얼마일까 (13만 원)",
+  "source": "12/07 티스토리 원고 21:00 (12/2 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "나무 탁자 위에 놓인 적금 통장과 탁상 달력, 계산기 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). A blank savings passbook, a small desk calendar and a calculator on a wooden table. Color theme: sage green plants and warm ivory tones with a butter-yellow accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "핵심 사물 하나 크게 (사람 없음)",
+      "bg": "sage green plants and warm ivory tones with a butter-yellow accent",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "forest",
+      "thumb_person": "없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "forest",
+        "font": "jua",
+        "title": "적금 이자 계산법\n왜 절반일까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "적금 이자 계산법 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "연 4% 적금 숫자",
+        "items": [
+          [
+            "78",
+            "12개월 합",
+            "1+2+…+12"
+          ],
+          [
+            "15.4%",
+            "이자 세금",
+            "소득세 + 지방세"
+          ],
+          [
+            "2.17%",
+            "실제 수익",
+            "세후 기준"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "적금 이자에 대해 많이 헷갈리는 것을 고르는 O·X 퀴즈 카드",
+      "kind": "card",
+      "card": {
+        "type": "quiz",
+        "title": "적금 이자 O·X",
+        "items": [
+          "연 4%면 원금의 4%가 이자",
+          "첫 달 돈이 가장 오래 붙어요",
+          "세금은 이자에만 매겨요"
+        ],
+        "answers": [
+          "X",
+          "O",
+          "O"
+        ],
+        "where": "본문 아래"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "은행 창구 앞 대기석 의자와 번호표 기계가 있는 조용한 로비",
+      "prompt": "Camera and composition: a quiet bank lobby with waiting chairs and a number ticket machine. A calm, empty bank lobby with rows of waiting chairs and a number ticket machine, bright and clean. Background color: sage green and warm ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a quiet bank lobby with waiting chairs and a number ticket machine",
+      "bg": "sage green and warm ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "bank lobby waiting chairs",
+        "scene_en": "a quiet bank lobby with waiting chairs and a number ticket machine"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "2026-12-11-nanim-sisulbi-jiwon",
+ "title": "난임 시술비 지원, 출산당 25회에 통지서는 6개월로 늘었어요",
+ "source": "12/11(금) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "보건소 민원 창구에서 서류를 받아 들고 서로 바라보며 웃는 30대 부부 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. The public health center counter is clearly visible. Setting: a bright public health center service counter. A Korean couple in their 30s holding a blank document envelope and smiling at each other with relief. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "rose",
+   "thumb_person": "30대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "난임 시술비\n어디까지?"
+   },
+   "anchor": "public health center counter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "난임 시술비 지원 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "난임 시술비 지원 숫자",
+    "items": [
+     [
+      "25회",
+      "출산당 건강보험",
+      "체외 20 · 인공 5"
+     ],
+     [
+      "30%",
+      "본인부담",
+      "건강보험 기준"
+     ],
+     [
+      "6개월",
+      "통지서 유효기간",
+      "2026년부터"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "난임 클리닉 상담실에서 의사의 설명을 들으며 메모하는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a fertility clinic consultation room. The consultation desk is clearly visible. A Korean woman in her 30s taking notes while listening calmly to a doctor across a desk. Background: a calm fertility clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a fertility clinic consultation room",
+   "bg": "a calm fertility clinic consultation room",
+   "anchor": "consultation desk"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "주민센터 옆 보건소 건물 입구로 들어가는 30대 부부의 뒷모습",
+   "prompt": "Camera and composition: medium shot from behind outdoors. The health center entrance is clearly visible. A Korean couple in their 30s walking toward the entrance of a public health center building, seen from behind. Background: a Korean public health center building entrance in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from behind outdoors",
+   "bg": "a Korean public health center building entrance in winter",
+   "anchor": "health center entrance"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 달력과 보건소 통지서 봉투를 나란히 놓고 날짜를 확인하는 손",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "난임 시술비 지원 순서",
+    "sub": "시술 전에 먼저",
+    "items": [
+     "난임 진단",
+     "보건소 신청",
+     "통지서 받기",
+     "유효기간 안에 시술"
+    ],
+    "ask": "보건소부터 가요?"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 소파에 나란히 앉아 노트북으로 보험 증권을 함께 보는 30대 부부",
+   "prompt": "Camera and composition: medium shot on a living room sofa. The laptop on the sofa is clearly visible. A Korean couple in their 30s sitting side by side looking at a laptop with a blank screen together. Background: a bright Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a bright Korean living room",
+   "anchor": "laptop on the sofa"
+  }
+ ]
+}

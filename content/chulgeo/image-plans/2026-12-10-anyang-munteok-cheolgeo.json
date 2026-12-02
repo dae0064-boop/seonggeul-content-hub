@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-10-anyang-munteok-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "문턱을 반쯤 떼어 낸 방문 아래 바닥 (대표사진)",
+      "scene": "the floor under a room doorway with an old wooden threshold half removed, flooring ends exposed.",
+      "shot": "midway",
+      "prompt": "Camera and composition: the floor under a room doorway with an old wooden threshold half removed, flooring ends exposed. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "문턱만?\n바닥까지?",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "방문 아래에 있는 나무 문턱",
+      "scene": "an old wooden threshold under a room door.",
+      "prompt": "Camera and composition: an old wooden threshold under a room door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "문턱 철거 범위 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "문턱만 vs 바닥까지",
+        "items": [
+          [
+            "문턱만",
+            "바닥까지"
+          ],
+          [
+            "양쪽 높이 같을 때",
+            "높이가 다를 때"
+          ],
+          [
+            "자리만 메우기",
+            "바닥 새로 맞추기"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "욕실 문 아래의 돌 문턱",
+      "scene": "a stone threshold under a bathroom door.",
+      "prompt": "Camera and composition: a stone threshold under a bathroom door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "문턱을 뗀 자리에 드러난 바닥 단면",
+      "scene": "a cross-section of floor layers exposed where a threshold was removed.",
+      "prompt": "Camera and composition: a cross-section of floor layers exposed where a threshold was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "방문과 문턱이 함께 보이는 거실 쪽 모습",
+      "scene": "a living room view showing a room door and its threshold.",
+      "prompt": "Camera and composition: a living room view showing a room door and its threshold. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 나무 문턱을 들어 올리는 모습",
+      "scene": "close-up of gloved hands lifting a wooden threshold.",
+      "prompt": "Camera and composition: close-up of gloved hands lifting a wooden threshold. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "문턱 없이 이어진 깔끔한 방 바닥",
+      "scene": "a smooth continuous room floor without a threshold.",
+      "prompt": "Camera and composition: a smooth continuous room floor without a threshold. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

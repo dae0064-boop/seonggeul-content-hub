@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-07-seoul-sikdang-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "주방 설비를 뺀 식당 바닥의 배수구 (대표사진)",
+      "scene": "close-up of a floor drain and old drain pipe exposed in a Korean restaurant kitchen after the cooking equipment was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of a floor drain and old drain pipe exposed in a Korean restaurant kitchen after the cooking equipment was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "식당 원상복구\n배수구는?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "의자와 테이블을 치운 식당 홀",
+      "scene": "a small Korean restaurant dining hall with tables and chairs cleared away, bare floor.",
+      "prompt": "Camera and composition: a small Korean restaurant dining hall with tables and chairs cleared away, bare floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "주방 설비 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "주방 설비 철거 순서",
+        "items": [
+          "가스·전기 끊기",
+          "후드·덕트 떼기",
+          "조리대·싱크 빼기",
+          "냉장 설비 반출"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "타일을 걷어 드러난 주방 바닥 배수관",
+      "scene": "a restaurant kitchen floor with tiles removed, showing a drain pipe in the concrete.",
+      "prompt": "Camera and composition: a restaurant kitchen floor with tiles removed, showing a drain pipe in the concrete. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽 장식을 떼어 낸 식당 홀 벽면",
+      "scene": "a restaurant hall wall with decorative wood panels removed, marks left on the wall.",
+      "prompt": "Camera and composition: a restaurant hall wall with decorative wood panels removed, marks left on the wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "묶어서 쌓아 둔 주방 폐기물 마대",
+      "scene": "tied debris sacks and stainless kitchen parts stacked near a restaurant back door.",
+      "prompt": "Camera and composition: tied debris sacks and stainless kitchen parts stacked near a restaurant back door. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "설비를 모두 뺀 깨끗한 식당 주방",
+      "scene": "an empty restaurant kitchen with all equipment removed, floor swept clean.",
+      "prompt": "Camera and composition: an empty restaurant kitchen with all equipment removed, floor swept clean. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "원상복구를 마치고 비워 둔 식당 내부",
+      "scene": "an empty restaurant interior ready to be returned to the landlord, wide view.",
+      "prompt": "Camera and composition: an empty restaurant interior ready to be returned to the landlord, wide view. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

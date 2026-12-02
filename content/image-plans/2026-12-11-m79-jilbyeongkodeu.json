@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-11-m79-jilbyeongkodeu",
+ "title": "M79 질병코드, 근육통으로 적히면 실비 될까요 (M79.1)",
+ "source": "12/11(금) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "처방전과 약봉투를 쥔 채 어깨를 주무르는 손을 가까이 담은 모습 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. The blank prescription paper is clearly visible. Setting: a quiet clinic waiting area. Close-up of a hand massaging a shoulder while the other hand holds a blank prescription paper and a white medicine bag. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "40대 여성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "M79 질병코드\n무슨 뜻?"
+   },
+   "anchor": "blank prescription paper"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "정형외과 진료실 창가에서 어깨를 돌려 보며 의사 설명을 듣는 40대 여성",
+   "prompt": "Camera and composition: medium shot by an orthopedic clinic window. The clinic window is clearly visible. A Korean woman in her 40s gently rotating her shoulder while a doctor explains beside her. Background: a bright orthopedic clinic room by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by an orthopedic clinic window",
+   "bg": "a bright orthopedic clinic room by a window",
+   "anchor": "clinic window"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 의원 대기실 의자에 앉아 목을 가볍게 돌리며 순서를 기다리는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic waiting room. The waiting room chairs is clearly visible. A Korean man in his 50s sitting on a waiting chair and gently turning his neck while waiting. Background: a neighborhood clinic waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic waiting room",
+   "bg": "a neighborhood clinic waiting room",
+   "anchor": "waiting room chairs"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "처방전 위쪽 질병분류기호 칸을 손가락으로 가리키는 손",
+   "prompt": "Camera and composition: close-up of a hand on a document. The top box of the prescription form is clearly visible. A finger pointing at the top box of a blank prescription form on a desk. Background: a plain white desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a hand on a document",
+   "bg": "a plain white desk",
+   "anchor": "top box of the prescription form"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에 처방전과 진료비 영수증, 약봉투를 가지런히 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a living room table. The white medicine bag is clearly visible. A blank prescription, a blank clinic receipt and a white medicine bag neatly arranged side by side. Background: a light gray living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a light gray living room table",
+   "anchor": "white medicine bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "근육통 실비에서 되는 경우와 확인할 경우를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "근육통 실비 비교",
+    "ask": "마사지도 돼요?",
+    "heads": [
+     "되는 경우",
+     "확인할 경우"
+    ],
+    "items": [
+     [
+      "의원 진찰과 약",
+      "병원 밖 마사지"
+     ],
+     [
+      "같은 날 물리치료",
+      "비급여 도수치료"
+     ]
+    ]
+   }
+  }
+ ]
+}
