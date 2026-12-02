@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-12-seoul-muin-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "냉동고를 빼고 비어 가는 작은 무인 가게 (대표사진)",
+      "scene": "an empty small unmanned snack shop in Seoul with freezers removed, square marks left on the floor, bright daylight.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty small unmanned snack shop in Seoul with freezers removed, square marks left on the floor, bright daylight. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "무인점포 철거\n냉동고 먼저"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽을 따라 줄지어 놓인 냉동고",
+      "scene": "a row of chest freezers along the wall of a small unmanned shop.",
+      "prompt": "Camera and composition: a row of chest freezers along the wall of a small unmanned shop. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "무인점포 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "무인점포 철거 순서",
+        "items": [
+          "키오스크 회수 확인",
+          "냉동고 빼기",
+          "카메라·선 정리",
+          "벽 시트·바닥 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장 모서리에 달린 방범 카메라",
+      "scene": "a small security camera mounted in a ceiling corner.",
+      "prompt": "Camera and composition: a small security camera mounted in a ceiling corner. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽 그래픽 시트를 반쯤 뗀 가게 벽",
+      "scene": "a shop wall with a large graphic sheet half peeled off.",
+      "prompt": "Camera and composition: a shop wall with a large graphic sheet half peeled off. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "선반을 빼서 넓어진 빈 가게",
+      "scene": "a small shop made wide after shelves were removed.",
+      "prompt": "Camera and composition: a small shop made wide after shelves were removed. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 천장 카메라 선을 정리하는 모습",
+      "scene": "close-up of gloved hands coiling a ceiling cable.",
+      "prompt": "Camera and composition: close-up of gloved hands coiling a ceiling cable. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 작은 가게 내부",
+      "scene": "the empty interior of a small shop.",
+      "prompt": "Camera and composition: the empty interior of a small shop. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

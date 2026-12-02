@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-10-suwon-oktapbang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "주택 옥상 위에 올려진 작은 방 (대표사진)",
+      "scene": "a small rooftop room built on top of an old Korean house, a worker carrying a debris sack across the rooftop.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a small rooftop room built on top of an old Korean house, a worker carrying a debris sack across the rooftop. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "옥탑방 철거\n계단이 좁다면",
+        "look": "band",
+        "style": "pop",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "옥상으로 올라가는 좁은 계단",
+      "scene": "a narrow, steep staircase leading up to a rooftop.",
+      "prompt": "Camera and composition: a narrow, steep staircase leading up to a rooftop. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "옥탑방 벽 종류 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "판넬 벽 vs 벽돌 벽",
+        "items": [
+          [
+            "판넬 벽",
+            "벽돌 벽"
+          ],
+          [
+            "비교적 가벼움",
+            "마감이 여러 겹"
+          ],
+          [
+            "단열재 날림 주의",
+            "양이 많고 무거움"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "마대에 나눠 담긴 폐기물이 옥상에 모인 모습",
+      "scene": "debris sacks gathered on a rooftop next to a small room.",
+      "prompt": "Camera and composition: debris sacks gathered on a rooftop next to a small room. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "옥탑방 내부 벽과 천장이 드러난 모습",
+      "scene": "the inside of a small rooftop room with bare walls and ceiling exposed.",
+      "prompt": "Camera and composition: the inside of a small rooftop room with bare walls and ceiling exposed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "덮개로 보양된 계단 난간과 벽",
+      "scene": "stair railings and walls wrapped with protective covers.",
+      "prompt": "Camera and composition: stair railings and walls wrapped with protective covers. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "공구가 놓인 옥탑방 바닥",
+      "scene": "demolition tools resting on the floor of a small rooftop room.",
+      "prompt": "Camera and composition: demolition tools resting on the floor of a small rooftop room. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 옥탑방 안쪽",
+      "scene": "an empty rooftop room interior after the finishes were removed.",
+      "prompt": "Camera and composition: an empty rooftop room interior after the finishes were removed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-13-gojihyeoljeungyak-silbi",
+ "title": "건강검진에서 콜레스테롤 약을 권유받았다면, 고지혈증약 실비 이렇게 봐요",
+ "source": "12/13(일) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "동네 내과 진료실에서 30대 딸이 60대 엄마 옆에 앉아 약 설명을 함께 듣는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bright neighborhood internal medicine clinic room. A Korean daughter in her 30s sitting beside her mother in her 60s, both listening to a doctor and looking at a white medicine envelope the mother holds. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "60대 엄마와 30대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "고지혈증약 실비\n약값 될까?"
+   },
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "고지혈증약 실비 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "고지혈증약 실비",
+    "title": "약 먹는 날\n뭐 챙겨?",
+    "ask": "엄마 약값 되나"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁 위에 약봉투와 병원 영수증을 달력 옆에 날짜별로 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a kitchen table. White medicine envelopes and blank clinic receipts arranged by date next to a small desk calendar. Background: a light wooden kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a kitchen table",
+   "bg": "a light wooden kitchen table",
+   "anchor": "desk calendar"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "내과 채혈실 의자에 앉아 팔을 걷고 피검사를 기다리는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a blood draw room. A Korean woman in her 60s sitting calmly in a blood draw chair with her sleeve rolled up, waiting for a blood test. Background: a clean clinic blood draw room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a blood draw room",
+   "bg": "a clean clinic blood draw room",
+   "anchor": "blood draw chair"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 약봉투를 받아 드는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean woman in her 60s receiving a medicine envelope from a pharmacist with a smile. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 공원 산책길을 나란히 걷는 60대 엄마와 30대 딸",
+   "prompt": "Camera and composition: wide shot of a park path. A Korean mother in her 60s and daughter in her 30s walking side by side in warm coats, chatting. Background: a winter park path at dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a park path",
+   "bg": "a winter park path at dusk",
+   "anchor": "park path"
+  }
+ ]
+}

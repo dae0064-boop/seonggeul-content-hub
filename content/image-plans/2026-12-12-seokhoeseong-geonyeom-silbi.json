@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-12-seokhoeseong-geonyeom-silbi",
+ "title": "석회성건염 실비, 어깨 주사와 체외충격파 차이는 뭘까요 (M75.3)",
+ "source": "12/12(토) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상 위 어깨 엑스레이 사진과 처방전, 진료비 영수증을 위에서 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. The X-ray film is clearly visible. Setting: a clinic desk seen from above. A blank shoulder X-ray film, a blank prescription and a blank clinic receipt viewed from directly above, no people. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "plum",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "석회성건염 실비\n뭐가 달라?"
+   },
+   "anchor": "X-ray film"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "석회성건염 실비 해당 여부를 스스로 점검하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "석회성건염 실비 점검",
+    "items": [
+     "M75.3 코드",
+     "어깨 주사",
+     "체외충격파 특약"
+    ],
+    "result": "아래 내용을 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 처치실에서 어깨에 작은 반창고를 붙이고 앉아 있는 50대 여성",
+   "prompt": "Camera and composition: medium shot in an orthopedic treatment room. The adhesive bandage is clearly visible. A Korean woman in her 50s sitting calmly with a small adhesive bandage on her shoulder. Background: a clean orthopedic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an orthopedic treatment room",
+   "bg": "a clean orthopedic treatment room",
+   "anchor": "adhesive bandage"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "재활 치료실 침대에 앉아 어깨에 충격파 치료 기기를 대고 있는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a rehabilitation therapy room. The shockwave therapy device is clearly visible. A Korean man in his 50s sitting on a treatment bed while a therapist holds a shockwave therapy device on his shoulder. Background: a bright rehabilitation therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a rehabilitation therapy room",
+   "bg": "a bright rehabilitation therapy room",
+   "anchor": "shockwave therapy device"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자 위에 치료 날짜를 적은 달력과 영수증 묶음을 나란히 둔 모습",
+   "prompt": "Camera and composition: top-down view of a living room table. The calendar is clearly visible. A paper wall calendar with marked dates next to a stack of blank receipts. Background: a wooden living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a wooden living room table",
+   "anchor": "calendar"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 어깨를 천천히 돌려 보며 웃는 50대 여성과 남편",
+   "prompt": "Camera and composition: medium shot in a living room in the evening. The shoulder is clearly visible. A Korean woman in her 50s slowly rotating her shoulder and smiling with her husband beside her. Background: a warm Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room in the evening",
+   "bg": "a warm Korean living room",
+   "anchor": "shoulder"
+  }
+ ]
+}

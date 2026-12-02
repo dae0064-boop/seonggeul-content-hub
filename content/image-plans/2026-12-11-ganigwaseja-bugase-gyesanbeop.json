@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-11-ganigwaseja-bugase-gyesanbeop",
+  "title": "간이과세자 부가세 계산법, 음식점 공급대가 6천만 원이면 얼마 낼까 (90만 원)",
+  "source": "12/11 티스토리 원고 21:00 (12/2 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "작은 가게 카운터에서 장부를 보며 생각에 잠긴 40대 사장님 얼굴 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). At the counter of a small neighborhood snack shop after closing, a Korean shop owner in his forties looks at a blank ledger with a thoughtful expression. Expression: thoughtful, finger on chin. Color theme: apricot and ivory tones with a sage green accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "한 사람 얼굴 가까이",
+      "bg": "apricot and ivory tones with a sage green accent",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "rose",
+      "thumb_person": "40대 사장님",
+      "thumb_mood": "생각",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "rose",
+        "font": "jua",
+        "title": "간이과세자 부가세\n얼마 낼까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "간이과세자 부가세 계산법 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "간이과세자 셈 순서",
+        "sub": "곱셈 세 번이면 끝",
+        "items": [
+          "한 해 공급대가 합계 구하기",
+          "업종별 부가가치율 곱하기",
+          "10% 곱해서 납부세액 구하기",
+          "매입 공급대가의 0.5% 빼기"
+        ],
+        "memo": "4,800만 미만은 납부면제",
+        "hl": 2
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "업종별 부가가치율을 견준 채팅 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "업종별로 달라요",
+        "ask": "우리 가게는 몇 %예요?",
+        "heads": [
+          "음식점업",
+          "그 밖의 서비스업"
+        ],
+        "items": [
+          [
+            "15%",
+            "30%"
+          ],
+          [
+            "90만",
+            "180만"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "장사를 마친 작은 분식집의 깨끗한 주방과 조리대",
+      "prompt": "Camera and composition: a clean small snack shop kitchen and cooking counter after closing. A clean, small Korean snack shop kitchen with a tidy stainless cooking counter after closing time, no people, no text. Background color: rose pink and warm white. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a clean small snack shop kitchen and cooking counter after closing",
+      "bg": "rose pink and warm white",
+      "kind": "photo",
+      "photo": {
+        "query_en": "small restaurant kitchen counter clean",
+        "scene_en": "a clean small snack shop kitchen and cooking counter after closing"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

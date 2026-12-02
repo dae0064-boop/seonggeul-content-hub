@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-12-yoyangwon-junbimul",
+ "title": "엄마 요양원 들어가시기 전날 밤, 요양원 준비물 가방부터 싸요",
+ "source": "12/12(토) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 햇살 드는 방에서 엄마 옷가지를 가방에 담다 마음을 다잡는 40대 딸 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. The open bag is clearly visible. Setting: a sunny bedroom in the morning. Close-up face of a Korean woman in her 40s holding folded clothes over an open bag, with a calm determined expression. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "teal",
+   "thumb_person": "40대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "요양원 준비물\n뭐부터 챙길까?"
+   },
+   "anchor": "open bag"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "요양원 상담실 탁자 위에 놓인 입소 안내문을 함께 보는 40대 딸과 직원",
+   "prompt": "Camera and composition: medium shot in a nursing home consultation room. The admission guide sheet is clearly visible. A Korean woman in her 40s and a staff member looking at a blank admission guide sheet together at a table. Background: a bright nursing home consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a nursing home consultation room",
+   "bg": "a bright nursing home consultation room",
+   "anchor": "admission guide sheet"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "요양원 준비물 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "요양원 준비물",
+    "ask": "뭘 챙겨야 해요?",
+    "items": [
+     "이름표 붙인 옷",
+     "실내화",
+     "약 목록"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 바닥에 엄마 옷마다 이름표를 꿰매 붙이는 딸의 손",
+   "prompt": "Camera and composition: close-up of hands on a living room floor. The name tags is clearly visible. Hands sewing small blank name tags onto folded elderly clothes. Background: a living room floor with folded clothes. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a living room floor",
+   "bg": "a living room floor with folded clothes",
+   "anchor": "name tags"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "요양원 상담실에서 입소 계약서를 읽으며 항목에 표시하는 40대 부부",
+   "prompt": "Camera and composition: medium shot in a consultation room. The contract document is clearly visible. A Korean couple in their 40s reading a blank contract document and marking items with a pen. Background: a nursing home consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a nursing home consultation room",
+   "anchor": "contract document"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "요양원 창가 침대에 앉은 70대 엄마의 손을 잡고 웃는 40대 딸",
+   "prompt": "Camera and composition: medium shot by a window in a nursing home room. The window is clearly visible. A Korean daughter in her 40s holding the hand of her mother in her 70s sitting on a bed, both smiling. Background: a bright nursing home room with a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window in a nursing home room",
+   "bg": "a bright nursing home room with a window",
+   "anchor": "window"
+  }
+ ]
+}

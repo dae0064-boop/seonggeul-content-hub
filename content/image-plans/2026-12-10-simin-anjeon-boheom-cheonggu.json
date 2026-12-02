@@ -1,0 +1,103 @@
+{
+ "slug": "2026-12-10-simin-anjeon-boheom-cheonggu",
+ "title": "눈길에 넘어져 다친 날, 시민안전보험 청구부터 살펴보세요",
+ "source": "12/10(목) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "휴대폰으로 재난보험24 화면을 여는 어르신의 손과 진료비 영수증 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Key subject: a smartphone with a blank screen beside a blank clinic receipt. Setting: a low wooden table in a warm living room. Wrinkled hands of a Korean woman in her 70s with a light wrist bandage holding a smartphone with a blank screen, a blank receipt on the table. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "forest",
+   "thumb_person": "70대 어르신 손",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "시민안전보험\n나도 대상?"
+   },
+   "anchor": "a smartphone with a blank screen beside a blank clinic receipt"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "눈 내린 동네 골목에서 손목에 붕대를 감은 70대 어르신과 딸이 이야기하는 장면",
+   "prompt": "Camera and composition: medium shot in a snowy alley. a snowy residential alley with a light wrist bandage clearly in the scene. A Korean woman in her 70s with a light bandage on her wrist talking calmly with her daughter in her 50s in a snowy neighborhood alley. Background: a quiet Korean residential alley after snow. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a snowy alley",
+   "bg": "a quiet Korean residential alley after snow",
+   "anchor": "a snowy residential alley with a light wrist bandage"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "시민안전보험과 실비를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "시민안전보험 vs 실비",
+    "ask": "둘이 뭐가 달라요?",
+    "heads": [
+     "시민안전보험",
+     "실비"
+    ],
+    "items": [
+     [
+      "지자체가 운영",
+      "내가 든 보험"
+     ],
+     [
+      "지역마다 달라요",
+      "약관마다 달라요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "시민안전보험 청구 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "시민안전보험 청구 순서",
+    "sub": "우리 지역부터 확인",
+    "items": [
+     "재난보험24 접속",
+     "우리 지역 항목 확인",
+     "전담창구에 청구",
+     "3년 안에 접수"
+    ],
+    "memo": "항목은 지역마다 달라요",
+    "hl": 2
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에서 휴대폰으로 청구 서류를 찍는 50대 딸과 지켜보는 70대 어머니",
+   "prompt": "Camera and composition: medium shot at a living room table. a smartphone photographing blank documents clearly in the scene. A Korean woman in her 50s photographing blank papers with a smartphone while her mother in her 70s watches beside her. Background: a tidy living room in winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a tidy living room in winter daylight",
+   "anchor": "a smartphone photographing blank documents"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 따뜻한 거실에서 차를 마시며 웃는 70대 어머니와 50대 딸",
+   "prompt": "Camera and composition: medium shot in a living room. two warm cups of tea on a low table clearly in the scene. A Korean mother in her 70s and daughter in her 50s drinking tea and smiling together on a winter evening. Background: a warm cozy living room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm cozy living room at night",
+   "anchor": "two warm cups of tea on a low table"
+  }
+ ]
+}

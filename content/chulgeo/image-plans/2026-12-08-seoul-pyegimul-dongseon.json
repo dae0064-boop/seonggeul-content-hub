@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-08-seoul-pyegimul-dongseon",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "반출을 기다리며 현관 앞에 쌓인 마대 (대표사진)",
+      "scene": "debris sacks piled in front of an apartment entrance waiting to be carried out.",
+      "shot": "debris",
+      "prompt": "Camera and composition: debris sacks piled in front of an apartment entrance waiting to be carried out. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "반출 동선\n3가지"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "아파트 현관에서 엘리베이터로 이어진 복도",
+      "scene": "an apartment entrance connected to the elevator by a short corridor.",
+      "prompt": "Camera and composition: an apartment entrance connected to the elevator by a short corridor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "반출 동선 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "반출 동선 비교",
+        "items": [
+          [
+            "계단만",
+            "엘리베이터"
+          ],
+          [
+            "층수만큼 오감",
+            "사용 시간 확인"
+          ],
+          [
+            "긴 자재 자르기",
+            "보양 먼저"
+          ],
+          [
+            "계단 사진 필요",
+            "크기만큼 싣기"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "바닥과 벽을 덮어 둔 엘리베이터 안",
+      "scene": "the inside of an elevator with floor and walls covered by protective boards.",
+      "prompt": "Camera and composition: the inside of an elevator with floor and walls covered by protective boards. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "창밖으로 보이는 사다리차 받침대",
+      "scene": "the base of a ladder lift truck seen through an apartment window.",
+      "prompt": "Camera and composition: the base of a ladder lift truck seen through an apartment window. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "집 안 한쪽에 모아 둔 마대들",
+      "scene": "debris sacks gathered in one corner inside a home.",
+      "prompt": "Camera and composition: debris sacks gathered in one corner inside a home. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "마대를 차에 싣기 전 정리한 건물 입구",
+      "scene": "debris sacks lined up at a building entrance before loading onto a truck.",
+      "prompt": "Camera and composition: debris sacks lined up at a building entrance before loading onto a truck. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "반출을 마치고 비워 둔 현관과 복도",
+      "scene": "an empty apartment entrance and corridor after removal.",
+      "prompt": "Camera and composition: an empty apartment entrance and corridor after removal. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

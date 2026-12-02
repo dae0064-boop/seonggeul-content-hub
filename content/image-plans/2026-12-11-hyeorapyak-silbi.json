@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-11-hyeorapyak-silbi",
+ "title": "엄마 혈압약 석 달 치 받아 온 날, 혈압약 실비 챙겨 보셨나요",
+ "source": "12/11(금) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 혈압약 약봉투를 들고 웃으며 이야기하는 40대 딸과 70대 엄마 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. The white pharmacy medicine bag is clearly visible. Setting: a warm home dining table in the evening. A Korean daughter in her 40s and her mother in her 70s sitting at the table and smiling at each other, the mother holding a large white pharmacy medicine bag. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: warm evening lamp light. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "40대 딸과 70대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "혈압약 실비\n약값도 될까?"
+   },
+   "anchor": "white pharmacy medicine bag"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동네 내과 진료실에서 혈압을 재는 70대 여성과 곁에서 지켜보는 딸",
+   "prompt": "Camera and composition: medium shot in an internal medicine clinic. The blood pressure cuff is clearly visible. A Korean woman in her 70s having her blood pressure measured with an arm cuff while her daughter watches beside her. Background: a bright neighborhood internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an internal medicine clinic",
+   "bg": "a bright neighborhood internal medicine clinic",
+   "anchor": "blood pressure cuff"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "혈압약 실비 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "혈압약 실비 O·X",
+    "items": [
+     "약국 영수증도 같이 낸다",
+     "석 달 치면 통원 세 번",
+     "공제는 하루 한 번 뺀다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 카운터에서 큰 약봉투와 약국 영수증을 받아 드는 70대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands at a pharmacy counter. The paper medicine bag is clearly visible. Elderly hands receiving a large paper medicine bag and a blank receipt across a pharmacy counter. Background: a clean neighborhood pharmacy counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy counter",
+   "anchor": "paper medicine bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자 위에 약국 영수증과 내과 영수증을 날짜순으로 클립에 끼워 둔 모습",
+   "prompt": "Camera and composition: top-down view of a living room table. The paper clips is clearly visible. Blank pharmacy receipts and blank clinic receipts clipped together in date order with paper clips. Background: a light wooden living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a light wooden living room table",
+   "anchor": "paper clips"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원 산책로를 천천히 걸으며 웃는 70대 엄마와 팔짱 낀 40대 딸",
+   "prompt": "Camera and composition: medium shot on a park path. The park walking path is clearly visible. A Korean woman in her 70s walking slowly arm in arm with her daughter in her 40s, both smiling, winter park trees behind. Background: a Korean neighborhood park in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a park path",
+   "bg": "a Korean neighborhood park in winter",
+   "anchor": "park walking path"
+  }
+ ]
+}

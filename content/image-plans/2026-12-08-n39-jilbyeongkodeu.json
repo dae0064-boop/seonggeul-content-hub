@@ -1,0 +1,99 @@
+{
+ "slug": "2026-12-08-n39-jilbyeongkodeu",
+ "title": "N39 질병코드, 요로감염과 요실금 코드 차이 (N39.0·N39.3)",
+ "source": "12/8(화) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "흰 조명 아래 탁자 위에서 진단서를 단단히 쥔 50대 여성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean white table under bright white light. Hands of a Korean woman in her 50s firmly holding a medical certificate document with one finger pointing at a box on the form. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: cool clean white indoor light. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "charcoal",
+   "thumb_person": "50대 여성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "N39 질병코드\n뭐가 달라?"
+   },
+   "anchor": "firmly holding a medical certificate"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "N39.0 과 N39.3 을 견준 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "N39.0 과 N39.3",
+    "ask": "끝자리 차이요?",
+    "heads": [
+     "N39.0",
+     "N39.3"
+    ],
+    "items": [
+     [
+      "요로감염",
+      "복압성 요실금"
+     ],
+     [
+      "일반 질병처럼",
+      "실손 제외 항목"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "비뇨의학과 진료실에서 상담하는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a urology clinic consultation room. A Korean woman in her 50s talking with a doctor across a desk, calm and attentive. Background: a bright clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a urology clinic consultation room",
+   "bg": "a bright clinic consultation room",
+   "anchor": "talking with a doctor across a desk"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "요실금 실비 전에 확인할 것을 고르는 자가 점검 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "요실금 실비 점검",
+    "items": [
+     "진단서 코드",
+     "제외 항목",
+     "가입 시기"
+    ],
+    "result": "하나씩 ✔ 하며 아래를 보세요 👇"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 접수대에서 처방전을 받아 드는 50대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands only at a clinic reception counter. Hands of a Korean woman in her 50s receiving a printed prescription paper across the counter. Background: a tidy clinic reception counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands only at a clinic reception counter",
+   "bg": "a tidy clinic reception counter",
+   "anchor": "receiving a printed prescription paper"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "밝은 주방에서 따뜻한 차를 들고 미소 짓는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a bright kitchen. A Korean woman in her 50s holding a mug of warm tea and smiling gently by the window. Background: a bright clean kitchen with white light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bright kitchen",
+   "bg": "a bright clean kitchen with white light",
+   "anchor": "holding a mug of warm tea"
+  }
+ ]
+}

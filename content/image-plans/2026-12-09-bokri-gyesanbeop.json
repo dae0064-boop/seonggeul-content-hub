@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-09-bokri-gyesanbeop",
+  "title": "복리 계산법, 1천만 원 10년 두면 단리 복리 차이는 얼마일까 (128만 원)",
+  "source": "12/09 티스토리 원고 21:00 (12/2 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "창가 탁자 위에 놓인 계산기와 빈 노트, 작은 화분 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). A calculator, a blank notebook and a small potted plant on a table by the window, evening lamp light. Color theme: sage green and sand beige tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "핵심 사물 하나 크게 (사람 없음)",
+      "bg": "sage green and sand beige tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "teal",
+      "thumb_person": "없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "복리 계산법\n얼마 불어날까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "복리 계산법을 묻는 말풍선과 캐릭터가 있는 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "복리 계산법",
+        "title": "10년 뒤\n얼마일까?",
+        "ask": "단리랑 뭐가 달라요?"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "복리 계산법에 쓰는 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "1천만·5% 기준",
+        "items": [
+          [
+            "1,628만",
+            "연복리 10년",
+            "세금 전"
+          ],
+          [
+            "1,647만",
+            "월복리 10년",
+            "세금 전"
+          ],
+          [
+            "14.4년",
+            "72법칙",
+            "두 배 되는 해"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "책상 위에 펼친 노트와 연필, 따뜻한 커피 한 잔",
+      "prompt": "Camera and composition: an open notebook, a pencil and a warm cup of coffee on a desk. An open blank notebook with a pencil and a warm cup of coffee on a wooden desk, cozy evening light. Background color: teal and warm beige. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "an open notebook, a pencil and a warm cup of coffee on a desk",
+      "bg": "teal and warm beige",
+      "kind": "photo",
+      "photo": {
+        "query_en": "notebook pencil coffee desk",
+        "scene_en": "an open notebook, a pencil and a warm cup of coffee on a desk"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

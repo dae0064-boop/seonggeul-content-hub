@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-07-incheon-yoksil-tile-gigan",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "위에서 내려다본 타일을 걷은 욕실 바닥 (대표사진)",
+      "scene": "high-angle view of a small Korean bathroom floor after tiles were removed, bare mortar base and floor drain visible.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of a small Korean bathroom floor after tiles were removed, bare mortar base and floor drain visible. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "욕실 타일 철거\n2가지로 갈려요",
+        "look": "frame",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "오래된 타일이 붙은 아파트 욕실",
+      "scene": "an old tiled bathroom in a Korean apartment before demolition.",
+      "prompt": "Camera and composition: an old tiled bathroom in a Korean apartment before demolition. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "타일 두 겹이 드러난 벽 단면",
+      "scene": "a cut section of a bathroom wall showing two layers of tiles.",
+      "prompt": "Camera and composition: a cut section of a bathroom wall showing two layers of tiles. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "방수층 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "방수층 확인",
+        "items": [
+          "아래층 누수 이력",
+          "다음 공정 계획",
+          "바닥 깊이 확인",
+          "걷을 범위 정하기"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "욕조를 들어낸 자리",
+      "scene": "the spot where a built-in bathtub was removed, rough edges on the floor.",
+      "prompt": "Camera and composition: the spot where a built-in bathtub was removed, rough edges on the floor. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "욕실 문틀 옆 벽 두께를 살피는 장갑 낀 손",
+      "scene": "gloved hands touching the wall thickness next to a bathroom door frame.",
+      "prompt": "Camera and composition: gloved hands touching the wall thickness next to a bathroom door frame. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "마대에 담아 둔 깨진 타일",
+      "scene": "debris sacks filled with broken tiles by the bathroom door.",
+      "prompt": "Camera and composition: debris sacks filled with broken tiles by the bathroom door. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "철거를 마친 빈 욕실",
+      "scene": "an empty bathroom after demolition, walls and floor bare.",
+      "prompt": "Camera and composition: an empty bathroom after demolition, walls and floor bare. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

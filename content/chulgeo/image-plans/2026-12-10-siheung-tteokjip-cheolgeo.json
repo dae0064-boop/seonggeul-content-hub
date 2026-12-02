@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-10-siheung-tteokjip-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "기계를 뺀 자리만 남은 떡집 작업장 (대표사진)",
+      "scene": "a rice-cake shop workroom where the machines were removed, a worker clearing pipes along the wall.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a rice-cake shop workroom where the machines were removed, a worker clearing pipes along the wall. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "떡집 철거\n기계 뺀 뒤엔?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "작업장 한쪽에 놓인 무거운 떡 기계",
+      "scene": "a heavy rice-cake steaming and pressing machine standing in a small shop workroom.",
+      "prompt": "Camera and composition: a heavy rice-cake steaming and pressing machine standing in a small shop workroom. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "떡집 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "떡집 철거 순서",
+        "items": [
+          "떡 기계 먼저 빼기",
+          "보일러·가스 차단 확인",
+          "증기 배관 정리",
+          "물 쓰는 바닥 걷기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "물기가 남은 떡집 작업장 바닥과 배수구",
+      "scene": "a wet tiled workroom floor with a floor drain.",
+      "prompt": "Camera and composition: a wet tiled workroom floor with a floor drain. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "습기로 얼룩진 작업장 벽 타일",
+      "scene": "wall tiles with moisture stains in a small food workroom.",
+      "prompt": "Camera and composition: wall tiles with moisture stains in a small food workroom. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "판매대와 진열장을 뺀 가게 앞쪽",
+      "scene": "the front of a small shop with the display counter and glass cases removed.",
+      "prompt": "Camera and composition: the front of a small shop with the display counter and glass cases removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 작업자가 배관을 정리하는 옆모습",
+      "scene": "side view of a worker in a safety helmet removing old pipes along a ceiling.",
+      "prompt": "Camera and composition: side view of a worker in a safety helmet removing old pipes along a ceiling. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 떡집 내부",
+      "scene": "the empty interior of a small food shop with bare floor.",
+      "prompt": "Camera and composition: the empty interior of a small food shop with bare floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-13-buhang-silbi",
+ "title": "부항 실비, 급여 칸과 비급여 칸 차이부터 보세요 (의원 공제 1만 원)",
+ "source": "12/13(일) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "한의원 진료실 침대 옆 작은 수레 위에 가지런히 놓인 부항 컵들 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a small cart beside a Korean medicine clinic treatment bed. Clear glass cupping cups neatly lined up large in the frame on a small cart next to a folded white towel. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "부항 실비\n어느 칸?"
+   },
+   "anchor": "cupping cups"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "부항 실비 전에 스스로 점검하는 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "부항 실비 점검",
+    "items": [
+     "급여 칸",
+     "가입 날짜",
+     "진료비 세부내역서"
+    ],
+    "result": "급여 칸부터 보면 돼요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "한의원 치료실 침대에 엎드려 어깨에 침 치료를 받는 40대 직장인 남성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean office worker in his 40s lying face down on a treatment bed while a Korean medicine doctor treats his shoulder with acupuncture. Background: a clean Korean medicine clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean Korean medicine clinic treatment room",
+   "anchor": "treatment bed"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "부항 실비 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "부항 실비 O·X",
+    "items": [
+     "침 치료와 같은 날이면 한 번",
+     "비급여 칸은 약관 확인",
+     "청구 기한은 1년이에요"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "한의원 접수대에서 진료비 세부내역서를 받아 드는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a reception desk. A Korean woman in her 50s receiving a blank itemized bill from a receptionist. Background: a Korean medicine clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a reception desk",
+   "bg": "a Korean medicine clinic reception",
+   "anchor": "itemized bill"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 어깨를 돌리며 기지개를 켜고 웃는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean man in his 40s stretching his shoulders beside a sofa and smiling at home in the evening. Background: a warm living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room in the evening",
+   "anchor": "sofa"
+  }
+ ]
+}

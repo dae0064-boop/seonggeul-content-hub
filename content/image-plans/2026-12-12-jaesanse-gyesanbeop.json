@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-12-jaesanse-gyesanbeop",
+  "title": "재산세 계산법, 공시가격 3억 원이면 1주택 특례세율로 얼마일까 (9만 9천 원)",
+  "source": "12/12 티스토리 원고 10:20 (12/2 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "우편함에서 꺼낸 고지서 봉투를 손에 들고 살펴보는 50대 손 (대표사진)",
+      "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Close-up of the hands of a Korean person in their fifties holding a plain tax notice envelope just taken from an apartment mailbox, one finger pointing at it. Expression: pointing at the key object with one finger and a friendly smile. Color theme: olive green and warm cream tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "손만 크게 (얼굴 없음)",
+      "bg": "olive green and warm cream tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "hands",
+      "thumb_theme": "olive",
+      "thumb_person": "50대의 손",
+      "thumb_mood": "가리킴",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "olive",
+        "font": "jua",
+        "title": "재산세 계산법\n얼마 나올까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "재산세 계산법 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "재산세 셈 순서",
+        "sub": "세 단계면 끝",
+        "items": [
+          "공정시장가액비율을 곱한 금액",
+          "1주택 특례세율을 써요",
+          "세율을 곱하면 재산세예요",
+          "과세표준상한액이 있어요"
+        ],
+        "memo": "6월 1일 기준",
+        "hl": 1
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "재산세 계산법에 쓰는 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "공시가격 3억 아파트",
+        "items": [
+          [
+            "43%",
+            "공정시장가액비율",
+            "1세대 1주택"
+          ],
+          [
+            "9만 9천",
+            "재산세",
+            "1주택 특례세율"
+          ],
+          [
+            "27만",
+            "재산세",
+            "일반 세율"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아파트 단지 입구의 우편함과 햇살 드는 복도",
+      "prompt": "Camera and composition: apartment building entrance with mailboxes and a sunlit hallway. Rows of metal mailboxes at a Korean apartment building entrance with a sunlit hallway, no people, no readable text. Background color: olive green and cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "apartment building entrance with mailboxes and a sunlit hallway",
+      "bg": "olive green and cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "apartment mailboxes hallway",
+        "scene_en": "apartment building entrance with mailboxes and a sunlit hallway"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-08-seoul-hanuiwon-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "치료실 칸막이를 반쯤 걷어 낸 한의원 내부 (대표사진)",
+      "scene": "a Korean oriental medicine clinic interior halfway through demolition, small treatment room partitions partly removed, tools resting on the floor.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a Korean oriental medicine clinic interior halfway through demolition, small treatment room partitions partly removed, tools resting on the floor. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "한의원 철거\n칸막이는?",
+        "look": "band",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "작은 치료실이 이어진 한의원 복도",
+      "scene": "a narrow clinic corridor lined with small treatment rooms.",
+      "prompt": "Camera and composition: a narrow clinic corridor lined with small treatment rooms. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "칸막이 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "칸막이 철거 순서",
+        "items": [
+          "문짝·커튼 레일 떼기",
+          "벽 마감 걷기",
+          "안쪽 틀 떼기",
+          "천장 자국 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "탕전실 바닥에 드러난 급수와 배수 자리",
+      "scene": "water supply and drain pipe stubs exposed on the floor of a small clinic room.",
+      "prompt": "Camera and composition: water supply and drain pipe stubs exposed on the floor of a small clinic room. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "임대 계약서와 도면을 펼친 책상",
+      "scene": "a blank lease paper and a floor plan sheet spread on a desk, no readable text.",
+      "prompt": "Camera and composition: a blank lease paper and a floor plan sheet spread on a desk, no readable text. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "치료 침대와 기구를 내놓은 빈 치료실",
+      "scene": "an empty small treatment room with the bed and equipment taken out.",
+      "prompt": "Camera and composition: an empty small treatment room with the bed and equipment taken out. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "칸막이를 모두 걷어 낸 넓은 공간",
+      "scene": "a wide open clinic space after all partitions were removed.",
+      "prompt": "Camera and composition: a wide open clinic space after all partitions were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정돈을 마친 빈 한의원 바닥",
+      "scene": "a clean bare floor of an emptied clinic.",
+      "prompt": "Camera and composition: a clean bare floor of an emptied clinic. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

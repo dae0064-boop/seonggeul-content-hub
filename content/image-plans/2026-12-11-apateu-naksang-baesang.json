@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-11-apateu-naksang-baesang",
+ "title": "단지 앞 얼음길에서 넘어졌다면, 아파트 낙상 배상 누구에게 물을까",
+ "source": "12/11(금) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아파트 단지 산책로 얼음길 옆에서 손목을 감싼 채 관리사무소 직원과 이야기하는 50대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. The icy apartment walkway is clearly visible. Setting: an icy apartment complex walkway in winter morning. A Korean woman in her 50s in a padded coat holding her wrapped wrist gently and talking calmly, an apartment management office building softly blurred behind her. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "cobalt",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "아파트 낙상\n누구에게?"
+   },
+   "anchor": "icy apartment walkway"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "아파트 낙상 배상을 정리한 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "아파트 낙상",
+    "title": "넘어진 날\n어디에 물어?",
+    "ask": "단지에 물어봐도 돼?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "얼어붙은 아파트 출입구 경사로와 옆에 놓인 제설용 모래주머니",
+   "prompt": "Camera and composition: low angle close-up of an apartment entrance ramp. The frozen entrance ramp is clearly visible. A frozen concrete ramp at an apartment building entrance with a few sandbags of de-icing sand placed beside it. Background: a Korean apartment entrance in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle close-up of an apartment entrance ramp",
+   "bg": "a Korean apartment entrance in winter",
+   "anchor": "frozen entrance ramp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 진료실에서 손목 반깁스를 받고 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot in an orthopedic clinic room. The wrist splint is clearly visible. A Korean woman in her 50s sitting calmly while a doctor fits a light wrist splint on her arm. Background: a clean neighborhood orthopedic clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an orthopedic clinic room",
+   "bg": "a clean neighborhood orthopedic clinic",
+   "anchor": "wrist splint"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에 진료비 영수증과 휴대폰을 나란히 놓고 정리하는 손",
+   "prompt": "Camera and composition: close-up of hands at a living room table. The blank clinic receipts is clearly visible. Hands arranging blank clinic receipts next to a smartphone with a blank screen on a wooden table. Background: a warm living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a living room table",
+   "bg": "a warm living room table",
+   "anchor": "blank clinic receipts"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "눈이 치워진 아파트 산책로를 팔짱 끼고 천천히 걷는 50대 부부",
+   "prompt": "Camera and composition: wide shot of an apartment complex path. The snow-cleared walkway is clearly visible. A Korean couple in their 50s walking arm in arm slowly along a snow-cleared apartment walkway. Background: a Korean apartment complex after snow removal. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an apartment complex path",
+   "bg": "a Korean apartment complex after snow removal",
+   "anchor": "snow-cleared walkway"
+  }
+ ]
+}

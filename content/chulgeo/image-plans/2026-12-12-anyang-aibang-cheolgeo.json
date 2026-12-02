@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-12-anyang-aibang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장난감을 치우고 비워 가는 아이방 (대표사진)",
+      "scene": "a child's bedroom halfway cleared, a built-in loft bed partly dismantled with frame pieces leaning on the wall, warm late afternoon light.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a child's bedroom halfway cleared, a built-in loft bed partly dismantled with frame pieces leaning on the wall, warm late afternoon light. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "아이방 철거\n침대부터",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽에 붙여 짜 넣은 이층 침대",
+      "scene": "a built-in bunk bed fitted against the wall of a child's room.",
+      "prompt": "Camera and composition: a built-in bunk bed fitted against the wall of a child's room. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "아이방 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "아이방 철거 순서",
+        "items": [
+          "짐과 장난감 빼기",
+          "붙박이 침대 풀기",
+          "벽 선반 떼기",
+          "놀이 매트 걷기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽 선반을 떼어 낸 뒤 남은 나사 구멍",
+      "scene": "rows of screw holes left on a wall after shelves were removed.",
+      "prompt": "Camera and composition: rows of screw holes left on a wall after shelves were removed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "놀이 매트를 걷어 낸 방 바닥",
+      "scene": "a room floor after play mats were lifted.",
+      "prompt": "Camera and composition: a room floor after play mats were lifted. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가구를 다 뺀 아이방 전체 모습",
+      "scene": "an empty child's room with all furniture removed.",
+      "prompt": "Camera and composition: an empty child's room with all furniture removed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "나눠서 묶어 둔 침대 틀 조각",
+      "scene": "bed frame pieces bundled and stacked neatly.",
+      "prompt": "Camera and composition: bed frame pieces bundled and stacked neatly. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다음 공사를 기다리는 빈 방",
+      "scene": "a bare empty room waiting for the next work.",
+      "prompt": "Camera and composition: a bare empty room waiting for the next work. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

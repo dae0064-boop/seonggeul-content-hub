@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-12-ansan-ppallaebang-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "세탁기를 빼고 비어 가는 빨래방 (대표사진)",
+      "scene": "close-up of gloved hands capping a water pipe on a wall behind where a laundromat washing machine stood.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands capping a water pipe on a wall behind where a laundromat washing machine stood. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "빨래방 복구\n바닥까지?",
+        "look": "band",
+        "style": "pop",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽을 따라 줄지어 선 세탁기와 건조기",
+      "scene": "rows of large washing machines and dryers along a laundromat wall.",
+      "prompt": "Camera and composition: rows of large washing machines and dryers along a laundromat wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "빨래방 원상복구 범위 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "기계만 vs 바닥까지",
+        "items": [
+          [
+            "기계만 빼기",
+            "바닥까지"
+          ],
+          [
+            "배관 끝 막기",
+            "받침대 걷기"
+          ],
+          [
+            "같은 업종",
+            "다른 업종"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "세탁기를 뺀 자리의 바닥 배수구",
+      "scene": "a floor drain where a washing machine was removed.",
+      "prompt": "Camera and composition: a floor drain where a washing machine was removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽을 뚫고 나간 건조기 배기 통로",
+      "scene": "a dryer exhaust duct passing through a wall.",
+      "prompt": "Camera and composition: a dryer exhaust duct passing through a wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "기계를 뺀 뒤 드러난 벽면",
+      "scene": "a laundromat wall exposed after machines were removed.",
+      "prompt": "Camera and composition: a laundromat wall exposed after machines were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 배관 끝을 막는 모습",
+      "scene": "close-up of gloved hands sealing a pipe end.",
+      "prompt": "Camera and composition: close-up of gloved hands sealing a pipe end. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 빨래방 내부",
+      "scene": "the empty interior of a laundromat.",
+      "prompt": "Camera and composition: the empty interior of a laundromat. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

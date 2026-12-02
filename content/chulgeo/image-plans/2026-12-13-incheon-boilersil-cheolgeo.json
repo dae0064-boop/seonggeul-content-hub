@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-13-incheon-boilersil-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "짐을 빼고 비워진 베란다 보일러실 (대표사진)",
+      "scene": "close-up of gloved hands taking apart a wooden shelf frame next to a wall-mounted boiler on a balcony, evening light.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands taking apart a wooden shelf frame next to a wall-mounted boiler on a balcony, evening light. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "보일러실\n어디까지",
+        "look": "frame",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "보일러 옆으로 짜 넣은 나무 선반",
+      "scene": "wooden shelves built beside a boiler in a small utility room.",
+      "prompt": "Camera and composition: wooden shelves built beside a boiler in a small utility room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "보일러실 철거 범위 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "선반만 vs 칸막이까지",
+        "items": [
+          [
+            "선반만",
+            "칸막이까지"
+          ],
+          [
+            "안쪽만 비움",
+            "문·벽도 걷음"
+          ],
+          [
+            "작업 짧음",
+            "먼지 더 많음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "낡은 보일러실 문과 문틀",
+      "scene": "an old utility room door and frame.",
+      "prompt": "Camera and composition: an old utility room door and frame. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "보일러 아래로 이어진 배관들",
+      "scene": "pipes running under a wall-mounted boiler.",
+      "prompt": "Camera and composition: pipes running under a wall-mounted boiler. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "베란다 바닥을 덮개로 덮은 모습",
+      "scene": "a balcony floor covered with protective sheets.",
+      "prompt": "Camera and composition: a balcony floor covered with protective sheets. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 선반 틀을 푸는 모습",
+      "scene": "close-up of gloved hands unscrewing a shelf frame.",
+      "prompt": "Camera and composition: close-up of gloved hands unscrewing a shelf frame. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "선반을 걷어 넓어진 보일러실",
+      "scene": "a wider utility room after shelves were removed.",
+      "prompt": "Camera and composition: a wider utility room after shelves were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

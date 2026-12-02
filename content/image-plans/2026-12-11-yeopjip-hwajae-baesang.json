@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-11-yeopjip-hwajae-baesang",
+ "title": "전기난로 불이 옆집 벽까지 번진 밤, 화재 배상책임은 어디까지일까",
+ "source": "12/11(금) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "그을린 벽 앞에서 보험 증권 봉투를 들고 생각에 잠긴 40대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. The insurance policy envelope is clearly visible. Setting: a living room wall with faint soot marks. Close-up face of a Korean woman in her 40s holding an insurance policy envelope, thoughtful and concerned, in front of a lightly scorched wall. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: soft overcast daylight. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "40대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "화재 배상책임\n어디까지?"
+   },
+   "anchor": "insurance policy envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "난방기 화재 한 줄 사실 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "난방기 화재",
+    "title": "불이 번진 날\n누가 물어?",
+    "ask": "옆집 벽까지 그을렸어요"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "전기난로와 멀리 떨어진 곳에 빨래 건조대를 옮겨 두는 손",
+   "prompt": "Camera and composition: close-up of hands in a living room. The electric heater is clearly visible. Hands moving a laundry drying rack far away from an electric heater. Background: a cozy Korean apartment living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands in a living room",
+   "bg": "a cozy Korean apartment living room in winter",
+   "anchor": "electric heater"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 탁자에서 노트북으로 보험 증권 화면을 살펴보는 40대 부부",
+   "prompt": "Camera and composition: medium shot at a living room table. The laptop is clearly visible. A Korean couple in their 40s looking at an insurance policy screen on a laptop together, calm and focused. Background: a warm Korean living room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a warm Korean living room at night",
+   "anchor": "laptop"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "화재 배상책임 되는 경우와 확인할 경우를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "화재 배상책임",
+    "ask": "제 보험으로 될까요?",
+    "heads": [
+     "되는 경우",
+     "확인할 경우"
+    ],
+    "items": [
+     [
+      "일상 중 실수",
+      "일부러 낸 불"
+     ],
+     [
+      "배상 특약 있음",
+      "배상 담보 없음"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "그을린 옆집 벽을 휴대폰으로 사진 찍어 기록하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in an apartment hallway. The scorched wall is clearly visible. A Korean man in his 40s taking a photo of a lightly scorched neighbor's wall with his phone. Background: a Korean apartment interior. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an apartment hallway",
+   "bg": "a Korean apartment interior",
+   "anchor": "scorched wall"
+  }
+ ]
+}

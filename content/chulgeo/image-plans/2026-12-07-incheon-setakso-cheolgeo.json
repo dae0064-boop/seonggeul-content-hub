@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-07-incheon-setakso-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "세탁 기계를 빼는 작업자의 옆모습 (대표사진)",
+      "scene": "one worker in a safety helmet seen from the side, moving a large industrial washing machine inside a small Korean laundry shop.",
+      "shot": "worker",
+      "prompt": "Camera and composition: one worker in a safety helmet seen from the side, moving a large industrial washing machine inside a small Korean laundry shop. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "세탁소 철거\n기계 먼저?",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "세탁 기계가 줄지어 놓인 세탁소 안쪽",
+      "scene": "a row of industrial washing machines and dryers inside a Korean neighborhood laundry shop.",
+      "prompt": "Camera and composition: a row of industrial washing machines and dryers inside a Korean neighborhood laundry shop. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "벽을 따라 지나가는 스팀 배관",
+      "scene": "insulated steam pipes running along the wall and ceiling of a laundry shop.",
+      "prompt": "Camera and composition: insulated steam pipes running along the wall and ceiling of a laundry shop. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "매장 입구 문 폭을 재는 모습",
+      "scene": "a gloved hand measuring the width of a shop entrance door with a tape measure.",
+      "prompt": "Camera and composition: a gloved hand measuring the width of a shop entrance door with a tape measure. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "매장 비우기 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "매장 비우기 순서",
+        "items": [
+          "옷걸이 레일 떼기",
+          "접수대·선반 철거",
+          "벽·바닥 마감 정리",
+          "남은 옷 확인"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "레일을 떼어 낸 세탁소 천장",
+      "scene": "a laundry shop ceiling with clothing rails removed, small anchor holes left behind.",
+      "prompt": "Camera and composition: a laundry shop ceiling with clothing rails removed, small anchor holes left behind. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "모두 비우고 정리한 세탁소 매장",
+      "scene": "an empty laundry shop after demolition, floor swept clean.",
+      "prompt": "Camera and composition: an empty laundry shop after demolition, floor swept clean. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "비워 둔 매장 바닥을 정리하는 손",
+      "scene": "gloved hands sweeping the bare floor of an emptied shop.",
+      "prompt": "Camera and composition: gloved hands sweeping the bare floor of an emptied shop. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
