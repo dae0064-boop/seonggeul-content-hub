@@ -421,6 +421,21 @@ const GREET2_FROM = '2026-11-10';
 // 12/7 원고부터 티스토리는 ① 고정 인사 없이 첫 문장 다음 바로 본론 ② 틀에 박힌 말 금지 ③ 닫는 '구독 부탁' 줄은 넣지 않아도 된다 ④ 기관 자료 글은 source_url(1차 원문) 필수
 const TISTORY_VARY_FROM = '2026-12-07';
 const TISTORY_STOCK = /포스팅으로 (차례대로 )?알아볼게요|결론부터 말하면|먼저 결론이에요|결론부터 말씀드리면|매일매일 좋은 날을 나누는/;
+// 🤖 AI 버릇 문구 (2026-12-02 사용자 "말투가 너무 AI 같지 않은지" → 30편 분석: "~기 쉬워요" 45번, "남겨 주세요" 29번,
+// "장면, 그려지시죠" 같은 시나리오 화법) — 12/7 원고부터 네이버·티스토리 모두. [정규식, 한 편 최대, 대신 쓸 말]
+const AI_TIC_FROM = '2026-12-07';
+const AI_TICS = [
+  [/기 쉬(워요|운|웠|워서|우니까|죠)/g, 1, '"~하잖아요", "~하게 되죠", "~하는 분이 많아요"처럼 섞어 쓰기'],
+  [/(그려지시|익숙하시|떠오르시|공감되시)(죠|나요)/g, 0, '장면을 상상하라고 묻지 말고 1인칭·주변 이야기로 ("주변에서 자주 듣는 얘기예요")'],
+  [/더라구요/g, 2, '"~더라고요", "~했어요", 짧은 한마디로 바꾸기'],
+  [/셈이에요/g, 1, '그냥 사실로 말하기'],
+  [/한눈에/g, 1, '"바로", "한 번에" 또는 빼기'],
+  [/(풀어|이야기해|정리해|알려) ?드?(볼|릴)게요/g, 1, '도입 예고 문장을 줄이고 바로 본론'],
+  [/(마음이|걱정이) (훨씬 |한결 |조금 )?(가벼워|놓이|덜)/g, 1, '상투적 위로 대신 구체적인 다음 행동 한 줄'],
+  [/(이유|까닭)가 생기는 거예요|라는 점(은|이) 같아요/g, 0, '강의식 연결어 빼기'],
+];
+// 같은 날 원고끼리 같은 끝맺음이 반복되지 않게 — 이 말이 들어간 글은 하루 3편까지
+const AI_TIC_DAY = [[/로 남겨 주세요/, 3, '댓글 묻는 줄'], [/오늘 내용, 한 줄로 정리하면요/, 2, '한 줄 정리 줄']];
 const OPEN_NEW = ['안녕하세요', '보험이 쉬워지는 이야기, 오늘도 시작할게요😊'];
 const CLOSE_RE_NEW = /^이상 친근한 보험 이야기, .+ 편이었습니다😎$/;
 const CLOSE_2_HINT = (newGreet) => newGreet ? '이상 친근한 보험 이야기, OO 편이었습니다😎' : '이상 성글벙글의 OO 포스팅이었습니다😎';
@@ -1327,6 +1342,20 @@ if (!tistory && dated >= CARE10_FROM && post.issue) errors.push(`${CARE10_FROM} 
           if (n !== FRAME_CARDS_PER_DAY) errors.push(`같은 날(${dated}) 대표사진 카드 틀이 ${n}편 — 하루 ${FRAME_CARDS_PER_DAY}편(정보성 1 + 홈판 1)만 "frame": "card"`);
         }
       }
+    }
+  }
+  if (dated >= AI_TIC_FROM) {
+    const all = texts.join('\n');
+    for (const [re, max, fix] of AI_TICS) {
+      const hits = all.match(re) || [];
+      if (hits.length > max) errors.push(`AI 같은 버릇 문구 "${hits[0]}" ${hits.length}번 (한 편 ${max}번까지, ${AI_TIC_FROM} 원고부터) — ${fix}`);
+    }
+    const dir = file.replace(/[^\\/]+$/, '') || './';
+    const me = file.replace(/^.*[\\/]/, '');
+    for (const [re, max, what] of AI_TIC_DAY) {
+      if (!re.test(all)) continue;
+      const same = daySibs(dir, dated).filter((f) => { try { return re.test(fs.readFileSync(dir + f, 'utf8')); } catch { return false; } });
+      if (same.length > max) errors.push(`같은 날 ${same.length}편이 같은 ${what}("${all.match(re)[0]}")을 씁니다 — 하루 ${max}편까지, 글마다 다른 말로 (${same.filter((f) => f !== me).join(', ')})`);
     }
   }
   if (tistory && dated >= TISTORY_VARY_FROM) for (const t of texts) if (TISTORY_STOCK.test(t)) errors.push(`티스토리 ${TISTORY_VARY_FROM} 원고부터 틀에 박힌 말("${t.match(TISTORY_STOCK)[0]}")을 쓰지 않습니다 — 글마다 다른 말로 시작·정리: "${t}"`);
