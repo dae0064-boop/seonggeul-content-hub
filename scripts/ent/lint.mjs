@@ -25,9 +25,8 @@ const BANNED = [
 ];
 const HOOK_BANNED = /충격|경악|발칵|난리|폭로|소름|헉|대박|논란 ?폭발|실화냐/;
 // 사생활 추측·비방 (README 3 ③)
-// 좋은 방향으로만 (2026-12-02 사용자 "비방·안 좋은 글 쓰지 말고 좋은 방향으로, 신고당하지 않도록") — 12/3 원고부터
-const NEGATIVE = /논란|의혹|구설|폭로|저격|학폭|학교 ?폭력|음주 ?운전|마약|입건|기소|피소|파경|혹평|발연기|비호감|악플|악성 ?댓글|망했|폭망|실패작|퇴출|자숙|사과문|갑질|먹튀|하차 통보|사생활 침해/;
-const NEGATIVE_TITLE = /고소|고발|소송|재판|수사|검찰|이혼|결별|불화|갈등|하차|사망|별세|투병|건강 ?악화|위독|은퇴/;
+// 비방·조롱 말 (2026-12-02 사용자 "좋은 방향, 신고당하지 않게" → "글감은 다뤄도 자극적이지 않게") — 12/3 원고부터. 글감(논란·사건 등)은 막지 않는다
+const NEGATIVE = /발연기|비호감|망했|폭망|실패작|먹튀|악플러|꼴불견|어이없|한심|역대급 ?민폐|퇴출하라|자격 ?없/;
 const NICE_FROM = '2026-12-03';
 const GOSSIP = /열애설|불화설|이혼설|결별설|사생활|찌라시|루머에 따르면|카더라|성형 ?의혹|얼굴이 변했|살이 쪘|역겹|못생|한물간/;
 // 저작권 (README 5) — 원고에 이런 사진을 쓰겠다고 적지 않는다
@@ -73,7 +72,7 @@ export function lintOne(file, others = []) {
   else if (TOPICS.includes(meta.topic) && !CATEGORIES[post.category].includes(meta.topic)) errors.push(`category ${post.category} 에는 topic ${CATEGORIES[post.category].join('·')} 중 하나`);
   const t = post.title || '';
   if (t.length < 20 || t.length > 32) errors.push(`제목 20~32자 (지금 ${t.length})`);
-  if (slug.slice(0, 10) >= NICE_FROM && (NEGATIVE.test(t) || NEGATIVE_TITLE.test(t))) errors.push(`제목에 안 좋은 글감 말 (${(t.match(NEGATIVE) || t.match(NEGATIVE_TITLE))[0]}) — 좋은 소식만 쓴다 (README 3 ⑥)`);
+  if (slug.slice(0, 10) >= NICE_FROM && NEGATIVE.test(t)) errors.push(`제목에 비방·조롱 말 (${t.match(NEGATIVE)[0]}) — 담담하게 (README 3 ⑥)`);
   if (HOOK_BANNED.test(t)) errors.push(`제목에 자극적인 말 금지 (${t.match(HOOK_BANNED)[0]}) — 궁금증은 내용으로 만든다`);
   if (tt === '이름숨김') {
     if (person && t.includes(person)) errors.push('이름숨김형 제목에는 인물 이름을 넣지 않는다');
@@ -108,7 +107,7 @@ export function lintOne(file, others = []) {
   // 금지어
   for (const line of texts) {
     for (const [re, name] of BANNED) if (re.test(line)) errors.push(`과장·단정 표현 — ${name}: "${line}"`);
-    if (slug.slice(0, 10) >= NICE_FROM && NEGATIVE.test(line)) errors.push(`안 좋은 글감·비방으로 읽힐 말 (${line.match(NEGATIVE)[0]}) — 좋은 방향으로만 (README 3 ⑥): "${line}"`);
+    if (slug.slice(0, 10) >= NICE_FROM && NEGATIVE.test(line)) errors.push(`비방·조롱으로 읽힐 말 (${line.match(NEGATIVE)[0]}) — 사실만 담담하게 (README 3 ⑥): "${line}"`);
     if (GOSSIP.test(line)) errors.push(`사생활 추측·비방으로 읽힐 수 있는 말 (${line.match(GOSSIP)[0]}): "${line}"`);
     if (PHOTO_BANNED.test(line)) errors.push(`뉴스·방송·SNS 사진은 쓰지 않는다 (README 5): "${line}"`);
   }
