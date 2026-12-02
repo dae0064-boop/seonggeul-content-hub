@@ -96,6 +96,8 @@ const ENT_TYPES = ["steps", "check", "compare", "number"];
 // 철거 블로그는 밝은 '현장 작업지시서' 카드 (2026-12-02 사용자 "철거 블로그 카드도 다른 걸로"). lib/cards-chulgeo.mjs
 const CHULGEO_CARD = postDir === "chulgeo/posts" || plan.brand === "다와이철거";
 const CHULGEO_TYPES = ["steps", "check", "compare"];
+// 티스토리는 줄 공책 '정리 노트' 카드 (2026-12-02 사용자 "티스토리 카드도 다른 걸로"). lib/cards-tistory.mjs — checkCard 7가지 모두
+const TISTORY_CARD = postDir === "tistory";
 /** [이미지 n] 다음에 나오는 소제목 — 카드 아래 띠 '이어서 → 『…』' */
 function nextHeading(n) {
   const lines = postRaw.split(/\r?\n/);
@@ -153,6 +155,7 @@ for (const im of todo) {
     if (existsSync(target) && !opt.force && !opt["overlay-only"]) { console.log(`⏭  ${name}.png 이미 있음 — ${im.title}`); skipped++; }
     else if (ENT_CARD && ENT_TYPES.includes(im.card.type)) cardJobs.push({ n: im.n, dest: target, card: { ...im.card, ent: true } });
     else if (CHULGEO_CARD && CHULGEO_TYPES.includes(im.card.type)) cardJobs.push({ n: im.n, dest: target, card: { ...im.card, chulgeo: true, brand: plan.brand || "다와이철거" } });
+    else if (TISTORY_CARD) cardJobs.push({ n: im.n, dest: target, card: { ...im.card, tistory: true, brand: plan.brand } });
     else if (GREEN) cardJobs.push({ n: im.n, dest: target, mascot: mascotOf(im.card, im.n), card: { ...im.card, green: true, next: im.card.next || nextHeading(im.n), key: postMeta?.mainKeyword || "" } });
     else cardJobs.push({ n: im.n, dest: target, card: { ...im.card, brand: plan.brand, key: postMeta?.mainKeyword || "", theme: im.card.theme || cardThemeOf(postMeta), category: im.card.category || postMeta?.category } });
     continue;
