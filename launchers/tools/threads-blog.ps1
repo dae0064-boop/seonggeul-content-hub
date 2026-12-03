@@ -14,6 +14,17 @@ $drive = Find-MyDrive
 if (-not $env:THREADS_ACCESS_TOKEN) { $env:THREADS_ACCESS_TOKEN = [Environment]::GetEnvironmentVariable('THREADS_ACCESS_TOKEN', 'User') }
 $dir = if ($drive) { Join-Path $drive 'ClaudeWorkspace\run-logs\threads' } else { Join-Path $repo 'dumps' }
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
+# 2026-12-03: 스레드 키가 없으면 자동화용 크롬(@___sd.eyo)의 스레드 '예약'으로 오늘~4일 뒤 글을 건다. 이미 건 글은 건너뛴다 (daily.md 🔥)
+if (-not $env:THREADS_ACCESS_TOKEN) {
+  if ((Test-Path 'content\threads\PAUSE-DAILY') -or -not $drive) { exit 0 }
+  $days = (0..4 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','
+  $webArgs = @('scripts\threads\web-schedule.mjs', '--daily', $days, '--marks', (Join-Path $drive 'ClaudeWorkspace\threads-scheduled'))
+  if (-not (Test-Path 'content\threads\PAUSE-BLOG')) { $webArgs += @('--blog', $days) }
+  $webLog = @(& node @webArgs 2>&1 | ForEach-Object { "$_" })
+  $webCode = $LASTEXITCODE
+  @("", "===== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') · $env:COMPUTERNAME · 스레드 웹 예약 · 종료 코드 $webCode") + $webLog | Add-Content -Encoding UTF8 (Join-Path $dir "$(Get-Date -Format 'yyyy-MM-dd').log")
+  exit $webCode
+}
 # 일상 글(07:00 러닝·응원, 19:00 하루 마무리 — 2026-11-02 사용자)을 먼저. 링크 없음, 시각에서 3시간 안에만
 $dailyArgs = @('scripts\threads\daily-post.mjs')
 if (-not $Test) { $dailyArgs += '--post' }
