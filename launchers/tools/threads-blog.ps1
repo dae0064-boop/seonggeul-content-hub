@@ -20,6 +20,7 @@ if (-not $env:THREADS_ACCESS_TOKEN) {
   $days = (0..4 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','
   $webArgs = @('scripts\threads\web-schedule.mjs', '--daily', $days, '--marks', (Join-Path $drive 'ClaudeWorkspace\threads-scheduled'))
   if (-not (Test-Path 'content\threads\PAUSE-BLOG')) { $webArgs += @('--blog', $days) }
+  . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChromeIfDown   # 쉬는 크롬은 꺼 두므로 먼저 켠다 (2026-12-03)
   $webLog = @(& node @webArgs 2>&1 | ForEach-Object { "$_" })
   $webCode = $LASTEXITCODE
   @("", "===== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') · $env:COMPUTERNAME · 스레드 웹 예약 · 종료 코드 $webCode") + $webLog | Add-Content -Encoding UTF8 (Join-Path $dir "$(Get-Date -Format 'yyyy-MM-dd').log")

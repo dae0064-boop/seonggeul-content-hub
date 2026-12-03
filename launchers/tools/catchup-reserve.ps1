@@ -63,10 +63,8 @@ try { $hn = Repair-HungChrome; if ($hn) { Note $hn } } catch {}
 # 2026-11-13 고장 고침: PC 를 켠 직후라 아침 실행·지킴이를 건너뛴 날(lib-boot)은 자동화 크롬이 꺼져 있어
 #   10:03 블로그 통계·티스토리 상태가 연결 실패로 비고, 10:16 색인 요청이 그제야 크롬을 켰다. 오늘 통계가 아직 없으면 먼저 켠다(최소화, Start-AutoChrome)
 try {
-  if (-not (Test-Path (Join-Path $repo "dumps\blog-stats\$today\index.json"))) {
-    & node (Join-Path $repo 'scripts\cdp-probe.mjs') 9222 8000 2>&1 | Out-Null
-    if ($LASTEXITCODE -eq 2) { Start-AutoChrome -Repo $repo; Note '자동화 크롬이 꺼져 있어 켬 (오늘 통계를 아직 못 읽음, 최소화)' }
-  }
+  & node (Join-Path $repo 'scripts\cdp-probe.mjs') 9222 8000 2>&1 | Out-Null
+  if ($LASTEXITCODE -eq 2) { Start-AutoChrome -Repo $repo; Note '자동화 크롬이 꺼져 있어 켬 (최소화)' }
 } catch { Note "자동화 크롬 켜기 실패: $($_.Exception.Message)" }
 # 2026-11-13 사용자 "16일부터 다시, 모두 수정해": Claude 가 Drive 에 reserved-look-request.txt 를 두면 예약 글이 어디 보이는지 읽기만 한다(reserved-look.ps1)
 try {

@@ -7,6 +7,8 @@ $ErrorActionPreference = 'SilentlyContinue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location $repo
+# 쉬는 자동화용 크롬 끄기 (2026-12-03 사용자) — 절전 설정과 상관없이 늘 본다
+& powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'close-idle-chrome.ps1') | Out-Null
 . (Join-Path $PSScriptRoot 'lib-drive.ps1')
 Invoke-StayAwakeRequest
 if (Test-KeepAwake) { exit 0 }   # 깨어 있기 요청이 있으면 재우지 않는다 (2026-11-06)
