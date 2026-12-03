@@ -39,6 +39,18 @@ Say "연예 예약 글 다시 하기 — $Date · $($want -join ', ')"
 $tmp = Join-Path $out 'posts'; New-Item -ItemType Directory -Force -Path $tmp | Out-Null
 foreach ($s in $want) { $f = Join-Path $repo "content\ent\posts\$s.md"; if (Test-Path $f) { Copy-Item $f $tmp } else { Say "원고 없음: $s" } }
 & node scripts\naver-reserved.mjs skwon_ --delete --dates $Date --dir $tmp --cdp "http://localhost:$Port" --out $out 2>&1 | ForEach-Object { Say $_ }
+# 지우기 전 예약 목록의 원래 시각을 남겨 같은 시각으로 다시 예약한다 (ent-day 가 dumps\ent-want.tsv 를 읽음)
+$wantLines = @()
+foreach ($s in $want) {
+  $f = Join-Path $repo "content\ent\posts\$s.md"; if (-not (Test-Path $f)) { continue }
+  $t = ([regex]::Match((Get-Content $f -Raw -Encoding UTF8), '(?m)^title:\s*(.+)$')).Groups[1].Value.Trim()
+  $key = ($t -replace '[\s·,.?!()]', ''); if ($key.Length -gt 22) { $key = $key.Substring(0, 22) }
+  $hit = Get-Content $logf -Encoding UTF8 | Where-Object { $_ -match '목록: ' -and (($_ -replace '[\s·,.?!()]', '') -like "*$key*") } | Select-Object -First 1
+  $m = [regex]::Match([string]$hit, '(\d{4})\.(\d{2})\.(\d{2}) (\d{2}:\d{2})')
+  if ($m.Success) { $wantLines += "$s`t$($m.Groups[1].Value)-$($m.Groups[2].Value)-$($m.Groups[3].Value) $($m.Groups[4].Value)" }
+}
+Set-Content -Path (Join-Path $repo 'dumps\ent-want.tsv') -Value $wantLines -Encoding UTF8
+Say "원래 예약 시각: $($wantLines -join ' · ')"
 $tsv = Join-Path $out 'deleted.tsv'
 $rows = @(); if (Test-Path $tsv) { $rows = @(Get-Content $tsv -Encoding UTF8 | Where-Object { $_ } | ForEach-Object { ($_ -split "`t")[1] }) }
 if (-not $rows.Count) { Say '지운 예약 글이 없어 다시 예약하지 않아요 (redo.log·캡처 확인)'; Share; exit 0 }
@@ -50,6 +62,7 @@ foreach ($s in $rows) {
 Say "지운 예약 글 $($rows.Count)편 — 그림·.done 지움, 새 그림으로 다시 예약 시작"
 Share
 & (Join-Path $PSScriptRoot 'ent-day.ps1') -Force 2>&1 | Select-Object -Last 25 | ForEach-Object { Say "  $_" }
+Remove-Item (Join-Path $repo 'dumps\ent-want.tsv') -ErrorAction SilentlyContinue
 $left = 0; foreach ($s in $rows) { if ($drive -and -not (Test-Path (Join-Path $drive "ClaudeWorkspace\run-locks\ent\$s.done"))) { $left++ } }
 Say "끝 — 다시 예약 $($rows.Count - $left)/$($rows.Count)편"
 Share

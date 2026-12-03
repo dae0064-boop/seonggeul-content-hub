@@ -81,6 +81,15 @@ if (-not (CdpUp)) {
 # ---- 3) 예약 시각 고르기 + 발행
 $slots = @('11:30', '14:00', '17:00', '19:30', '21:30') | ForEach-Object { [datetime]::ParseExact("$Date $_", 'yyyy-MM-dd HH:mm', $null) }
 $taken = New-Object System.Collections.ArrayList
+# 2026-12-03 — 다시 예약(ent-redo) 때 이미 예약된 오늘 다른 글의 시각을 몰라 크래시2 가 박정수 글과 같은 17:00 에 걸렸다.
+# 오늘 처리 표시(.done)에 적힌 예약 시각을 먼저 '쓴 자리'로 넣는다 (이번에 할 원고의 .done 은 이미 없다)
+Get-ChildItem $lockDir -Filter "$Date-*.done" -ErrorAction SilentlyContinue | ForEach-Object {
+  $m = [regex]::Match((Get-Content $_.FullName -Raw -Encoding UTF8), '예약발행 (\d{4}-\d{2}-\d{2} \d{2}:\d{2})')
+  if ($m.Success) { try { [void]$taken.Add([datetime]::ParseExact($m.Groups[1].Value, 'yyyy-MM-dd HH:mm', $null)) } catch {} }
+}
+# ent-redo 가 지우기 전 예약 목록에서 읽은 원래 시각 (dumps\ent-want.tsv: 슬러그<TAB>YYYY-MM-DD HH:mm) — 비어 있으면 그 시각을 먼저
+$wantFile = Join-Path (Get-Location) 'dumps\ent-want.tsv'
+$wantOf = @{}; if (Test-Path $wantFile) { Get-Content $wantFile -Encoding UTF8 | ForEach-Object { $c = $_ -split "`t"; if ($c.Count -ge 2) { $wantOf[$c[0]] = $c[1] } } }
 function Free($t) { -not ($taken | Where-Object { [math]::Abs(($t - $_).TotalMinutes) -lt 30 }) }
 function PickSlot($want) {
   $earliest = (Get-Date).AddMinutes(30)
@@ -100,7 +109,9 @@ foreach ($p in $posts) {
   else {
     $want = $null
     try { $want = [datetime]::ParseExact((Get-Content $p.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt, 'yyyy-MM-dd HH:mm', $null) } catch {}
-    $slot = PickSlot $want
+    $slot = $null
+    if ($wantOf.ContainsKey($slug)) { try { $w0 = [datetime]::ParseExact($wantOf[$slug], 'yyyy-MM-dd HH:mm', $null); if ($w0 -ge (Get-Date).AddMinutes(30) -and $w0.ToString('yyyy-MM-dd') -eq $Date -and (Free $w0)) { $slot = $w0 } } catch {} }
+    if (-not $slot) { $slot = PickSlot $want }
     if (-not $slot) { Say '  오늘 남은 예약 자리가 없어 내일로 넘깁니다' 'Yellow'; $result += [pscustomobject]@{ 글 = $slug; 결과 = '내일로' }; continue }
     $when = $slot.ToString('yyyy-MM-dd HH:mm')
     $code = Run ($base + @('--reserve', '--at', $when))
