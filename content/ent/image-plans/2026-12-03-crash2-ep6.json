@@ -6,13 +6,14 @@
     {
       "n": 1,
       "file": "01.png",
-      "title": "대표사진 — 곽선영 사진과 글씨 띠",
+      "title": "대표사진 — 크래시2 6회 장면",
       "kind": "photo",
       "photo": {
-        "person": [
-          "Kwak Sun-young",
-          "곽선영"
-        ]
+        "still": {
+          "youtube": "NTOiiGygDdY",
+          "owner": "ENA",
+          "program": "크래시2"
+        }
       },
       "scene": "a city bus stop at night with rain-soaked street and police lights in the distance",
       "prompt": "Scene: a city bus stop at night with rain-soaked street and police lights in the distance Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
@@ -32,7 +33,7 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "크래시2 6회",
+            "query": "크래시2 6회 예고",
             "must": [
               "크래시"
             ]
@@ -63,13 +64,19 @@
     {
       "n": 4,
       "file": "04.png",
-      "title": "이민기 사진",
+      "title": "크래시2 이민기 장면",
       "kind": "photo",
       "photo": {
-        "person": [
-          "Lee Min-ki",
-          "이민기"
-        ]
+        "still": {
+          "youtube_search": {
+            "query": "크래시2 이민기 차연호",
+            "must": [
+              "크래시"
+            ]
+          },
+          "owner": "ENA",
+          "program": "크래시2"
+        }
       },
       "scene": "an empty police investigation room with a whiteboard and map pins",
       "prompt": "Scene: an empty police investigation room with a whiteboard and map pins Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
