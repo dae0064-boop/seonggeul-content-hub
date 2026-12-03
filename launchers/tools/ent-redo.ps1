@@ -5,7 +5,8 @@
 #   2) 지운 글의 그림(content\images\<슬러그>)과 Drive run-locks\ent\<슬러그>.done 을 지운다
 #   3) ent-day.ps1 로 새 그림(방송사 공식 사진)을 만들어 다시 예약한다
 #   기록은 Drive run-logs\ent-redo-*. 크롬은 끄지 않는다.
-param([string]$Date = '', [string]$Slugs = '')
+param([string]$Date = '', [string]$Slugs = '', [switch]$UseDraftTime)
+# -UseDraftTime: 원래 예약 시각을 이어받지 않고 원고 publish_at 시각으로 (2026-12-03 사용자 "윤다훈도 원래대로 21:30 으로" — 시각을 바꾸려고 다시 예약할 때)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location $repo
@@ -49,6 +50,7 @@ foreach ($s in $want) {
   $m = [regex]::Match([string]$hit, '(\d{4})\.(\d{2})\.(\d{2}) (\d{2}:\d{2})')
   if ($m.Success) { $wantLines += "$s`t$($m.Groups[1].Value)-$($m.Groups[2].Value)-$($m.Groups[3].Value) $($m.Groups[4].Value)" }
 }
+if ($UseDraftTime) { $wantLines = @() }
 Set-Content -Path (Join-Path $repo 'dumps\ent-want.tsv') -Value $wantLines -Encoding UTF8
 Say "원래 예약 시각: $($wantLines -join ' · ')"
 $tsv = Join-Path $out 'deleted.tsv'
