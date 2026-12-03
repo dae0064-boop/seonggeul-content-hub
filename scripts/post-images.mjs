@@ -182,7 +182,7 @@ for (const im of todo) {
       st = await fetchStill(im.photo.still, launchBrowser, `${plan.slug}-${im.n}`).catch((e) => ({ photo: null, why: e.message }));
       if (!st.photo) console.log(`⚠ [${im.n}] 방송사 장면 사진 못 받음 (${st.why})`);
     }
-    const { photo, why } = st?.photo ? st : (im.photo?.still && !(im.photo.file || im.photo.query || im.photo.query_en || im.photo.scene_en || im.photo.page))
+    const { photo, why } = st?.photo ? st : (im.photo?.still && !(im.photo.file || im.photo.query || im.photo.query_en || im.photo.scene_en || im.photo.page || im.photo.person))
       ? { photo: null, why: st?.why || '장면 사진 없음' }
       : await findPhoto(im.photo || {}).catch((e) => ({ photo: null, why: e.message }));
     let got = false;
