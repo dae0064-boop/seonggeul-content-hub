@@ -32,6 +32,19 @@ if (Test-Path $rrq) {
     Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$ps1`"", '-Dates', $dates, '-SkipDelete'
   } catch { }
 }
+# 2026-12-03 사용자 "연예 블로그 남은 3편도 다시 예약해줘": ent-redo-request.txt (첫 줄 = 날짜, 다음 줄들 = 슬러그) → 연예 블로그 예약 글 지우고 새 그림으로 다시 예약
+$erq = Join-Path $ws 'ent-redo-request.txt'
+if (Test-Path $erq) {
+  try {
+    $el = @(Get-Content $erq -Encoding UTF8 | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+    Remove-Item $erq -Force
+    $ed = ($el[0] -replace '[^0-9\-]', '')
+    $es = (($el | Select-Object -Skip 1 | ForEach-Object { $_ -replace '[^0-9A-Za-z\-]', '' } | Where-Object { $_ }) -join ',')
+    git -C $repo pull -q --ff-only 2>$null
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'ent-redo.ps1')`"", '-Date', $ed, '-Slugs', $es
+  } catch { }
+}
 # 2026-11-14 사용자 "스레드도 예약발행이 가능해, 확인해 보고 20일까지 예약": threads-probe-request.txt → 스레드 웹 글쓰기 창의 '예약' 화면을 살펴보기만(올리지 않음) → Drive threads-web\<시각>
 $tpq = Join-Path $ws 'threads-probe-request.txt'
 if (Test-Path $tpq) {

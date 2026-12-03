@@ -13,7 +13,10 @@ export const CATEGORIES = { '드라마': ['드라마'], '예능': ['방송'], '�
 export const IMAGES = 6;                       // 대표 1 + 본문 5 (강의: 5장 이상)
 export const PHOTOS = [3, 4];                  // 실제 사진(kind: photo) 장수 — 대표 1 포함 (2026-12-02 사용자 "AI 사진 말고 드라마·연예 사진으로")
 export const PHOTOS_FROM = '2026-12-03';      // 이 날짜 원고부터 실제 사진 규칙
-export const STILLS_MAX = 3;                   // 방송사 장면 사진은 3장까지 (인용 — 글이 주인공)
+export const STILLS_MAX = 4;                   // 방송사 장면 사진(공식 유튜브 표지 포함)은 4장까지 — 2026-12-03 사용자 "대표사진을 실제 사진으로" 로 3 → 4
+// 2026-12-03 사용자 "블로그 메인 사진을 실제 사진으로, 저렇게 쓰면 누가 뭔지 알고 들어오냐" — 12/3 인물 사진(위키미디어) 5편 모두 못 찾아 대표사진이 단색 바탕이 됐다.
+// 이 날짜 원고부터 사진 칸은 모두 photo.still(방송사 공식 유튜브 표지·공식 홈페이지) 필수, person 은 덧붙이는 예비로만
+export const STILL_ALL_FROM = '2026-12-04';
 export const CARDS = [1, 2];                   // 정보 카드 장수
 export const CHARS = [1200, 1600];             // 본문 공백 제외 — 2026-12-03 사용자 "글자수가 너무 짧다" → 900~1,400 에서 올림
 export const HEADS = [5, 6];                   // 소제목 수 (그림 2~6 이 소제목 바로 다음)
