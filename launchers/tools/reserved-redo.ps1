@@ -3,7 +3,8 @@
 #   2) 지운 원고의 그림(content\images\<원고>)과 Drive run-locks 의 .done 을 지운다 — 새 그림 지시서(주제 사진·강조 대표사진)로 다시 만들게
 #   3) 날짜마다 draft-day.ps1 -Reserve 로 새 그림을 만들어 같은 시각에 다시 예약한다
 #   기록은 Drive run-logs\reserved-redo-*. 크롬은 끄지 않는다.
-param([string]$Dates = '2026-11-16,2026-11-17,2026-11-18', [switch]$SkipDelete)
+param([string]$Dates = '2026-11-16,2026-11-17,2026-11-18', [switch]$SkipDelete, [switch]$KeepImages)
+# -KeepImages: 2026-12-03 사용자 "12/6·12/7 글도 AI 활용 설정 다시 켜줘" — 그림은 그대로 두고(새로 만들지 않음, 비용 0) 예약 글만 지웠다 다시 건다
 # -SkipDelete: 2026-11-13 사용자 "30편은 내가 이미 지웠어, 새 그림으로 다시 예약만" — 지우기 단계 없이 그 날짜 네이버 원고 전부를 다시 예약
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
@@ -38,10 +39,10 @@ $rows = @(); if (Test-Path $tsv) { $rows = @(Get-Content $tsv -Encoding UTF8 | W
 if (-not $rows.Count) { Say '지운 예약 글이 없어 다시 예약하지 않아요 (redo.log·캡처 확인)'; Share; exit 0 }
 foreach ($r in $rows) {
   $img = Join-Path $repo "content\images\$($r.Slug)"
-  if (Test-Path $img) { Remove-Item $img -Recurse -Force -ErrorAction SilentlyContinue }
+  if (-not $KeepImages -and (Test-Path $img)) { Remove-Item $img -Recurse -Force -ErrorAction SilentlyContinue }
   if ($drive) { $dn = Join-Path $drive "ClaudeWorkspace\run-locks\$($r.Date)\$($r.Slug).done"; if (Test-Path $dn) { Remove-Item $dn -Force -ErrorAction SilentlyContinue } }
 }
-Say "지운 예약 글 $($rows.Count)편 — 그림·.done 지움, 새 그림으로 다시 예약 시작"
+if ($KeepImages) { Say "지운 예약 글 $($rows.Count)편 — .done 만 지움(그림 그대로), 다시 예약 시작" } else { Say "지운 예약 글 $($rows.Count)편 — 그림·.done 지움, 새 그림으로 다시 예약 시작" }
 Share
 foreach ($d in @($rows | ForEach-Object { $_.Date } | Sort-Object -Unique)) {
   Say "$d 다시 예약 (draft-day -Reserve)"
