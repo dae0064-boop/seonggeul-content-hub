@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-04-nine-to-six-ep4",
+  "brand": "연예",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 나인 투 식스 4회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 4회 박민영 육성재 고수",
+            "must": [
+              "나인 투 식스"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "a modern office floor at dusk with glass walls and soft city lights outside",
+      "prompt": "Scene: a modern office floor at dusk with glass walls and soft city lights outside Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "수선한 옷과\n새로 산 옷",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "나인 투 식스 고수 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 고수 박현태",
+            "must": [
+              "나인 투 식스",
+              "고수"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "an empty executive office with a large desk and a city view at night",
+      "prompt": "Scene: an empty executive office with a large desk and a city view at night Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 4회 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "나인 투 식스 4회 흐름",
+        "items": [
+          "한선우가 옷 수선",
+          "박현태가 새 옷 구입",
+          "강이지와 부산 출장",
+          "한선우 부산행 기차"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "나인 투 식스 육성재 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 육성재 한선우",
+            "must": [
+              "나인 투 식스",
+              "육성재"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "a sewing kit with needle and thread next to a folded dress jacket on a table",
+      "prompt": "Scene: a sewing kit with needle and thread next to a folded dress jacket on a table Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 회차별 시청률",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "나인 투 식스 시청률",
+        "items": [
+          [
+            "3.6%",
+            "1회",
+            "첫 방송"
+          ],
+          [
+            "3.1%",
+            "2회",
+            "잠시 주춤"
+          ],
+          [
+            "3.2%",
+            "3회",
+            "수목극 1위"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "밤 기차역 플랫폼과 불 켜진 열차",
+      "scene": "a quiet train station platform at night with a lit train waiting",
+      "prompt": "Scene: a quiet train station platform at night with a lit train waiting Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}

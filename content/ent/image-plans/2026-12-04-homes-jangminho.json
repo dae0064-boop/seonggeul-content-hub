@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-04-homes-jangminho",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 홈즈 장민호 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "구해줘 홈즈 장민호 양세형 양세찬 성공한 어른 남자의 집",
+            "must": [
+              "홈즈",
+              "장민호"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "구해줘! 홈즈"
+        }
+      },
+      "scene": "a spacious living room with a huge wall-mounted television and a leather sofa",
+      "prompt": "Scene: a spacious living room with a huge wall-mounted television and a leather sofa Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "국내 두 대뿐인\nTV의 사연",
+        "look": "band",
+        "theme": "brick",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "홈즈 장민호 오프닝 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "홈즈 장민호 신발 굽",
+            "must": [
+              "홈즈",
+              "장민호"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "구해줘! 홈즈"
+        }
+      },
+      "scene": "a pair of shiny men's dress shoes on a wooden floor in warm light",
+      "prompt": "Scene: a pair of shiny men's dress shoes on a wooden floor in warm light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 375회 임장 집",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "375회 임장 집",
+        "items": [
+          "광진구 화양동 40대 집",
+          "중구 필동 60대 집",
+          "103인치 TV 거실",
+          "중구 황학동 주상복합"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "홈즈 양세형 양세찬 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "구해줘 홈즈 양세형 양세찬 임장",
+            "must": [
+              "홈즈",
+              "양세"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "구해줘! 홈즈"
+        }
+      },
+      "scene": "a stylish apartment interior with designer furniture and city view",
+      "prompt": "Scene: a stylish apartment interior with designer furniture and city view Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 이날 웃음 포인트",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "이날 웃음 포인트",
+        "items": [
+          "장민호 신발 굽 투정",
+          "103인치 TV에 말 잃음",
+          "장동민 '갓동민' 근황",
+          "\"눈에 이식했다\" 농담"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "넓은 거실에 놓인 대형 TV와 소파",
+      "scene": "a large living room with a giant television and a sofa in warm evening light",
+      "prompt": "Scene: a large living room with a giant television and a sofa in warm evening light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
