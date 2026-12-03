@@ -77,9 +77,31 @@ async function dump(page, tag) {
 const USED_FILE = path.resolve('dumps', 'stills-used.txt');
 // 저장소의 content/calendar/stills-used.txt(이미 발행한 글에 쓴 사진 글 주소 — Claude 가 적는다)도 함께 읽는다
 const readLines = (f) => { try { return fs.readFileSync(f, 'utf8').split(/\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith('#')); } catch { return []; } };
-const usedSet = new Set([...readLines(USED_FILE), ...readLines(path.resolve('content', 'calendar', 'stills-used.txt'))]);
-function markUsed(key) { if (usedSet.has(key)) return; usedSet.add(key); try { fs.mkdirSync(path.dirname(USED_FILE), { recursive: true }); fs.appendFileSync(USED_FILE, key + '\n'); } catch { /* 기록 실패는 무시 */ } }
-const usedYoutube = { has: (id) => usedSet.has('yt:' + id), add: (id) => markUsed('yt:' + id) };
+// 2026-12-03 — 같은 글을 다시 예약(ent-redo)하면 그 글이 전에 쓴 영상까지 '이미 씀'으로 막혀 공식 클립이 모자라 AI 그림이 됐다.
+// 그래서 줄마다 어느 글이 썼는지 적고(key<TAB>글), 다른 글이 쓴 것만 막는다. 한 번 실행 안에서는 같은 글의 다른 칸끼리도 겹치지 않게.
+const owners = new Map(); // key → Set(글)
+for (const line of [...readLines(USED_FILE), ...readLines(path.resolve('content', 'calendar', 'stills-used.txt'))]) {
+  const [key, who = '?'] = line.split('\t');
+  if (!owners.has(key)) owners.set(key, new Set());
+  owners.get(key).add(who || '?');
+}
+const session = new Map(); // key → 이번 실행에서 쓴 칸(tag)
+let curTag = '', curSlug = '';
+function isUsed(key) {
+  const o = owners.get(key);
+  if (o && [...o].some((w) => w !== curSlug)) return true;
+  const t = session.get(key);
+  return !!t && t !== curTag;
+}
+function markUsed(key) {
+  if (!session.has(key)) session.set(key, curTag);
+  const o = owners.get(key) || new Set();
+  if (o.has(curSlug || '?')) return;
+  o.add(curSlug || '?'); owners.set(key, o);
+  try { fs.mkdirSync(path.dirname(USED_FILE), { recursive: true }); fs.appendFileSync(USED_FILE, `${key}\t${curSlug || '?'}\n`); } catch { /* 기록 실패는 무시 */ }
+}
+const usedSet = { has: isUsed };
+const usedYoutube = { has: (id) => isUsed('yt:' + id), add: (id) => markUsed('yt:' + id) };
 
 async function searchYoutube(q, launchBrowser) {
   const words = (a) => [].concat(a || []).map(String).filter(Boolean);
@@ -116,18 +138,43 @@ async function searchYoutube(q, launchBrowser) {
     const tier2 = c.filter((v) => !mustOk(v) && officialChan(v) && epOk(v) && prefer.some((w) => has(v.title, w)));
     const byPrefer = (x, y) => prefer.filter((w) => has(y.title, w)).length - prefer.filter((w) => has(x.title, w)).length;
     c = [...tier1.sort(byPrefer), ...tier2.sort(byPrefer)];
-    if (!c.length) return { why: `검색 결과 ${list.length}개 중 맞는 제목 없음 — 앞 5개: ${list.slice(0, 5).map((v) => v.title).join(' / ')}` };
+    if (!c.length) {
+      // 왜 떨어졌는지 같이 남긴다 (2026-12-03 — 제목은 맞는데 채널·이미 쓴 영상 때문에 빠진 것을 로그로 알 수 없었다)
+      const all = list.map((v) => ({ ...v, id: (/[?&]v=([\w-]{11})/.exec(v.href) || [])[1] })).filter((v) => v.id);
+      const titleOk = all.filter((v) => mustOk(v));
+      const tag = (v) => `${v.title.slice(0, 40)} [${v.channel || '채널 모름'}${usedYoutube.has(v.id) ? ' · 이미 씀' : ''}${!chanOk(v) ? ' · 채널 다름' : ''}${!epOk(v) ? ' · 회차 다름' : ''}]`;
+      return { why: `검색 결과 ${list.length}개 중 맞는 영상 없음 — 제목 맞은 ${titleOk.length}개: ${titleOk.slice(0, 5).map(tag).join(' / ') || '없음'} · 앞 5개: ${all.slice(0, 5).map(tag).join(' / ')}` };
+    }
     usedYoutube.add(c[0].id);
     return { ...c[0], alts: c.slice(1, 6).map((v) => v.id) }; // 고화질 표지가 없으면 다음 후보를 본다
   } finally { await browser.close().catch(() => {}); }
 }
 
 export async function fetchStill(still = {}, launchBrowser, tag = 'x') {
+  curTag = tag; curSlug = String(tag).replace(/-\d+$/, '');
   // 방송사 공식 유튜브 영상의 표지 그림 (2026-11-03 — 계약결혼은 공식 홈페이지 포토가 없어 MBC에브리원 공식 채널 영상으로). still.youtube = 영상 ID
   // 그 회차 공식 클립을 PC 가 유튜브에서 찾는다 (2026-11-03 사용자 — "사진들이 어제 회차가 아니라 지난주 회차"). 검색 사이트에 새 클립이 늦게 잡혀
   // 원고를 쓸 때 영상 ID 를 모를 수 있다. still.youtube_search = { query, must: [제목에 꼭 있을 말], episode: [회차 표시 하나라도], prefer: [있으면 먼저], channels: [채널 이름 하나라도] }
   if (still.youtube_search && !still.youtube) {
-    const found = await searchYoutube(still.youtube_search, launchBrowser).catch((e) => ({ why: e.message }));
+    // 2026-12-03 사용자 "AI 그림 들어간 칸 원인도 고쳐줘" — 첫 검색에 맞는 공식 영상이 없으면(같은 글 다른 칸이 이미 썼거나 검색어가 좁음)
+    // ① 검색어를 프로그램 이름 + 인물·장면 말로 바꿔 한 번 더 ② 그래도 없으면 인물 말을 빼고 같은 프로그램·같은 공식 채널의 다른 영상
+    // — must 에 든 프로그램 이름·channels 는 끝까지 지켜 출처가 틀리지 않게 한다
+    const q0 = still.youtube_search;
+    const prog = String(still.program || '').replace(/\s+/g, '');
+    const isProg = (w) => { const a = String(w).replace(/\s+/g, ''); return a && prog && (prog.includes(a) || a.includes(prog)); };
+    const progWords = [].concat(q0.must || []).filter(isProg);
+    const others = [].concat(q0.must || []).filter((w) => !isProg(w));
+    const tries = [q0];
+    if (progWords.length) {
+      tries.push({ ...q0, query: [still.program, ...others].join(' ') });
+      if (others.length) tries.push({ ...q0, query: [still.program, ...(q0.episode || []).slice(0, 1)].filter(Boolean).join(' '), must: progWords, prefer: [...new Set([...(q0.prefer || []), ...others])] });
+    }
+    let found = { why: '' };
+    for (const [i, q] of tries.entries()) {
+      found = await searchYoutube(q, launchBrowser).catch((e) => ({ why: e.message }));
+      if (found.id) { if (i) console.log(`  (다시 찾기 ${i}번째에서 찾음: "${q.query}" · 제목에 꼭 ${[].concat(q.must || []).join('·')})`); break; }
+      if (i < tries.length - 1) console.log(`  유튜브 ${i + 1}번째 검색 실패 — ${found.why}`);
+    }
     if (found.id) { still = { ...still, youtube: found.id, youtubeAlts: found.alts || [] }; console.log(`  유튜브에서 찾음: ${found.title} (${found.channel || '채널 모름'}) — ${found.id}`); }
     else return { photo: null, why: `유튜브에서 그 회차 공식 영상을 못 찾음 (${found.why})` };
   }
