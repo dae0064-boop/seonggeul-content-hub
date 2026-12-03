@@ -62,7 +62,7 @@ if (Test-Path $crq) {
   try {
     $cl = @(Get-Content $crq -Encoding UTF8 | ForEach-Object { $_.Trim() } | Where-Object { $_ })
     Remove-Item $crq -Force
-    $cd = ($cl[0] -replace '[^0-9\-]', '')
+    $cd = ($cl[0] -replace '[^0-9\-,]', '')
     $cs = (($cl | Select-Object -Skip 1 | ForEach-Object { $_ -replace '[^0-9A-Za-z\-]', '' } | Where-Object { $_ }) -join ',')
     git -C $repo pull -q --ff-only 2>$null
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
