@@ -24,7 +24,7 @@ public static class SgFront {
   # 연예(9224)는 연예·아침·다시 예약만 쓴다. 9222·9223 은 나머지 작업이 번갈아 쓰므로 하나라도 돌면 둘 다 둔다
   $common = 'auto-day|on-wake|catchup-reserve|two-blog-test|chrome-login|login-test|login-check|connect\.'
   $main = "$common|chulgeo-day|reserve-dates|draft-day|tistory|reserve-tomorrow|reserve-week|publish-naver|publish-|post-images|threads-|web-schedule|web-probe|matjip|category-|blog-|sc-request|health\.ps1|cleanup\.ps1|reserved-|usage-widget|claude-usage|coupang-links|brandconnect|homefeed|naver-"
-  $jobs = @{ 9222 = $main; 9223 = $main; 9224 = "$common|[\/]ent-|[\\/]ent[\\/]|localhost:9224" }
+  $jobs = @{ 9222 = $main; 9223 = $main; 9224 = "$common|[\\/]ent-|[\\/]ent[\\/]|localhost:9224" }
   $profiles = @{ 9222 = 'seonggeul-chrome'; 9223 = 'blog2-chrome'; 9224 = 'blog3-chrome' }
   $front = [SgFront]::Pid()
   foreach ($port in 9222, 9223, 9224) {
