@@ -18,7 +18,7 @@ content/chulgeo/   다와이철거 홍보 블로그 (네이버 breakandbuild, 92
 content/ent/        🆕 연예 이슈 블로그 (2026-11-28 사용자 — "연예 이슈 블로그를 하나 더, 오리나 특강 내용 접목"). 성글벙글·철거와 별개. 네이버 `skwon_`, 9224 크롬 `blog3-chrome`, **하루 5편·예약까지 자동** (2026-12-01 사용자 — 매일 07:07 `routines/ent-daily.md` 가 그날 원고, 아침 PC `ent-day.ps1` 가 예약, 검사 `scripts/ent/lint.mjs`). 규칙 정본 README.md, 원고 틀 template.md, 근거 content/research/2026-11-16-orina-homefeed-lecture.md (강의 화면·HTML 정리본은 PC dumps/presslearn-orina/ 에만)
 content/threads/   스레드 말투 규칙(voice.md) + 글감(topics.txt)
 content/threads/blog/  스레드 블로그 유입 글 — 네이버 생활보장 글 요약 (규칙 ../blog.md, 검사 blog-set.mjs, 올리기 blog-post.mjs — 11/6~ 하루 1편 21:00 (11/4~11/5 는 3편), 작업 SeonggeulThreadsBlog, 보험글 PAUSE 와 따로, 멈춤은 PAUSE-BLOG)
-content/threads/daily/  스레드 일상 글 — 11/6~ 하루 4편 07:00 · 08:30 출근 응원 · 12:30 점심 · 19:30 수고했다 (11/5 는 6편) (규칙 ../daily.md, 검사 daily-set.mjs, 올리기 daily-post.mjs, 멈춤 PAUSE-DAILY)
+content/threads/daily/  스레드 일상 글 — 12/4~ 하루 4편 07:00 · 08:30 · 19:30 · 21:30 (12:30 을 21:30 으로 — 2026-12-03 사용자) (11/5 는 6편) (규칙 ../daily.md, 검사 daily-set.mjs, 올리기 daily-post.mjs, 멈춤 PAUSE-DAILY)
                         🧵 11/13~ 스레드 하루 6편 = 일상 4 + 보험 심의 1(15:00) + 블로그 유입 1(21:00) — 2026-11-12 사용자 "일상 + 보험 + 심의글 계속 올려, 전날 밤에 예약": insurance/PAUSE-POST 지움, 일상 글은 19:47 작업이 확인 없이 main 에
                         (지난) 🧵 11/10~ 스레드 하루 5편 = 일상 4 + 블로그 유입 1(21:00) — 보험 심의글은 insurance/PAUSE-POST 로 멈춤 (2026-11-09 사용자 "보험 심의글 제외하고 5개로")
                         ✂ (지난) 11/6~ 스레드 하루 6편 = 일상 4 + 보험 심의 1(15:00, insurance/post-plan.json changes) + 블로그 유입 1(21:00), 글마다 주제 태그 1개 — 2026-11-05 사용자 "노출 0 → 6편으로 줄이고 주제 태그". 그 전 하루 12편
