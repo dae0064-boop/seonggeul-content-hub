@@ -52,6 +52,7 @@ if (Test-Path $tpq) {
     Remove-Item $tpq -Force
     git -C $repo pull -q --ff-only 2>$null
     $st = Get-Date -Format 'yyyy-MM-dd_HHmm'; $po = Join-Path $repo "dumps\threads-web\$st"
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChromeIfDown   # 2026-12-03
     & node (Join-Path $repo 'scripts\threads\web-probe.mjs') --out $po 2>&1 | Out-File (Join-Path $repo "dumps\threads-web-$st.log") -Encoding utf8
     $pd = Join-Path $ws "threads-web\$st-$env:COMPUTERNAME"; New-Item -ItemType Directory -Force -Path $pd | Out-Null
     if (Test-Path $po) { Copy-Item (Join-Path $po '*') $pd -Force }; Copy-Item (Join-Path $repo "dumps\threads-web-$st.log") $pd -Force -ErrorAction SilentlyContinue
