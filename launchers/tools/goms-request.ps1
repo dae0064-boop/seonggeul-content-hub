@@ -56,6 +56,19 @@ if (Test-Path $erq) {
     Start-Detached powershell.exe -ArgumentList $ea
   } catch { }
 }
+# 2026-12-03 사용자 "철거 12/7 겹친 3편도 시각 옮겨줘": chulgeo-redo-request.txt (첫 줄 = 날짜, 다음 줄들 = 슬러그) → 철거 블로그 예약 글 지우고 빈 시각에 다시 예약
+$crq = Join-Path $ws 'chulgeo-redo-request.txt'
+if (Test-Path $crq) {
+  try {
+    $cl = @(Get-Content $crq -Encoding UTF8 | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+    Remove-Item $crq -Force
+    $cd = ($cl[0] -replace '[^0-9\-]', '')
+    $cs = (($cl | Select-Object -Skip 1 | ForEach-Object { $_ -replace '[^0-9A-Za-z\-]', '' } | Where-Object { $_ }) -join ',')
+    git -C $repo pull -q --ff-only 2>$null
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chulgeo-redo.ps1')`"", '-Date', $cd, '-Slugs', $cs
+  } catch { }
+}
 # 2026-11-14 사용자 "스레드도 예약발행이 가능해, 확인해 보고 20일까지 예약": threads-probe-request.txt → 스레드 웹 글쓰기 창의 '예약' 화면을 살펴보기만(올리지 않음) → Drive threads-web\<시각>
 $tpq = Join-Path $ws 'threads-probe-request.txt'
 if (Test-Path $tpq) {
