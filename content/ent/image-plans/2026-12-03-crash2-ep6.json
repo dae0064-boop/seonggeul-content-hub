@@ -33,9 +33,12 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "크래시2 6회 예고",
+            "query": "크래시2 6회",
             "must": [
-              "크래시"
+              "크래시2"
+            ],
+            "channels": [
+              "ENA"
             ]
           },
           "owner": "ENA",
@@ -69,9 +72,13 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "크래시2 이민기 차연호",
+            "query": "크래시2 이민기",
             "must": [
-              "크래시"
+              "크래시2",
+              "이민기"
+            ],
+            "channels": [
+              "ENA"
             ]
           },
           "owner": "ENA",

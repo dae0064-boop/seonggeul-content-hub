@@ -71,9 +71,14 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "라디오스타 윤다훈 미혼부 기자회견 딸",
+            "query": "라디오스타 윤다훈",
             "must": [
+              "라디오스타",
               "윤다훈"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC"
             ]
           },
           "owner": "MBC",
