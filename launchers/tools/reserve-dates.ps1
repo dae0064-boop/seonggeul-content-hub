@@ -1,7 +1,7 @@
 ﻿# 날짜 지정 예약 — 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행 진행해줘".
 #   클라우드가 Drive ClaudeWorkspace\reserve-request.txt (첫 줄 = 날짜들, 쉼표) 를 남기면 2분 지킴이(goms-request.ps1)가 띄운다.
 #   최신 원고를 받고, 날짜마다 네이버(draft-day -Reserve) → 티스토리(tistory-day -Reserve -RetryDrafts) → 철거(chulgeo-day) 순서로 예약한다.
-#   이미 예약된 글(.done)은 건너뛴다. 도는 동안 절전을 막는다. 기록은 Drive run-logs\reserve-dates-*. 크롬은 끄지 않는다.
+#   이미 예약된 글(.done)은 건너뛴다. 도는 동안 절전을 막는다. 기록은 Drive run-logs\reserve-dates-*. 크롬은 일이 끝나고 쉬면 close-idle-chrome.ps1 이 끈다 (2026-12-03).
 param([string]$Dates = '')
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent

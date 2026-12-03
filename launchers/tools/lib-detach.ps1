@@ -60,6 +60,11 @@ function Start-AutoChrome {
   if (Test-Path $probe) { Start-Sleep 2; & node $probe $Port 20000 --trim 1 2>&1 | Out-Null }   # 되살아난 지난 탭 정리 (첫 탭·로그인 화면은 남김)
 }
 
+# 크롬이 꺼져 있을 때만 켠다 — 쉬는 크롬은 close-idle-chrome.ps1 이 끄므로 크롬을 쓰는 작업은 먼저 이것을 부른다 (2026-12-03)
+function Start-AutoChromeIfDown {
+  try { Invoke-RestMethod http://localhost:9222/json/version -TimeoutSec 3 | Out-Null } catch { Start-AutoChrome }
+}
+
 function Repair-HungChrome {
   param([string]$Repo = (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent))
   $probe = Join-Path $Repo 'scripts\cdp-probe.mjs'

@@ -6,13 +6,14 @@
     {
       "n": 1,
       "file": "01.png",
-      "title": "대표사진 — 박정수 사진과 글씨 띠",
+      "title": "대표사진 — 유퀴즈 박정수 출연 장면",
       "kind": "photo",
       "photo": {
-        "person": [
-          "Park Jung-soo",
-          "박정수"
-        ]
+        "still": {
+          "youtube": "_aF0A-4rBH0",
+          "owner": "tvN",
+          "program": "유 퀴즈 온 더 블럭"
+        }
       },
       "scene": "a sunlit quiet studio office with a large desk and stacks of scripts",
       "prompt": "Scene: a sunlit quiet studio office with a large desk and stacks of scripts Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
@@ -34,7 +35,12 @@
           "youtube_search": {
             "query": "유퀴즈 박정수",
             "must": [
+              "유퀴즈",
               "박정수"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN"
             ]
           },
           "owner": "tvN",
@@ -70,13 +76,24 @@
     {
       "n": 5,
       "file": "05.png",
-      "title": "정경호 사진",
+      "title": "유퀴즈 정경호 출연 장면",
       "kind": "photo",
       "photo": {
-        "person": [
-          "Jung Kyung-ho",
-          "정경호"
-        ]
+        "still": {
+          "youtube_search": {
+            "query": "유퀴즈 정경호",
+            "must": [
+              "유퀴즈",
+              "정경호"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN"
+            ]
+          },
+          "owner": "tvN",
+          "program": "유 퀴즈 온 더 블럭"
+        }
       },
       "scene": "a shelf full of bound drama scripts in soft daylight",
       "prompt": "Scene: a shelf full of bound drama scripts in soft daylight Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."

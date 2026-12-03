@@ -6,13 +6,14 @@
     {
       "n": 1,
       "file": "01.png",
-      "title": "대표사진 — 윤다훈 사진과 글씨 띠",
+      "title": "대표사진 — 라디오스타 윤다훈 장면",
       "kind": "photo",
       "photo": {
-        "person": [
-          "Yoon Da-hoon",
-          "윤다훈"
-        ]
+        "still": {
+          "youtube": "vzQTRNvC00w",
+          "owner": "MBC",
+          "program": "라디오스타"
+        }
       },
       "scene": "a cozy living room with a small first birthday cake and balloons in warm light",
       "prompt": "Scene: a cozy living room with a small first birthday cake and balloons in warm light Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
@@ -31,12 +32,7 @@
       "kind": "photo",
       "photo": {
         "still": {
-          "youtube_search": {
-            "query": "라디오스타 윤다훈 손주",
-            "must": [
-              "윤다훈"
-            ]
-          },
+          "youtube": "PYh6eWtXdHU",
           "owner": "MBC",
           "program": "라디오스타"
         }
@@ -75,9 +71,14 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "라디오스타 윤다훈 미혼부",
+            "query": "라디오스타 윤다훈",
             "must": [
+              "라디오스타",
               "윤다훈"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC"
             ]
           },
           "owner": "MBC",

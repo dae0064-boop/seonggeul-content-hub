@@ -13,7 +13,7 @@ import { parsePost } from '../lib/parse-post.mjs';
 import { checkCard } from '../lib/overlay.mjs';
 import { stillHostOk } from '../lib/broadcast-still.mjs';
 import { soloOk } from '../lib/official-photo.mjs';
-import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
+import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, STILL_ALL_FROM, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const POSTS = path.join(ROOT, 'content', 'ent', 'posts');
@@ -176,9 +176,12 @@ export function lintOne(file, others = []) {
       if (im.kind === 'photo') {
         const ph = im.photo || {}, st = ph.still;
         const person = [].concat(ph.person || []).filter(Boolean);
+        if (slug.slice(0, 10) >= STILL_ALL_FROM && !st) errors.push(`${im.n}번 사진: photo.still(방송사 공식 유튜브 표지·공식 홈페이지) 필수 — 인물 사진(person)은 거의 못 찾아 단색 바탕·AI 그림이 된다 (2026-12-03 사용자 "메인 사진을 실제 사진으로")`);
         if (!st && !person.length) errors.push(`${im.n}번 사진: photo.still(방송사 공식 장면) 또는 photo.person(그 사람 이름들, 혼자 나온 자유 이용 사진)을 적는다`);
         if (st) {
           if (st.youtube && !/^[\w-]{11}$/.test(String(st.youtube))) errors.push(`${im.n}번 still.youtube 는 방송사 공식 채널 영상 ID 11자리`);
+          // 2026-12-03 — must 에 인물만 적었더니 KBS·다른 채널 영상이 'MBC 라디오스타' 출처로 붙었다 → must 에 프로그램 이름(일부)이 꼭 있어야 한다
+          if (slug.slice(0, 10) >= '2026-12-03' && st.youtube_search && st.program && !(st.youtube_search.must || []).some((m) => { const a = noSpace(m), b = noSpace(st.program); return a && (b.includes(a) || a.includes(b)); })) errors.push(`${im.n}번 still.youtube_search.must 에 프로그램 이름(${st.program}, 줄임말도 됨)을 넣는다 — 다른 방송 영상이 이 프로그램 출처로 붙지 않게`);
           if (st.youtube_search && (!st.youtube_search.query || !(st.youtube_search.must || []).length)) errors.push(`${im.n}번 still.youtube_search 에 query 와 must 를 적는다`);
           if (!st.youtube && !st.youtube_search && !stillHostOk(st.page)) errors.push(`${im.n}번 still.page 는 방송사·OTT 공식 사이트만 (broadcast-still.mjs STILL_HOSTS): ${st.page || '없음'}`);
           if (!st.owner || !st.program) errors.push(`${im.n}번 still 에 owner(방송사)·program(프로그램)을 적는다 — 출처 줄에 들어간다`);

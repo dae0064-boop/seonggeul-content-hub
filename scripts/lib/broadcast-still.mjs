@@ -134,6 +134,7 @@ export async function fetchStill(still = {}, launchBrowser, tag = 'x') {
   if (still.youtube) {
     const id = String(still.youtube).trim();
     if (!/^[\w-]{11}$/.test(id)) return { photo: null, why: `still.youtube 영상 ID 가 이상함: ${id}` };
+    usedYoutube.add(id); // 2026-12-03 — 같은 글의 다른 칸 검색이 이 영상을 다시 고르지 않게
     let lastErr = '';
     // 고화질(1280×720 maxres) 표지 먼저 — 첫 영상에 없으면 같은 회차의 다른 후보 영상에서 찾는다 (2026-11-04 사용자 "메인 사진 화질이 너무 구려").
     // 640 이하(sd·hq)는 정사각형으로 자르면 480px 남짓이라 흐려진다 — 모든 후보에 maxres 가 없을 때만 첫 영상의 sd 를 쓴다
