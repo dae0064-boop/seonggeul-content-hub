@@ -25,9 +25,11 @@ const OUT = opt('--out', `dumps/threads-sched/${stamp}`);
 const MARKS = opt('--marks', '');
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..', '..');
 const dates = (opt('--daily', '') || '').split(',').map((s) => s.trim()).filter((s) => /^\d{4}-\d{2}-\d{2}$/.test(s));
+// (2026-12-02 사용자 "블로그글도 같이") 블로그 유입 묶음 — 본문 + '스레드에 추가' 2/2 에 네이버 글 주소. 주소는 이미 공개된 글에서만 찾는다(예약 때 열려 있어야 한다)
+const blogDates = (opt('--blog', '') || '').split(',').map((s) => s.trim()).filter((s) => /^\d{4}-\d{2}-\d{2}$/.test(s));
 // (2026-11-26) 보험 심의글(--insurance) 예약은 곰스·심의를 안 쓰게 되어 지웠다.
 const insSpec = [];
-if ((!dates.length && !insSpec.length) || argv.includes('--help')) { console.log(fs.readFileSync(new URL(import.meta.url)).toString().split('*/')[0]); process.exit(dates.length || insSpec.length ? 0 : 1); }
+if ((!dates.length && !insSpec.length && !blogDates.length) || argv.includes('--help')) { console.log(fs.readFileSync(new URL(import.meta.url)).toString().split('*/')[0]); process.exit(dates.length || insSpec.length || blogDates.length ? 0 : 1); }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (s) => console.log(s);
@@ -42,10 +44,31 @@ function readDaily(d) {
   return parts.map((p) => {
     const lines = p.split('\n');
     const meta = {}; let i = 0;
-    for (; i < lines.length; i++) { const m = lines[i].match(/^(시각|주제):\s*(.*)$/); if (m) meta[m[1]] = m[2].trim(); else if (lines[i].trim() && Object.keys(meta).length) break; }
+    for (; i < lines.length; i++) { const m = lines[i].match(/^(시각|주제|태그):\s*(.*)$/); if (m) meta[m[1]] = m[2].trim(); else if (lines[i].trim() && Object.keys(meta).length) break; }
     const body = lines.slice(i).join('\n').trim();
-    return { date: d, time: meta['시각'], topic: meta['주제'] || '', text: body };
+    return { date: d, time: meta['시각'], topic: meta['태그'] || meta['주제'] || '', text: body }; // 2026-12-02 '태그:' 가 있으면 그것(넓은 말)
   }).filter((x) => /^\d{2}:\d{2}$/.test(x.time || '') && x.text);
+}
+
+/** 블로그 유입 묶음: '## N' 아래 '갈래·원고·시각·태그', 빈 줄 뒤 본문. 2/2 = 그 원고의 네이버 주소 */
+async function readBlog(d) {
+  const f = path.join(ROOT, 'content', 'threads', 'blog', `${d}.md`);
+  if (!fs.existsSync(f)) return [];
+  const { fetchPostList, readMyBlogId, normTitle } = await import('../lib/naver-related.mjs');
+  const blogId = readMyBlogId(path.join(ROOT, 'content', 'research', 'my-blog.txt'));
+  const list = await fetchPostList(blogId, { pages: 10 });
+  const parts = fs.readFileSync(f, 'utf8').replace(/\r/g, '').split(/^## \d+\s*$/m).slice(1);
+  const out = [];
+  for (const p of parts) {
+    const [head, ...rest] = p.trim().split(/\n\s*\n/);
+    const meta = {}; for (const l of head.split('\n')) { const m = l.match(/^([^:：]+)[:：]\s*(.*)$/); if (m) meta[m[1].trim()] = m[2].trim(); }
+    const slug = meta['원고'] || '';
+    const pf = ['posts', path.join('threads', 'blog', 'src')].map((x) => path.join(ROOT, 'content', x, `${slug}.md`)).find((x) => fs.existsSync(x));
+    const title = meta['제목'] || (pf ? ((fs.readFileSync(pf, 'utf8').match(/^title:\s*(.+)$/m) || [])[1] || '').trim() : '');
+    const hit = title && list.find((x) => normTitle(x.title) === normTitle(title));
+    out.push({ date: d, time: meta['시각'], topic: meta['태그'] || '', text: rest.join('\n\n').trim(), reply: hit ? `https://blog.naver.com/${blogId}/${hit.logNo}` : '', noLink: !hit, slug, title });
+  }
+  return out.filter((x) => /^\d{2}:\d{2}$/.test(x.time || '') && x.text);
 }
 
 const marksFile = (d) => (MARKS ? path.join(MARKS, `${d}.tsv`) : '');
@@ -93,12 +116,15 @@ async function discard(page) {
 async function scheduleOne(ctx, it) {
   const tag = `${it.date} ${it.time}`;
   const when = Date.parse(`${it.date}T${it.time}:00+09:00`);
-  if (when - Date.now() < 30 * 60000) return { ok: false, why: '시각이 30분 안쪽이거나 지났어요' };
+  if (when - Date.now() < 30 * 60000) return { ok: true, skip: true, why: '시각이 30분 안쪽이거나 지나 건너뜀' };
   const page = await ctx.newPage();
   try {
     await page.setViewportSize({ width: 1280, height: 900 }).catch(() => {});
     await page.goto('https://www.threads.com/', { waitUntil: 'domcontentloaded', timeout: 60000 });
     await sleep(5000);
+    // 다른 계정으로 로그인돼 있으면 걸지 않는다 (2026-12-03)
+    const mine = await page.evaluate(() => [...document.querySelectorAll('a')].filter((x) => /^\/@/.test(x.getAttribute('href') || '') && (x.innerText.trim() === '프로필' || [...x.querySelectorAll('title')].some((t) => t.textContent === '프로필'))).map((x) => x.getAttribute('href')));
+    if (!mine.includes(`/@${opt('--account', '___sd.eyo')}`)) return { ok: false, why: `로그인 계정이 달라요 (${mine[0] || '로그인 안 됨'})` };
     if (!(await clickText(page, /^새로운 스레드$/))) return { ok: false, why: "'새로운 스레드' 버튼 못 찾음" };
     await sleep(1500);
     const dlg = page.locator('[role="dialog"]').first();
@@ -144,7 +170,8 @@ async function scheduleOne(ctx, it) {
       if (norm(await b2.innerText().catch(() => '')) !== norm(it.reply)) { await shot(page, `${it.time.replace(':', '')}-reply-mismatch`); await discard(page); return { ok: false, why: '2/2 글이 원고와 달라요' }; }
       if (norm(await boxes.nth(0).innerText().catch(() => '')) !== norm(it.text)) { await discard(page); return { ok: false, why: '1/2 글이 바뀌었어요' }; }
       const fin = dlg.locator('input[type="file"]');
-      const nf = await fin.count();
+      const nf = it.image ? await fin.count() : -1;
+      if (nf === -1) { await sleep(3000); await shot(page, `${it.time.replace(':', '')}-link`); } else {
       if (!nf) { await discard(page); return { ok: false, why: '사진 칸 못 찾음' }; }
       await fin.nth(nf - 1).setInputFiles(it.image);
       await sleep(4000);
@@ -158,6 +185,7 @@ async function scheduleOne(ctx, it) {
       }).catch(() => null);
       await shot(page, `${it.time.replace(':', '')}-image`);
       if (!placed || placed.below2 !== 1 || placed.between !== 0) { await discard(page); return { ok: false, why: `배너가 2/2 에만 붙었는지 확인 안 됨 ${JSON.stringify(placed)}` }; }
+      }
     }
 
     if (!(await clickText(dlg, /^더 보기$/))) { await discard(page); return { ok: false, why: "'더 보기' 못 찾음" }; }
@@ -216,6 +244,7 @@ async function scheduleOne(ctx, it) {
     const still = await page.locator('[role="dialog"]').first().isVisible().catch(() => false);
     if (still) return { ok: false, why: '예약 버튼 뒤에도 창이 남아 있어요 — 화면 확인 필요', info };
     mark(it);
+    try { fs.utimesSync(LOCK, new Date(), new Date()); } catch { /* 없음 */ }
     return { ok: true, info };
   } finally {
     await page.close().catch(() => {});
@@ -223,17 +252,30 @@ async function scheduleOne(ctx, it) {
   }
 }
 
+// 두 번 동시에 돌면 같은 글이 두 번 걸린다 — 30분 안의 잠금이 있으면 쉰다 (2026-12-03)
+const LOCK = path.join(ROOT, 'dumps', 'threads-web.lock');
+fs.mkdirSync(path.dirname(LOCK), { recursive: true });
+if (fs.existsSync(LOCK) && Date.now() - fs.statSync(LOCK).mtimeMs > 30 * 60000) fs.unlinkSync(LOCK);
+try { fs.writeFileSync(LOCK, String(process.pid), { flag: 'wx' }); } catch { log('다른 예약 작업이 도는 중 — 쉼'); process.exit(0); }
+process.on('exit', () => { try { fs.unlinkSync(LOCK); } catch { /* 이미 없음 */ } });
 let browser;
 const result = [];
 try {
   browser = await chromium.connectOverCDP(CDP);
   const ctx = browser.contexts()[0];
-  for (const d of (result.some((r) => !r.ok) || (DRY && insSpec.length)) ? [] : dates) {
+  const jobs = [...dates.map((d) => ['daily', d]), ...blogDates.map((d) => ['blog', d])];
+  for (const [kind, d] of (result.some((r) => !r.ok) || (DRY && insSpec.length)) ? [] : jobs) {
     const only = opt('--only', '');
-    const items = readDaily(d).filter((x) => !only || x.time === only);
-    log(`${d} 일상 ${items.length}편`);
+    const items = (kind === 'blog' ? await readBlog(d) : readDaily(d)).filter((x) => !only || x.time === only);
+    log(`${d} ${kind === 'blog' ? '블로그 유입' : '일상'} ${items.length}편`);
+    const chk = kind === 'blog' ? (await import('./blog-set.mjs')).checkSet : (await import('./daily-set.mjs')).checkDaily;
+    const setFile = path.join(ROOT, 'content', 'threads', kind, `${d}.md`);
+    if (!fs.existsSync(setFile)) continue;
+    const errs = chk(setFile).errors;
+    if (errs.length) { log(`  ✗ 검사 불통과 — 걸지 않음: ${errs[0]}`); result.push({ date: d, ok: false, why: errs[0] }); continue; }
     for (const it of items) {
       if (marked(it)) { log(`  ${it.time} 이미 예약됨`); result.push({ ...it, ok: true, skip: true }); continue; }
+      if (it.noLink) { log(`  ${it.time} 아직 네이버에 공개 안 됨 — 다음에`); continue; }
       let r;
       try { r = await scheduleOne(ctx, it); } catch (e) { r = { ok: false, why: String(e.message || e).split('\n')[0] }; }
       log(`  ${r.ok ? '✓' : '✗'} ${it.time} ${it.text.split('\n')[0].slice(0, 20)}${r.dry ? ' (시험)' : ''}${r.why ? ' — ' + r.why : ''}${r.info ? ' ' + JSON.stringify(r.info) : ''}`);

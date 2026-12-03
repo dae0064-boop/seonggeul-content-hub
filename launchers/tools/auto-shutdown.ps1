@@ -37,7 +37,7 @@ if (-not $Test -and $away) { Log "집 비움 모드 ($($away.ToString('M월 d일
 
 # 같은 PC 에서 다른 발행 작업이 돌고 있으면 끄지 않는다 (나를 부른 auto-day.cmd 는 뺀다)
 $parent = (Get-CimInstance Win32_Process -Filter "ProcessId=$PID").ParentProcessId
-$pat = 'auto-day\.cmd|draft-day\.ps1|tistory-day\.ps1|reserve-tomorrow|post-images\.mjs|publish-naver\.mjs|publish-tistory\.mjs'
+$pat = 'auto-day\.cmd|reserve-dates\.ps1|chulgeo-day\.ps1|ent-day\.ps1|draft-day\.ps1|tistory-day\.ps1|reserve-tomorrow|post-images\.mjs|publish-naver\.mjs|publish-tistory\.mjs'
 $busy = Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -ne $PID -and $_.ProcessId -ne $parent -and $_.CommandLine -and $_.CommandLine -match $pat }
 if ($busy -and -not $Test) { Log '다른 발행 작업이 아직 돌고 있어 PC 를 끄지 않습니다.' 'Yellow'; exit 0 }
 

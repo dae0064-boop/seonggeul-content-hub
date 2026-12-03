@@ -15,7 +15,7 @@ export const PHOTOS = [3, 4];                  // 실제 사진(kind: photo) 장
 export const PHOTOS_FROM = '2026-12-03';      // 이 날짜 원고부터 실제 사진 규칙
 export const STILLS_MAX = 3;                   // 방송사 장면 사진은 3장까지 (인용 — 글이 주인공)
 export const CARDS = [1, 2];                   // 정보 카드 장수
-export const CHARS = [900, 1400];              // 본문 공백 제외
+export const CHARS = [1200, 1600];             // 본문 공백 제외 — 2026-12-03 사용자 "글자수가 너무 짧다" → 900~1,400 에서 올림
 export const HEADS = [5, 6];                   // 소제목 수 (그림 2~6 이 소제목 바로 다음)
 
 /** 글 전체 빛·분위기 — 계획서 "mood" */

@@ -19,7 +19,9 @@ export const DAILY_SLOTS = ['07:00', '12:30', '18:30', '23:00'];
 export const DAILY_SLOTS6 = ['07:00', '08:30', '12:30', '18:30', '19:30', '23:00'];
 // 2026-11-05 사용자 "6편으로 줄이고 주제 태그" (스레드 노출 0 — 새 계정이 하루 12편): 11/6 묶음부터 일상 4편 07:00 · 08:30 · 12:30 · 19:30 (18:30 퇴근길·23:00 마무리 뺌)
 export const DAILY_SLOTS4 = ['07:00', '08:30', '12:30', '19:30'];
-export const dailySlots = (date) => (date >= '2026-11-06' ? DAILY_SLOTS4 : date >= '2026-11-05' ? DAILY_SLOTS6 : date === '2026-11-04' ? ['07:00', '12:30', '18:30', '19:30', '23:00'] : date >= '2026-11-04' ? DAILY_SLOTS : DAILY_SLOTS_OLD);
+// 2026-12-03 사용자 "21:30으로 옮겨줘" (12:30 조회 중앙값 26 — 가장 낮음): 12/4 묶음부터
+export const DAILY_SLOTS5 = ['07:00', '08:30', '19:30', '21:30'];
+export const dailySlots = (date) => (date === '2026-12-03' ? ['19:30'] : /* 2026-12-03 저녁부터 다시 시작 */ date >= '2026-12-04' ? DAILY_SLOTS5 : date >= '2026-11-06' ? DAILY_SLOTS4 : date >= '2026-11-05' ? DAILY_SLOTS6 : date === '2026-11-04' ? ['07:00', '12:30', '18:30', '19:30', '23:00'] : date >= '2026-11-04' ? DAILY_SLOTS : DAILY_SLOTS_OLD);
 const MIN_CHARS = 30; // 2026-11-04 사용자 "이런식으로, 너무 짧게는 쓰지 말고" (daily.md ✍) — 그 전 같은 날 15자
 const MAX_CHARS = 250;
 const MAX_LINE = 26;
@@ -107,6 +109,20 @@ export function checkDaily(file) {
       if (hit) errors.push(`[${it.no}] 주제 "${t}" — ${hit.f} 에 썼습니다. 7일 안에는 다른 주제로 (daily.md 🔀).`);
       if (/러닝|달리기/.test(t) && ++runs > 2) errors.push(`[${it.no}] 러닝 글이 7일 안에 ${runs}편 — 주 2편까지 (daily.md 🔀).`);
     }
+  }
+  // 2026-12-02 사용자 "말투가 너무 AI 같아" — 응원 공식 금지, 같은 끝맺음 2편까지, 질문 2편 이상 (daily.md 🔥)
+  if (day >= '2026-12-03') {
+    const ends = {};
+    for (const it of items) {
+      const b = (it.body || '').trim();
+      const m = b.match(/다들\s*(힘내|수고|고생)|오늘도\s*다들|힘내자|수고했다/);
+      if (m) errors.push(`[${it.no}] "${m[0]}" — 응원 공식 문구는 쓰지 않습니다 (daily.md 🔥).`);
+      const e = /[ㅋㅎ]+$/.test(b) ? 'ㅋㅋ' : /(\.\.|…)$/.test(b) ? '..' : /\?$/.test(b) ? '?' : '';
+      if (e) ends[e] = (ends[e] || 0) + 1;
+      if (!it['태그']) errors.push(`[${it.no}] '태그:' 줄이 없습니다 (직장인·일상·겨울처럼 넓은 말).`);
+    }
+    for (const [e, n] of Object.entries(ends)) if (n > 2) errors.push(`"${e}" 로 끝나는 글이 ${n}편 — 2편까지.`);
+    if (items.length >= 4 && items.filter((it) => /\?/.test(it.body || '')).length < 2) errors.push('질문이 든 글이 2편보다 적습니다.');
   }
   return { errors, notes, items };
 }
