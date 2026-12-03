@@ -1196,7 +1196,8 @@ async function setAiUsage(page, editor) {
       else if (known) on = false; // 알려진 단추에 켜짐 표시(클래스·aria)가 없으면 꺼진 것으로 본다 — 누른 뒤 다시 읽어 확인한다
       scope.setAttribute('data-sg-ai', String(i));
       const r = scope.getBoundingClientRect();
-      return { i, found: true, on, known, cls, visible: r.width > 0 && r.height > 0, html: wrap.outerHTML.slice(0, 300) };
+      // 2026-12-03: 12/2 14:35 실행부터 20편 모두 '상태 못 읽음' — 로그에 단추 앞부분만 남아 속을 못 봤다 → 단추 자체의 속(html)을 남긴다
+      return { i, found: true, on, known, cls, visible: r.width > 0 && r.height > 0, html: wrap.outerHTML.slice(0, 300), inner: scope.outerHTML.slice(0, 400) };
     });
   }).catch(() => []);
   const first = await read();
@@ -1215,16 +1216,26 @@ async function setAiUsage(page, editor) {
     await loc.hover({ force: true }).catch(() => {});
     await loc.click({ timeout: 4000 }).catch(() => loc.click({ force: true, timeout: 4000 }).catch(() => {}));
     await sleep(600);
-    const again = (await read())[r.i];
+    let again = (await read())[r.i];
+    if (again && again.on !== true) {
+      // 단추가 눌림을 안 받으면(12/2~ 모양이 바뀐 듯) 감싼 칸·글자를 눌러 본다
+      for (const sel of ['.se-set-ai-mark-button-text', '.se-set-ai-mark-button']) {
+        const alt = editor.locator('.se-component.se-image').nth(r.i).locator(sel).first();
+        await alt.click({ timeout: 3000 }).catch(() => alt.click({ force: true, timeout: 3000 }).catch(() => {}));
+        await sleep(600);
+        again = (await read())[r.i];
+        if (again && again.on === true) break;
+      }
+    }
     if (again && again.on === true) { res.turned++; res.on++; }
     else {
       res.unknown++;
       // 클래스가 바뀌었는데 켜짐 표시를 못 읽은 경우: 다음에 고칠 수 있게 바뀐 모양을 남긴다
-      if (again && again.cls !== r.cls && !res.after) res.after = again.html;
+      if (again && !res.after) res.after = again.inner || again.html;
     }
   }
   await page.keyboard.press('Escape').catch(() => {});
-  if (res.unknown || res.missing) { await dump(page, 'ai-toggle'); res.sample = first.find((r) => r.found && r.on !== true)?.html || ''; }
+  if (res.unknown || res.missing) { await dump(page, 'ai-toggle'); const f = first.find((r) => r.found && r.on !== true); res.sample = f?.inner || f?.html || ''; }
   return res;
 }
 
@@ -2052,7 +2063,7 @@ async function main() {
     // ---- 그림마다 'AI 활용 설정' 켜기 (2026-11-14 사용자)
     if (report.image.ok) {
       const ai = await setAiUsage(page, editor);
-      log(`AI 활용 설정: 그림 ${ai.total}장 중 켜짐 ${ai.on} (이번에 켬 ${ai.turned})${ai.unknown ? ` · 상태 못 읽음 ${ai.unknown}` : ''}${ai.missing ? ` · 스위치 못 찾음 ${ai.missing}` : ''}${ai.sample ? ` · 모양: ${ai.sample.replace(/\s+/g, ' ').slice(0, 160)}` : ''}${ai.after ? ` · 누른 뒤: ${ai.after.replace(/\s+/g, ' ').slice(0, 200)}` : ''}`);
+      log(`AI 활용 설정: 그림 ${ai.total}장 중 켜짐 ${ai.on} (이번에 켬 ${ai.turned})${ai.unknown ? ` · 상태 못 읽음 ${ai.unknown}` : ''}${ai.missing ? ` · 스위치 못 찾음 ${ai.missing}` : ''}${ai.sample ? ` · 모양: ${ai.sample.replace(/\s+/g, ' ').slice(0, 400)}` : ''}${ai.after ? ` · 누른 뒤: ${ai.after.replace(/\s+/g, ' ').slice(0, 200)}` : ''}`);
       if (ai.on < ai.total) manual.push(`그림 ${ai.total - ai.on}장의 'AI 활용 설정' 켜기 (자동으로 못 켬)`);
     }
     // ---- 인용구 위, 그림 위·아래 빈 줄 지우기 (사용자 지시 2026-10-02)

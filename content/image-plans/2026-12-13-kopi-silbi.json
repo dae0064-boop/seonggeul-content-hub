@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-13-kopi-silbi",
+ "title": "아이가 겨울밤마다 코피를 흘린다면, 코피 실비 이렇게 챙겨요",
+ "source": "12/13(일) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "동네 이비인후과 진료실에서 엄마 무릎에 앉은 초등학생 아이가 진료를 받는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bright neighborhood ear-nose-throat clinic room. A Korean mother in her 30s holding her elementary school child on her lap, both listening to a doctor who gently looks at the child's nose with a small penlight. Keep the top fifth of the image as softly blurred or plain background (a title band goes there). Lighting: bright clear daylight, high key. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "30대 엄마와 초등학생 아이",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "코피 실비\n아이도 될까?"
+   },
+   "anchor": "penlight"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "코피 실비 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "코피 실비",
+    "title": "코피 잦은 날\n뭐 챙겨?",
+    "ask": "병원비 되나"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 소파에서 엄마가 아이 보험 증권 서류를 펼쳐 보는 모습",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean mother in her 30s sitting on a sofa, calmly reading blank insurance policy papers while her child plays with blocks nearby. Background: a warm living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a warm living room in the evening",
+   "anchor": "policy papers"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁 위에 약봉투와 병원 영수증을 날짜별로 나란히 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a kitchen table. White medicine envelopes and blank clinic receipts arranged in rows by date next to a small desk calendar. Background: a light wooden kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a kitchen table",
+   "bg": "a light wooden kitchen table",
+   "anchor": "desk calendar"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 엄마가 약봉투를 받고 아이가 옆에 서 있는 모습",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean mother in her 30s receiving a medicine envelope from a pharmacist while her child in a winter coat stands beside her holding her hand. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 가습기가 켜진 아이 방에서 엄마가 아이에게 이불을 덮어 주는 모습",
+   "prompt": "Camera and composition: medium shot in a child bedroom. A Korean mother in her 30s tucking a blanket over her sleepy child in bed, a small humidifier softly misting on the nightstand. Background: a cozy child bedroom with warm lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a child bedroom",
+   "bg": "a cozy child bedroom with warm lamp light",
+   "anchor": "humidifier"
+  }
+ ]
+}
