@@ -87,6 +87,12 @@ if (-not (CdpUp)) {
 # ---- 3) 예약 시각 고르기 + 발행
 $slots = @('11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00') | ForEach-Object { [datetime]::ParseExact("$Date $_", 'yyyy-MM-dd HH:mm', $null) }
 $taken = New-Object System.Collections.ArrayList
+# 2026-12-03 — 12/7 원고가 두 번에 나눠 예약되며(12/2 밤 3편, 12/3 낮 7편) 11·12·13시에 두 편씩 겹쳤다.
+# 그날 이미 예약한 글의 처리 표시(.done)에 적힌 시각을 먼저 '쓴 자리'로 넣는다
+Get-ChildItem $lockDir -Filter "$Date-*.done" -ErrorAction SilentlyContinue | ForEach-Object {
+  $m = [regex]::Match((Get-Content $_.FullName -Raw -Encoding UTF8), '예약발행 (\d{4}-\d{2}-\d{2} \d{2}:\d{2})')
+  if ($m.Success) { try { [void]$taken.Add([datetime]::ParseExact($m.Groups[1].Value, 'yyyy-MM-dd HH:mm', $null)) } catch {} }
+}
 function NextSlot {
   $earliest = (Get-Date).AddMinutes(30)
   foreach ($t in $slots) { if ($t -ge $earliest -and -not ($taken -contains $t)) { return $t } }
