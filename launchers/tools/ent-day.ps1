@@ -110,7 +110,10 @@ foreach ($p in $posts) {
     $want = $null
     try { $want = [datetime]::ParseExact((Get-Content $p.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt, 'yyyy-MM-dd HH:mm', $null) } catch {}
     $slot = $null
-    if ($wantOf.ContainsKey($slug)) { try { $w0 = [datetime]::ParseExact($wantOf[$slug], 'yyyy-MM-dd HH:mm', $null); if ($w0 -ge (Get-Date).AddMinutes(30) -and $w0.ToString('yyyy-MM-dd') -eq $Date -and (Free $w0)) { $slot = $w0 } } catch {} }
+    # 원고 publish_at 이 비어 있으면 그 시각이 먼저 (시각을 바꾸려고 원고를 고친 경우), 아니면 다시 예약 전 원래 시각, 그다음 빈자리
+    $early = (Get-Date).AddMinutes(30)
+    if ($want -and $want -ge $early -and $want.ToString('yyyy-MM-dd') -eq $Date -and (Free $want)) { $slot = $want }
+    if (-not $slot -and $wantOf.ContainsKey($slug)) { try { $w0 = [datetime]::ParseExact($wantOf[$slug], 'yyyy-MM-dd HH:mm', $null); if ($w0 -ge (Get-Date).AddMinutes(30) -and $w0.ToString('yyyy-MM-dd') -eq $Date -and (Free $w0)) { $slot = $w0 } } catch {} }
     if (-not $slot) { $slot = PickSlot $want }
     if (-not $slot) { Say '  오늘 남은 예약 자리가 없어 내일로 넘깁니다' 'Yellow'; $result += [pscustomobject]@{ 글 = $slug; 결과 = '내일로' }; continue }
     $when = $slot.ToString('yyyy-MM-dd HH:mm')

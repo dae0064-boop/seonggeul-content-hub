@@ -39,10 +39,12 @@ if (Test-Path $erq) {
     $el = @(Get-Content $erq -Encoding UTF8 | ForEach-Object { $_.Trim() } | Where-Object { $_ })
     Remove-Item $erq -Force
     $ed = ($el[0] -replace '[^0-9\-]', '')
-    $es = (($el | Select-Object -Skip 1 | ForEach-Object { $_ -replace '[^0-9A-Za-z\-]', '' } | Where-Object { $_ }) -join ',')
+    $es = (($el | Select-Object -Skip 1 | Where-Object { $_ -notmatch '원고\s*시각' } | ForEach-Object { $_ -replace '[^0-9A-Za-z\-]', '' } | Where-Object { $_ }) -join ',')
     git -C $repo pull -q --ff-only 2>$null
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
-    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'ent-redo.ps1')`"", '-Date', $ed, '-Slugs', $es
+    $ea = @('-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'ent-redo.ps1')`"", '-Date', $ed, '-Slugs', $es)
+    if ($el -match '원고\s*시각') { $ea += '-UseDraftTime' }  # 요청 파일에 '원고 시각' 줄이 있으면 원고 publish_at 시각으로
+    Start-Detached powershell.exe -ArgumentList $ea
   } catch { }
 }
 # 2026-11-14 사용자 "스레드도 예약발행이 가능해, 확인해 보고 20일까지 예약": threads-probe-request.txt → 스레드 웹 글쓰기 창의 '예약' 화면을 살펴보기만(올리지 않음) → Drive threads-web\<시각>
