@@ -48,7 +48,11 @@ foreach ($s in $rows) {
 }
 Say "지운 예약 글 $($rows.Count)편 — .done 지움, 같은 그림으로 빈 시각에 다시 예약 시작"
 Share
-& (Join-Path $PSScriptRoot 'chulgeo-day.ps1') -Date $Date 2>&1 | Select-Object -Last 25 | ForEach-Object { Say "  $_" }
+# 날짜를 쉼표로 여러 개 줄 수 있다 (2026-12-03 사용자 "12/4, 12/5 도 시각 옮겨줘") — 날짜마다 그날 빈 시각에 다시 예약
+foreach ($d in @($Date -split ',' | Where-Object { $_ })) {
+  Say "$d 다시 예약 (chulgeo-day -Date $d)"
+  & (Join-Path $PSScriptRoot 'chulgeo-day.ps1') -Date $d 2>&1 | Select-Object -Last 25 | ForEach-Object { Say "  $_" }
+}
 $left = 0; foreach ($s in $rows) { if ($drive -and -not (Test-Path (Join-Path $drive "ClaudeWorkspace\run-locks\chulgeo\$s.done"))) { $left++ } }
 Say "끝 — 다시 예약 $($rows.Count - $left)/$($rows.Count)편"
 Share
