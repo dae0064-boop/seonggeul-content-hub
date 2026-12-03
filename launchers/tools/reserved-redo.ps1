@@ -32,7 +32,7 @@ if ($SkipDelete) {
   Set-Content -Path (Join-Path $out 'deleted.tsv') -Value $lines -Encoding UTF8
   Say "지우기 건너뜀 (사용자가 직접 지움) — 원고 $(@($lines).Count)편 다시 예약"
 } else {
-& node scripts\naver-reserved.mjs $blog --delete --dates $Dates --out $out 2>&1 | ForEach-Object { Say $_ }
+& node scripts\naver-reserved.mjs $blog --delete --all-dups --dates $Dates --out $out 2>&1 | ForEach-Object { Say $_ }
 }
 $tsv = Join-Path $out 'deleted.tsv'
 $rows = @(); if (Test-Path $tsv) { $rows = @(Get-Content $tsv -Encoding UTF8 | Where-Object { $_ } | ForEach-Object { $c = $_ -split "`t"; [pscustomobject]@{ Date = $c[0]; Slug = $c[1] } }) }

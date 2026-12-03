@@ -23,6 +23,9 @@ if (Test-Path $rlq) { try {
 } catch { } }
 # 같은 날 사용자 "모두 수정해": reserved-redo-request.txt (첫 줄 = 날짜들, 쉼표) → 예약 글 지우고 새 그림으로 다시 예약. 오래 걸려 따로 띄운다(작업 시간 제한에 같이 꺼지지 않게)
 $rrq = Join-Path $ws 'reserved-redo-request.txt'
+# 2026-12-03: 새 이름 reserved-redo2-request.txt — 둘째 줄 옵션을 읽는 이 판에서만 처리 (옛 지킴이가 옵션 없이 집어 가 두 번 예약된 일 때문)
+$rrq2 = Join-Path $ws 'reserved-redo2-request.txt'
+if ((Test-Path $rrq2) -and -not (Get-ChildItem (Join-Path $ws 'run-locks') -Recurse -Filter 'running-*.lock' -ErrorAction SilentlyContinue | Where-Object { ((Get-Date) - $_.LastWriteTime).TotalMinutes -lt 20 })) { $rrq = $rrq2 }
 if (Test-Path $rrq) {
   try {
     $rl = @(Get-Content $rrq -Encoding UTF8)
