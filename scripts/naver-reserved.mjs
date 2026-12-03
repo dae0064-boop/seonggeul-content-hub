@@ -23,6 +23,8 @@ const OUT = opt('--out', 'dumps/reserved-look');
 //   한 편 먼저 지우고 목록을 다시 읽어 그 글만 사라졌는지 확인 → 맞을 때만 나머지. 지운 원고는 deleted.tsv (날짜·슬러그·제목)
 const LIST = argv.includes('--list') || argv.includes('--delete');
 const DELETE = argv.includes('--delete');
+// --all-dups (2026-12-03): 같은 제목이 두 번 예약돼 있으면 둘 다 지운다 (12/6·12/7 이 옛 지킴이 때문에 지우지 않고 다시 예약돼 두 번씩 걸림)
+const ALL_DUPS = argv.includes('--all-dups');
 const DATES = (opt('--dates', '') || '').split(',').filter(Boolean);
 const CDP = opt('--cdp', 'http://localhost:9222');
 if (!id) { console.log('사용법: node scripts/naver-reserved.mjs <블로그 아이디> --look [--out 폴더]'); process.exit(1); }
@@ -112,19 +114,19 @@ async function openReserveList(page, tag) {
   return { ed, rows: list, cnt };
 }
 /** 목록에서 제목이 같은 줄의 '삭제' 단추를 누르고 확인한다. 성공하면 true */
-async function deleteOne(page, ed, title) {
+async function deleteOne(page, ed, title, many = false) {
   const key = normT(title).slice(0, 22);
   page.once('dialog', (d) => { log(`  확인 창: ${d.message().slice(0, 60)} → 확인`); d.accept().catch(() => {}); });
   let ok = '줄 0개';
   for (const sc of [...new Set([ed, page.mainFrame()])]) {
-  ok = await sc.evaluate((key) => {
+  ok = await sc.evaluate(([key, many]) => {
     const norm = (t) => String(t || '').replace(/\s+/g, '').replace(/[·,.?!()（）]/g, '');
     const items = [...document.querySelectorAll('li, [class*="item"], tr')].filter((e) => e.offsetParent && norm(e.innerText).includes(key) && !e.querySelector('li, [class*="item"]'));
-    if (items.length !== 1) return `줄 ${items.length}개`;
+    if (items.length !== 1 && !(many && items.length > 1)) return `줄 ${items.length}개`;
     const del = [...items[0].querySelectorAll('button, a, [role="button"]')].find((b) => /삭제|delete|remove/i.test((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '') + ' ' + (b.className || '')));
     if (!del) return '삭제 단추 없음';
     del.click(); return 'ok';
-  }, key).catch((e) => `오류 ${e.message}`);
+  }, [key, many]).catch((e) => `오류 ${e.message}`);
   if (ok !== '줄 0개') break;
   }
   if (ok !== 'ok') { log(`  ✖ ${title.slice(0, 30)} — ${ok}`); return false; }
@@ -158,6 +160,29 @@ async function main() {
       for (const r of rows) log(`    목록: ${r.text}`);
       if (!DELETE || !found.length) { log(DELETE ? '지울 글이 목록에 없어 멈춤' : '읽기만 끝'); return; }
       const deleted = [];
+      if (ALL_DUPS) {
+        // 제목마다 목록에서 사라질 때까지 지운다 (한 번에 한 줄, 다시 열어 센다). 첫 제목 뒤 다른 원고가 사라졌으면 멈춤
+        for (const [k, w] of found.entries()) {
+          for (let t = 0; t < 4; t++) {
+            ({ ed, rows } = await openReserveList(page, `15-dup-${k}-${t}`));
+            const n = cntOf(rows, w.title);
+            if (!n) break;
+            log(`  ${w.title.slice(0, 30)} — 남은 ${n}개, 하나 지움`);
+            if (!(await deleteOne(page, ed, w.title, true))) break;
+          }
+          ({ ed, rows } = await openReserveList(page, `16-check-${k}`));
+          if (cntOf(rows, w.title)) { log(`  ✖ 아직 남음: ${w.title}`); continue; }
+          deleted.push(w);
+          if (k === 0) {
+            const lost = found.filter((x) => x !== w && !has(rows, x.title));
+            if (lost.length) { log(`✖ 확인 실패 — 다른 글 ${lost.length}편이 사라짐 → 멈춤`); break; }
+            log(`✅ 시험 1편(복사본 포함) 지움 확인: ${w.title}`);
+          }
+        }
+        fs.writeFileSync(path.join(OUT, 'deleted.tsv'), deleted.map((w) => `${w.date}\t${w.slug}\t${w.title}`).join('\n') + (deleted.length ? '\n' : ''));
+        log(`끝(복사본 포함): 지움 ${deleted.length}/${found.length}편`);
+        return;
+      }
       // 1) 한 편 시험
       const first = found[0];
       if (!(await deleteOne(page, ed, first.title))) { log('✖ 첫 편을 지우지 못해 멈춤 — 캡처 확인'); await dump(page, '11-fail'); return; }
