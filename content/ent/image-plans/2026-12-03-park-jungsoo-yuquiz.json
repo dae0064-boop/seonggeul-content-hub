@@ -33,9 +33,14 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "유퀴즈 박정수 정을영 작업실",
+            "query": "유퀴즈 박정수",
             "must": [
+              "유퀴즈",
               "박정수"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN"
             ]
           },
           "owner": "tvN",
@@ -76,9 +81,14 @@
       "photo": {
         "still": {
           "youtube_search": {
-            "query": "유퀴즈 정경호 정을영",
+            "query": "유퀴즈 정경호",
             "must": [
+              "유퀴즈",
               "정경호"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN"
             ]
           },
           "owner": "tvN",
