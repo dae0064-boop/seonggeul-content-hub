@@ -25,11 +25,17 @@ if (Test-Path $rlq) { try {
 $rrq = Join-Path $ws 'reserved-redo-request.txt'
 if (Test-Path $rrq) {
   try {
-    $dates = ((Get-Content $rrq -Encoding UTF8 | Select-Object -First 1) -replace '[^0-9,\-]', '')
+    $rl = @(Get-Content $rrq -Encoding UTF8)
+    $dates = (($rl | Select-Object -First 1) -replace '[^0-9,\-]', '')
+    $opts = ($rl | Select-Object -Skip 1) -join ' '
     Remove-Item $rrq -Force
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
     $ps1 = Join-Path $PSScriptRoot 'reserved-redo.ps1'
-    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$ps1`"", '-Dates', $dates, '-SkipDelete'
+    # 둘째 줄 (2026-12-03): 'delete' = 예약 글을 먼저 지움(없으면 사용자가 지운 것으로 보고 -SkipDelete), 'keep-images' = 그림 그대로
+    $a = @('-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$ps1`"", '-Dates', $dates)
+    if ($opts -notmatch 'delete') { $a += '-SkipDelete' }
+    if ($opts -match 'keep-images') { $a += '-KeepImages' }
+    Start-Detached powershell.exe -ArgumentList $a
   } catch { }
 }
 # 2026-12-03 사용자 "연예 블로그 남은 3편도 다시 예약해줘": ent-redo-request.txt (첫 줄 = 날짜, 다음 줄들 = 슬러그) → 연예 블로그 예약 글 지우고 새 그림으로 다시 예약
