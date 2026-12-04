@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-05-hwanginyeop-namjihyun-183hz",
+  "brand": "연예",
+  "mood": "studio",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 황인엽 드라마 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "조립식 가족 황인엽",
+            "must": [
+              "조립식 가족",
+              "황인엽"
+            ],
+            "channels": [
+              "JTBC Drama",
+              "JTBC",
+              "JTBC Entertainment"
+            ]
+          },
+          "owner": "JTBC",
+          "program": "조립식 가족"
+        }
+      },
+      "scene": "a bright fashion showroom with clothing racks",
+      "prompt": "Scene: a bright fashion showroom with clothing racks Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "8년 전 사수\n이젠 옆 팀장",
+        "look": "band",
+        "theme": "plum",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "남지현 드라마 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너 남지현 한유리",
+            "must": [
+              "굿파트너",
+              "남지현"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너"
+        }
+      },
+      "scene": "a modern office with glass partitions and soft daylight",
+      "prompt": "Scene: a modern office with glass partitions and soft daylight Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 두 사람의 역할",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "두 사람의 역할",
+        "items": [
+          "황인엽: 남성복팀 팀장 백선호",
+          "남지현: 여성복팀 팀장 고은영",
+          "8년 전 사수와 부사수"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "놀아주는 여자 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "놀아주는 여자 하이라이트",
+            "must": [
+              "놀아주는 여자"
+            ],
+            "channels": [
+              "JTBC Drama",
+              "JTBC"
+            ]
+          },
+          "owner": "JTBC",
+          "program": "놀아주는 여자"
+        }
+      },
+      "scene": "a design studio table with fabric swatches and sketches",
+      "prompt": "Scene: a design studio table with fabric swatches and sketches Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 방송 정보",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "찐한 고백 한눈에",
+        "items": [
+          [
+            "327만회",
+            "원작 웹소설",
+            "누적 다운로드"
+          ],
+          [
+            "9.93점",
+            "웹소설 평점",
+            "독자 평가"
+          ],
+          [
+            "2027",
+            "하반기",
+            "ENA 방송"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "옷걸이에 걸린 새 시즌 옷과 밝은 쇼룸",
+      "scene": "new season clothes hanging on a rack in a bright showroom",
+      "prompt": "Scene: new season clothes hanging on a rack in a bright showroom Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}

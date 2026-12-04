@@ -1,0 +1,130 @@
+{
+  "slug": "2026-12-05-lovelyz-jin-wedding",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 러블리즈 진 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "러블리즈 음악중심 진",
+            "must": [
+              "음악중심",
+              "러블리즈"
+            ],
+            "channels": [
+              "MBCkpop",
+              "MBC",
+              "MBCentertainment"
+            ]
+          },
+          "owner": "MBC",
+          "program": "쇼! 음악중심"
+        }
+      },
+      "scene": "a bright concert stage with soft pink spotlights and confetti on the floor",
+      "prompt": "Scene: a bright concert stage with soft pink spotlights and confetti on the floor Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "열아홉 데뷔\n어느덧 신부",
+        "look": "band",
+        "theme": "rose",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "러블리즈 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "러블리즈 Destiny 인기가요",
+            "must": [
+              "인기가요",
+              "러블리즈"
+            ],
+            "channels": [
+              "SBS KPOP",
+              "SBS",
+              "SBS Entertainment"
+            ]
+          },
+          "owner": "SBS",
+          "program": "인기가요"
+        }
+      },
+      "scene": "an empty music show stage with pastel lights",
+      "prompt": "Scene: an empty music show stage with pastel lights Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 손편지 속 세 가지",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "진의 손편지 속 세 가지",
+        "items": [
+          "열아홉 데뷔 시절 회상",
+          "남편은 비연예인",
+          "예쁘게 살겠다는 약속"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "러블리즈 데뷔 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "러블리즈 Ah-Choo 음악중심",
+            "must": [
+              "음악중심",
+              "러블리즈"
+            ],
+            "channels": [
+              "MBCkpop",
+              "MBC",
+              "MBCentertainment"
+            ]
+          },
+          "owner": "MBC",
+          "program": "쇼! 음악중심"
+        }
+      },
+      "scene": "a microphone stand on a stage under warm lights",
+      "prompt": "Scene: a microphone stand on a stage under warm lights Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 러블리즈 걸어온 길",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "러블리즈 걸어온 길",
+        "items": [
+          "2014년 러블리즈 데뷔",
+          "아츄·데스티니 사랑받음",
+          "11월 28일 유지애 결혼",
+          "12월 4일 진 결혼 발표"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "꽃다발과 리본이 놓인 따뜻한 창가",
+      "scene": "a bouquet of white flowers with a ribbon on a sunny windowsill",
+      "prompt": "Scene: a bouquet of white flowers with a ribbon on a sunny windowsill Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}

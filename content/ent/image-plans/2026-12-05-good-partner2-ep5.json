@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-05-good-partner2-ep5",
+  "brand": "연예",
+  "mood": "night",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 굿파트너2 5회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 5회 장나라 김혜윤",
+            "must": [
+              "굿파트너2"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "a law office meeting room at night with city lights outside",
+      "prompt": "Scene: a law office meeting room at night with city lights outside Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "딸을 지키는\n두 번째 이혼",
+        "look": "band",
+        "theme": "navy",
+        "font": "ptd"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "굿파트너2 장나라 김혜윤 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 장나라 김혜윤 차은경 강혜성",
+            "must": [
+              "굿파트너2",
+              "장나라"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "a tidy lawyer desk with stacked case files and a desk lamp",
+      "prompt": "Scene: a tidy lawyer desk with stacked case files and a desk lamp Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 5회 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "굿파트너2 5회 흐름",
+        "items": [
+          "정지영 리봄 방문",
+          "김지상 외도 목격",
+          "진유희 이혼 요구",
+          "차은경의 제안"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "굿파트너2 지승현 김소은 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 지승현 김소은",
+            "must": [
+              "굿파트너2",
+              "지승현"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS NOW / SBS 공식 채널"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "a quiet apartment living room at night with a phone on the table",
+      "prompt": "Scene: a quiet apartment living room at night with a phone on the table Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 회차별 시청률",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "굿파트너2 시청률",
+        "items": [
+          [
+            "9.8%",
+            "3회",
+            "자체 최고"
+          ],
+          [
+            "8.9%",
+            "4회",
+            "전국 평균"
+          ],
+          [
+            "12.2%",
+            "4회",
+            "순간 최고"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "밤 법률사무소 창가와 서류 더미",
+      "scene": "a law firm window at night with piles of documents on the sill",
+      "prompt": "Scene: a law firm window at night with piles of documents on the sill Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
