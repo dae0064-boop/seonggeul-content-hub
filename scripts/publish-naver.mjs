@@ -1914,6 +1914,19 @@ async function main() {
       throw new Error(`로그인 페이지로 이동했습니다. 9222 크롬 창에서 네이버에 로그인돼 있는지 확인하세요.\n현재 URL: ${page.url()}`);
     }
     log(`URL: ${page.url()}`);
+    // 2026-12-07 고장: 성글벙글 12/11 글 10편이 9222 크롬에서 연예 블로그(skwon_) 글쓰기로 열려 그 블로그에 예약됐다.
+    //   원고 폴더로 어느 블로그여야 하는지 정하고, 글쓰기 화면의 블로그 아이디가 다르면 아무것도 넣지 않고 멈춘다
+    {
+      const p = path.resolve(args.post).replace(/\\/g, '/');
+      const want = /\/content\/ent\//.test(p) ? 'skwon_' : /\/content\/chulgeo\//.test(p) ? 'breakandbuild' : 'seongdaeeyo';
+      const u = page.url();
+      const got = (/[?&]blogId=([\w-]+)/i.exec(u) || /blog\.naver\.com\/([\w-]+)(?:[\/?]|$)/i.exec(u) || [])[1] || '';
+      const known = got && !/^(GoBlogWrite|PostWriteForm|PostView|PostList)/i.test(got);
+      if (known && got.toLowerCase() !== want.toLowerCase()) {
+        throw new Error(`다른 블로그 글쓰기 화면입니다 — 이 원고는 ${want} 블로그인데 지금 크롬은 ${got} 로 로그인돼 있습니다. 저장·예약하지 않고 멈춥니다.`);
+      }
+      log(`블로그 확인: ${known ? got : '(주소에 아이디 없음)'} — 원고는 ${want}`);
+    }
 
     const editor = await resolveEditorFrame(page);
     await dump(page, 'write-page');
