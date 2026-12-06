@@ -38,7 +38,8 @@ for (const f of files) {
     if (im.kind === 'photo') { out.kind = 'photo'; out.photo = im.photo; }
     out.scene = im.scene || '';
     out.prompt = [`Scene: ${out.scene}`, im.overlay?.kind === 'thumb' ? THUMB : '', STYLE(plan.mood), NO_PEOPLE, NO_TEXT].filter(Boolean).join(' ');
-    if (im.overlay) out.overlay = im.overlay;
+    // 대표사진 글씨는 가운데 아래(pos safe) — 네이버가 16:9 로 잘라도 글씨가 남게 (2026-12-07 사용자 "글자가 잘려서 나와")
+    if (im.overlay) out.overlay = im.overlay.kind === 'thumb' ? { ...im.overlay, pos: 'safe' } : im.overlay;
     return out;
   });
   fs.writeFileSync(f, JSON.stringify(plan, null, 2) + '\n');

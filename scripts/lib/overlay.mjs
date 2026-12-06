@@ -233,15 +233,22 @@ function lookThumbHtml(imgDataUrl, S, o) {
   const band = o.look === 'band';
   const b = band ? 0 : S * 0.045;   // frame: 테두리 두께
   const fs1 = Math.round(S * (tl.length > 2 ? 0.095 : 0.125));
+  // pos "safe" (2026-12-07 사용자 "대표사진 글자가 잘려서 나와"): 네이버 목록·홈이 정사각형 사진을 가로 16:9 로 가운데만 잘라 보여 주면
+  // 위 22%·아래 22% 가 잘린다 → 글씨를 가운데 아래(50~76%)에, 그늘은 아래에서 올라오게. 정사각형으로 봐도 그대로 보인다
+  const safe = band && o.pos === 'safe';
+  const shadeCss = safe
+    ? `left:0;right:0;bottom:0;height:${S * 0.62}px;background:linear-gradient(to top,${rgba(th.band, 0.9)} 0%,${rgba(th.band, 0.86)} 62%,${rgba(th.band, 0)} 100%)`
+    : `left:0;right:0;top:0;height:${S * 0.46}px;background:linear-gradient(to bottom,${rgba(th.band, 0.93)} 0%,${rgba(th.band, 0.84)} 55%,${rgba(th.band, 0)} 100%)`;
+  const wrapTop = safe ? S * 0.46 : band ? S * 0.035 : S * 0.085;
+  const wrapH = safe ? S * 0.25 : band ? S * 0.31 : S * 0.29;
   return `<!doctype html><meta charset="utf-8"><style>
     ${face}
     *{margin:0;box-sizing:border-box}
     body{width:${S}px;height:${S}px;position:relative;overflow:hidden;background:${th.band};font-family:${fam}}
     .ph{position:absolute;inset:${b}px;overflow:hidden;border-radius:${band ? 0 : S * 0.02}px}
     .ph img{width:100%;height:100%;object-fit:cover;display:block}
-    .shade{position:absolute;left:0;right:0;top:0;height:${S * 0.46}px;
-      background:linear-gradient(to bottom,${rgba(th.band, 0.93)} 0%,${rgba(th.band, 0.84)} 55%,${rgba(th.band, 0)} 100%)}
-    .wrap{position:absolute;left:${S * 0.06}px;right:${S * 0.06}px;top:${band ? S * 0.035 : S * 0.085}px;height:${band ? S * 0.31 : S * 0.29}px;
+    .shade{position:absolute;${shadeCss}}
+    .wrap{position:absolute;left:${S * 0.06}px;right:${S * 0.06}px;top:${wrapTop}px;height:${wrapH}px;
       display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
     .box{background:rgba(255,255,255,.95);border-radius:${S * 0.03}px;padding:${S * 0.025}px ${S * 0.05}px;
       box-shadow:0 ${S * 0.008}px ${S * 0.03}px rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;max-width:100%}

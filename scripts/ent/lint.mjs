@@ -13,7 +13,7 @@ import { parsePost } from '../lib/parse-post.mjs';
 import { checkCard } from '../lib/overlay.mjs';
 import { stillHostOk } from '../lib/broadcast-still.mjs';
 import { soloOk } from '../lib/official-photo.mjs';
-import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, STILL_ALL_FROM, CHARS, HEADS, MOODS, THEMES } from './rules.mjs';
+import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, STILL_ALL_FROM, CHARS, HEADS, MOODS, THEMES, LONG_FROM, CHARS2, HEADS2, MAIN_MIN2, SUB_MIN2, QA2 } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const POSTS = path.join(ROOT, 'content', 'ent', 'posts');
@@ -118,15 +118,23 @@ export function lintOne(file, others = []) {
   if (!tailTexts.some((l) => /[?？]\s*$/.test(l))) errors.push('끝부분에 한 단어로 답할 수 있는 질문 1줄 (댓글 유도)');
 
   // 분량
+  const long = slug.slice(0, 10) >= LONG_FROM;   // 2026-12-07 사용자 "1000자 정도 → 더 노출이 잘되도록"
+  const CH = long ? CHARS2 : CHARS, HD = long ? HEADS2 : HEADS;
   const chars = noSpace(texts.join('')).length;
-  if (chars < CHARS[0] || chars > CHARS[1]) errors.push(`본문 공백 제외 ${CHARS[0]}~${CHARS[1]}자 (지금 ${chars})`);
+  if (chars < CH[0] || chars > CH[1]) errors.push(`본문 공백 제외 ${CH[0]}~${CH[1]}자 (지금 ${chars})`);
+  if (long) {
+    const qs = texts.filter((l) => /^Q\.\s/.test(l)).length, as = texts.filter((l) => /^A\.\s/.test(l)).length;
+    if (!blocks.some((b) => b.type === 'quote' && /Q&A/.test(b.lines[0].t))) errors.push('소제목 하나는 "○○ Q&A" (검색 질문 모음)');
+    if (qs < QA2[0] || qs > QA2[1] || as < qs) errors.push(`Q&A 질문 ${QA2.join('~')}개 — "Q. 질문" 줄 다음 "A. 답" (지금 Q ${qs} · A ${as})`);
+  }
 
   // 키워드
   const kw = (s) => noSpace(s).replace(/·/g, '');
   const flat = kw(all);
   const mk = count(flat, kw(post.mainKeyword));
-  if (mk < 4) errors.push(`메인 키워드 "${post.mainKeyword}" 본문 4회 이상 (지금 ${mk})`);
-  for (const s of post.subKeywords) { const c = count(flat, kw(s)); if (c < 2) errors.push(`서브 키워드 "${s}" 2회 이상 (지금 ${c})`); }
+  const MM = long ? MAIN_MIN2 : 4, SM = long ? SUB_MIN2 : 2;
+  if (mk < MM) errors.push(`메인 키워드 "${post.mainKeyword}" 본문 ${MM}회 이상 (지금 ${mk})`);
+  for (const s of post.subKeywords) { const c = count(flat, kw(s)); if (c < SM) errors.push(`서브 키워드 "${s}" ${SM}회 이상 (지금 ${c})`); }
 
   // 줄·덩어리
   let prev = null;
@@ -142,7 +150,7 @@ export function lintOne(file, others = []) {
 
   // 소제목·그림
   const quotes = blocks.filter((b) => b.type === 'quote');
-  if (quotes.length < HEADS[0] || quotes.length > HEADS[1]) errors.push(`소제목 ${HEADS[0]}~${HEADS[1]}개 (지금 ${quotes.length})`);
+  if (quotes.length < HD[0] || quotes.length > HD[1]) errors.push(`소제목 ${HD[0]}~${HD[1]}개 (지금 ${quotes.length})`);
   for (const q of quotes) if (/^\d|단계/.test(q.lines[0].t)) errors.push(`소제목에 번호를 붙이지 않는다: "${q.lines[0].t}"`);
   const imgs = blocks.filter((b) => b.type === 'image');
   const want = Array.from({ length: IMAGES }, (_, i) => i + 1);
