@@ -117,9 +117,12 @@ function mascotOf(card, n) {
   return (mascotCache[f] ??= "data:image/png;base64," + readFileSync(f).toString("base64"));
 }
 // 그림 속 블로그 이름: 계획서 brand (철거 블로그 = "다와이철거", 2026-10-26). 없으면 성글벙글
+// 성글벙글(brand 없음 — 네이버·티스토리 같은 계획서)·연예 대표사진 띠 글씨는 가운데 아래(pos safe) — 2026-12-07 사용자 "대표사진 글자가 잘려서 나와, 성글벙글도 똑같이":
+// 네이버 목록·홈이 정사각형을 16:9 로 가운데만 잘라 보여 줘 위쪽 띠 글씨가 잘렸다. 철거는 그림 구도(위쪽 비우기)가 달라 그대로
+const safeThumb = (o) => o.kind === "thumb" && o.look === "band" && !o.pos && (!plan.brand || plan.brand === "연예") ? { ...o, pos: "safe" } : o;
 const overlayOf = (im) => im.overlay && (im.frame === "card"
   ? { ...im.overlay, frame: "card", brand: plan.brand, key: im.overlay.key || postMeta?.mainKeyword || "", category: im.overlay.category || postMeta?.category || "생활정보" }
-  : im.overlay);
+  : safeThumb(im.overlay));
 
 // 카드 색 (2026-11-04 사용자 — 블로그 카테고리마다 따로): 이슈 연예 → 연예방송, 이슈 정책 → 이슈뉴스,
 // 맛집·나들이(맛집 글·주제 국내여행·나들이 '언제' 글) → 맛집나들이, 나머지는 원고 category (생활정보·생활보장)
