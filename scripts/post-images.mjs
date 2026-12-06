@@ -118,8 +118,8 @@ function mascotOf(card, n) {
 }
 // 그림 속 블로그 이름: 계획서 brand (철거 블로그 = "다와이철거", 2026-10-26). 없으면 성글벙글
 // 성글벙글(brand 없음 — 네이버·티스토리 같은 계획서)·연예 대표사진 띠 글씨는 가운데 아래(pos safe) — 2026-12-07 사용자 "대표사진 글자가 잘려서 나와, 성글벙글도 똑같이":
-// 네이버 목록·홈이 정사각형을 16:9 로 가운데만 잘라 보여 줘 위쪽 띠 글씨가 잘렸다. 철거는 그림 구도(위쪽 비우기)가 달라 그대로
-const safeThumb = (o) => o.kind === "thumb" && o.look === "band" && !o.pos && (!plan.brand || plan.brand === "연예") ? { ...o, pos: "safe" } : o;
+// 네이버 목록·홈이 정사각형을 16:9 로 가운데만 잘라 보여 줘 위쪽 띠 글씨가 잘렸다. 철거도 같은 날 사용자 "철거 블로그도 똑같이"
+const safeThumb = (o) => o.kind === "thumb" && o.look !== "news" && !o.pos && (!plan.brand || plan.brand === "연예" || plan.brand === "다와이철거") ? { ...o, pos: "safe" } : o;
 const overlayOf = (im) => im.overlay && (im.frame === "card"
   ? { ...im.overlay, frame: "card", brand: plan.brand, key: im.overlay.key || postMeta?.mainKeyword || "", category: im.overlay.category || postMeta?.category || "생활정보" }
   : safeThumb(im.overlay));

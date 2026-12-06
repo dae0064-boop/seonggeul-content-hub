@@ -93,7 +93,7 @@ function html(imgDataUrl, size, o) {
     *{margin:0;box-sizing:border-box}
     body{width:${S}px;height:${S}px;position:relative;overflow:hidden;font-family:${STYLE.font};color:${STYLE.ink}}
     img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-    .thumb{position:absolute;left:0;right:0;top:${S * 0.02}px;height:${S * 0.34}px;display:flex;flex-direction:column;
+    .thumb{position:absolute;left:0;right:0;top:${o.kind === 'thumb' && o.pos === 'safe' ? S * 0.44 : S * 0.02}px;height:${o.kind === 'thumb' && o.pos === 'safe' ? S * 0.29 : S * 0.34}px;display:flex;flex-direction:column;
       align-items:center;justify-content:center;padding:0 ${S * 0.04}px;text-align:center;z-index:1}
     .title{font-family:${thumbFamily};font-weight:${face ? 400 : 800};line-height:1.16;white-space:nowrap;
       position:relative;z-index:1;color:#3A2A22;
@@ -202,15 +202,19 @@ function popThumbHtml(imgDataUrl, S, o) {
   const key = '#FFD24D';
   const dark = '#0d1b2e';
   const top = Math.round(S * 0.33);
+  // pos safe (2026-12-07 "철거 블로그도 똑같이"): 색 상자를 위가 아니라 가운데 아래(44~74%)에 — 네이버 16:9 잘림에도 글씨가 남게
+  const safe = o.pos === 'safe';
+  const boxTop = safe ? Math.round(S * 0.44) : 0;
+  const boxH = safe ? Math.round(S * 0.3) : top;
   const q = (tl[1] || '').trim().split(' ');
   const last = q.pop() || '';
   return `<!doctype html><meta charset="utf-8"><style>
     ${bhsFace()}${ptdFace()}
     *{margin:0;box-sizing:border-box}
     body{width:${S}px;height:${S}px;position:relative;overflow:hidden;background:${th.band}}
-    .ph{position:absolute;left:0;right:0;top:${top}px;bottom:0;overflow:hidden}
-    .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block;filter:contrast(1.1) saturate(1.15)}
-    .top{position:absolute;left:0;right:0;top:0;height:${top}px;background:${th.band};border-bottom:${S * 0.014}px solid ${key};
+    .ph{position:absolute;left:0;right:0;top:${safe ? 0 : top}px;bottom:0;overflow:hidden}
+    .ph img{width:100%;height:100%;object-fit:cover;object-position:50% ${safe ? 40 : 62}%;display:block;filter:contrast(1.1) saturate(1.15)}
+    .top{position:absolute;left:0;right:0;top:${boxTop}px;height:${boxH}px;background:${th.band};border-bottom:${S * 0.014}px solid ${key};${safe ? `border-top:${S * 0.014}px solid ${key};` : ''}
       display:flex;flex-direction:column;align-items:center;justify-content:center;gap:${S * 0.014}px;padding:0 ${S * 0.05}px}
     .title{white-space:nowrap;line-height:1}
     .k{font-family:"BHS","PTD",${STYLE.font};font-size:${S * 0.165}px;color:${key};-webkit-text-stroke:${S * 0.006}px ${dark};paint-order:stroke fill;
@@ -235,12 +239,12 @@ function lookThumbHtml(imgDataUrl, S, o) {
   const fs1 = Math.round(S * (tl.length > 2 ? 0.095 : 0.125));
   // pos "safe" (2026-12-07 사용자 "대표사진 글자가 잘려서 나와"): 네이버 목록·홈이 정사각형 사진을 가로 16:9 로 가운데만 잘라 보여 주면
   // 위 22%·아래 22% 가 잘린다 → 글씨를 가운데 아래(50~75%)에, 그늘은 아래에서 올라오게. 정사각형으로 봐도 그대로 보인다
-  const safe = band && o.pos === 'safe';
-  const shadeCss = safe
+  const safe = o.pos === 'safe';
+  const shadeCss = safe && band
     ? `left:0;right:0;bottom:0;height:${S * 0.62}px;background:linear-gradient(to top,${rgba(th.band, 0.9)} 0%,${rgba(th.band, 0.86)} 62%,${rgba(th.band, 0)} 100%)`
     : `left:0;right:0;top:0;height:${S * 0.46}px;background:linear-gradient(to bottom,${rgba(th.band, 0.93)} 0%,${rgba(th.band, 0.84)} 55%,${rgba(th.band, 0)} 100%)`;
-  const wrapTop = safe ? S * 0.5 : band ? S * 0.035 : S * 0.085;
-  const wrapH = safe ? S * 0.25 : band ? S * 0.31 : S * 0.29;
+  const wrapTop = safe ? (band ? S * 0.5 : S * 0.44) : band ? S * 0.035 : S * 0.085;
+  const wrapH = safe ? (band ? S * 0.25 : S * 0.29) : band ? S * 0.31 : S * 0.29;
   return `<!doctype html><meta charset="utf-8"><style>
     ${face}
     *{margin:0;box-sizing:border-box}

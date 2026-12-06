@@ -26,7 +26,8 @@ import { SHOTS, styleFor } from './vary.mjs';
 export const STYLE = styleFor('day');
 export const PEOPLE = 'If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly.';
 export const NO_TEXT = 'Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.';
-const THUMB = 'Keep the top third of the image as plain, calm, slightly out-of-focus wall or ceiling with nothing in it, so a title can be placed there later. Put all subjects in the lower two thirds.';
+// 2026-12-07 사용자 "철거 블로그도 똑같이" — 대표사진 띠 글씨를 가운데 아래로 옮겨(네이버 16:9 잘림) 주인공은 위쪽 절반에
+const THUMB = 'Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle.';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const files = process.argv.slice(2);
