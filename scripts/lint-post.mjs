@@ -1015,7 +1015,8 @@ for (const file of files) {
           };
           if (!tistory && post.slot === '홈판' && dated >= HF_STYLE_FROM && !(post.issue && t.kind === 'photo') && !HF_SHOTS.includes(t.thumb_shot) && !hf5Other())
             errors.push(`홈판형 대표사진은 사람 얼굴이 보이는 구도(${HF_SHOTS.join('·')})로 — 지금 ${t.thumb_shot || '없음'} (2026-11-01 사용자)`);
-          if (st0.thumb_band_space && !(t.prompt || '').includes(st0.thumb_band_space)) errors.push(`대표사진 프롬프트에 위쪽 띠 자리 문구가 없습니다 — "${st0.thumb_band_space}"`);
+          // 2026-12-07 띠 글씨를 가운데 아래로 옮기며 문구를 바꿈 — 그 전에 쓴 계획서(옛 문구)도 통과
+          if (st0.thumb_band_space && !(t.prompt || '').includes(st0.thumb_band_space) && !(st0.thumb_band_space_old && (t.prompt || '').includes(st0.thumb_band_space_old))) errors.push(`대표사진 프롬프트에 띠 자리 문구가 없습니다 — "${st0.thumb_band_space}"`);
         }
         if (newsThumb) { /* 한 줄, 질문·10자 규칙 없음 */ }
         else if (tl.length !== 2) errors.push(`대표사진 글씨는 두 줄입니다 (지금 ${tl.length}줄) — 첫 줄 메인 키워드, 둘째 줄 질문`);
