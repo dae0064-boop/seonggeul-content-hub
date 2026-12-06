@@ -82,6 +82,17 @@ if (Test-Path $tpq) {
     if (Test-Path $po) { Copy-Item (Join-Path $po '*') $pd -Force }; Copy-Item (Join-Path $repo "dumps\threads-web-$st.log") $pd -Force -ErrorAction SilentlyContinue
   } catch { }
 }
+# 2026-12-07 고장(성글벙글 12/11 글이 연예 블로그로 예약됨): wrong-blog-request.txt (첫 줄 = 날짜들, 쉼표) → 연예 블로그에서 그 글 지우고 성글벙글 크롬에 로그인 화면
+$wbq = Join-Path $ws 'wrong-blog-request.txt'
+if (Test-Path $wbq) {
+  try {
+    $wd = ((Get-Content $wbq -Encoding UTF8 | Select-Object -First 1) -replace '[^0-9,\-]', '')
+    Remove-Item $wbq -Force
+    git -C $repo pull -q --ff-only 2>$null
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'wrong-blog-fix.ps1')`"", '-Dates', $wd
+  } catch { }
+}
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다
 $rsq = Join-Path $ws 'reserve-request.txt'
 if (Test-Path $rsq) {
