@@ -20,6 +20,13 @@ export const STILL_ALL_FROM = '2026-12-04';
 export const CARDS = [1, 2];                   // 정보 카드 장수
 export const CHARS = [1200, 1600];             // 본문 공백 제외 — 2026-12-03 사용자 "글자수가 너무 짧다" → 900~1,400 에서 올림
 export const HEADS = [5, 6];                   // 소제목 수 (그림 2~6 이 소제목 바로 다음)
+// 2026-12-07 사용자 "글이 1000자 정도던데 더 노출이 잘되도록" — 이 날짜 원고부터 길게 + 검색 질문(Q&A)
+export const LONG_FROM = '2026-12-07';
+export const CHARS2 = [1800, 2300];            // 본문 공백 제외
+export const HEADS2 = [6, 7];                  // 소제목 수 (Q&A 소제목 포함)
+export const MAIN_MIN2 = 7;                    // 메인 키워드 본문 횟수
+export const SUB_MIN2 = 3;                     // 서브 키워드 각 횟수
+export const QA2 = [2, 3];                     // "Q." 질문 줄 수 — 소제목 "… Q&A" 아래, 자동완성 질문으로
 
 /** 글 전체 빛·분위기 — 계획서 "mood" */
 export const MOODS = {
