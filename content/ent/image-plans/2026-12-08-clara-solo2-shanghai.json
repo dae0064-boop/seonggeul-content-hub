@@ -1,0 +1,123 @@
+{
+  "slug": "2026-12-08-clara-solo2-shanghai",
+  "brand": "연예",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 솔로라서2 클라라 상하이 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 클라라 상하이",
+            "must": [
+              "솔로라서",
+              "클라라"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        }
+      },
+      "scene": "a high-rise apartment window overlooking a glittering city skyline at dusk",
+      "prompt": "Scene: a high-rise apartment window overlooking a glittering city skyline at dusk Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "화려한 집,\n털어놓은 속마음",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "ptd",
+        "pos": "safe"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "솔로라서2 클라라 집 공개 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 클라라 집",
+            "must": [
+              "솔로라서",
+              "클라라"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        }
+      },
+      "scene": "a spacious modern living room with a large window and city tower view",
+      "prompt": "Scene: a spacious modern living room with a large window and city tower view Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "호텔 방 한쪽에 나란히 세워 둔 여러 개의 여행 가방",
+      "scene": "several suitcases lined up against the wall of a hotel room",
+      "prompt": "Scene: several suitcases lined up against the wall of a hotel room Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "정보 카드 — 클라라 중국 활동 정리",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "클라라 중국 활동",
+        "items": [
+          "한국 일 줄던 시기",
+          "중국 영화 오디션 제안",
+          "혼자 베이징으로",
+          "10년 넘게 활동"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "솔로라서2 클라라 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 클라라 외롭다",
+            "must": [
+              "솔로라서",
+              "클라라"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        }
+      },
+      "scene": "a quiet bedroom at night with city lights through the window",
+      "prompt": "Scene: a quiet bedroom at night with city lights through the window Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "밤 강변 창가에 켜진 노란 스탠드와 빈 소파",
+      "scene": "a warm yellow lamp beside an empty sofa near a riverside window at night",
+      "prompt": "Scene: a warm yellow lamp beside an empty sofa near a riverside window at night Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
