@@ -1,0 +1,129 @@
+{
+  "slug": "2026-12-09-namgyuri-first-snow",
+  "brand": "연예",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 남규리 첫눈이 뭐길래 티저 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "남규리 첫눈이 뭐길래 티저",
+            "must": [
+              "첫눈이 뭐길래"
+            ],
+            "channels": [
+              "남규리의 귤멍",
+              "남규리",
+              "탱글미디어",
+              "Stone Music Entertainment",
+              "1theK (원더케이)",
+              "genie music"
+            ]
+          },
+          "owner": "탱글미디어",
+          "program": "첫눈이 뭐길래"
+        }
+      },
+      "scene": "first snow falling on a quiet city street at dusk with warm shop lights",
+      "prompt": "Scene: first snow falling on a quiet city street at dusk with warm shop lights Keep the top third of the image calm and simple, slightly out of focus, with nothing important in it, so a title can be placed there later. Put the main subject in the lower two thirds. Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "첫눈 오는 날\n혼자라면",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "ptd",
+        "pos": "safe"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "첫눈이 내리는 저녁 거리의 따뜻한 불빛",
+      "scene": "first snow falling on an evening street with warm lights",
+      "prompt": "Scene: first snow falling on an evening street with warm lights Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 남규리 첫눈이 뭐길래 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "첫눈이 뭐길래 한눈에",
+        "items": [
+          "12월 9일 오후 6시 발매",
+          "컨트리풍 기타 겨울 시즌송",
+          "커플 부러운 솔로의 마음",
+          "작곡·편곡 박근태"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "남규리 첫눈이 뭐길래 영상 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "남규리 첫눈이 뭐길래",
+            "must": [
+              "첫눈이 뭐길래"
+            ],
+            "channels": [
+              "남규리의 귤멍",
+              "남규리",
+              "탱글미디어",
+              "Stone Music Entertainment",
+              "1theK (원더케이)",
+              "genie music"
+            ]
+          },
+          "owner": "탱글미디어",
+          "program": "첫눈이 뭐길래"
+        }
+      },
+      "scene": "an empty concert stage with a microphone stand and spotlights",
+      "prompt": "Scene: an empty concert stage with a microphone stand and spotlights Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "남규리 첫눈이 뭐길래 버스킹 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "남규리 첫눈이 뭐길래 라이브",
+            "must": [
+              "첫눈이 뭐길래"
+            ],
+            "channels": [
+              "남규리의 귤멍",
+              "남규리",
+              "탱글미디어",
+              "Stone Music Entertainment",
+              "1theK (원더케이)",
+              "genie music"
+            ]
+          },
+          "owner": "탱글미디어",
+          "program": "첫눈이 뭐길래"
+        }
+      },
+      "scene": "an outdoor plaza at night with a small street performance stage and lights",
+      "prompt": "Scene: an outdoor plaza at night with a small street performance stage and lights Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "눈 쌓인 공원 벤치 위에 놓인 따뜻한 커피 한 잔",
+      "scene": "a warm cup of coffee on a snowy park bench",
+      "prompt": "Scene: a warm cup of coffee on a snowy park bench Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
