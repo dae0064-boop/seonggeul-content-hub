@@ -122,7 +122,21 @@ export function checkDaily(file) {
       if (!it['태그']) errors.push(`[${it.no}] '태그:' 줄이 없습니다 (직장인·일상·겨울처럼 넓은 말).`);
     }
     for (const [e, n] of Object.entries(ends)) if (n > 2) errors.push(`"${e}" 로 끝나는 글이 ${n}편 — 2편까지.`);
-    if (items.length >= 4 && items.filter((it) => /\?/.test(it.body || '')).length < 2) errors.push('질문이 든 글이 2편보다 적습니다.');
+    if (day < '2026-12-10' && items.length >= 4 && items.filter((it) => /\?/.test(it.body || '')).length < 2) errors.push('질문이 든 글이 2편보다 적습니다.');
+  }
+  // 2026-12-09 사용자 "너무 AI 같아 — 스레드는 내가 경험한 것처럼 써도 돼" — 경험담 3편 이상, 고르기·목록 틀 합쳐 1편, '다들 ~?' 끝 1편 (daily.md 🙋)
+  if (day >= '2026-12-10') {
+    const bodies = items.map((it) => (it.body || '').trim());
+    const mine = bodies.filter((b) => /(^|[\s(])(나|내가|내|나도|나는|난|우리|와이프)(?=[\s는도랑의를한만]|$)/m.test(b)).length;
+    if (items.length >= 4 && mine < 3) errors.push(`경험담(나·내·우리·와이프가 든 글)이 ${mine}편 — 3편 이상 (daily.md 🙋).`);
+    const frame = bodies.filter((b) => /\bvs\b|[가-힣]+\s?파\s*$|어느\s*쪽|^\s*1\.\s/m.test(b)).length;
+    if (frame > 1) errors.push(`고르기(vs·~파·어느 쪽)·목록(1. 2. 3.) 틀이 ${frame}편 — 둘 합쳐 하루 1편 (daily.md 🙋).`);
+    const dadeul = bodies.filter((b) => /다들[^\n]*\?\s*$/.test(b)).length;
+    if (dadeul > 1) errors.push(`'다들 ~?' 로 끝나는 글이 ${dadeul}편 — 하루 1편 (daily.md 🙋).`);
+    for (const [i, b] of bodies.entries()) {
+      const m = b.match(/([가-힣]+)면\s[^\n]*\n[^\n]*안\s?\1면|([가-힣]+)도 아깝고/);
+      if (m) errors.push(`[${items[i].no}] 대구 "${m[0].replace(/\n/g, ' / ')}" — 한쪽 이야기만 (daily.md 🙋).`);
+    }
   }
   return { errors, notes, items };
 }
