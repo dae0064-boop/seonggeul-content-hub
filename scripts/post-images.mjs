@@ -74,6 +74,9 @@ if (!plan.slug || !Array.isArray(plan.images)) {
   console.error("❌ 계획서에 slug 와 images 가 필요해요");
   process.exit(1);
 }
+// 연예 블로그 12/10 원고부터 사진 위 글씨 없음 — 글씨를 얹으면 16:9 방송 사진이 정사각형으로 잘린다 (2026-12-09 사용자 "양쪽으로 짤려, 글자가 사진을 가린다").
+// 계획서에 overlay 가 남아 있어도 여기서 뺀다 → 사진은 받은 비율 그대로 NN.png
+if (plan.brand === "연예" && String(plan.slug).slice(0, 10) >= "2026-12-10") for (const im of plan.images) delete im.overlay;
 
 // 그림 품질은 low 하나만 쓴다 (2026-10-08 사용자 지시 — "나는 낮은 품질만 요청했어").
 // 계획서에 quality 가 적혀 있어도 따르지 않는다 (10/6~10/8 대표사진이 medium 으로 만들어져 비용이 2배가 됐다).

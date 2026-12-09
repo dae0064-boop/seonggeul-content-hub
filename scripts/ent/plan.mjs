@@ -18,7 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parsePost } from '../lib/parse-post.mjs';
-import { STYLE, NO_PEOPLE, NO_TEXT, THUMB } from './rules.mjs';
+import { STYLE, NO_PEOPLE, NO_TEXT, THUMB, NO_OVERLAY_FROM } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const files = process.argv.slice(2);
@@ -37,9 +37,11 @@ for (const f of files) {
     // 못 받으면 scene 으로 사람 없는 AI 그림을 대신 만든다 (그래서 prompt 도 채운다)
     if (im.kind === 'photo') { out.kind = 'photo'; out.photo = im.photo; }
     out.scene = im.scene || '';
-    out.prompt = [`Scene: ${out.scene}`, im.overlay?.kind === 'thumb' ? THUMB : '', STYLE(plan.mood), NO_PEOPLE, NO_TEXT].filter(Boolean).join(' ');
+    // 12/10 원고부터 글씨 없음 — 사진을 정사각형으로 자르지 않고 원본 비율 그대로 (2026-12-09 사용자 "양쪽으로 짤려, 글자가 사진을 가린다")
+    const overlay = String(plan.slug).slice(0, 10) >= NO_OVERLAY_FROM ? null : im.overlay;
+    out.prompt = [`Scene: ${out.scene}`, overlay?.kind === 'thumb' ? THUMB : '', STYLE(plan.mood), NO_PEOPLE, NO_TEXT].filter(Boolean).join(' ');
     // 대표사진 글씨는 가운데 아래(pos safe) — 네이버가 16:9 로 잘라도 글씨가 남게 (2026-12-07 사용자 "글자가 잘려서 나와")
-    if (im.overlay) out.overlay = im.overlay.kind === 'thumb' ? { ...im.overlay, pos: 'safe' } : im.overlay;
+    if (overlay) out.overlay = overlay.kind === 'thumb' ? { ...overlay, pos: 'safe' } : overlay;
     return out;
   });
   fs.writeFileSync(f, JSON.stringify(plan, null, 2) + '\n');

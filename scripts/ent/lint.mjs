@@ -13,7 +13,7 @@ import { parsePost } from '../lib/parse-post.mjs';
 import { checkCard } from '../lib/overlay.mjs';
 import { stillHostOk } from '../lib/broadcast-still.mjs';
 import { soloOk } from '../lib/official-photo.mjs';
-import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, STILL_ALL_FROM, CHARS, HEADS, MOODS, THEMES, LONG_FROM, CHARS2, HEADS2, MAIN_MIN2, SUB_MIN2, QA2 } from './rules.mjs';
+import { PER_DAY, SLOTS, TITLE_TYPES, TOPICS, CATEGORIES, IMAGES, CARDS, PHOTOS, STILLS_MAX, PHOTOS_FROM, STILL_ALL_FROM, NO_OVERLAY_FROM,CHARS, HEADS, MOODS, THEMES, LONG_FROM, CHARS2, HEADS2, MAIN_MIN2, SUB_MIN2, QA2 } from './rules.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const POSTS = path.join(ROOT, 'content', 'ent', 'posts');
@@ -209,8 +209,13 @@ export function lintOne(file, others = []) {
     if (photos.filter((im) => im.photo?.still).length > STILLS_MAX) errors.push(`방송사 장면 사진은 ${STILLS_MAX}장까지`);
     for (const m of raw.matchAll(/^\[사진 출처 (\d+)\]/gm)) if (!photos.some((im) => im.n === Number(m[1]))) errors.push(`[사진 출처 ${m[1]}] 줄이 있는데 계획서 ${m[1]}번이 kind: photo 가 아님`);
     const first = pi.find((im) => im.n === 1);
-    if (photoRule && first?.kind !== 'photo') errors.push('1번(대표사진)은 실제 사진(kind: photo) + overlay thumb');
-    if (first?.kind === 'card' || first?.overlay?.kind !== 'thumb') errors.push('1번은 사진 + overlay thumb (대표사진 글씨)');
+    const noOverlay = slug.slice(0, 10) >= NO_OVERLAY_FROM;
+    if (photoRule && first?.kind !== 'photo') errors.push(noOverlay ? '1번(대표사진)은 실제 사진(kind: photo)' : '1번(대표사진)은 실제 사진(kind: photo) + overlay thumb');
+    if (noOverlay) {
+      // 2026-12-09 사용자 "양쪽으로 짤려, 글자가 사진을 가린다" — 글씨를 얹으면 정사각형으로 잘린다
+      for (const im of pi) if (im.overlay) errors.push(`${im.n}번 overlay(사진 위 글씨)는 쓰지 않는다 — 사진은 원본 비율 그대로 (2026-12-09 사용자)`);
+      if (first?.kind === 'card') errors.push('1번은 실제 사진');
+    } else if (first?.kind === 'card' || first?.overlay?.kind !== 'thumb') errors.push('1번은 사진 + overlay thumb (대표사진 글씨)');
     else {
       const tl = String(first.overlay.title || '').split('\n');
       thumb = tl.join(' ');
