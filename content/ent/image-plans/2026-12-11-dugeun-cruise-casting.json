@@ -1,0 +1,125 @@
+{
+  "slug": "2026-12-11-dugeun-cruise-casting",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 윤산하 출연 드라마 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "내 여자친구는 상남자 윤산하",
+            "must": [
+              "상남자",
+              "윤산하"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS 드라마",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "내 여자친구는 상남자"
+        }
+      },
+      "scene": "the deck of a large cruise ship at blue hour with string lights",
+      "prompt": "Scene: the deck of a large cruise ship at blue hour with string lights Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "박정연 출연 드라마 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "100일의 거짓말 박정연",
+            "must": [
+              "100일의 거짓말"
+            ],
+            "channels": [
+              "tvN",
+              "tvN DRAMA",
+              "tvN D ENT"
+            ]
+          },
+          "owner": "tvN",
+          "program": "100일의 거짓말"
+        }
+      },
+      "scene": "a ship cabin window looking out on a calm sea",
+      "prompt": "Scene: a ship cabin window looking out on a calm sea Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 두근두근 크루즈 주인공 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "두근두근 크루즈 주인공",
+        "items": [
+          [
+            "차건오 역",
+            "송여울 역"
+          ],
+          [
+            "아스트로 멤버",
+            "100일의 거짓말"
+          ],
+          [
+            "음악 천재",
+            "아버지 찾는 딸"
+          ]
+        ],
+        "heads": [
+          "윤산하",
+          "박정연"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "바다 위 대형 크루즈 갑판의 빈 무대와 조명",
+      "scene": "an empty outdoor stage with lights on the deck of a large cruise ship at sea",
+      "prompt": "Scene: an empty outdoor stage with lights on the deck of a large cruise ship at sea Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "항구에 정박한 흰 크루즈와 해 질 녘 바다",
+      "scene": "a white cruise ship docked at a harbor at sunset",
+      "prompt": "Scene: a white cruise ship docked at a harbor at sunset Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "윤산하 출연 드라마 장면 2",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "내 여자친구는 상남자 윤산하 장면",
+            "must": [
+              "상남자"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS 드라마",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "내 여자친구는 상남자"
+        }
+      },
+      "scene": "a guitar and sheet music by a cruise ship window at night",
+      "prompt": "Scene: a guitar and sheet music by a cruise ship window at night Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
