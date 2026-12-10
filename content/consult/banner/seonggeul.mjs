@@ -1,0 +1,95 @@
+// 성글벙글 메인 배너 (2026-12-11 사용자 "성글벙글이라는 주제로 블로그 메인을 변경, 친근한 설계사로 안 할 거니까 위젯과 동일하게").
+// fresh.mjs 와 위젯 자리는 똑같다 — 카드 5칸 x 486+186k · 가로 170 · 위 (321+H-600)~H. 지금 걸린 투명 위젯 5개를 그대로 쓴다.
+// 설계사 사람 사진·이름 말풍선·"보험사 34개사 비교" 칩을 빼고, 생활밀착형 블로그 '성글벙글'(성대의 싱글벙글) 이름을 앞에 둔다.
+// 그림에는 통화기호·동전·지폐·돈 봉투를 쓰지 않는다 (memory/CLAUDE.md [4]) — 서류·체크 아이콘만.
+// node content/consult/banner/seonggeul.mjs [--h 800] [--guide] [--scale 2] → seonggeul-banner.png (저장소에 올리지 않음)
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { launch } from '../../../scripts/lib/overlay.mjs';
+const HERE = path.dirname(fileURLToPath(import.meta.url)); const ROOT = path.resolve(HERE, '../../..');
+const A = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const GUIDE = process.argv.includes('--guide');
+const font = f => { const fp = [path.join(ROOT, 'scripts/lib/fonts', f), path.join(ROOT, 'scripts/threads/fonts', f)].find(x => fs.existsSync(x)); return `data:font/${f.endsWith('.otf') ? 'otf' : 'ttf'};base64,${fs.readFileSync(fp).toString('base64')}`; };
+const H = +A('--h', 800), D = H - 600;
+const INK = '#2b2622', TE = '#1f6b5c', CO = '#ff7a59', SUN = '#ffc93c', CREAM = '#fff8ec';
+
+// 카드 아이콘 (돈 그림 없이)
+const IC = {
+  // 보험금·실비: 영수증 + 체크
+  bill: `<svg viewBox="0 0 64 64"><path d="M14 8h30v44l-3.75-3-3.75 3-3.75-3-3.75 3-3.75-3-3.75 3-3.75-3L14 52z" fill="#fff" stroke="${TE}" stroke-width="3" stroke-linejoin="round"/><path d="M21 18h16M21 25h16M21 32h10" stroke="${TE}" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="44" r="12" fill="${CO}"/><path d="M40.5 44.5l4 4 7-8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  // 병원비·돌봄: 병원 건물 + 하트
+  care: `<svg viewBox="0 0 64 64"><path d="M10 54V24l14-8 14 8v30" fill="#fff" stroke="${TE}" stroke-width="3" stroke-linejoin="round"/><path d="M24 25v10M19 30h10" stroke="${CO}" stroke-width="3.2" stroke-linecap="round"/><path d="M17 54v-9h14v9" fill="none" stroke="${TE}" stroke-width="3" stroke-linejoin="round"/><path d="M6 54h32" stroke="${TE}" stroke-width="3" stroke-linecap="round"/><path d="M47 52c-9-6-13-10.5-13-15.5 0-4 3-7 6.5-7 2.8 0 4.8 1.6 6.5 4 1.7-2.4 3.7-4 6.5-4 3.5 0 6.5 3 6.5 7 0 5-4 9.5-13 15.5z" fill="${CO}"/></svg>`,
+  // 지원금·제도: 서류 + 도장
+  doc: `<svg viewBox="0 0 64 64"><rect x="12" y="8" width="32" height="44" rx="4" fill="#fff" stroke="${TE}" stroke-width="3"/><path d="M19 18h18M19 25h18M19 32h12" stroke="${TE}" stroke-width="3" stroke-linecap="round"/><circle cx="44" cy="45" r="11" fill="#fff" stroke="${CO}" stroke-width="3"/><circle cx="44" cy="45" r="5.5" fill="${CO}"/></svg>`,
+  insta: `<svg viewBox="0 0 64 64"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="6" y="6" width="52" height="52" rx="15" fill="url(#ig)"/><rect x="17" y="17" width="30" height="30" rx="9" fill="none" stroke="#fff" stroke-width="4"/><circle cx="32" cy="32" r="7.5" fill="none" stroke="#fff" stroke-width="4"/><circle cx="41.5" cy="22.5" r="2.5" fill="#fff"/></svg>`,
+  kakao: `<svg viewBox="0 0 64 64"><rect x="6" y="6" width="52" height="52" rx="15" fill="#FEE500"/><path d="M32 17c-10 0-18 6.3-18 14 0 5 3.3 9.3 8.3 11.8l-2 7.4 8-5.2c1.2.2 2.4.3 3.7.3 10 0 18-6.3 18-14.1S42 17 32 17z" fill="#3A1D1D"/></svg>`,
+};
+// 위젯 5칸 순서 = 지금 걸린 위젯 주소 순서 (content/consult/README.md 🔗) — 바꾸면 위젯 주소도 같이 바꾼다
+const COLS = [['bill', '보험금·실비', '청구 서류·기한 정리'], ['care', '병원비·돌봄', '의료비·간병·요양'], ['doc', '지원금·제도', '놓치기 쉬운 혜택'], ['insta', '인스타그램', '카드뉴스로 쉽게'], ['kakao', '카카오톡 채널', '궁금한 건 편하게']];
+const X = k => 486 + k * 186;
+
+// 오른쪽 그림: 웃는 해(싱글벙글) + 생활 아이콘 배지
+const badge = (cx, cy, r, inner, bg = '#fff') => `<g><circle cx="${cx}" cy="${cy + 6}" r="${r}" fill="rgba(120,80,20,.10)"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${bg}" stroke="#f1dfbf" stroke-width="2"/><g transform="translate(${cx - r * .62} ${cy - r * .62}) scale(${r * 1.24 / 64})">${inner}</g></g>`;
+const house = `<path d="M10 30L32 12l22 18" fill="none" stroke="${TE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 27v24h32V27" fill="#fff" stroke="${TE}" stroke-width="4" stroke-linejoin="round"/><path d="M27 51V38h10v13" fill="${CO}" stroke="${TE}" stroke-width="3" stroke-linejoin="round"/>`;
+const leaf = `<path d="M14 50C14 26 30 12 52 12c0 24-14 38-38 38z" fill="#7cc08a" stroke="${TE}" stroke-width="3.5" stroke-linejoin="round"/><path d="M14 50L40 24" stroke="${TE}" stroke-width="3.5" stroke-linecap="round"/>`;
+const clip = `<rect x="14" y="12" width="36" height="44" rx="5" fill="#fff" stroke="${TE}" stroke-width="3.5"/><rect x="24" y="7" width="16" height="10" rx="3" fill="${SUN}" stroke="${TE}" stroke-width="3"/><path d="M21 29l4 4 7-8M21 43l4 4 7-8" stroke="${CO}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 30h8M36 44h8" stroke="${TE}" stroke-width="3.5" stroke-linecap="round"/>`;
+const heart = `<path d="M32 54C16 43 9 35 9 26c0-7 5.4-12 11.6-12 5 0 8.6 2.8 11.4 7 2.8-4.2 6.4-7 11.4-7C49.6 14 55 19 55 26c0 9-7 17-23 28z" fill="${CO}"/>`;
+const bulb = `<path d="M32 8c-10 0-17 7.4-17 16.5 0 6.4 3.6 10.4 6.4 13.4 1.8 2 2.6 3.6 2.6 6.1h16c0-2.5.8-4.1 2.6-6.1 2.8-3 6.4-7 6.4-13.4C49 15.4 42 8 32 8z" fill="${SUN}" stroke="${TE}" stroke-width="3.5" stroke-linejoin="round"/><path d="M25 50h14M27 56h10" stroke="${TE}" stroke-width="3.5" stroke-linecap="round"/>`;
+const SX = 1645, SY = 300, SR = 150;
+const rays = Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; const r1 = SR + 22, r2 = SR + (i % 2 ? 46 : 62); return `<path d="M${(SX + r1 * Math.cos(a)).toFixed(1)} ${(SY + r1 * Math.sin(a)).toFixed(1)}L${(SX + r2 * Math.cos(a)).toFixed(1)} ${(SY + r2 * Math.sin(a)).toFixed(1)}" stroke="${SUN}" stroke-width="12" stroke-linecap="round"/>`; }).join('');
+const art = `<svg class="art" width="1920" height="${H}">
+<defs><radialGradient id="sunf" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#ffbe2e"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3c4" stop-opacity=".95"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient></defs>
+<circle cx="${SX}" cy="${SY}" r="330" fill="url(#glow)"/>
+${rays}
+<circle cx="${SX}" cy="${SY + 8}" r="${SR}" fill="rgba(160,100,10,.12)"/>
+<circle cx="${SX}" cy="${SY}" r="${SR}" fill="url(#sunf)"/>
+<path d="M${SX - 62} ${SY - 18}q18 -26 36 0M${SX + 26} ${SY - 18}q18 -26 36 0" stroke="${INK}" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M${SX - 70} ${SY + 28}q70 78 140 0" fill="#fff" stroke="${INK}" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="${SX - 98}" cy="${SY + 22}" r="18" fill="#ff9a7a" opacity=".55"/><circle cx="${SX + 98}" cy="${SY + 22}" r="18" fill="#ff9a7a" opacity=".55"/>
+${badge(1455, 150, 52, house)}${badge(1850, 170, 44, leaf)}${badge(1470, 470, 46, heart)}${badge(1845, 455, 54, clip)}${badge(1660, 610, 40, bulb)}
+</svg>`;
+// 바탕 점무늬
+const dots = (() => { let r = 11; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280; return `<svg class="pat" width="1920" height="${H}">${Array.from({ length: 70 }, () => `<circle cx="${(rnd() * 1920).toFixed(0)}" cy="${(rnd() * H).toFixed(0)}" r="${(2 + rnd() * 5).toFixed(1)}" fill="${['#ffc93c', '#ff9a7a', '#9fd3b4'][Math.floor(rnd() * 3)]}" opacity="${(0.25 + rnd() * 0.3).toFixed(2)}"/>`).join('')}</svg>`; })();
+const chk = `<svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="${TE}"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+const html = `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BH;src:url(${font('BlackHanSans-Regular.ttf')})}
+@font-face{font-family:J;src:url(${font('Jua-Regular.ttf')})}
+@font-face{font-family:PB;src:url(${font('Pretendard-Bold.otf')})}
+@font-face{font-family:PM;src:url(${font('Pretendard-Medium.otf')})}
+*{margin:0;box-sizing:border-box}body{width:1920px;height:${H}px;overflow:hidden}
+.bn{position:relative;width:1920px;height:${H}px;overflow:hidden;background:linear-gradient(115deg,${CREAM} 0%,#fff1d6 55%,#ffe6bf 100%);font-family:PM;color:${INK}}
+svg.pat,svg.art{position:absolute;inset:0}
+.wave{position:absolute;left:0;right:0;bottom:0;height:${170 + 60}px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 100%)}
+.tag{position:absolute;left:500px;top:${D ? 84 : 40}px;padding:9px 22px;border-radius:24px;background:${TE};color:#fff;font-family:J;font-size:26px;letter-spacing:1.5px}
+.tag b{color:${SUN};font-weight:normal}
+.ttl{position:absolute;left:494px;top:${D ? 168 : 104}px;font-family:BH;font-size:${D ? 138 : 112}px;line-height:1;letter-spacing:6px;color:${INK}}
+.ttl span{color:${CO}}
+.ttl:after{content:'';position:absolute;left:6px;right:10px;bottom:4px;height:22px;border-radius:11px;background:${SUN};opacity:.55;z-index:-1}
+.sub{position:absolute;left:500px;top:${D ? 336 : 236}px;font-family:PB;font-size:${D ? 38 : 32}px;letter-spacing:.5px;color:#4a413a}
+.sub em{font-style:normal;color:${TE}}
+.chips{position:absolute;left:500px;top:${D ? 410 : 290}px;display:flex;gap:14px}
+.chip{display:flex;align-items:center;gap:9px;padding:9px 20px 9px 11px;border-radius:26px;background:#fff;border:2px solid #f1dfbf;font-family:J;font-size:23px;letter-spacing:1px;color:#3a332d;box-shadow:0 6px 14px rgba(120,80,20,.08)}
+.col{position:absolute;top:${321 + D}px;width:170px;height:279px}
+.card{position:absolute;left:4px;right:4px;top:22px;height:232px;border-radius:24px;background:#fff;box-shadow:0 12px 28px rgba(120,80,20,.13);border:2px solid #f3e4c8;text-align:center}
+.card .ic{width:80px;height:80px;margin:24px auto 0;border-radius:50%;background:#fff4dc;display:flex;align-items:center;justify-content:center}
+.card .ic svg{width:58px;height:58px}
+.card .t{margin-top:16px;font-family:J;font-size:24px;letter-spacing:.5px;color:${INK}}
+.card .s{margin-top:6px;font-size:14px;letter-spacing:.3px;color:#7a6f66}
+.card .go{position:absolute;left:0;right:0;bottom:16px;font-family:PB;font-size:15px;color:${TE}}
+.card.k{background:#fff8c9;border-color:#f3e27a}.card.k .ic{background:#fff}.card.k .go{color:#5b4a00}
+.card.i .ic{background:#fdeef3}.card.i .go{color:#c13584}
+.guide{position:absolute;top:${321 + D}px;width:170px;height:279px;border:2px dashed rgba(220,40,40,.85)}
+</style></head><body><div class="bn">
+${dots}<div class="wave"></div>${art}
+<div class="tag">성대의 <b>싱글벙글</b> 생활 이야기</div>
+<div class="ttl">성글<span>벙글</span></div>
+<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>
+<div class="chips"><div class="chip">${chk}공식 자료로 확인한 정보</div><div class="chip">${chk}매일 아침 새 글</div></div>
+${COLS.map(([ic, t, s], k) => `<div class="col" style="left:${X(k)}px"><div class="card ${ic === 'kakao' ? 'k' : ic === 'insta' ? 'i' : ''}"><div class="ic">${IC[ic]}</div><div class="t">${t}</div><div class="s">${s}</div><div class="go">바로가기 ›</div></div></div>`).join('')}
+${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></div>`).join('') : ''}
+</div></body></html>`;
+const OUTN = A('--out', GUIDE ? 'seonggeul-banner-guide.png' : 'seonggeul-banner.png');
+const SCALE = +A('--scale', 2);
+const b = await launch(); const p = await b.newPage({ viewport: { width: 1920, height: H }, deviceScaleFactor: SCALE });
+await p.setContent(html); await p.waitForTimeout(400);
+await p.screenshot({ path: path.resolve(HERE, OUTN) }); await b.close(); console.log('ok', OUTN);
