@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-11-junghoyeon-rookie-award",
+  "mood": "stage",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 정호연 출연 오징어 게임 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "오징어 게임 정호연 새벽",
+            "must": [
+              "오징어 게임",
+              "정호연"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "넷플릭스 코리아",
+              "Netflix Korea"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "오징어 게임"
+        }
+      },
+      "scene": "an empty award stage with a microphone stand and a trophy under spotlights",
+      "prompt": "Scene: an empty award stage with a microphone stand and a trophy under spotlights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정호연 출연 오징어 게임 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "오징어 게임 정호연",
+            "must": [
+              "오징어 게임"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "넷플릭스 코리아",
+              "Netflix Korea"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "오징어 게임"
+        }
+      },
+      "scene": "an empty theater auditorium with red seats and stage lights",
+      "prompt": "Scene: an empty theater auditorium with red seats and stage lights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 정호연 수상소감 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "정호연 수상소감 흐름",
+        "items": [
+          "신인연기상 호명",
+          "선배들 보며 꿈 키운 이야기",
+          "눈물에 잠시 멈춤",
+          "\"선배님 반응 때문\" 너스레",
+          "전도연·문소리·염혜란 언급"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "객석이 보이는 무대 위 빈 마이크와 트로피",
+      "scene": "a microphone and a glass trophy on a stage facing an audience hall",
+      "prompt": "Scene: a microphone and a glass trophy on a stage facing an audience hall Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "안개 낀 작은 항구 마을 골목과 순찰차 불빛",
+      "scene": "a foggy small harbor village alley with distant red and blue police lights",
+      "prompt": "Scene: a foggy small harbor village alley with distant red and blue police lights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정호연 출연 오징어 게임 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "오징어 게임 새벽",
+            "must": [
+              "오징어 게임"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "넷플릭스 코리아",
+              "Netflix Korea"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "오징어 게임"
+        }
+      },
+      "scene": "a bouquet of flowers on an empty chair backstage",
+      "prompt": "Scene: a bouquet of flowers on an empty chair backstage Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
