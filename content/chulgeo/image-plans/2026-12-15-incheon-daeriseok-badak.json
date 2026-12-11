@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-15-incheon-daeriseok-badak",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대리석을 절반쯤 걷어 낸 아파트 거실 (대표사진)",
+      "scene": "an apartment living room with half of the marble floor removed and grey mortar exposed.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an apartment living room with half of the marble floor removed and grey mortar exposed. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "대리석 바닥\n걷으면 낮아져"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "두꺼운 대리석 판 단면과 아래 시멘트",
+      "scene": "the cross section of a thick marble slab with cement mortar beneath.",
+      "prompt": "Camera and composition: the cross section of a thick marble slab with cement mortar beneath. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "대리석 바닥 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "대리석 바닥 철거 순서",
+        "items": [
+          "엘리베이터 보양",
+          "대리석 깨기",
+          "모르타르 걷기",
+          "높이 재서 알리기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "시멘트 속에 묻힌 난방 배관 일부",
+      "scene": "part of a floor heating pipe embedded in cement.",
+      "prompt": "Camera and composition: part of a floor heating pipe embedded in cement. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "엘리베이터 벽에 덧댄 두꺼운 보양재",
+      "scene": "thick protective padding attached to elevator walls.",
+      "prompt": "Camera and composition: thick protective padding attached to elevator walls. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "대리석 거실과 마루 방이 만나는 경계",
+      "scene": "the boundary where a marble living room floor meets a wooden room floor.",
+      "prompt": "Camera and composition: the boundary where a marble living room floor meets a wooden room floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨낸 대리석 조각을 담은 마대 더미",
+      "scene": "a pile of debris sacks filled with broken marble pieces.",
+      "prompt": "Camera and composition: a pile of debris sacks filled with broken marble pieces. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "대리석을 다 걷고 드러난 시멘트 바닥",
+      "scene": "a bare cement floor after all marble was removed.",
+      "prompt": "Camera and composition: a bare cement floor after all marble was removed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-14-anyang-jeonse-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "짐을 빼고 반쯤 정리된 아파트 거실 (대표사진)",
+      "scene": "an apartment living room halfway through tidying, wall shelves partly removed and curtain rails lying on the floor.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an apartment living room halfway through tidying, wall shelves partly removed and curtain rails lying on the floor. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "전세집 복구\n어디까지?",
+        "look": "band",
+        "style": "pop",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽에 남은 선반 받침 철물",
+      "scene": "metal shelf brackets left on a living room wall.",
+      "prompt": "Camera and composition: metal shelf brackets left on a living room wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "전세집 원상복구 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "전세집 원상복구 점검",
+        "items": [
+          "입주 사진 찾기",
+          "계약서 특약 보기",
+          "내가 단 것 적기",
+          "애매한 건 문자로"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "액자를 떼고 남은 작은 못 자국",
+      "scene": "small nail holes left on a wall after picture frames were taken down.",
+      "prompt": "Camera and composition: small nail holes left on a wall after picture frames were taken down. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아이 방 벽에 고정된 낮은 수납장",
+      "scene": "a low storage cabinet fixed to the wall of a child's room.",
+      "prompt": "Camera and composition: a low storage cabinet fixed to the wall of a child's room. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 벽 선반을 찍는 손",
+      "scene": "a hand holding a smartphone to photograph wall shelves.",
+      "prompt": "Camera and composition: a hand holding a smartphone to photograph wall shelves. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 선반과 레일을 묶어 둔 현관",
+      "scene": "removed shelves and rails bundled together at an apartment entrance.",
+      "prompt": "Camera and composition: removed shelves and rails bundled together at an apartment entrance. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "선반을 떼고 깨끗해진 거실 벽",
+      "scene": "a clean living room wall after shelves were removed.",
+      "prompt": "Camera and composition: a clean living room wall after shelves were removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

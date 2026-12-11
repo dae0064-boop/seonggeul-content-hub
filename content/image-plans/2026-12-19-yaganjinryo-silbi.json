@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-19-yaganjinryo-silbi",
+ "title": "야간진료 실비, 가산 붙은 진료비도 돌려받을까요 (평일 18시 이후)",
+ "source": "12/19(토) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 불이 켜진 동네 의원 접수대 앞에 놓인 진료비 영수증과 약봉투 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a neighborhood clinic reception counter at night. A white medicine envelope, a blank clinic receipt, a thermometer and a small scarf neatly arranged on the reception counter of a small clinic in the evening. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "navy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "야간진료 실비\n더 받을까?"
+   },
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "야간진료 실비 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "야간진료 숫자",
+    "items": [
+     [
+      "18시",
+      "평일 야간 가산",
+      "다음 날 9시까지"
+     ],
+     [
+      "30%",
+      "기본진찰료 가산",
+      "토요일 13시부터"
+     ],
+     [
+      "200%",
+      "6세 미만 소아",
+      "20시~7시"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "밤늦은 소아청소년과 진료실에서 아빠 품에 안긴 아이가 진료를 받는 모습",
+   "prompt": "Camera and composition: medium shot in a pediatric clinic. A Korean father holding his toddler on his lap while a doctor gently checks the child with a stethoscope. Background: a calm pediatric clinic room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a pediatric clinic",
+   "bg": "a calm pediatric clinic room at night",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 식탁에서 휴대폰으로 병원 영수증을 찍는 30대 직장인의 손",
+   "prompt": "Camera and composition: close-up of hands. The hands of a Korean office worker in their 30s taking a photo of a blank clinic receipt with a smartphone. Background: a home dining table in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a home dining table in the evening",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "밤 9시가 넘은 동네 거리에 불이 켜진 야간진료 의원 입구",
+   "prompt": "Camera and composition: wide shot of a street at night. The lit entrance of a small neighborhood clinic on a quiet street at night, a few people walking calmly. Background: a quiet Korean neighborhood street at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a street at night",
+   "bg": "a quiet Korean neighborhood street at night",
+   "anchor": "entrance"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 거실 소파에서 아이와 담요를 덮고 쉬는 30대 엄마",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 30s resting on a sofa with her young child under a warm blanket, both calm and smiling. Background: a cozy living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a cozy living room on a winter evening",
+   "anchor": "warm blanket"
+  }
+ ]
+}

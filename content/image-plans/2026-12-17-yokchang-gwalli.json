@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-17-yokchang-gwalli",
+ "title": "아버지 꼬리뼈 쪽 피부가 붉어졌다면, 욕창 관리는 2~3시간 간격부터",
+ "source": "12/17(목) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "침실에서 50대 딸이 누워 계신 아버지의 자세를 바꿔 드리며 이야기하는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a tidy home bedroom with a care bed. A Korean woman in her 50s gently helping her father in his 80s turn onto his side using a pillow, both talking calmly and smiling softly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 딸과 80대 아버지",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "욕창 관리\n몇 시간마다?"
+   },
+   "anchor": "pillow"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "욕창 관리 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "욕창 관리 순서",
+    "sub": "집에서는 이렇게",
+    "items": [
+     "바꿀 시간 메모",
+     "옆으로 살짝 돌려 눕히기",
+     "눌리는 자리 확인",
+     "시각과 피부 상태 적기"
+    ],
+    "memo": "2~3시간 간격",
+    "hl": 2
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "침대 옆에서 딸이 베개를 받쳐 아버지를 옆으로 눕혀 드리는 모습",
+   "prompt": "Camera and composition: medium shot beside a bed. A Korean daughter in her 50s placing a cushion behind her elderly father's back as he lies on his side. Background: a calm home bedroom with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a bed",
+   "bg": "a calm home bedroom with soft daylight",
+   "anchor": "cushion"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "침대 위에 깔린 에어 매트리스와 정리된 베개, 쿠션",
+   "prompt": "Camera and composition: close-up of a bed. An air mattress spread on a home care bed with neatly arranged pillows and a cushion, no people. Background: a clean bright bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a bed",
+   "bg": "a clean bright bedroom",
+   "anchor": "air mattress"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 식탁에서 딸이 장기요양 안내 서류와 메모장을 정리하는 모습",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean woman in her 50s organizing blank long-term care guide papers and a small notebook. Background: a bright home dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a bright home dining room",
+   "anchor": "notebook"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 조명이 켜진 침실에서 편안히 누운 아버지 옆에서 웃는 딸",
+   "prompt": "Camera and composition: medium shot in a bedroom. An elderly Korean man resting comfortably in bed under a warm blanket while his daughter in her 50s sits beside him smiling. Background: a cozy bedroom with warm evening lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a cozy bedroom with warm evening lamp light",
+   "anchor": "warm blanket"
+  }
+ ]
+}

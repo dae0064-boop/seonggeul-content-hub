@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-18-nunsseolmaejang-sago",
+ "title": "썰매 타던 아이가 다친 날, 눈썰매장 사고는 누가 보상하나요",
+ "source": "12/18(금) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "눈썰매장 매표소 옆 쉼터에서 30대 엄마가 썰매 헬멧을 쓴 아이 무릎을 살펴보는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a rest area next to the ticket booth of an outdoor snow sledding hill in Korea, snowy slope softly blurred behind. A Korean mother in her 30s kneeling to gently check the knee of her elementary school child who wears a sled helmet and winter jacket, the child calm and listening, a plastic snow sled beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "30대 엄마와 초등학생 아이",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "눈썰매장 사고\n누가 보상?"
+   },
+   "anchor": "plastic snow sled"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "눈썰매장 사고 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "눈썰매장 사고",
+    "title": "썰매장에서\n다쳤다면?",
+    "ask": "누가 보상해요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "눈 덮인 썰매 슬로프 아래 안전 펜스와 매트가 깔린 도착 구간",
+   "prompt": "Camera and composition: wide shot of the bottom of a sledding slope. The flat finish area at the bottom of a snow sledding slope with soft safety mats and an orange safety fence, a few empty plastic sleds lined up, no people. Background: a snowy outdoor sledding hill on a clear winter day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of the bottom of a sledding slope",
+   "bg": "a snowy outdoor sledding hill on a clear winter day",
+   "anchor": "safety fence"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "구청이 운영하는 야외 눈썰매장 입구에서 안내 직원이 부모에게 설명하는 모습",
+   "prompt": "Camera and composition: medium shot at an entrance gate. A Korean staff member in a winter uniform jacket calmly explaining something to a Korean father in his 40s at the entrance gate of a public outdoor sledding area. Background: the entrance of a public outdoor snow sledding area with snow piles. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an entrance gate",
+   "bg": "the entrance of a public outdoor snow sledding area with snow piles",
+   "anchor": "entrance gate"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 정형외과 접수 창구에서 아빠가 아이 손을 잡고 서류를 받는 모습",
+   "prompt": "Camera and composition: medium shot at a clinic reception desk. A Korean father in his 30s holding his child's hand and receiving blank documents from a receptionist at an orthopedic clinic reception desk; the child wears a light arm splint and looks calm. Background: a bright neighborhood orthopedic clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception desk",
+   "bg": "a bright neighborhood orthopedic clinic lobby",
+   "anchor": "arm splint"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "눈썰매장 쉼터 탁자 위에 놓인 썰매 헬멧과 매표 영수증, 휴대폰",
+   "prompt": "Camera and composition: top-down view of a table. A child's sled helmet, a pair of winter gloves, a blank ticket receipt and a smartphone neatly arranged on a wooden table, no people. Background: a wooden table in a warm rest area of a sledding hill. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a table",
+   "bg": "a wooden table in a warm rest area of a sledding hill",
+   "anchor": "sled helmet"
+  }
+ ]
+}

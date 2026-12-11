@@ -1,0 +1,104 @@
+{
+ "slug": "2026-12-14-cheopyak-silbi",
+ "title": "첩약 실비, 시범사업 첩약과 일반 한약 차이 (한의원 30%)",
+ "source": "12/14(월) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "한의원 진료실에서 한약 첩지 묶음을 가리키며 설명하는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a traditional Korean medicine clinic consultation desk. A hand pointing at a neat bundle of herbal medicine packets wrapped in paper on a wooden desk, a small brass scale beside it. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "plum",
+   "thumb_person": "40대 여성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "첩약 실비\n한약도 될까?"
+   },
+   "anchor": "herbal medicine packets"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "첩약 실비가 되는 경우와 따져 볼 경우를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "첩약 실비, 어디까지?",
+    "ask": "한약도 실비 돼요?",
+    "heads": [
+     "시범사업 첩약",
+     "일반 한약"
+    ],
+    "items": [
+     [
+      "첩약 건강보험",
+      "비급여 의료비"
+     ],
+     [
+      "급여 칸",
+      "비급여 칸"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "한의원 접수대에서 한약 처방 안내문을 받아 드는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a clinic reception. A Korean woman in her 40s receiving a blank information leaflet from a receptionist at a traditional Korean medicine clinic. Background: a calm traditional Korean medicine clinic reception with wooden furniture. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception",
+   "bg": "a calm traditional Korean medicine clinic reception with wooden furniture",
+   "anchor": "information leaflet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "첩약 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "첩약 실비 O·X",
+    "items": [
+     "일반 한약은 비급여예요",
+     "질환마다 20일분까지",
+     "아무 한의원이나 돼요"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 식탁 위에 한의원 진료비 영수증과 한약 파우치를 놓고 휴대폰으로 찍는 손",
+   "prompt": "Camera and composition: close-up of hands at a dining table. Hands photographing with a smartphone a blank clinic receipt next to a few herbal medicine pouches on a wooden table. Background: a bright home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a dining table",
+   "bg": "a bright home dining table",
+   "anchor": "herbal medicine pouches"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 카페 창가에서 따뜻한 차를 마시며 편하게 웃는 40대 여성",
+   "prompt": "Camera and composition: medium shot by a cafe window. A Korean woman in her 40s holding a mug of warm tea and smiling comfortably. Background: a sunny cafe by a large window in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a cafe window",
+   "bg": "a sunny cafe by a large window in winter",
+   "anchor": "mug of warm tea"
+  }
+ ]
+}

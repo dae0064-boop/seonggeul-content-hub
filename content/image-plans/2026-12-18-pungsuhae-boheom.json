@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-18-pungsuhae-boheom",
+ "title": "밤새 내린 폭설에 처마가 내려앉은 아침, 풍수해보험부터 확인해요",
+ "source": "12/18(금) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "눈 쌓인 단독주택 마당에서 내려앉은 처마를 올려다보는 60대 남성의 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a snowy front yard of a Korean detached house on a bright winter morning. A Korean man in his 60s in a padded jacket looking up thoughtfully at a sagging roof eave heavy with snow, a snow shovel in his hand. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "olive",
+   "thumb_person": "60대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "풍수해보험\n폭설도 될까?"
+   },
+   "anchor": "sagging roof eave"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "풍수해보험 핵심 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "풍수해보험 숫자",
+    "items": [
+     [
+      "7가지",
+      "법에 적힌 풍수해",
+      "대설 포함"
+     ],
+     [
+      "3가지",
+      "보험 목적물",
+      "주택·사업장 등"
+     ],
+     [
+      "1곳",
+      "관장 부처",
+      "행정안전부"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "눈 덮인 동네 골목에서 작은 가게 앞 차양의 눈을 쓸어내는 40대 사장님",
+   "prompt": "Camera and composition: medium shot on a snowy street. A Korean shop owner in his 40s brushing heavy snow off a small fabric shop awning with a long broom. Background: a snowy neighborhood alley with small shops. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a snowy street",
+   "bg": "a snowy neighborhood alley with small shops",
+   "anchor": "shop awning"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 탁자에서 휴대폰으로 지붕 피해 사진을 넘겨 보는 50대 딸과 70대 아버지",
+   "prompt": "Camera and composition: medium shot at a living room table. A Korean daughter in her 50s showing her father in his 70s photos of a snow-damaged roof on a smartphone, both looking calm. Background: a warm living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a warm living room in winter",
+   "anchor": "snow-damaged roof"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "서랍에서 꺼낸 보험 증권 파일을 넘겨 보는 60대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands. The hands of a Korean woman in her 60s flipping through a blank document folder taken out of a wooden drawer. Background: a tidy bedroom drawer area in soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a tidy bedroom drawer area in soft daylight",
+   "anchor": "document folder"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "눈이 그친 오후 마당에서 가족이 함께 눈을 치우며 웃는 모습",
+   "prompt": "Camera and composition: wide shot in a yard. A Korean family of three generations shoveling snow together in a front yard, smiling. Background: a detached house yard after snowfall on a clear afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a yard",
+   "bg": "a detached house yard after snowfall on a clear afternoon",
+   "anchor": "shoveling snow"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-15-suwon-piano-hagwon-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "작은 방음 연습실 칸막이를 해체하는 작업자 뒷모습 (대표사진)",
+      "scene": "a worker from behind dismantling a small soundproof practice room partition in a music academy.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker from behind dismantling a small soundproof practice room partition in a music academy. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "피아노학원\n연습실 3가지",
+        "look": "band",
+        "style": "pop",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "복도를 따라 이어진 작은 연습실 문들",
+      "scene": "a corridor lined with small practice room doors.",
+      "prompt": "Camera and composition: a corridor lined with small practice room doors. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "피아노학원 원상복구 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "피아노학원 원상복구",
+        "items": [
+          "피아노 먼저 옮기기",
+          "문·유리 떼기",
+          "칸막이 해체",
+          "흡음재 떼기",
+          "바닥 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "연습실 벽에 붙은 울퉁불퉁한 흡음재",
+      "scene": "bumpy sound-absorbing foam panels attached to a practice room wall.",
+      "prompt": "Camera and composition: bumpy sound-absorbing foam panels attached to a practice room wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "카펫을 걷어 낸 교실 바닥",
+      "scene": "a classroom floor after the carpet was removed.",
+      "prompt": "Camera and composition: a classroom floor after the carpet was removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 연습실 칸막이를 찍는 손",
+      "scene": "a hand photographing a practice room partition with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing a practice room partition with a smartphone. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "마대와 해체한 판재가 정리된 학원 복도",
+      "scene": "debris sacks and dismantled boards neatly arranged in an academy corridor.",
+      "prompt": "Camera and composition: debris sacks and dismantled boards neatly arranged in an academy corridor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "칸막이를 걷어 내고 넓어진 학원 공간",
+      "scene": "a wide open academy space after partitions were removed.",
+      "prompt": "Camera and composition: a wide open academy space after partitions were removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-19-seoul-byeongi-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "변기를 들어낸 뒤 드러난 바닥 배수구 (대표사진)",
+      "scene": "close-up of an open floor drain pipe in a bathroom tile floor right after a toilet was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of an open floor drain pipe in a bathroom tile floor right after a toilet was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "변기 철거\n배수구는?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "타일 바닥 위에 놓인 양변기",
+      "scene": "a white toilet on a tiled floor in a small Korean apartment bathroom.",
+      "prompt": "Camera and composition: a white toilet on a tiled floor in a small Korean apartment bathroom. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "변기 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "변기 철거 순서",
+        "items": [
+          "벽 밸브 잠그기",
+          "물 비우기",
+          "볼트 풀고 들기",
+          "배수구 막기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천으로 막아 둔 바닥 배수구",
+      "scene": "a floor drain opening covered with a cloth and tape on a bathroom floor.",
+      "prompt": "Camera and composition: a floor drain opening covered with a cloth and tape on a bathroom floor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥을 걷어 내고 드러난 배수관 길",
+      "scene": "a bathroom floor with tiles removed showing the path of a drain pipe in the cement.",
+      "prompt": "Camera and composition: a bathroom floor with tiles removed showing the path of a drain pipe in the cement. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "줄자로 벽과 배수구 사이 거리를 재는 손",
+      "scene": "a hand measuring the distance between a wall and a floor drain with a tape measure.",
+      "prompt": "Camera and composition: a hand measuring the distance between a wall and a floor drain with a tape measure. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 변기를 감싸 옮기는 모습",
+      "scene": "a removed toilet wrapped in a protective blanket being carried through a hallway.",
+      "prompt": "Camera and composition: a removed toilet wrapped in a protective blanket being carried through a hallway. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "변기를 떼고 정리한 욕실 바닥",
+      "scene": "a clean bathroom floor after the toilet was removed, ready for the next work.",
+      "prompt": "Camera and composition: a clean bathroom floor after the toilet was removed, ready for the next work. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

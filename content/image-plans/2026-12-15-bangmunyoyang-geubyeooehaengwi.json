@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-15-bangmunyoyang-geubyeooehaengwi",
+ "title": "요양보호사님께 김장까지 부탁해도 될까, 방문요양 급여외행위 먼저 알아 두세요",
+ "source": "12/15(화) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "부모님 댁 거실에서 50대 딸과 요양보호사가 마주 앉아 안심한 얼굴로 이야기하는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a warm Korean apartment living room of an elderly mother in bright daylight. A Korean daughter in her 50s and a Korean home care worker in her 50s sitting face to face at a low table, talking with relieved warm smiles, both faces visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 딸과 요양보호사",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "방문요양 급여외행위\n어디까지 될까?"
+   },
+   "anchor": "low table",
+   "thumb_mood": "안심"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "방문요양 급여외행위 확인 순서 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "급여외행위 확인 순서",
+    "ask": "김장 부탁해도 돼요?",
+    "items": [
+     "기관 안내를 받아요",
+     "엄마를 위한 일인가",
+     "애매하면 기관에 물어요",
+     "매달 명세서를 받아요"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "부모님 댁 부엌에서 요양보호사가 80대 어머니와 함께 죽을 끓이는 모습",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean home care worker cooking rice porridge together with a Korean mother in her 80s at a small kitchen stove. Background: a tidy older Korean apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a tidy older Korean apartment kitchen",
+   "anchor": "rice porridge"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "부모님 댁 안방에서 요양보호사가 80대 어머니의 침구를 정리해 드리는 모습",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean home care worker neatly folding and arranging the bedding for a Korean mother in her 80s sitting on the bed. Background: a tidy Korean bedroom in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a tidy Korean bedroom in daylight",
+   "anchor": "bedding"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에서 50대 딸이 장기요양급여 명세서를 펼쳐 보며 메모하는 모습",
+   "prompt": "Camera and composition: medium shot at a living room table. A Korean woman in her 50s reading a blank monthly statement document and writing a memo with a pen. Background: a Korean living room table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a Korean living room table in daylight",
+   "anchor": "statement document"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 무렵 80대 어머니와 50대 딸이 소파에 나란히 앉아 웃는 모습",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean mother in her 80s and her daughter in her 50s sitting side by side on a sofa and smiling warmly. Background: a warm Korean living room in the early evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a warm Korean living room in the early evening",
+   "anchor": "sofa"
+  }
+ ]
+}

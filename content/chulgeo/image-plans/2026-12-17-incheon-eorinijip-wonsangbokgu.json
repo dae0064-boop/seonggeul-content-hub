@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-17-incheon-eorinijip-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "놀이 매트를 걷어 내고 비운 아파트 거실 (대표사진)",
+      "scene": "an empty apartment living room after play mats were removed.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty apartment living room after play mats were removed. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "어린이집\n원상복구",
+        "look": "band",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "탁자 위에 놓인 임대 계약서와 사진",
+      "scene": "a lease contract and photos on a table.",
+      "prompt": "Camera and composition: a lease contract and photos on a table. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "어린이집 원상복구 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "어린이집 원상복구 점검",
+        "items": [
+          "계약서·처음 사진",
+          "놀이 매트 걷기",
+          "낮은 세면대 떼기",
+          "안전문·작은 장치"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아이 키에 맞춘 낮은 세면대 두 개",
+      "scene": "two low child-height washbasins in a bathroom.",
+      "prompt": "Camera and composition: two low child-height washbasins in a bathroom. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "방문 앞에 달린 낮은 안전문",
+      "scene": "a low safety gate installed in front of a room door.",
+      "prompt": "Camera and composition: a low safety gate installed in front of a room door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "아이들 그림을 붙였던 벽의 테이프 자국",
+      "scene": "tape marks on a wall where children's drawings were posted.",
+      "prompt": "Camera and composition: tape marks on a wall where children's drawings were posted. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "장갑 낀 손으로 안전문 나사를 푸는 모습",
+      "scene": "gloved hands unscrewing a safety gate from a wall.",
+      "prompt": "Camera and composition: gloved hands unscrewing a safety gate from a wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "원래 모습으로 돌아온 아파트 화장실",
+      "scene": "an apartment bathroom restored to its original look.",
+      "prompt": "Camera and composition: an apartment bathroom restored to its original look. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

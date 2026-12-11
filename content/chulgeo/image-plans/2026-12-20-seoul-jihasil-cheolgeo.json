@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-20-seoul-jihasil-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "지하실 벽에 드러난 배관과 습기 자국 (대표사진)",
+      "scene": "close-up of old pipes and damp stains on a basement concrete wall of a Korean house.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of old pipes and damp stains on a basement concrete wall of a Korean house. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "지하실 철거\n습기부터",
+        "look": "band",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "짐이 쌓인 어둑한 주택 지하실",
+      "scene": "a dim house basement crowded with old boxes and furniture.",
+      "prompt": "Camera and composition: a dim house basement crowded with old boxes and furniture. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "서울 주택 지하실 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "지하실 철거 순서",
+        "items": [
+          "짐 비우기",
+          "젖은 자재 걷기",
+          "선반·전선 정리",
+          "환기하기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "곰팡이가 번진 합판 벽",
+      "scene": "plywood wall panels with mold spots in a basement.",
+      "prompt": "Camera and composition: plywood wall panels with mold spots in a basement. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "작은 창과 송풍기로 바람을 넣는 지하실",
+      "scene": "a small basement window open with a fan blowing air into the room.",
+      "prompt": "Camera and composition: a small basement window open with a fan blowing air into the room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "손전등으로 지하실 계단을 비추는 모습",
+      "scene": "a flashlight beam lighting a narrow steep basement staircase.",
+      "prompt": "Camera and composition: a flashlight beam lighting a narrow steep basement staircase. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "지하실 입구 밖에 모아 둔 마대와 가구 조각",
+      "scene": "debris sacks and broken furniture pieces gathered outside a basement entrance.",
+      "prompt": "Camera and composition: debris sacks and broken furniture pieces gathered outside a basement entrance. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "짐과 벽 자재를 걷어 낸 빈 지하실",
+      "scene": "an empty basement after demolition, bare concrete walls and floor.",
+      "prompt": "Camera and composition: an empty basement after demolition, bare concrete walls and floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

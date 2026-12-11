@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-19-siheung-villa-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "안전모 쓴 작업자가 빌라 방 벽지를 걷어 내는 모습 (대표사진)",
+      "scene": "a worker in a safety helmet seen from behind stripping old wallpaper in a small villa room.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind stripping old wallpaper in a small villa room. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "살면서?\n비우고?",
+        "look": "frame",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "오래된 빌라의 좁은 거실과 주방",
+      "scene": "a small living room and kitchen in an older Korean villa.",
+      "prompt": "Camera and composition: a small living room and kitchen in an older Korean villa. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "살면서·비우고 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "살면서·비우고",
+        "items": [
+          [
+            "살면서 철거",
+            "비우고 철거"
+          ],
+          [
+            "방 하나씩",
+            "한 번에"
+          ],
+          [
+            "기간 길어짐",
+            "기간 짧음"
+          ],
+          [
+            "매일 먼지",
+            "짐 보관 필요"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "짐을 모두 뺀 빌라 빈방",
+      "scene": "an empty room in a villa with all belongings moved out.",
+      "prompt": "Camera and composition: an empty room in a villa with all belongings moved out. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 한쪽에 몰아 둔 짐과 비닐 보양",
+      "scene": "furniture pushed to one side of a living room and covered with plastic sheets.",
+      "prompt": "Camera and composition: furniture pushed to one side of a living room and covered with plastic sheets. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "빌라 계단 폭을 살피는 모습",
+      "scene": "a narrow villa staircase seen from the landing.",
+      "prompt": "Camera and composition: a narrow villa staircase seen from the landing. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "계단 입구에 쌓은 폐기물 마대",
+      "scene": "debris sacks stacked by the entrance of a villa stairwell.",
+      "prompt": "Camera and composition: debris sacks stacked by the entrance of a villa stairwell. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "철거를 마치고 비워진 빌라 거실",
+      "scene": "an empty villa living room after demolition, swept floor.",
+      "prompt": "Camera and composition: an empty villa living room after demolition, swept floor. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

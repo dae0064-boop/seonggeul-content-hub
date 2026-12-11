@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-15-geonchoyeom-silbi",
+ "title": "건초염 실비, 주사 치료와 체외충격파 청구 차이 (M65.4)",
+ "source": "12/15(화) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료실 책상 위의 손목 보호대와 엄지 고정 보조기 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: an orthopedic clinic desk. A wrist brace, a thumb splint, a blank receipt and a small notepad neatly arranged on a clean desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "건초염 실비\n충격파도 될까?"
+   },
+   "anchor": "thumb splint"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "건초염 실비 전에 스스로 점검하는 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "건초염 실비 점검",
+    "items": [
+     "급여 칸과 비급여 칸",
+     "체외충격파",
+     "진료비 세부내역서"
+    ],
+    "result": "아래 내용을 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 의사가 40대 여성의 엄지 쪽 손목을 살피며 설명하는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean orthopedic doctor gently examining the thumb side of the wrist of a Korean woman in her 40s and explaining calmly. Background: a bright Korean orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright Korean orthopedic clinic room",
+   "anchor": "wrist"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "건초염 실비 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "건초염 실비 O·X",
+    "items": [
+     "날짜마다 따로 계산해요",
+     "충격파는 급여 칸이에요",
+     "청구 기한은 3년이에요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "정형외과 물리치료실에서 50대 여성이 손목 치료를 받는 모습",
+   "prompt": "Camera and composition: medium shot in a physical therapy room. A Korean woman in her 50s receiving gentle wrist physical therapy from a therapist. Background: a clean Korean physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a physical therapy room",
+   "bg": "a clean Korean physical therapy room",
+   "anchor": "wrist"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 손목을 가볍게 돌리며 웃는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a living room. A smiling Korean woman in her 40s gently rotating her wrist while sitting on a sofa. Background: a warm Korean living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm Korean living room in the evening",
+   "anchor": "sofa"
+  }
+ ]
+}

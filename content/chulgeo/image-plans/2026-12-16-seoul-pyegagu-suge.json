@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-16-seoul-pyegagu-suge",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "계단 입구에 분해해 쌓아 둔 가구 판재 (대표사진)",
+      "scene": "disassembled furniture panels stacked neatly at the bottom of a villa staircase.",
+      "shot": "debris",
+      "prompt": "Camera and composition: disassembled furniture panels stacked neatly at the bottom of a villa staircase. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "계단 집 가구\n분해해서"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "좁게 꺾이는 빌라 계단참",
+      "scene": "a narrow turning landing of a villa staircase.",
+      "prompt": "Camera and composition: a narrow turning landing of a villa staircase. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "폐가구 분해 반출 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "폐가구 분해 반출",
+        "items": [
+          "가구 안 비우기",
+          "문짝·선반 떼기",
+          "몸통 판으로 나누기",
+          "묶어서 계단 반출"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "머리판과 옆판으로 나눈 침대 프레임",
+      "scene": "a bed frame separated into a headboard and side rails.",
+      "prompt": "Camera and composition: a bed frame separated into a headboard and side rails. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽에 박혀 있는 붙박이 옷장",
+      "scene": "a built-in wardrobe fixed to a wall.",
+      "prompt": "Camera and composition: a built-in wardrobe fixed to a wall. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가구 서랍을 비우고 모아 둔 상자",
+      "scene": "boxes holding items emptied from furniture drawers.",
+      "prompt": "Camera and composition: boxes holding items emptied from furniture drawers. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "계단에서 판재를 나르는 작업자 뒷모습",
+      "scene": "a worker from behind carrying panels down stairs.",
+      "prompt": "Camera and composition: a worker from behind carrying panels down stairs. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "가구를 다 내보내고 넓어진 빈방",
+      "scene": "an empty room after all furniture was taken out.",
+      "prompt": "Camera and composition: an empty room after all furniture was taken out. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-19-chuna-yobeop-biyong",
+ "title": "추나요법 비용, 본인부담 50%와 80%는 어떻게 갈릴까요 (연 20회)",
+ "source": "12/19(토) 17:40 주변 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "한의원 치료실 침대 옆에 놓인 베개와 수건, 한방 치료 도구 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean Korean medicine clinic treatment room. A treatment bed corner with a folded towel, a small pillow and a tray of acupuncture tools neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "추나요법 비용\n왜 다를까?"
+   },
+   "anchor": "treatment bed"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "추나요법 비용 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "추나 비용 확인 순서",
+    "sub": "한의원에서",
+    "items": [
+     "받은 추나 종류",
+     "본인부담률",
+     "몇 번째 추나인지",
+     "급여 칸"
+    ],
+    "memo": "연 20회 기준",
+    "hl": 2
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "한의원 치료실에서 한의사가 50대 남성의 어깨를 살피는 모습",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean medicine doctor gently checking the shoulder of a Korean man in his 50s lying on a treatment bed. Background: a clean Korean medicine clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean Korean medicine clinic treatment room",
+   "anchor": "treatment bed"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 식탁에서 한의원 영수증을 날짜별로 정리하는 40대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands. The hands of a Korean woman in her 40s arranging blank clinic receipts by date. Background: a home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a home dining table",
+   "anchor": "clinic receipts"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "추나요법 비용 체크 항목을 담은 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "추나 받기 전 체크",
+    "ask": "오늘 추나, 얼마 나와요?",
+    "items": [
+     "몇 번째 추나인지",
+     "진단명",
+     "급여 칸"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 거실에서 스트레칭을 하며 편하게 웃는 50대 부부",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean couple in their 50s doing light stretching together on a yoga mat and smiling. Background: a warm living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room on a winter evening",
+   "anchor": "yoga mat"
+  }
+ ]
+}

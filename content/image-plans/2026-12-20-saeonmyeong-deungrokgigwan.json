@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-20-saeonmyeong-deungrokgigwan",
+ "title": "사전연명의료의향서, 등록기관 5곳 중 어디서 쓸까요 (19세 이상)",
+ "source": "12/20(일) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "노인복지관 상담실 탁자 위에 놓인 빈 서류와 펜, 돋보기 안경 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a quiet counseling room table at a Korean senior welfare center. A blank form, a fountain pen and a pair of reading glasses placed large in the frame on a wooden counseling table, a small potted plant softly blurred behind. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "plum",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "사전연명의료의향서\n어디서 써요?"
+   },
+   "anchor": "reading glasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사전연명의료의향서 쓰기 전 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "쓰기 전 점검",
+    "items": [
+     "19세 이상",
+     "본인이 직접",
+     "지정된 등록기관"
+    ],
+    "result": "아래 순서를 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 보건소 상담 창구에서 직원과 마주 앉아 설명을 듣는 70대 여성",
+   "prompt": "Camera and composition: medium shot at a public health center counter. A Korean woman in her 70s sitting across from a staff member at a public health center counseling counter, listening carefully with a blank leaflet on the desk. Background: a clean public health center waiting area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a public health center counter",
+   "bg": "a clean public health center waiting area",
+   "anchor": "counseling counter"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "사전연명의료의향서 쓰는 순서 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "의향서 쓰는 순서",
+    "sub": "등록기관에서 이렇게",
+    "items": [
+     "지정된 등록기관 찾기",
+     "설명 듣고 확인",
+     "본인이 직접 작성",
+     "등록기관이 등록"
+    ],
+    "memo": "언제든 변경·철회 가능",
+    "hl": 2
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 소파에서 70대 어머니와 40대 딸이 서류를 앞에 두고 이야기 나누는 모습",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean mother in her 70s and her daughter in her 40s sitting side by side on a sofa talking calmly with a blank document on the coffee table. Background: a warm tidy living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a warm tidy living room in daylight",
+   "anchor": "coffee table"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "노인복지관 복도 창가에서 서류 봉투를 들고 편하게 웃는 60대 부부",
+   "prompt": "Camera and composition: medium shot by a hallway window. A Korean couple in their 60s standing by a bright hallway window holding a plain document envelope and smiling gently. Background: a bright senior welfare center hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a hallway window",
+   "bg": "a bright senior welfare center hallway",
+   "anchor": "document envelope"
+  }
+ ]
+}

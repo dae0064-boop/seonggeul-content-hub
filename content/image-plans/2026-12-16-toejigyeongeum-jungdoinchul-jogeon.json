@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-16-toejigyeongeum-jungdoinchul-jogeon",
+  "title": "퇴직연금 중도인출 조건, DC형 적립금은 전세금이나 의료비로 꺼낼 수 있을까 (12.5%)",
+  "source": "12/16 티스토리 원고 15:00 (12/11 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "회사 휴게실에서 휴대폰으로 퇴직연금 화면을 확인하는 30대 남성의 손 (대표사진)",
+      "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Close-up of a Korean man's hands holding a smartphone with a blank screen in an office break room, a coffee cup nearby. Expression: smiling while checking a smartphone, hands away from the face. Color theme: warm ivory and walnut brown tones with a butter-yellow accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "손만 크게 (얼굴 없음)",
+      "bg": "warm ivory and walnut brown tones with a butter-yellow accent",
+      "note": "대표",
+      "thumb_shot": "hands",
+      "thumb_theme": "navy",
+      "thumb_person": "30대 남성의 손",
+      "thumb_mood": "휴대폰",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "navy",
+        "font": "jua",
+        "title": "퇴직연금 중도인출\n언제 될까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "퇴직연금 중도인출 조건을 정리한 숫자 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "DC형 중도인출",
+        "items": [
+          [
+            "1회",
+            "전세금·보증금",
+            "한 직장에서"
+          ],
+          [
+            "12.5%",
+            "의료비 기준",
+            "연간 임금총액"
+          ],
+          [
+            "5년",
+            "파산·개인회생",
+            "신청일 전"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "중도인출이 되는 경우와 안 되는 경우를 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "되는 것과 안 되는 것",
+        "ask": "결혼 자금도 돼요?",
+        "heads": [
+          "중도인출 사유",
+          "담보 사유만"
+        ],
+        "items": [
+          [
+            "전세금·보증금",
+            "혼례비"
+          ],
+          [
+            "의료비",
+            "대학등록금"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "사무실 탕비실 테이블 위 커피잔과 노트, 볼펜",
+      "prompt": "Camera and composition: an office pantry table with a coffee cup, a notebook and a pen. An office pantry table with a coffee cup, a notebook and a pen, no people, no text. Background color: navy and soft white. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "an office pantry table with a coffee cup, a notebook and a pen",
+      "bg": "navy and soft white",
+      "kind": "photo",
+      "photo": {
+        "query_en": "office pantry coffee notebook",
+        "scene_en": "an office pantry table with a coffee cup, a notebook and a pen"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

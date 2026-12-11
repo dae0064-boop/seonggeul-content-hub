@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-15-ballyeogyeon-mullim-baesang",
+ "title": "산책 중 우리 개가 사람을 물었다면, 반려견 물림 배상 순서부터 챙겨요",
+ "source": "12/15(화) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 햇살 비치는 아파트 산책로에서 30대 여성이 반려견 목줄을 짧게 잡고 설명하는 모습 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a Korean apartment complex walking path in winter morning sunlight. A Korean woman in her 30s holding a short leash of her small dog close to her side and explaining something with an open hand gesture, her face visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "burgundy",
+   "thumb_person": "30대 여성과 반려견",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "반려견 물림 배상\n견주는 뭐부터?"
+   },
+   "anchor": "short leash",
+   "thumb_mood": "설명"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "반려견 물림 배상 전후 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "반려견 물림 배상 갈림길",
+    "ask": "견주는 뭐 챙겨요?",
+    "heads": [
+     "산책 전",
+     "사고 뒤"
+    ],
+    "items": [
+     [
+      "목줄 길이 2미터 이하",
+      "연락처를 먼저 건네기"
+     ],
+     [
+      "반려견 인식표",
+      "사진과 시간 남겨 두기"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "현관 앞에서 30대 여성이 반려견 목줄 길이를 재고 인식표를 달아 주는 모습",
+   "prompt": "Camera and composition: medium shot at an apartment entrance. A Korean woman in her 30s attaching a small blank name tag to her dog's collar and checking the leash length. Background: a Korean apartment front door area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an apartment entrance",
+   "bg": "a Korean apartment front door area",
+   "anchor": "name tag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "산책로 벤치 옆에서 30대 여성이 아이 엄마와 휴대폰으로 연락처를 주고받는 모습",
+   "prompt": "Camera and composition: medium shot by a walking path bench. A Korean woman in her 30s holding her dog on a short leash and exchanging phone numbers with another Korean mother in her 30s, both calm. Background: a Korean apartment complex walking path in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a walking path bench",
+   "bg": "a Korean apartment complex walking path in the morning",
+   "anchor": "phone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 소파에서 30대 여성이 보험 증권의 특약 목록을 손가락으로 짚어 보는 모습",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 30s pointing at a line in a blank insurance policy document with her dog resting beside her. Background: a cozy Korean living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy Korean living room in daylight",
+   "anchor": "policy document"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "동물병원 대기실에서 30대 여성이 반려견을 품에 안고 차분히 기다리는 모습",
+   "prompt": "Camera and composition: medium shot in a vet waiting room. A Korean woman in her 30s holding her small dog in her arms and waiting calmly. Background: a clean Korean animal hospital waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a vet waiting room",
+   "bg": "a clean Korean animal hospital waiting room",
+   "anchor": "waiting room"
+  }
+ ]
+}

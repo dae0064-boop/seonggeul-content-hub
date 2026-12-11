@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-16-anyang-takgujang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "탁구대를 빼고 드러난 넓은 탁구장 바닥을 위에서 본 모습 (대표사진)",
+      "scene": "a wide table tennis hall floor seen from above after the tables were removed, sports flooring partly peeled.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: a wide table tennis hall floor seen from above after the tables were removed, sports flooring partly peeled. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "탁구장 철거\n바닥이 관건",
+        "look": "band",
+        "style": "pop",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "접힌 탁구대와 낮은 칸막이 펜스",
+      "scene": "folded table tennis tables and low barrier fences.",
+      "prompt": "Camera and composition: folded table tennis tables and low barrier fences. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "탁구장 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "탁구장 철거 순서",
+        "items": [
+          "탁구대·펜스 빼기",
+          "바닥 범위 정하기",
+          "바닥재 잘라 말기",
+          "천장 조명 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 일정한 간격으로 달린 밝은 조명",
+      "scene": "bright lights hung at regular intervals on a ceiling.",
+      "prompt": "Camera and composition: bright lights hung at regular intervals on a ceiling. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "휴대폰으로 탁구장 바닥 귀퉁이를 찍는 손",
+      "scene": "a hand photographing the corner of a sports floor with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing the corner of a sports floor with a smartphone. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 건물 계단과 좁은 출입구",
+      "scene": "a stairway and narrow entrance of a commercial building.",
+      "prompt": "Camera and composition: a stairway and narrow entrance of a commercial building. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "말아서 묶어 둔 바닥재 뭉치",
+      "scene": "rolled and tied bundles of flooring.",
+      "prompt": "Camera and composition: rolled and tied bundles of flooring. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "바닥재를 걷어 내고 비어 있는 넓은 매장",
+      "scene": "a wide empty hall after the flooring was removed.",
+      "prompt": "Camera and composition: a wide empty hall after the flooring was removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

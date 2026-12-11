@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-20-ansan-climbing-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "안전모 쓴 작업자가 암벽 판을 내리는 옆모습 (대표사진)",
+      "scene": "a worker in a safety helmet on scaffolding seen from the side lowering a climbing wall panel.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet on scaffolding seen from the side lowering a climbing wall panel. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "클라이밍장\n어떻게 뜯나",
+        "look": "band",
+        "style": "pop",
+        "theme": "charcoal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "색색의 홀드가 박힌 인공 암벽",
+      "scene": "an indoor artificial climbing wall covered with colorful holds.",
+      "prompt": "Camera and composition: an indoor artificial climbing wall covered with colorful holds. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "안산 클라이밍장 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "클라이밍장 철거 순서",
+        "items": [
+          "홀드 떼기",
+          "암벽 판 내리기",
+          "철 틀 자르기",
+          "바닥 매트 걷기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "암벽 아래 깔린 두꺼운 바닥 매트",
+      "scene": "thick crash pads covering the floor below a climbing wall.",
+      "prompt": "Camera and composition: thick crash pads covering the floor below a climbing wall. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "암벽을 걷어 낸 벽에 남은 고정 자국",
+      "scene": "bolt marks left on a wall where a climbing wall frame was removed.",
+      "prompt": "Camera and composition: bolt marks left on a wall where a climbing wall frame was removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 암벽 전체를 찍는 손",
+      "scene": "a hand photographing a tall climbing wall with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing a tall climbing wall with a smartphone. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "잘라 낸 철 틀과 암벽 판을 나눠 쌓은 바닥",
+      "scene": "cut steel frames and wooden wall panels stacked separately on the floor.",
+      "prompt": "Camera and composition: cut steel frames and wooden wall panels stacked separately on the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "암벽과 매트를 모두 걷어 낸 빈 실내",
+      "scene": "a large empty indoor space after the climbing wall and mats were removed.",
+      "prompt": "Camera and composition: a large empty indoor space after the climbing wall and mats were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-14-geumyungsodeuk-jonghapgwase-gijun",
+  "title": "금융소득종합과세 기준, 이자소득 2천만 원 넘으면 원천징수 말고 더 낼까 (14%)",
+  "source": "12/14 티스토리 원고 15:00 (12/11 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "식탁에 마주 앉아 빈 메모지를 보며 이야기하는 60대 부부 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A Korean couple in their sixties sitting across a dining table with blank memo paper, talking calmly about their savings. Expression: nodding with a reassuring smile, hands relaxed. Color theme: sage green plants and warm ivory tones with a butter-yellow accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "두 사람이 마주 보고 이야기",
+      "bg": "sage green plants and warm ivory tones with a butter-yellow accent",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "forest",
+      "thumb_person": "60대 부부",
+      "thumb_mood": "끄덕",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "forest",
+        "font": "jua",
+        "title": "금융소득종합과세\n기준 넘으면?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "금융소득종합과세 기준을 넘었을 때 계산 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "넘으면 두 가지로 계산",
+        "sub": "둘 다 셈해서",
+        "items": [
+          "이자소득과 배당소득",
+          "2천만 원까지는 14%",
+          "둘 다 셈해서",
+          "큰 쪽이 내 세금"
+        ],
+        "memo": "5월 신고는 따로",
+        "hl": 4
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "다른 소득이 없을 때와 근로소득이 많을 때를 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "이자소득 3천만이면",
+        "ask": "누가 더 내요?",
+        "heads": [
+          "은퇴자",
+          "직장인"
+        ],
+        "items": [
+          [
+            "420만",
+            "630만"
+          ],
+          [
+            "추가 없음",
+            "210만"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아침 햇살이 드는 거실 탁자 위 노트북과 찻잔",
+      "prompt": "Camera and composition: a living room table with a laptop and a cup of tea in morning sunlight. A living room table with a laptop and a cup of tea in morning sunlight, no people, no text. Background color: forest green and ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a living room table with a laptop and a cup of tea in morning sunlight",
+      "bg": "forest green and ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "laptop tea cup living room morning",
+        "scene_en": "a living room table with a laptop and a cup of tea in morning sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

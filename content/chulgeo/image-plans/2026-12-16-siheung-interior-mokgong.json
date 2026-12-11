@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-16-siheung-interior-mokgong",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "철거가 끝난 방에서 천장 틀을 살피는 작업자 (대표사진)",
+      "scene": "a worker in a safety helmet seen from the side looking up at exposed wooden ceiling joists in a stripped room.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from the side looking up at exposed wooden ceiling joists in a stripped room. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "인테리어 목공\n길어지는 경우"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "마감을 걷어 내고 뼈대만 남은 방",
+      "scene": "a room stripped down to its frame after the finishes were removed.",
+      "prompt": "Camera and composition: a room stripped down to its frame after the finishes were removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "목공 기간이 길어지는 경우 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "목공이 길어지는 경우",
+        "items": [
+          "천장 틀이 상했을 때",
+          "문틀 교체가 많을 때",
+          "벽이 기울었을 때",
+          "자재가 늦을 때"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "문틀을 빼낸 자리의 벽 단면",
+      "scene": "the cut edge of a wall where a door frame was removed.",
+      "prompt": "Camera and composition: the cut edge of a wall where a door frame was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "수평자를 벽에 대고 기울기를 보는 손",
+      "scene": "a gloved hand holding a level against a wall.",
+      "prompt": "Camera and composition: a gloved hand holding a level against a wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "벽에 연필로 표시해 둔 몰딩과 문 위치",
+      "scene": "pencil marks on a wall showing where moldings and a door will go.",
+      "prompt": "Camera and composition: pencil marks on a wall showing where moldings and a door will go. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거를 마친 방에 쌓아 둔 새 목재",
+      "scene": "new lumber stacked in a room after demolition.",
+      "prompt": "Camera and composition: new lumber stacked in a room after demolition. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 문틀이 들어간 깔끔한 방",
+      "scene": "a tidy room with a new door frame installed.",
+      "prompt": "Camera and composition: a tidy room with a new door frame installed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

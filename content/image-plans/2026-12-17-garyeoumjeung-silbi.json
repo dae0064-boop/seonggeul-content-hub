@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-17-garyeoumjeung-silbi",
+ "title": "가려움증 실비, 피부과 다녀온 날도 청구될까요 (의원 공제 1만 원)",
+ "source": "12/17(목) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "피부과 진료실 책상 위에 놓인 연고 튜브와 약봉투, 처방전 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean dermatology clinic desk. A tube of skin ointment, a moisturizing cream jar, a white medicine envelope and a blank prescription sheet neatly arranged. The ointment tube is clearly visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "가려움증 실비\n진료비도 될까?"
+   },
+   "anchor": "ointment tube"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "가려움증 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "가려움증 실비 O·X",
+    "items": [
+     "처방받은 약은 서류예요",
+     "진열대 보습제도 들어가요",
+     "청구 기한은 3년이에요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 약국 계산대에서 연고와 보습제를 받아 드는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean woman in her 60s receiving an ointment tube and a moisturizing cream from a pharmacist. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "ointment tube"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "피부과 접수대 앞에서 진료비 영수증을 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a clinic reception desk. A Korean man in his 40s in a winter coat calmly receiving a blank receipt from a receptionist. The clinic receipt is clearly visible. Background: a clean dermatology clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception desk",
+   "bg": "a clean dermatology clinic reception",
+   "anchor": "clinic receipt"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "겨울 저녁 침실에서 팔에 보습제를 바르는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean woman in her 50s gently applying moisturizing lotion to her forearm while sitting on the bed. The moisturizing lotion bottle is clearly visible. Background: a tidy bedroom on a winter evening with warm lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a tidy bedroom on a winter evening with warm lamp light",
+   "anchor": "moisturizing lotion bottle"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 식탁 위에 날짜별로 정리한 병원 영수증과 약봉투",
+   "prompt": "Camera and composition: top-down view of a dining table. Blank clinic receipts and white medicine envelopes sorted into small piles by date next to a smartphone. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "medicine envelopes"
+  }
+ ]
+}

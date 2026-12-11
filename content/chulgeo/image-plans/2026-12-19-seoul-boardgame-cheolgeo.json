@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-19-seoul-boardgame-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "묶어 둔 선반 판재와 마대가 쌓인 매장 입구 (대표사진)",
+      "scene": "bundled shelf boards and debris sacks stacked at the entrance of a closed cafe.",
+      "shot": "debris",
+      "prompt": "Camera and composition: bundled shelf boards and debris sacks stacked at the entrance of a closed cafe. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "보드게임카페\n정리 순서",
+        "look": "band",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽을 따라 높게 선 게임 선반들",
+      "scene": "tall wooden shelves lining the walls of a board game cafe, all shelves empty.",
+      "prompt": "Camera and composition: tall wooden shelves lining the walls of a board game cafe, all shelves empty. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "서울 보드게임카페 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "보드게임카페 철거",
+        "items": [
+          "게임·짐 빼기",
+          "선반 해체",
+          "단체석 걷기",
+          "원상복구 마무리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "나무 칸막이로 나뉜 단체석 공간",
+      "scene": "a group seating area divided by low wooden partitions in a cafe.",
+      "prompt": "Camera and composition: a group seating area divided by low wooden partitions in a cafe. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "선반을 뗀 벽에 남은 나사 자국",
+      "scene": "screw holes left in a row on a wall where shelves were removed.",
+      "prompt": "Camera and composition: screw holes left in a row on a wall where shelves were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "매장 안 테이블 수를 세며 둘러보는 모습",
+      "scene": "a person seen from behind looking around a cafe full of tables.",
+      "prompt": "Camera and composition: a person seen from behind looking around a cafe full of tables. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "해체한 선반 판재를 차곡차곡 묶는 모습",
+      "scene": "shelf boards being bundled neatly on the floor.",
+      "prompt": "Camera and composition: shelf boards being bundled neatly on the floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "선반과 테이블을 걷어 낸 빈 매장",
+      "scene": "an empty cafe interior after shelves and tables were removed.",
+      "prompt": "Camera and composition: an empty cafe interior after shelves and tables were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

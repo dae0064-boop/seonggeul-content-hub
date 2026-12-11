@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-18-chimae-johomulpum",
+ "title": "엄마가 치매 진단을 받고 온 날, 치매 조호물품부터 챙겨요",
+ "source": "12/18(금) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "겨울 저녁 아파트 산책로에서 40대 딸이 70대 엄마와 팔짱을 끼고 웃으며 걷는 모습 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: an apartment complex walking path on a winter evening with warm street lamps. A Korean daughter in her 40s walking arm in arm with her mother in her 70s, both smiling, the mother wearing a small identification tag bracelet on her wrist. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "teal",
+   "thumb_person": "40대 딸과 70대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "치매 조호물품\n뭘 받을까?"
+   },
+   "anchor": "identification tag bracelet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "치매 조호물품 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "치매 조호물품",
+    "title": "진단받은 날\n뭐부터 해?",
+    "ask": "물품도 받을 수 있어?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "보건소 치매안심센터 상담실에서 직원이 60대 아들에게 안내하는 모습",
+   "prompt": "Camera and composition: medium shot at a public health center desk. A Korean staff member at a community dementia care center explaining a blank leaflet to a Korean man in his 60s across a small desk. Background: a bright public health center office room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a public health center desk",
+   "bg": "a bright public health center office room",
+   "anchor": "blank leaflet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 계산대에서 70대 아버지 약봉투를 받아 드는 40대 아들",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 40s receiving a white medicine envelope for his father from a pharmacist, his father in his 70s standing beside him. Background: a clean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "치매 조호물품 신청 전 확인할 것을 정리한 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "센터에서 확인할 것",
+    "ask": "뭘 물어보면 돼요?",
+    "items": [
+     "센터에 물품 묻기",
+     "치료관리비 대상 보기",
+     "인식표 신청하기"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 거실 식탁에서 엄마와 딸이 돌봄 물품 상자를 함께 정리하는 모습",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean mother in her 70s and her daughter in her 40s sorting a box of care supplies together at a dining table, both calm and smiling. Background: a bright dining room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a bright dining room on a winter afternoon",
+   "anchor": "box of care supplies"
+  }
+ ]
+}

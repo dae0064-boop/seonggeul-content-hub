@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-19-h81-jilbyeongkodeu",
+ "title": "H81 질병코드, 메니에르병과 전정신경염은 어떻게 나뉠까요 (H81.0~H81.9)",
+ "source": "12/19(토) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 진료실 책상 위에 놓인 처방전과 귀 모형, 안경 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean ENT clinic desk. An inner ear anatomical model beside a blank prescription and a pair of glasses. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "cobalt",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "H81 질병코드\n무슨 뜻일까?"
+   },
+   "anchor": "inner ear anatomical model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "H81 질병코드 세부 코드를 비교한 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "H81 세부 코드",
+    "ask": "H81 뒤 숫자는 뭐예요?",
+    "heads": [
+     "코드",
+     "이름"
+    ],
+    "items": [
+     [
+      "H81.0",
+      "메니에르병"
+     ],
+     [
+      "H81.1",
+      "양성 발작성 현기증"
+     ],
+     [
+      "H81.2",
+      "전정신경염"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "이비인후과에서 청력검사 부스 앞에 앉아 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a hearing test booth. A Korean woman in her 50s sitting calmly in front of a hearing test booth while an audiologist explains. Background: a clean ENT clinic hearing test room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a hearing test booth",
+   "bg": "a clean ENT clinic hearing test room",
+   "anchor": "hearing test booth"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 식탁에서 처방전과 약국 영수증을 날짜별로 정리하는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean man in his 60s arranging blank prescriptions and pharmacy receipts by date on the table. Background: a home dining table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a home dining table in daylight",
+   "anchor": "pharmacy receipts"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "이비인후과 진료실에서 의사와 마주 앉아 이야기하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean man in his 40s sitting face to face with a doctor at a consultation desk and talking calmly. Background: a bright ENT clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a bright ENT clinic consultation room",
+   "anchor": "consultation desk"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 창가 소파에서 편하게 책을 읽는 60대 여성",
+   "prompt": "Camera and composition: medium shot by a window. A Korean woman in her 60s reading a book comfortably on a sofa by the window. Background: a cozy living room window on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a cozy living room window on a winter evening",
+   "anchor": "book"
+  }
+ ]
+}

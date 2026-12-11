@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-15-sohwabullyang-silbi",
+ "title": "소화불량 실비, 회식 뒤 내과 진료비와 약값도 될까요 (의원 공제 1만 원)",
+ "source": "12/15(화) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "내과 진료실 책상 위의 청진기와 흰 약봉투, 빈 처방전이 놓인 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean internal medicine clinic desk. A stethoscope, a white medicine envelope, a small digestive medicine box and a blank prescription slip neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "소화불량 실비\n얼마부터 남을까?"
+   },
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "소화불량 실비 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "소화불량 실비 O·X",
+    "items": [
+     "날짜가 다르면 따로 계산해요",
+     "처방 없이 산 소화제도 들어가요",
+     "보험금 청구권은 3년이에요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내과 의사가 40대 남성 직장인의 배를 청진기로 살피는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean internal medicine doctor gently listening to the stomach of a Korean office worker man in his 40s lying on an examination bed with a stethoscope. Background: a bright neighborhood internal medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright neighborhood internal medicine clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "소화불량 실비 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "소화불량 실비 숫자",
+    "items": [
+     [
+      "20%",
+      "급여 자기부담",
+      "4세대"
+     ],
+     [
+      "K30",
+      "기능성 소화불량",
+      "질병코드"
+     ],
+     [
+      "3년",
+      "청구 기한",
+      "상법"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 30대 여성이 약봉투와 약국 영수증을 받는 모습",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean woman in her 30s receiving a white medicine envelope and a blank receipt from a pharmacist. Background: a clean Korean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a clean Korean neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 부엌에서 30대 남성이 따뜻한 죽을 먹으며 쉬는 모습",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean man in his 30s eating a bowl of warm rice porridge slowly at a kitchen table and resting calmly. Background: a warm Korean kitchen in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a warm Korean kitchen in the evening",
+   "anchor": "rice porridge"
+  }
+ ]
+}

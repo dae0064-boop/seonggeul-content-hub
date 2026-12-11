@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-14-nebyullaijeo-silbi",
+ "title": "네뷸라이저 실비, 아이 기관지 치료 받은 날도 청구될까요 (급여 20%)",
+ "source": "12/14(월) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "소아청소년과 처치실 탁자 위에 놓인 네뷸라이저 마스크와 약병 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean pediatric clinic treatment table. A child-size nebulizer mask with tubing lying on a white towel beside a small medicine vial. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "navy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "네뷸라이저 실비\n아이도 될까?"
+   },
+   "anchor": "nebulizer mask"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "네뷸라이저 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "네뷸라이저 실비 O·X",
+    "items": [
+     "같은 날 두 번이면 통원 한 번",
+     "약국 영수증도 같이 내요",
+     "엄마 실손으로 아이 것을 내요"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "소아청소년과 처치실에서 엄마 무릎에 앉아 네뷸라이저 마스크를 쓴 아이",
+   "prompt": "Camera and composition: medium shot in a pediatric treatment room. A calm Korean toddler sitting on a mother's lap wearing a nebulizer mask with soft mist, the mother gently holding the child. Background: a bright pediatric clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a pediatric treatment room",
+   "bg": "a bright pediatric clinic treatment room",
+   "anchor": "nebulizer mask"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 소아청소년과 접수대에서 진료비 영수증을 받는 30대 아빠",
+   "prompt": "Camera and composition: medium shot at a reception desk. A Korean father in his 30s receiving a blank clinic receipt from a receptionist, a small child holding his hand. Background: a friendly neighborhood pediatric clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a reception desk",
+   "bg": "a friendly neighborhood pediatric clinic reception",
+   "anchor": "clinic receipt"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 시럽 약과 약봉투를 받는 30대 엄마",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean mother in her 30s receiving a bottle of syrup medicine and a white medicine envelope from a pharmacist. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "syrup medicine"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 거실에서 회복한 아이와 함께 그림책을 읽으며 웃는 30대 엄마",
+   "prompt": "Camera and composition: medium shot on a living room rug. A Korean mother in her 30s reading a picture book with a smiling healthy child under a warm blanket. Background: a cozy living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room rug",
+   "bg": "a cozy living room on a winter evening",
+   "anchor": "picture book"
+  }
+ ]
+}

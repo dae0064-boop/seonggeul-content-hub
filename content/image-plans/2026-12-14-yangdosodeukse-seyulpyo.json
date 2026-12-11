@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-14-yangdosodeukse-seyulpyo",
+  "title": "양도소득세 세율표, 단기양도 주택은 보유기간 몇 년부터 낮아질까 (70%)",
+  "source": "12/14 티스토리 원고 10:20 (12/11 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "새집 이사 상자 옆에서 서류를 펼쳐 놓고 차분히 설명하는 40대 남성 (대표사진)",
+      "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A small Korean man in his forties in a whole new apartment living room full of moving boxes, holding blank papers and explaining calmly. Expression: explaining with one hand open toward the viewer. Color theme: soft coral and ivory tones with a sage green accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "방·장소 전체, 사람은 작게",
+      "bg": "soft coral and ivory tones with a sage green accent",
+      "note": "대표",
+      "thumb_shot": "wide",
+      "thumb_theme": "cobalt",
+      "thumb_person": "40대 남성",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "jua",
+        "title": "양도소득세 세율표\n몇 %일까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "보유기간별 주택 양도소득세 세율을 정리한 숫자 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "주택 보유기간별 세율",
+        "items": [
+          [
+            "70%",
+            "1년 미만",
+            "과세표준 전체"
+          ],
+          [
+            "60%",
+            "1년~2년 미만",
+            "분양권도 60%"
+          ],
+          [
+            "6~45%",
+            "2년 이상",
+            "기본세율"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "1년 반 보유와 2년 보유 세금을 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "양도차익이 같을 때",
+        "ask": "몇 달 차이로 이렇게 달라요?",
+        "heads": [
+          "1년 반 보유",
+          "2년 이상 보유"
+        ],
+        "items": [
+          [
+            "60%",
+            "기본세율"
+          ],
+          [
+            "5,850만",
+            "1,868만"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "창가 책상 위에 놓인 계산기와 아파트 열쇠",
+      "prompt": "Camera and composition: a desk by the window with a calculator and apartment keys. A desk by the window with a calculator and apartment keys, no people, no text. Background color: cobalt and soft white. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a desk by the window with a calculator and apartment keys",
+      "bg": "cobalt and soft white",
+      "kind": "photo",
+      "photo": {
+        "query_en": "calculator apartment keys",
+        "scene_en": "a desk by the window with a calculator and apartment keys"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

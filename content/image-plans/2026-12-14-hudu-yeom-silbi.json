@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-14-hudu-yeom-silbi",
+ "title": "목소리가 갈라진 채 출근한 겨울 아침, 후두염 실비부터 봐요",
+ "source": "12/14(월) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 대기실에서 목도리를 두른 채 편하게 웃는 40대 남성 직장인 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright ENT clinic waiting room. A Korean office worker man in his 40s wearing a knit scarf around his neck and a coat, smiling gently. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "cobalt",
+   "thumb_person": "40대 남성 직장인",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "후두염 실비\n목 쉬어도 될까?"
+   },
+   "anchor": "knit scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "이비인후과 진료실에서 의사에게 목 상태를 설명하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in an ENT consultation room. A Korean man in his 40s pointing gently at his throat while talking calmly with a doctor, an ENT examination chair nearby. Background: a clean ENT clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an ENT consultation room",
+   "bg": "a clean ENT clinic consultation room",
+   "anchor": "ENT examination chair"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "후두염 실비가 되는 경우와 따져 볼 경우를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "후두염 실비, 어디까지?",
+    "ask": "목캔디 값도 돼요?",
+    "heads": [
+     "되는 경우",
+     "따져 볼 경우"
+    ],
+    "items": [
+     [
+      "이비인후과 진료비",
+      "목캔디 값"
+     ],
+     [
+      "다시 확인하러 간 날",
+      "공제보다 적게 나온 날"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "이비인후과 접수대에서 영수증과 처방전을 받아 드는 30대 여성 직장인",
+   "prompt": "Camera and composition: medium shot at a reception desk. A Korean office worker woman in her 30s receiving a blank receipt and a blank prescription from a receptionist. Background: a bright neighborhood ENT clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a reception desk",
+   "bg": "a bright neighborhood ENT clinic reception",
+   "anchor": "prescription"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 책상 위에서 날짜별로 정리한 병원 영수증 봉투를 휴대폰으로 찍는 손",
+   "prompt": "Camera and composition: close-up of hands at a desk. Hands photographing with a smartphone a few blank clinic receipts clipped by date on a paper envelope. Background: a tidy home desk with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a desk",
+   "bg": "a tidy home desk with a lamp",
+   "anchor": "paper envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 사무실 창가에서 따뜻한 차를 들고 동료와 웃으며 이야기하는 40대 남성",
+   "prompt": "Camera and composition: medium shot by an office window. A Korean man in his 40s holding a cup of warm tea and smiling while chatting with a coworker. Background: an office window on a winter evening with city lights. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by an office window",
+   "bg": "an office window on a winter evening with city lights",
+   "anchor": "cup of warm tea"
+  }
+ ]
+}

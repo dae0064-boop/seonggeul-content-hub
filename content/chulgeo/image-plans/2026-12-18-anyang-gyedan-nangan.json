@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-18-anyang-gyedan-nangan",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "계단 옆에 놓인 공구와 떼어 낸 난간 손잡이 (대표사진)",
+      "scene": "close-up of a pry bar, a drill and work gloves next to a removed wooden handrail on stair steps.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a pry bar, a drill and work gloves next to a removed wooden handrail on stair steps. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "계단 난간\n볼 곳 2곳",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "오래된 주택 실내 계단의 나무 난간",
+      "scene": "an old wooden staircase handrail inside a two-story Korean house.",
+      "prompt": "Camera and composition: an old wooden staircase handrail inside a two-story Korean house. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "계단 난간 철거 뒤 볼 곳 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "난간 떼고 볼 곳",
+        "items": [
+          "난간 기둥 자리",
+          "계단 끝 마감",
+          "벽 손잡이 구멍",
+          "새 난간 위치"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "난간을 뗀 계단 끝 모서리",
+      "scene": "the edge of a stair step where a handrail was removed, showing bare finish edges.",
+      "prompt": "Camera and composition: the edge of a stair step where a handrail was removed, showing bare finish edges. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "난간 없는 계단 옆에 임시로 친 줄",
+      "scene": "a staircase without a handrail with a temporary safety rope stretched along it.",
+      "prompt": "Camera and composition: a staircase without a handrail with a temporary safety rope stretched along it. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 난간 기둥 아래를 찍는 손",
+      "scene": "a hand photographing the base of a handrail post with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing the base of a handrail post with a smartphone. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 난간 살을 묶어 둔 1층 바닥",
+      "scene": "removed handrail spindles bundled on the floor at the bottom of the stairs.",
+      "prompt": "Camera and composition: removed handrail spindles bundled on the floor at the bottom of the stairs. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "난간을 걷어 내고 깨끗해진 실내 계단",
+      "scene": "a clean indoor staircase after the handrail was removed, swept steps.",
+      "prompt": "Camera and composition: a clean indoor staircase after the handrail was removed, swept steps. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

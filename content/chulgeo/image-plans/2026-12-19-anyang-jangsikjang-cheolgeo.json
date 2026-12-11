@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-19-anyang-jangsikjang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손으로 장식장 유리 선반을 빼는 모습 (대표사진)",
+      "scene": "close-up of gloved hands lifting a glass shelf out of a built-in living room display cabinet.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands lifting a glass shelf out of a built-in living room display cabinet. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "장식장 뒤\n3가지",
+        "look": "band",
+        "style": "pop",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "거실 벽 한 면을 채운 붙박이 장식장",
+      "scene": "a large built-in display cabinet covering a whole living room wall in an older apartment.",
+      "prompt": "Camera and composition: a large built-in display cabinet covering a whole living room wall in an older apartment. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "장식장 뒤 확인할 3가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "장식장 뒤 확인",
+        "items": [
+          "뒤쪽 벽 상태",
+          "벽 속 전선",
+          "바닥 빈 띠",
+          "천장 몰딩 끊김"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "장식장을 뗀 벽에 드러난 콘센트와 전선",
+      "scene": "an outlet and wires exposed on a wall where a cabinet was removed.",
+      "prompt": "Camera and composition: an outlet and wires exposed on a wall where a cabinet was removed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "장식장을 뗀 자리 바닥에 남은 띠 자국",
+      "scene": "a strip of bare floor where a cabinet used to stand along a wall.",
+      "prompt": "Camera and composition: a strip of bare floor where a cabinet used to stand along a wall. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 장식장 옆면을 찍는 손",
+      "scene": "a hand photographing the side of a living room cabinet with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing the side of a living room cabinet with a smartphone. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "분해한 장식장 판재를 묶어 둔 현관",
+      "scene": "dismantled cabinet boards bundled near an apartment entrance.",
+      "prompt": "Camera and composition: dismantled cabinet boards bundled near an apartment entrance. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "장식장을 떼고 넓어진 거실 벽",
+      "scene": "a bare living room wall after the cabinet was removed, open and bright.",
+      "prompt": "Camera and composition: a bare living room wall after the cabinet was removed, open and bright. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

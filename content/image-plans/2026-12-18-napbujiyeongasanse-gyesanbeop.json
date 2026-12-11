@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-18-napbujiyeongasanse-gyesanbeop",
+  "title": "납부지연가산세 계산법, 법정납부기한 30일 넘기면 100만 원에 (6,600원)",
+  "source": "12/18 티스토리 원고 21:00 (12/11 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "식탁에서 고지서를 펼쳐 놓고 계산기를 두드리는 40대 남성의 손 (대표사진)",
+      "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Hands of a Korean man in his forties pressing a calculator beside an opened tax notice on a dining table. Expression: explaining with one hand open toward the viewer. Color theme: cocoa brown and peach tones with a cream accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "손만 크게 (얼굴 없음)",
+      "bg": "cocoa brown and peach tones with a cream accent",
+      "note": "대표",
+      "thumb_shot": "hands",
+      "thumb_theme": "plum",
+      "thumb_person": "40대 남성의 손",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "plum",
+        "font": "jua",
+        "title": "납부지연가산세 계산법\n얼마 붙을까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "납부지연가산세 계산법 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "가산세 계산 순서",
+        "sub": "날수부터 세기",
+        "items": [
+          "미납 또는 과소납부 세액 확인",
+          "납부일 전날까지 세기",
+          "세액 × 날수 × 0.022%",
+          "3%와 월 가산세 더 보기"
+        ],
+        "memo": "납부한 당일은 빼요",
+        "hl": 3
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "고지 전과 고지 뒤 가산세를 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "고지 전과 뒤",
+        "ask": "얼마나 붙어요?",
+        "heads": [
+          "고지 전",
+          "고지 뒤"
+        ],
+        "items": [
+          [
+            "1일 0.022%",
+            "100분의 3"
+          ],
+          [
+            "약 8.03%",
+            "월 1만분의 67"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "우체통 옆 우편함에 꽂힌 하얀 봉투, 늦은 오후 햇살",
+      "prompt": "Camera and composition: a white envelope tucked in a mailbox in late afternoon sunlight. A white envelope tucked in a mailbox in late afternoon sunlight, no people, no text. Background color: plum and soft cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a white envelope tucked in a mailbox in late afternoon sunlight",
+      "bg": "plum and soft cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "mailbox white envelope afternoon",
+        "scene_en": "a white envelope tucked in a mailbox in late afternoon sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

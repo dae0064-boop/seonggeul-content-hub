@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-14-suwon-jubang-hood-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "상부장 사이에 달린 주방 후드 아래쪽 (대표사진)",
+      "scene": "close-up of an exposed silver flexible exhaust duct and the wall opening above a kitchen range after the hood was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of an exposed silver flexible exhaust duct and the wall opening above a kitchen range after the hood was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "주방 후드\n떼고 볼 2곳"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "상부장 아래에 맞춰 끼운 슬림형 후드",
+      "scene": "a slim range hood fitted between upper kitchen cabinets.",
+      "prompt": "Camera and composition: a slim range hood fitted between upper kitchen cabinets. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "주방 후드 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "주방 후드 철거 순서",
+        "items": [
+          "전원 빼기",
+          "필터 꺼내기",
+          "덕트 풀기",
+          "몸통 내리기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장 쪽으로 이어진 은색 주름 덕트",
+      "scene": "a silver flexible duct running up toward the ceiling.",
+      "prompt": "Camera and composition: a silver flexible duct running up toward the ceiling. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "후드를 뗀 자리의 색이 다른 벽 타일",
+      "scene": "kitchen wall tiles with a different color where a hood used to be.",
+      "prompt": "Camera and composition: kitchen wall tiles with a different color where a hood used to be. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 상부장과 후드를 찍는 손",
+      "scene": "a hand photographing upper cabinets and a range hood with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing upper cabinets and a range hood with a smartphone. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "덕트 구멍 둘레를 확인하는 작업자 옆모습",
+      "scene": "a worker seen from the side checking the duct opening in a kitchen wall.",
+      "prompt": "Camera and composition: a worker seen from the side checking the duct opening in a kitchen wall. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "후드를 떼어 내고 비어 있는 주방 벽",
+      "scene": "an empty kitchen wall after the hood was removed.",
+      "prompt": "Camera and composition: an empty kitchen wall after the hood was removed. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-14-eunggeup-uiryo-gwanriryo",
+ "title": "응급의료관리료, 응급실 영수증의 이 항목도 실비 될까요 (초일 1회)",
+ "source": "12/14(월) 17:40 주변 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "응급실 접수 창구 위에 놓인 빈 진료비 영수증과 환자 팔찌 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: an emergency room reception counter. A blank medical receipt and a plain white patient wristband placed neatly on the counter, a pen beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "ptd",
+    "title": "응급의료관리료\n실비 될까?"
+   },
+   "anchor": "patient wristband"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "응급의료관리료를 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "응급의료관리료 숫자",
+    "items": [
+     [
+      "1회",
+      "초일에 한하여",
+      "응급실 첫날"
+     ],
+     [
+      "15년",
+      "표준약관 반영",
+      "금융위원회 자료"
+     ],
+     [
+      "5년",
+      "재가입 주기",
+      "4세대 실손"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "야간 응급실 대기 의자에 앉아 접수 번호를 기다리는 30대 부부",
+   "prompt": "Camera and composition: medium shot in an emergency room waiting area. A Korean couple in their 30s sitting calmly on waiting chairs, the wife holding a small paper ticket. Background: a bright hospital emergency room waiting area at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an emergency room waiting area",
+   "bg": "a bright hospital emergency room waiting area at night",
+   "anchor": "paper ticket"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집 거실 탁자에서 응급실 영수증과 진료비 세부내역서를 나란히 펼쳐 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a living room table. A Korean woman in her 40s comparing two blank sheets of paper side by side with a pen. Background: a tidy living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a tidy living room in daylight",
+   "anchor": "two blank sheets"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "응급실 영수증을 휴대폰으로 찍어 보험 앱에 올리는 손",
+   "prompt": "Camera and composition: close-up of hands. Hands photographing a blank receipt with a smartphone on a wooden table. Background: a home table with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a home table with soft light",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 집 소파에서 담요를 덮고 따뜻한 차를 마시며 쉬는 30대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 30s resting under a blanket and holding a mug of warm tea with a relieved smile. Background: a cozy living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room on a winter evening",
+   "anchor": "blanket"
+  }
+ ]
+}

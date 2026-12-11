@@ -1,0 +1,91 @@
+{
+ "slug": "2026-12-18-tabaksang-silbi",
+ "title": "타박상 실비, 물리치료와 주사 치료 청구 차이 (S80.0)",
+ "source": "12/18(금) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료실 침대 위에 놓인 무릎 보호대와 냉찜질 팩, 빈 진료 기록지 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: an examination bed in a bright orthopedic clinic. A knee brace, a cold compress pack and a blank medical chart neatly arranged on the white bed sheet. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "타박상 실비\n멍도 될까?"
+   },
+   "anchor": "knee brace"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "타박상 실비 치료별 차이를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "치료별로 달라요",
+    "ask": "주사도 같이 셈해요?",
+    "heads": [
+     "급여 치료",
+     "비급여 치료"
+    ],
+    "items": [
+     [
+      "물리치료",
+      "도수치료"
+     ],
+     [
+      "20%",
+      "30%"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 정형외과 물리치료실에서 무릎에 온열 패드를 대고 누운 50대 여성",
+   "prompt": "Camera and composition: medium shot in a physical therapy room. A Korean woman in her 50s lying calmly on a treatment bed with a warm heat pad on her knee, a therapist adjusting the machine. Background: a clean neighborhood physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a physical therapy room",
+   "bg": "a clean neighborhood physical therapy room",
+   "anchor": "heat pad"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 처치실 앞 의자에 앉아 무릎에 붕대를 감은 30대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic hallway. A Korean man in his 30s sitting on a waiting chair with an elastic bandage wrapped around his knee, looking calm. Background: a bright orthopedic clinic hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic hallway",
+   "bg": "a bright orthopedic clinic hallway",
+   "anchor": "elastic bandage"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아파트 현관 앞 계단에 미끄럼 방지 매트를 까는 60대 남성",
+   "prompt": "Camera and composition: medium shot on outdoor steps. A Korean man in his 60s laying an anti-slip mat on the snowy front steps of an apartment building. Background: an apartment building entrance on a snowy winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on outdoor steps",
+   "bg": "an apartment building entrance on a snowy winter morning",
+   "anchor": "anti-slip mat"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 거실에서 무릎에 담요를 덮고 웃으며 통화하는 40대 여성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 40s sitting on a sofa with a blanket over her knees, smiling while talking on the phone. Background: a cozy living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room on a winter afternoon",
+   "anchor": "blanket"
+  }
+ ]
+}

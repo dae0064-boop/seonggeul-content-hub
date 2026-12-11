@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-14-hanggonggi-jiyeon-yeohaengjaboheom",
+ "title": "공항에서 비행기가 늦어진 밤, 항공기 지연 여행자보험 확인해요",
+ "source": "12/14(월) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "공항 대기석에서 지연 안내가 뜬 휴대폰을 손에 든 모습 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: an airport departure lounge at night with large windows. Hands holding a smartphone with a blank glowing screen, a boarding pass tucked under the thumb, suitcases blurred behind. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "30대 여행객의 손",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "항공기 지연\n여행자보험?"
+   },
+   "anchor": "smartphone"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "항공기 지연 여행자보험 청구 전에 스스로 점검하는 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "항공기 지연 점검",
+    "items": [
+     "지연 확인서",
+     "공항 대기 영수증",
+     "여행자보험 증권"
+    ],
+    "result": "아래 체크리스트를 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "공항 탑승구 앞에서 전광판을 올려다보며 시간을 확인하는 30대 부부",
+   "prompt": "Camera and composition: medium shot at an airport gate. A Korean couple in their 30s with carry-on bags looking up at a departure board with blank panels. Background: a bright airport boarding gate area at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an airport gate",
+   "bg": "a bright airport boarding gate area at night",
+   "anchor": "departure board"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "항공사 카운터 직원에게 서류를 건네받는 40대 여성 여행객",
+   "prompt": "Camera and composition: medium shot at an airline counter. A Korean woman traveler in her 40s receiving a blank sheet of paper from an airline counter staff member. Background: an airport check-in counter area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an airline counter",
+   "bg": "an airport check-in counter area",
+   "anchor": "blank sheet of paper"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "공항 의자에서 식당 영수증을 휴대폰으로 찍어 두는 손",
+   "prompt": "Camera and composition: close-up of hands on an airport seat. Hands photographing a blank receipt with a smartphone on a small travel bag. Background: an airport waiting area with soft evening light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on an airport seat",
+   "bg": "an airport waiting area with soft evening light",
+   "anchor": "blank receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울밤 집 거실 소파에서 여행 사진을 보며 편하게 웃는 30대 부부",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean couple in their 30s smiling while looking at a tablet together, a suitcase near the door. Background: a cozy living room on a winter night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy living room on a winter night",
+   "anchor": "tablet"
+  }
+ ]
+}
