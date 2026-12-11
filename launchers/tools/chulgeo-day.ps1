@@ -49,6 +49,10 @@ New-Item -ItemType Directory -Force -Path $lockDir | Out-Null
 $running = Join-Path $lockDir "running-$me.lock"
 $other = Get-ChildItem $lockDir -Filter 'running-*.lock' -ErrorAction SilentlyContinue |
   Where-Object { $_.Name -ne "running-$me.lock" -and ((Get-Date) - $_.LastWriteTime).TotalHours -lt 2 } | Select-Object -First 1
+# (2026-12-12) 같은 PC 에서 철거 작업이 두 개 겹치면 같은 글을 두 번 예약할 수 있다 — 먼저 돌던 것이 있으면 쉰다
+$meP = Get-CimInstance Win32_Process -Filter "ProcessId=$PID" -ErrorAction SilentlyContinue
+$twin = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $meP -and $_.ProcessId -ne $meP.ParentProcessId -and $_.Name -match '^(powershell|pwsh)' -and $_.CommandLine -match 'chulgeo-day\.ps1' -and $_.CreationDate -lt $meP.CreationDate })
+if ($twin.Count) { Say "다와이철거: 이 PC 에서 철거 작업이 이미 돌고 있어요. 이번은 쉽니다." 'Yellow'; exit 0 }
 if ($other) { Say "다와이철거: 다른 PC($($other.BaseName -replace '^running-','')) 가 진행 중이에요. 이 PC 는 쉽니다." 'Yellow'; exit 0 }
 "$me $(Get-Date -Format s)" | Out-File $running -Encoding utf8
 function Release { Remove-Item $running -ErrorAction SilentlyContinue }
