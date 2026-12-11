@@ -55,6 +55,7 @@ const chk = `<svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy=
 // 그림을 세로 H 에 맞춰 오른쪽에 붙이고(왼쪽 bgx 픽셀은 잘라 화분을 뺌), 왼쪽 빈자리는 잘린 자리의 세로 한 줄을 늘려 벽·바닥 색을 그대로 잇는다.
 const BGI = A('--bgimg', ''); const BG = BGI && fs.existsSync(BGI) ? `data:image/${/\.webp$/i.test(BGI) ? 'webp' : /\.png$/i.test(BGI) ? 'png' : 'jpeg'};base64,${fs.readFileSync(BGI).toString('base64')}` : '';
 const BGX = +A('--bgx', 200);
+const TOP = A('--top', 'A'); // A 깔끔판(낱말 한 줄) · B 깔끔판(낱말 없음) · warm 손글씨판
 const bgLayer = () => `<canvas id="bgc" style="position:absolute;left:0;top:0;width:1920px;height:${H}px"></canvas><div class="veil"></div>
 <script>(()=>{const S=${+A('--scale', 2)},c=document.getElementById('bgc');c.width=1920*S;c.height=${H}*S;const g=c.getContext('2d');const im=new Image();
 im.onload=()=>{const sc=${H}/im.height,sx=${BGX},w=(im.width-sx)*sc,x0=1920-w;g.scale(S,S);g.imageSmoothingQuality='high';
@@ -102,6 +103,17 @@ ${BG ? `
 .words{position:absolute;left:502px;top:406px;display:flex;align-items:center;gap:18px;font-family:PB;font-size:24px;letter-spacing:2px;color:#8a6a4f}
 .words i{width:6px;height:6px;border-radius:50%;background:#e3a77f}
 .bn .sub em{color:#2f7474}
+${TOP !== 'warm' ? `
+/* ✨ 깔끔판 (2026-12-11 사용자 "너무 조잡해, 더 깔끔하게") — 손글씨·점·꾸밈을 빼고 제목·한 줄·작은 낱말만 */
+.hand{display:none}
+.bn .ttl{font-size:136px;top:146px;letter-spacing:6px;text-shadow:0 2px 0 rgba(255,255,255,.8)}
+.bn .ttl:after{display:none}
+.bar{position:absolute;left:504px;top:304px;width:44px;height:4px;border-radius:2px;background:#ec7656}
+.bn .sub{top:328px;font-family:PM;font-size:31px;letter-spacing:1.5px;color:#6b5442}
+.bn .sub em{color:#6b5442}
+.words{top:388px;gap:16px;font-family:PM;font-size:19px;letter-spacing:3px;color:#a08266}
+.words i{width:1px;height:14px;border-radius:0;background:#d8bd9f}
+${TOP === 'B' ? '.words{display:none}' : ''}` : ''}
 .bn .chip{background:rgba(255,251,242,.88);border:2px solid #ecd3ad;color:#5c4636;box-shadow:0 6px 16px rgba(150,95,40,.10)}
 .bn .chip svg circle{fill:#2f7474}
 .veil{background:radial-gradient(ellipse 820px 360px at 700px 270px,rgba(255,250,238,.7) 0%,rgba(255,250,238,0) 100%) !important}
@@ -111,7 +123,7 @@ ${BG ? `
 ${BG ? bgLayer() : `${dots}<div class="wave"></div>${art}`}
 ${BG ? '' : `<div class="tag">${BG ? '<svg viewBox="0 0 32 32"><g stroke="#f2b632" stroke-width="2.6" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="7" fill="#ffd24a"/></svg>' : ''}성대의 <b>싱글벙글</b> 생활 이야기</div>`}
 <div class="ttl">성글<span>벙글</span></div>${BG ? '<div class="hand">오늘도 싱글벙글!</div>' : ''}
-${BG ? '<div class="sub">오늘 필요한 생활 정보, <em>쉽고 정확하게</em></div>' : '<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>'}
+${BG ? '<div class="bar"></div><div class="sub">오늘 필요한 생활 정보를, <em>쉽고 정확하게</em></div>' : '<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>'}
 ${BG ? '<div class="words"><span>살림</span><i></i><span>제철</span><i></i><span>병원비</span><i></i><span>보험금</span><i></i><span>지원 제도</span></div>' : `<div class="chips"><div class="chip">${chk}공식 자료로 확인한 정보</div><div class="chip">${chk}매일 아침 새 글</div></div>`}
 ${COLS.map(([ic, t, s], k) => `<div class="col" style="left:${X(k)}px"><div class="card ${ic === 'kakao' ? 'k' : ic === 'insta' ? 'i' : ''}"><div class="ic">${IC[ic]}</div><div class="t">${t}</div><div class="s">${s}</div><div class="go">바로가기 ›</div></div></div>`).join('')}
 ${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></div>`).join('') : ''}
