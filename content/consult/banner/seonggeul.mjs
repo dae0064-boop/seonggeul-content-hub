@@ -93,12 +93,14 @@ ${BG ? `
 .bn .tag{background:rgba(255,248,236,.9);color:#b8613e;border:2px solid #edc49b;box-shadow:0 6px 16px rgba(170,110,50,.12);display:flex;align-items:center;gap:8px;padding:8px 22px 8px 14px}
 .bn .tag b{color:#e0a01e}
 .bn .tag svg{width:28px;height:28px}
-.bn .ttl{font-family:J;font-size:150px;letter-spacing:4px;top:150px;color:#6b4a32;text-shadow:0 4px 0 rgba(255,255,255,.75),0 14px 30px rgba(150,95,40,.18)}
+.bn .ttl{font-family:J;font-size:150px;letter-spacing:4px;top:124px;color:#6b4a32;text-shadow:0 4px 0 rgba(255,255,255,.75),0 14px 30px rgba(150,95,40,.18)}
 .bn .ttl span{color:#ec7656}
 .bn .ttl:after{background:#ffd76a;opacity:.6;bottom:14px;height:26px}
-.hand{position:absolute;left:1010px;top:180px;font-family:GG;font-size:40px;color:#e07a5a;transform:rotate(-8deg);letter-spacing:1px}
+.hand{position:absolute;left:1010px;top:154px;font-family:GG;font-size:40px;color:#e07a5a;transform:rotate(-8deg);letter-spacing:1px}
 .hand:before{content:'';position:absolute;left:-26px;top:30px;width:20px;height:3px;border-radius:2px;background:#e07a5a;transform:rotate(-30deg)}
-.bn .sub{color:#5c4636;top:340px}
+.bn .sub{color:#5c4636;top:328px;font-size:40px;letter-spacing:1px}
+.words{position:absolute;left:502px;top:406px;display:flex;align-items:center;gap:18px;font-family:PB;font-size:24px;letter-spacing:2px;color:#8a6a4f}
+.words i{width:6px;height:6px;border-radius:50%;background:#e3a77f}
 .bn .sub em{color:#2f7474}
 .bn .chip{background:rgba(255,251,242,.88);border:2px solid #ecd3ad;color:#5c4636;box-shadow:0 6px 16px rgba(150,95,40,.10)}
 .bn .chip svg circle{fill:#2f7474}
@@ -107,10 +109,10 @@ ${BG ? `
 .guide{position:absolute;top:${321 + D}px;width:170px;height:279px;border:2px dashed rgba(220,40,40,.85)}
 </style></head><body><div class="bn">
 ${BG ? bgLayer() : `${dots}<div class="wave"></div>${art}`}
-<div class="tag">${BG ? '<svg viewBox="0 0 32 32"><g stroke="#f2b632" stroke-width="2.6" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="7" fill="#ffd24a"/></svg>' : ''}성대의 <b>싱글벙글</b> 생활 이야기</div>
+${BG ? '' : `<div class="tag">${BG ? '<svg viewBox="0 0 32 32"><g stroke="#f2b632" stroke-width="2.6" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="7" fill="#ffd24a"/></svg>' : ''}성대의 <b>싱글벙글</b> 생활 이야기</div>`}
 <div class="ttl">성글<span>벙글</span></div>${BG ? '<div class="hand">오늘도 싱글벙글!</div>' : ''}
-<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>
-<div class="chips"><div class="chip">${chk}공식 자료로 확인한 정보</div><div class="chip">${chk}매일 아침 새 글</div></div>
+${BG ? '<div class="sub">오늘 필요한 생활 정보, <em>쉽고 정확하게</em></div>' : '<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>'}
+${BG ? '<div class="words"><span>살림</span><i></i><span>제철</span><i></i><span>병원비</span><i></i><span>보험금</span><i></i><span>지원 제도</span></div>' : `<div class="chips"><div class="chip">${chk}공식 자료로 확인한 정보</div><div class="chip">${chk}매일 아침 새 글</div></div>`}
 ${COLS.map(([ic, t, s], k) => `<div class="col" style="left:${X(k)}px"><div class="card ${ic === 'kakao' ? 'k' : ic === 'insta' ? 'i' : ''}"><div class="ic">${IC[ic]}</div><div class="t">${t}</div><div class="s">${s}</div><div class="go">바로가기 ›</div></div></div>`).join('')}
 ${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></div>`).join('') : ''}
 </div></body></html>`;
