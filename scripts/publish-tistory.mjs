@@ -34,6 +34,7 @@ import { tistoryRelogin } from './lib/tistory-login.mjs';
 import { enterTags as enterTagsLib } from './lib/tistory-tags.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
+import { quietFocus } from './lib/quiet-focus.mjs'; // 2026-12-11 — 창을 앞으로 가져오지 않음
 
 // ---------------------------------------------------------------- args
 function parseArgs(argv) {
@@ -667,7 +668,7 @@ async function main() {
         if (/찾지 못함|아직 없어요/.test(e.message) && !args.url) {
           try { log(`카테고리 "${post.category}" 만들기: ${await ensureCategory(context, args.blog, post.category)} — 다음 글부터 골라져요`); }
           catch (e2) { warn(`카테고리 "${post.category}" 를 만들지 못함 (${e2.message.split('\n')[0]})`); }
-          await page.bringToFront().catch(() => {});
+          await quietFocus(page); // 예전 bringToFront — 사람이 쓰던 창 앞으로 튀어나왔다 (2026-12-11 사용자)
         }
       }
     }

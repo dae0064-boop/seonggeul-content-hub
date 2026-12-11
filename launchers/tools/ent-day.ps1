@@ -77,6 +77,10 @@ if (-not (CdpUp)) {
   & (Join-Path $PSScriptRoot 'alert.ps1') -Title '연예 블로그 - 예약 안 됨' -Message "연예 블로그용 크롬(9224)을 켜지 못했어요.`n Claude 에게 '연예 블로그 로그인 창 켜줘'라고 말해 주세요."
   Release; exit 1
 }
+# 계정 확인 (2026-12-11 — 크롬마다 맞는 블로그 계정인지. 다른 계정이면 로그아웃, 로그인 없으면 여기서 멈춤)
+. (Join-Path $PSScriptRoot 'lib-accounts.ps1')
+$accNote = Assert-ChromeAccount -Port $Port
+if ($accNote) { Say $accNote 'Red'; & (Join-Path $PSScriptRoot 'alert.ps1') -Title '연예 블로그 - 예약 안 됨' -Message $accNote; Release; exit 1 }
 
 # ---- 3) 예약 시각 고르기 + 발행
 $slots = @('11:30', '14:00', '17:00', '19:30', '21:30') | ForEach-Object { [datetime]::ParseExact("$Date $_", 'yyyy-MM-dd HH:mm', $null) }

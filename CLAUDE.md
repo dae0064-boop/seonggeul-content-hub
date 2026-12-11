@@ -139,7 +139,7 @@ Google Drive 워크스페이스(`ClaudeWorkspace/`)는 **규칙 메모리 동기
 
 "내가 요청하면 앞으로 cmd 를 만들지 말고 그냥 바로 진행해 줘." PC 에서 돌아야 하는 일(예약·다시 예약·스레드·곰스·맛집 등)은
 Drive `ClaudeWorkspace/` 에 요청 파일을 남겨 PC 의 2분 지킴이(`launchers/tools/goms-request.ps1`, 하루 종일 — 깨우지는 않음)가 바로 하게 만든다
-(지금 있는 요청: `matjip-request.txt` 맛집 · `reserve-request.txt` 날짜 지정 예약 · `reserved-redo-request.txt` 예약 다시 · `reserved-look-request.txt` 예약 글 찾기 · `threads-probe-request.txt` 스레드 예약 화면).
+(지금 있는 요청: `login-request.txt` 블로그별 로그인 창 — 내용 성글벙글·철거·연예·전부 (2026-12-11, 사용자가 "로그인 창 열어줘"·로그인이 풀렸다고 하면 바로) · `matjip-request.txt` 맛집 · `reserve-request.txt` 날짜 지정 예약 · `reserved-redo-request.txt` 예약 다시 · `reserved-look-request.txt` 예약 글 찾기 · `threads-probe-request.txt` 스레드 예약 화면).
 새 종류의 일이면 지킴이에 요청 처리를 더하고 바로 요청 파일을 남긴다. 사용자에게 "○○.cmd 를 더블클릭하세요"라고 하지 않는다.
 **PC 는 사무실 PC 한 대뿐이다(사용자 — 노트북 안 씀, 안내할 때 '사무실 PC'라고 짚지 말고 그냥 'PC').** 사용자가 대화하는 그 PC 가 발행 PC 다. PC 가 꺼졌거나 절전이면 클라우드에서 깨울 수 없다 — 요청을 남겨 두고 "PC 가 깨어나면 바로 시작"이라고 사실대로 알린다.
 
@@ -614,6 +614,8 @@ Q&A          많이 묻는 3~5개
 `scripts/publish-naver.mjs` 는 CDP로 기존 크롬에 attach 한다.
 
 - **발행 스크립트는 attach 한 브라우저를 종료하지 않는다.** 연결만 해제한다. 끄는 것은 `launchers/tools/close-idle-chrome.ps1` 하나만 한다 (2026-12-03 사용자 "작업한 크롬들은 사용하고 꺼줘") — `sleeper.ps1`(5분마다)이 불러, 작업 없이 8분 넘게 쉰 자동화용 크롬(9222·9223·9224)만 정상 종료한다. 크롬을 쓰는 새 작업은 꺼져 있을 수 있으니 먼저 켠다(`Start-AutoChromeIfDown`·`Start-AutoChrome`). 새 작업 이름이 그 파일의 작업 목록에 걸리는지 본다. 멈추려면 `dumps\keep-chrome.txt`.
+- **크롬마다 맞는 네이버 계정만** (2026-12-11 고장 — 9222 에 연예 계정 skwon_, 그다음 로그인 풀림으로 성글벙글 10편 0편): 9222 = seongdaeeyo · 9223 = breakandbuild · 9224 = skwon_. 발행 전에 `lib-accounts.ps1` `Assert-ChromeAccount` 로 확인(다른 계정은 바로 로그아웃하고 멈춤), '로그인 상태 유지' 없이 로그인한 크롬은 `close-idle-chrome` 이 끄지 않는다. 검사 `scripts/chrome-accounts.mjs`. 크롬을 켜는 새 코드는 `Start-AutoChrome -Port` 를 써야 '○○ 전용 창' 표시가 붙는다.
+- **PC 에 사람 앞으로 창을 띄우지 않는다** (2026-12-11 사용자 "다른 작업 중에는 알림이 먼저 뜨지 않도록 — 작업할 때마다 알림 와서 꺼지면 짜증"): 알림은 `alert.ps1`(토스트, 안 되면 사람이 쉴 때 띄우는 대기열)만 쓴다 — `WScript.Shell.Popup`·TopMost 창·`bringToFront` 를 새로 쓰지 않는다(페이지 포커스가 필요하면 `scripts/lib/quiet-focus.mjs`). 사람이 직접 부른 일(로그인 창 열기)만 앞으로 띄운다.
 - **작업 스케줄러가 부르는 .ps1 에서 크롬·auto-day·catchup 처럼 오래 떠 있을 프로그램은 `Start-Process` 가 아니라 `Start-Detached`(`launchers/tools/lib-detach.ps1`, WMI)로 띄운다** (2026-11-05 고장 — 작업의 '최대 실행 시간'이 되면 윈도우가 그 작업이 띄운 프로그램까지 묶음째 꺼서, 깨우기 작업(10분)이 띄운 크롬이 07:01 에, 다른 작업이 띄운 크롬이 08:30 에 닫혔다).
 - **그림마다 'AI 활용 설정'을 켠다** (2026-11-14 사용자 — 에디터 그림 오른쪽 아래 스위치, "앞으로 구성할 때 다 넣어줘"). `publish-naver.mjs` `setAiUsage()` 가 그림을 넣은 뒤 켜고 다시 읽어 확인, 상태를 못 읽으면 누르지 않고 `ai-toggle` 덤프 + 로그 'AI 활용 설정:' 줄. 발행을 멈추지는 않는다. 이미 예약된 글(11/18 까지)은 고치지 않는다.
 - 네이버 에디터의 클래스명에는 해시가 붙어 수시로 바뀐다. 선택자는 항상 **텍스트 기반 + 클래스 fallback 배열**로 작성한다 (`findFirst` 헬퍼).

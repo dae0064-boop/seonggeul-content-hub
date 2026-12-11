@@ -97,6 +97,14 @@ if ($now.Hour -eq 8) {
   if ($log -match '다시 로그인됨') { $loginNote += ' (티스토리 혼자 다시 로그인함)' }
   if ($code -ne 0 -and $drive) { $d = Join-Path $drive "ClaudeWorkspace\run-logs\health-login-$today-$($now.ToString('HHmm'))"; New-Item -ItemType Directory -Force -Path $d | Out-Null; Copy-Item (Join-Path $out '*') $d -Force; $log | Set-Content -Encoding UTF8 (Join-Path $d 'result.txt') }
 }
+# ③-2 크롬별 네이버 계정 (2026-12-11 — 9222 에 연예 계정, 그다음 로그인 풀림으로 성글벙글 10편 실패). 켜진 크롬만, 다른 계정은 바로 로그아웃
+. (Join-Path $PSScriptRoot 'lib-accounts.ps1')
+$acc = Get-ChromeAccounts -FixWrong -Repo $repo
+$accBad = @($acc.ports | Where-Object { $_.running -and -not $_.ok })
+if ($accBad.Count) {
+  $loginNote += ' · ⚠ 계정: ' + (($accBad | ForEach-Object { "$($_.blog)($($_.port)) $($_.problem)$(if ($_.action) { ' → ' + $_.action })" }) -join ' / ')
+  & (Join-Path $PSScriptRoot 'alert.ps1') -Title '블로그 크롬 로그인 확인 필요' -Message ((($accBad | ForEach-Object { "$($_.blog): $($_.problem)" }) -join "`n") + "`nClaude 에게 '로그인 창 열어줘'라고 말해 주세요.")
+} elseif (@($acc.ports | Where-Object { $_.running }).Count) { $loginNote += ' · 크롬 계정 모두 맞음' }
 Note "$chromeNote$gitNote$loginNote"
 
 # ④ 아침 이슈 글

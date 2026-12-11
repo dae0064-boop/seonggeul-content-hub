@@ -3,6 +3,7 @@
 #   아래가 8분 넘게 이어진 크롬만 정상 종료한다 (scripts\cdp-close.mjs — 로그인은 프로필에 남는다):
 #     · 그 포트에 붙은 프로그램이 없음 · 성글벙글 작업이 돌지 않음 · 사람이 그 크롬 창을 쓰고 있지 않음
 #   사용자가 평소 쓰는 크롬(다른 프로필)은 건드리지 않는다. 다음 작업은 크롬이 꺼져 있으면 스스로 켠다.
+#   '로그인 상태 유지' 없이 로그인한 크롬은 끄지 않는다 (끄면 로그인이 풀림 — 2026-12-11, scripts\chrome-accounts.mjs 로 확인).
 #   -DryRun 이면 끄지 않고 상태만 보여 준다. 멈추려면 dumps\keep-chrome.txt 를 만든다. 기록은 dumps\chrome-idle.log.
 param([switch]$DryRun, [int]$IdleMinutes = 8)
 $ErrorActionPreference = 'Stop'
@@ -45,6 +46,18 @@ public static class SgFront {
     $mins = if ($since) { ((Get-Date) - $since).TotalMinutes } else { -1 }
     if ($mins -lt 0 -or $mins -gt 30) { "$($c.ProcessId)|$((Get-Date).Ticks)" | Set-Content $mark; continue }
     if ($mins -lt $IdleMinutes) { continue }
+    # '로그인 상태 유지' 없이 로그인한 크롬은 끄면 로그인이 풀린다 (2026-12-11 18:47 — 성글벙글 10편 실패) → 끄지 않고 둔다. 같은 크롬(PID)은 한 번만 본다
+    $keepMark = Join-Path $dumps "chrome-keep-$port.txt"
+    if ((Test-Path $keepMark) -and "$(Get-Content $keepMark -TotalCount 1)" -eq "$($c.ProcessId)") { continue }
+    $accJson = Join-Path $dumps "chrome-accounts-idle-$port.json"
+    & node (Join-Path $repo 'scripts\chrome-accounts.mjs') --ports $port --json $accJson --quiet 2>&1 | Out-Null
+    $acc = $null; try { $acc = (Get-Content $accJson -Raw -Encoding UTF8 | ConvertFrom-Json).ports | Where-Object { $_.port -eq $port } | Select-Object -First 1 } catch {}
+    Remove-Item $accJson -Force -ErrorAction SilentlyContinue
+    if ($acc -and $acc.login -and -not $acc.keep) {
+      "$($c.ProcessId)" | Set-Content $keepMark
+      "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') $port 크롬은 '로그인 상태 유지' 없이 로그인돼 있어 끄지 않음 (끄면 로그인이 풀림)" | Add-Content -Encoding UTF8 (Join-Path $dumps 'chrome-idle.log')
+      Remove-Item $mark -Force -ErrorAction SilentlyContinue; continue
+    }
     $r = @(& node (Join-Path $repo 'scripts\cdp-close.mjs') $port 2>&1 | ForEach-Object { "$_" }) -join ' '
     Remove-Item $mark -Force -ErrorAction SilentlyContinue
     "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') $r" | Add-Content -Encoding UTF8 (Join-Path $dumps 'chrome-idle.log')
