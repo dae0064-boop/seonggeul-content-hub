@@ -32,6 +32,7 @@ import { cleanCredit } from './lib/official-photo.mjs';
 import { topicFor } from './lib/naver-topic.mjs';
 import { pickSubFor, careTopFor } from './lib/naver-subcategory.mjs';
 import { chulgeoCategory } from './chulgeo/category.mjs';
+import { quietFocus } from './lib/quiet-focus.mjs'; // 2026-12-11 — 창을 앞으로 가져오지 않음
 
 // ---------------------------------------------------------------- args
 function parseArgs(argv) {
@@ -1703,7 +1704,7 @@ async function pasteBody(page, editor, post, args) {
   // 1) 시스템 클립보드 + Ctrl+V
   try {
     await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: 'https://blog.naver.com' }).catch(() => {});
-    await page.bringToFront().catch(() => {});
+    await quietFocus(page); // 예전 bringToFront — 사람이 쓰던 창 앞으로 튀어나왔다 (2026-12-11 사용자)
     const wrote = await editor.evaluate(async ({ html, text }) => {
       try {
         await navigator.clipboard.write([new ClipboardItem({

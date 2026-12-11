@@ -1,5 +1,5 @@
 ﻿# 2분 지킴이 — 작업 스케줄러 SeonggeulGomsRequest(이름만 예전 그대로)가 하루 종일 2분마다 부른다. PC 를 깨우지 않는다.
-#   Drive ClaudeWorkspace 의 요청 파일만 본다: reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장).
+#   Drive ClaudeWorkspace 의 요청 파일만 본다: login-request(블로그별 로그인 창, 2026-12-11) · reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장).
 #   2026-11-26 사용자: 곰스(GOMS)·심의는 쓰지 않는다 — 예전 goms-request.txt 처리(곰스 로그인·등록·승인 읽기)는 지웠다.
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -91,6 +91,17 @@ if (Test-Path $wbq) {
     git -C $repo pull -q --ff-only 2>$null
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
     Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'wrong-blog-fix.ps1')`"", '-Dates', $wd
+  } catch { }
+}
+# 2026-12-11 사용자 "막히는 이유 알아봐 → 막아줘": login-request.txt (내용: 성글벙글·철거·연예·전부) → 그 블로그 전용 크롬에만 로그인 화면을 띄우고 맞는 계정·로그인 상태 유지까지 확인
+$lgq = Join-Path $ws 'login-request.txt'
+if (Test-Path $lgq) {
+  try {
+    $which = ((Get-Content $lgq -Raw -Encoding UTF8) -replace '[\r\n]+', ' ').Trim(); if (-not $which) { $which = '성글벙글' }
+    Remove-Item $lgq -Force
+    git -C $repo pull -q --ff-only 2>$null
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'login-open.ps1')`"", '-Which', "`"$which`""
   } catch { }
 }
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다

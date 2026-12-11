@@ -13,7 +13,7 @@ const port = process.argv[2] || '9222';
 const timeout = Number(process.argv[3] || 20000);
 const ti = process.argv.indexOf('--trim');
 const trimOver = ti > 0 ? Number(process.argv[ti + 1] || 15) : 0;
-const KEEP = /nid\.naver\.com|nidlogin|accounts\.kakao\.com|tistory\.com\/auth\/login|goms|accounts\.google\.com/i;
+const KEEP = /nid\.naver\.com|nidlogin|accounts\.kakao\.com|tistory\.com\/auth\/login|goms|accounts\.google\.com|chrome-label-\d+\.html/i; // chrome-label: 블로그 전용 창 표시 탭 (2026-12-11)
 
 /** 정리할 탭 고르기: 첫 탭과 로그인 화면은 둔다 (사람이 로그인하는 중일 수 있다) */
 export function pickTabsToClose(urls) {

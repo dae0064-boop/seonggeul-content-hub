@@ -58,6 +58,11 @@ elseif ($left.Count) {
   exit 0
 }
 
+# 사람이 PC 를 쓰고 있으면 창을 띄우지 않고 재우지도 않는다 (2026-12-11 사용자 "다른 작업 중에는 알림이 먼저 뜨지 않도록") — 쓰는 중이면 재울 이유도 없다.
+# 나중에 쉬면 sleeper.ps1(5분마다)이 10분 넘게 안 만졌을 때 재운다 (away.txt 의 sleep_after_work 기간).
+. (Join-Path $PSScriptRoot 'lib-idle.ps1')
+if (-not $Test -and (Test-UserBusy 300)) { Log "PC 를 쓰는 중이라(마지막 입력 $(Get-IdleSeconds)초 전) 묻는 창을 띄우지 않고 켜 둡니다." 'Green'; exit 0 }
+
 $ErrorActionPreference = 'Stop'
 try {
 # 묻는 창 — 10분 동안 대답이 없으면 끈다. 그동안 Google Drive 가 실행 기록을 마저 올린다.

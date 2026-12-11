@@ -19,6 +19,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 import { LINK_RE, LOCAL_LINKS_FILE, loadLinks } from './lib/brandconnect.mjs';
+import { quietFocus } from './lib/quiet-focus.mjs'; // 2026-12-11 — 창을 앞으로 가져오지 않음
 
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d; };
@@ -138,7 +139,7 @@ async function collectUrls(page, extraBodies) {
 }
 
 async function readClipboard(page) {
-  await page.bringToFront().catch(() => {});
+  await quietFocus(page); // 예전 bringToFront — 사람이 쓰던 창 앞으로 튀어나왔다 (2026-12-11 사용자)
   return page.evaluate(() => navigator.clipboard.readText()).catch(() => '');
 }
 

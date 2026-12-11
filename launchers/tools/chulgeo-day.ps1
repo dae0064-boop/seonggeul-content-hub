@@ -83,6 +83,10 @@ if (-not (CdpUp)) {
   & (Join-Path $PSScriptRoot 'alert.ps1') -Title '다와이철거 - 예약 안 됨' -Message "철거 블로그용 크롬을 켜지 못했어요.`n launchers 폴더의 two-blog-test.cmd 를 더블클릭한 뒤 다시 해 주세요."
   Release; exit 1
 }
+# 계정 확인 (2026-12-11 — 크롬마다 맞는 블로그 계정인지. 다른 계정이면 로그아웃, 로그인 없으면 여기서 멈춤)
+. (Join-Path $PSScriptRoot 'lib-accounts.ps1')
+$accNote = Assert-ChromeAccount -Port $Port
+if ($accNote) { Say $accNote 'Red'; & (Join-Path $PSScriptRoot 'alert.ps1') -Title '다와이철거 - 예약 안 됨' -Message $accNote; Release; exit 1 }
 
 # ---- 3) 예약 시각 고르기 + 발행
 $slots = @('11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00') | ForEach-Object { [datetime]::ParseExact("$Date $_", 'yyyy-MM-dd HH:mm', $null) }

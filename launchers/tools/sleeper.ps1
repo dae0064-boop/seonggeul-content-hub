@@ -9,6 +9,8 @@ $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location $repo
 # 쉬는 자동화용 크롬 끄기 (2026-12-03 사용자) — 절전 설정과 상관없이 늘 본다
 & powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'close-idle-chrome.ps1') | Out-Null
+# 미뤄 둔 알림 — 사람이 5분 넘게 안 만질 때만 띄운다 (2026-12-11 사용자 "다른 작업 중에는 알림이 먼저 뜨지 않도록")
+& powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'alert-flush.ps1') | Out-Null
 . (Join-Path $PSScriptRoot 'lib-drive.ps1')
 Invoke-StayAwakeRequest
 if (Test-KeepAwake) { exit 0 }   # 깨어 있기 요청이 있으면 재우지 않는다 (2026-11-06)
