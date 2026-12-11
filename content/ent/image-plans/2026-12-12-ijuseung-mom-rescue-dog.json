@@ -1,0 +1,113 @@
+{
+  "slug": "2026-12-12-ijuseung-mom-rescue-dog",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 나혼산 이주승 어머니 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나 혼자 산다 이주승 어머니 유기견",
+            "must": [
+              "나 혼자 산다"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "나 혼자 산다"
+        }
+      },
+      "scene": "a small dog bed with a soft blanket by a sunny window",
+      "prompt": "Scene: a small dog bed with a soft blanket by a sunny window Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "나혼산 전현무 이주승 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나 혼자 산다 전현무 이주승 보호소",
+            "must": [
+              "나 혼자 산다"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "나 혼자 산다"
+        }
+      },
+      "scene": "rows of clean kennels in a bright animal shelter",
+      "prompt": "Scene: rows of clean kennels in a bright animal shelter Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 나혼산 677회 보호소 하루",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "나혼산 677회 보호소 하루",
+        "items": [
+          "코코 보낸 어머니 이야기",
+          "전현무의 봉사 제안",
+          "여주 보호소 견사 청소",
+          "강아지들과 산책",
+          "눈에 밟힌 강아지 입양"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "나혼산 677회 보호소 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나 혼자 산다 677회 이주승",
+            "must": [
+              "나 혼자 산다"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ]
+          },
+          "owner": "MBC",
+          "program": "나 혼자 산다"
+        }
+      },
+      "scene": "a dog leash hanging on a shelter fence in afternoon light",
+      "prompt": "Scene: a dog leash hanging on a shelter fence in afternoon light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "창가 햇살 아래 놓인 강아지 목줄과 물그릇",
+      "scene": "a dog leash and a water bowl on a wooden floor under window sunlight",
+      "prompt": "Scene: a dog leash and a water bowl on a wooden floor under window sunlight Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "겨울 오후 보호소 앞 빈 산책로와 낙엽",
+      "scene": "an empty walking path in front of an animal shelter with fallen leaves on a winter afternoon",
+      "prompt": "Scene: an empty walking path in front of an animal shelter with fallen leaves on a winter afternoon Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}

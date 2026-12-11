@@ -1,0 +1,130 @@
+{
+  "slug": "2026-12-12-burning-friday-kimyongbin-isona",
+  "mood": "stage",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 불타는 금요일 첫 방송 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "불타는 금요일 김용빈 이소나",
+            "must": [
+              "불타는 금요일"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "미스&미스터 불타는 금요일"
+        }
+      },
+      "scene": "a bright trot music show stage with colorful lights and two microphones",
+      "prompt": "Scene: a bright trot music show stage with colorful lights and two microphones Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "불타는 금요일 미스 미스터 합동 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "불타는 금요일 토요일 밤에 합동 무대",
+            "must": [
+              "불타는 금요일"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "미스&미스터 불타는 금요일"
+        }
+      },
+      "scene": "a wide empty music show stage with stairs and sparkling lights",
+      "prompt": "Scene: a wide empty music show stage with stairs and sparkling lights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 불타는 금요일 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "불타는 금요일 한눈에",
+        "items": [
+          "매주 금요일 밤 10시",
+          "미스·미스터 TOP7 14명",
+          "주장 김용빈 · 이소나",
+          "MC 붐 · 안성훈",
+          "황금별 10개면 신곡"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "붉은 조명이 비추는 빈 무대 위 스탠드 마이크 두 대",
+      "scene": "two stand microphones on an empty stage under red spotlights",
+      "prompt": "Scene: two stand microphones on an empty stage under red spotlights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 김용빈 이소나 첫 대결",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "김용빈 이소나 첫 대결",
+        "items": [
+          [
+            "김용빈",
+            "이소나"
+          ],
+          [
+            "사랑은 생명의 꽃",
+            "애인"
+          ],
+          [
+            "이소나의 인생곡",
+            "김용빈의 예심곡"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "불타는 금요일 김용빈 이소나 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "불타는 금요일 김용빈 이소나 대결",
+            "must": [
+              "불타는 금요일"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "미스&미스터 불타는 금요일"
+        }
+      },
+      "scene": "a golden star shaped trophy on a stage pedestal under spotlights",
+      "prompt": "Scene: a golden star shaped trophy on a stage pedestal under spotlights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
