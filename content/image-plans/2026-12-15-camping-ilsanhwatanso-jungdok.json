@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-15-camping-ilsanhwatanso-jungdok",
+ "title": "텐트 안 난로 켜고 자려던 밤, 캠핑 일산화탄소 중독부터 막아요",
+ "source": "12/15(화) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "겨울 캠핑장 텐트 앞에서 30대 남성이 텐트 천장에 일산화탄소 경보기를 거는 모습 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a winter campsite at dusk in front of a large tent with warm lantern light. A Korean man in his 30s in a padded winter jacket holding a small carbon monoxide alarm up near the tent ceiling, a camping lantern softly blurred behind him. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 남성 캠퍼",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "캠핑 일산화탄소\n난로 켜도 될까?"
+   },
+   "anchor": "carbon monoxide alarm",
+   "thumb_mood": "결심"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "캠핑 일산화탄소 중독 예방 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "텐트 들어가기 전",
+    "ask": "난로 켜도 돼요?",
+    "items": [
+     "화로는 텐트 밖에만",
+     "창 열기",
+     "천장 쪽에",
+     "건전지 미리 바꿔 두기"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실형 텐트 안에서 가스 난로 옆 지퍼 창을 열어 환기하는 모습",
+   "prompt": "Camera and composition: medium shot inside a tent. A Korean man in his 30s unzipping a mesh window of a spacious living-room style tent next to a small gas heater, cold air and snow visible outside. Background: the inside of a living-room style camping tent at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot inside a tent",
+   "bg": "the inside of a living-room style camping tent at night",
+   "anchor": "gas heater"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "텐트 천장 고리에 매달린 작은 일산화탄소 경보기",
+   "prompt": "Camera and composition: close-up of an object. A small white carbon monoxide alarm hanging from a loop at the top of a tent ceiling, no people. Background: the inner ceiling of a beige camping tent. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of an object",
+   "bg": "the inner ceiling of a beige camping tent",
+   "anchor": "carbon monoxide alarm"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "텐트 밖 캠핑 의자에 담요를 두르고 앉아 찬 바람을 쐬는 30대 남성과 곁을 지키는 아내",
+   "prompt": "Camera and composition: medium shot outside a tent. A Korean man in his 30s sitting in a camping chair outside a tent wrapped in a blanket, breathing fresh air calmly while his wife sits beside him. Background: a snowy Korean campsite in the evening with an open tent door. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot outside a tent",
+   "bg": "a snowy Korean campsite in the evening with an open tent door",
+   "anchor": "camping chair"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "캠핑장 관리동 앞에서 휴대폰으로 진료 기록을 확인하는 30대 부부",
+   "prompt": "Camera and composition: medium shot outdoors. A Korean couple in their 30s standing in front of a campsite office building looking at a smartphone together with calm faces. Background: a Korean campsite management office in winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot outdoors",
+   "bg": "a Korean campsite management office in winter daylight",
+   "anchor": "smartphone"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-15-ansan-isa-pyegimul",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "빈 거실 바닥에 놓인 공구와 장갑, 뒤로 남은 짐 (대표사진)",
+      "scene": "work gloves and a few tools on an empty living room floor, leftover furniture and boxes in the background.",
+      "shot": "tools",
+      "prompt": "Camera and composition: work gloves and a few tools on an empty living room floor, leftover furniture and boxes in the background. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "이사 후 남은 짐\n어떻게 버릴까"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "빈방 한쪽에 모여 있는 가구와 상자",
+      "scene": "furniture and boxes gathered in one corner of an empty room.",
+      "prompt": "Camera and composition: furniture and boxes gathered in one corner of an empty room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "이사 후 폐기물 처리 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "이사 후 폐기물 처리",
+        "items": [
+          "남길 물건 표시",
+          "대형 가구",
+          "큰 가전",
+          "작은 짐",
+          "바닥 쓸기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "문틀보다 큰 옷장을 분해하는 장갑 낀 손",
+      "scene": "gloved hands taking apart a wardrobe larger than the door frame.",
+      "prompt": "Camera and composition: gloved hands taking apart a wardrobe larger than the door frame. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "휴대폰으로 남은 짐을 찍는 손",
+      "scene": "a hand photographing leftover items with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing leftover items with a smartphone. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "빈집 현관 도어록 앞 바닥",
+      "scene": "the floor in front of an apartment door with a digital door lock.",
+      "prompt": "Camera and composition: the floor in front of an apartment door with a digital door lock. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "엘리베이터 앞에 차례로 모아 둔 짐",
+      "scene": "items lined up in order in front of an elevator.",
+      "prompt": "Camera and composition: items lined up in order in front of an elevator. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "짐을 다 빼고 비어 있는 방",
+      "scene": "an empty room after all items were removed.",
+      "prompt": "Camera and composition: an empty room after all items were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

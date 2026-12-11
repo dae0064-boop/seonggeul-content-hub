@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-16-gajeong-sanso-chiryo-biyong",
+ "title": "퇴원하신 아버지 산소기 대여, 가정 산소치료 비용 이렇게 챙겨요",
+ "source": "12/16(수) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아파트 거실 산소발생기 옆 안락의자에서 편안하게 웃는 70대 아버지 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an apartment living room in winter. A Korean father in his 70s smiling comfortably in an armchair with a thin nasal cannula, a home oxygen concentrator softly blurred beside him. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "70대 아버지",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "가정 산소치료 비용\n얼마나 들까?"
+   },
+   "anchor": "home oxygen concentrator"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실 협탁 위에 놓인 산소발생기와 투명한 산소 튜브",
+   "prompt": "Camera and composition: close-up of a living room side table. A home oxygen concentrator and a coiled clear oxygen tube on a side table. Background: a calm apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a living room side table",
+   "bg": "a calm apartment living room",
+   "anchor": "home oxygen concentrator"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "가정 산소치료 비용 받는 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "산소기 대여 순서",
+    "sub": "처음이라면",
+    "items": [
+     "처방전 받기",
+     "등록 업체 확인",
+     "대여 시작",
+     "요양비 청구"
+    ],
+    "memo": "등록 업체부터 확인",
+    "hl": 2
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 식탁에서 70대 아버지와 40대 아들이 대여 계약서를 함께 살펴보는 모습",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean father in his 70s and his son in his 40s looking together at a blank rental contract. Background: a warm home dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm home dining room",
+   "anchor": "blank rental contract"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 요양비 청구 서류를 가지런히 모아 둔 40대 아들의 손",
+   "prompt": "Camera and composition: close-up of hands on a dining table. The hands of a Korean man in his 40s neatly stacking blank claim forms into a document folder. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "document folder"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 햇살 드는 거실에서 70대 아버지와 40대 아들이 웃으며 차를 마시는 모습",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean father in his 70s and his son in his 40s smiling and drinking tea together. Background: a sunny living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a sunny living room on a winter afternoon",
+   "anchor": "tea"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "2026-12-17-teniseuelbo-silbi",
+ "title": "테니스엘보 실비, 물리치료와 체외충격파 청구 차이 (비급여 공제 3만 원)",
+ "source": "12/17(목) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 물리치료실에서 팔꿈치에 찜질 패드를 올린 40대 여성의 손과 팔 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright orthopedic clinic physical therapy room. A Korean woman's forearm and elbow resting on a treatment bed with a warm hot pack on the elbow, her other hand gently holding it. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "40대 여성 (손과 팔만)",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "테니스엘보 실비\n둘 다 될까?"
+   },
+   "anchor": "hot pack"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "테니스엘보 실비 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "테니스엘보 실비 숫자",
+    "items": [
+     [
+      "M77.1",
+      "외측상과염",
+      "처방전 칸"
+     ],
+     [
+      "20%",
+      "급여 자기부담",
+      "4세대"
+     ],
+     [
+      "30%",
+      "비급여 자기부담",
+      "4세대"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 물리치료실 침대에서 전기치료를 받는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a physical therapy room. A Korean man in his 50s lying calmly on a treatment bed with electrotherapy pads on his elbow. Background: a clean orthopedic physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a physical therapy room",
+   "bg": "a clean orthopedic physical therapy room",
+   "anchor": "electrotherapy pads"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 치료실에서 체외충격파 기기 앞에 앉은 40대 여성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean woman in her 40s sitting calmly beside a shockwave therapy machine while a therapist explains. Background: a bright orthopedic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a bright orthopedic treatment room",
+   "anchor": "shockwave therapy machine"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "테니스엘보 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "테니스엘보 실비 O·X",
+    "items": [
+     "체외충격파는 세부내역서도 내요",
+     "보호대 값도 들어가요",
+     "날짜별로 따로 셈해요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 식탁 위에 정형외과 영수증과 세부내역서를 날짜별로 정리한 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. Blank orthopedic clinic receipts and detailed bill sheets sorted by date next to a small desk calendar. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "desk calendar"
+  }
+ ]
+}

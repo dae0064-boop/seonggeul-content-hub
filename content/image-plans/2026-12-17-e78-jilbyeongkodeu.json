@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-17-e78-jilbyeongkodeu",
+ "title": "E78 질병코드, 콜레스테롤 약 처방받은 날 실비 될까요 (E78.0~E78.5)",
+ "source": "12/17(목) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "내과 진료실에서 의사가 50대 남성에게 혈액검사 결과지를 설명하는 모습 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright internal medicine clinic consultation room. A Korean doctor explaining a blank blood test result sheet to a Korean man in his 50s sitting across the desk, a white medicine envelope on the desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "E78 질병코드\n실비 될까?"
+   },
+   "anchor": "blood test result sheet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "E78.0과 E78.2를 나란히 놓고 견주는 비교 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "뒷자리로 나눠요",
+    "ask": "E78.0이랑 뭐가 달라요?",
+    "heads": [
+     "E78.0",
+     "E78.2"
+    ],
+    "items": [
+     [
+      "콜레스테롤 쪽",
+      "두 가지가 함께"
+     ],
+     [
+      "통원 의료비",
+      "통원 의료비"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 약국 계산대에서 처방전과 약봉투를 함께 받아 드는 50대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 50s receiving a blank prescription sheet and a medicine envelope from a pharmacist. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "내과 접수대 앞에서 진료비 영수증을 받는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a clinic reception desk. A Korean woman in her 60s calmly receiving a blank receipt from a receptionist. The clinic receipt is clearly visible. Background: a clean internal medicine clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception desk",
+   "bg": "a clean internal medicine clinic reception",
+   "anchor": "clinic receipt"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 식탁 위에 건강검진 결과지와 약봉투, 달력이 놓인 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. A blank health checkup result booklet, a medicine envelope and a small wall calendar laid out neatly. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "health checkup result booklet"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원 산책길을 나란히 걷는 60대 부부",
+   "prompt": "Camera and composition: wide shot of a park walking path. A Korean couple in their 60s walking side by side on a park path in winter coats, smiling. The park walking path is clearly visible. Background: a quiet park with bare winter trees on a clear day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a park walking path",
+   "bg": "a quiet park with bare winter trees on a clear day",
+   "anchor": "park walking path"
+  }
+ ]
+}

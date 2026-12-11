@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-20-silbi-daeri-cheonggu",
+ "title": "부모님 병원비를 대신 챙기는 저녁, 실비 대리청구는 이 순서로 해요",
+ "source": "12/20(일) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "현관 앞 신발장 옆에서 70대 아버지에게 휴대폰 화면을 보여 주는 40대 아들 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an apartment front door entrance. A Korean son in his 40s showing his smartphone screen to his father in his 70s, both standing close by a shoe cabinet, the father leaning in with interest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "olive",
+   "thumb_person": "40대 아들과 70대 아버지",
+   "thumb_place": "현관",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "실비 대리청구\n자녀가 해도 돼?"
+   },
+   "anchor": "shoe cabinet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "실비 대리청구 순서 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "대리청구 순서",
+    "sub": "실손24에서 이렇게",
+    "items": [
+     "본인 인증하기",
+     "보험계약 고르기",
+     "다녀온 병원 고르기",
+     "청구서 쓰고 전송"
+    ],
+    "memo": "제3자 청구로 자녀가 대신",
+    "hl": 3
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "부모님 댁 거실 탁자에서 영수증을 날짜순으로 정리하는 40대 딸",
+   "prompt": "Camera and composition: medium shot at a coffee table. A Korean woman in her 40s sorting blank receipts into small piles on a low coffee table in her parents' living room. Background: a warm older Korean apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a coffee table",
+   "bg": "a warm older Korean apartment living room",
+   "anchor": "small piles"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 의원 접수대 옆 벽에 붙은 안내판을 휴대폰으로 찍는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic lobby. A Korean man in his 30s taking a photo of a blank notice board on a clinic wall with his smartphone. Background: a clean neighborhood clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic lobby",
+   "bg": "a clean neighborhood clinic lobby",
+   "anchor": "blank notice board"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "저녁 식탁에서 부모님과 영수증 봉투를 정리하며 웃는 가족",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean family of elderly parents and their adult daughter sitting at a dining table sorting a paper envelope of blank receipts and smiling. Background: a warm dining room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm dining room in the evening",
+   "anchor": "paper envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 소파에서 70대 어머니가 휴대폰 알림을 보고 웃는 모습",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 70s sitting on a sofa smiling at a simple notification icon on her smartphone screen. Background: a cozy living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room in daylight",
+   "anchor": "notification icon"
+  }
+ ]
+}

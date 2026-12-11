@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-19-huigwijilhwanja-uiryobi-jiwon",
+ "title": "희귀질환자 의료비 지원, 2027년부터 달라지는 3가지 (76개 질환 추가)",
+ "source": "12/19(토) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "보건소 민원 창구에서 직원의 설명을 듣는 50대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright public health center service counter. A small Korean woman in her 50s sitting at a public health center counter while a staff member explains a blank form. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "teal",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "희귀질환자 의료비 지원\n뭐가 바뀔까?"
+   },
+   "anchor": "service counter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "희귀질환자 의료비 지원 신청 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "의료비 지원 순서",
+    "sub": "2027년 기준",
+    "items": [
+     "산정특례 등록",
+     "보건소에 신청",
+     "소득·재산 조사",
+     "증명서를 받아"
+    ],
+    "memo": "신청일부터 지원",
+    "hl": 2
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "대학병원 진료실에서 의사의 설명을 함께 듣는 60대 아버지와 30대 딸",
+   "prompt": "Camera and composition: medium shot in a hospital consultation room. A Korean father in his 60s and his daughter in her 30s listening together to a doctor explaining calmly at a consultation desk. Background: a bright university hospital consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital consultation room",
+   "bg": "a bright university hospital consultation room",
+   "anchor": "consultation desk"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집 거실에서 노트북으로 정부 민원 사이트를 여는 40대 남성의 손",
+   "prompt": "Camera and composition: close-up of hands. The hands of a Korean man in his 40s opening a blank government service web page on a laptop. Background: a home living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a home living room",
+   "anchor": "laptop"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "희귀질환자 의료비 지원 대상인지 점검하는 자가 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "신청 전 점검",
+    "items": [
+     "산정특례 등록",
+     "대상 질환",
+     "부양의무자 기준",
+     "신청 날짜"
+    ],
+    "result": "아래 신청 순서를 보세요 👇"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 햇살 드는 거실에서 차를 마시며 웃는 70대 어머니와 40대 딸",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 70s and her daughter in her 40s drinking tea together and smiling. Background: a living room with soft winter afternoon sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a living room with soft winter afternoon sunlight",
+   "anchor": "tea"
+  }
+ ]
+}

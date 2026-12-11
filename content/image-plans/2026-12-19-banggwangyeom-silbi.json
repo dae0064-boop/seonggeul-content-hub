@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-19-banggwangyeom-silbi",
+ "title": "방광염 실비, 비뇨의학과와 산부인과 청구 차이 있을까요 (공제 1만 원)",
+ "source": "12/19(토) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "비뇨의학과 진료실 책상 위에 놓인 소변검사 컵과 약봉투, 청진기 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean urology clinic desk. A urine sample cup with a lid beside a white medicine envelope and a stethoscope on a clean desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "rose",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "방광염 실비\n어디서 될까?"
+   },
+   "anchor": "urine sample cup"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "방광염 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "방광염 실비 O·X",
+    "items": [
+     "산부인과 진료도 돼요",
+     "같은 날 두 곳은 두 번",
+     "소변검사비도 들어가요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 비뇨의학과 대기실에서 차분히 순서를 기다리는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a waiting room. A Korean woman in her 40s sitting calmly in a clinic waiting room chair. Background: a calm neighborhood urology clinic waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a waiting room",
+   "bg": "a calm neighborhood urology clinic waiting room",
+   "anchor": "waiting room chair"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "방광염 실비 공제 기준을 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "방광염 실비 숫자",
+    "items": [
+     [
+      "N30",
+      "방광염 코드",
+      "국제질병분류"
+     ],
+     [
+      "20%",
+      "급여 자기부담",
+      "4세대"
+     ],
+     [
+      "3년",
+      "청구 기한",
+      "보험금"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 병원 영수증과 약국 영수증을 날짜별로 정리하는 50대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands. The hands of a Korean woman in her 50s arranging blank clinic receipts and pharmacy receipts by date. Background: a home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands",
+   "bg": "a home dining table",
+   "anchor": "pharmacy receipts"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 따뜻한 거실에서 머그컵을 들고 편하게 웃는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 40s holding a warm mug and smiling comfortably. Background: a warm living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room on a winter evening",
+   "anchor": "mug"
+  }
+ ]
+}

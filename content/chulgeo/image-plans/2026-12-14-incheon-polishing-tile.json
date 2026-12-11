@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-14-incheon-polishing-tile",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "큰 타일이 깔린 거실 바닥을 위에서 본 모습 (대표사진)",
+      "scene": "a living room floor of large glossy porcelain tiles seen from above, some tiles already lifted to show grey mortar.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: a living room floor of large glossy porcelain tiles seen from above, some tiles already lifted to show grey mortar. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "폴리싱 타일\n걷을까 덮을까",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "줄눈이 갈라진 대형 바닥 타일",
+      "scene": "large glossy floor tiles with cracked grout lines.",
+      "prompt": "Camera and composition: large glossy floor tiles with cracked grout lines. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "폴리싱 타일 걷기와 덮기 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "폴리싱 타일 걷기·덮기",
+        "items": [
+          [
+            "걷기",
+            "덮기"
+          ],
+          [
+            "시멘트 면부터 새로",
+            "철거 양 적음"
+          ],
+          [
+            "분진·소음 많음",
+            "바닥 높아짐"
+          ],
+          [
+            "들뜬 곳 손보기 쉬움",
+            "들뜬 곳 많으면 어려움"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "수평대를 바닥에 대고 높이를 재는 손",
+      "scene": "gloved hands holding a spirit level on a bare cement floor.",
+      "prompt": "Camera and composition: gloved hands holding a spirit level on a bare cement floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "관리사무소 게시판 앞 공사 안내문 자리",
+      "scene": "an empty notice board beside an apartment management office door.",
+      "prompt": "Camera and composition: an empty notice board beside an apartment management office door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "거실에서 주방까지 이어진 같은 타일 바닥",
+      "scene": "the same tile floor running from a living room into a kitchen.",
+      "prompt": "Camera and composition: the same tile floor running from a living room into a kitchen. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨낸 타일 조각을 마대에 담는 모습",
+      "scene": "broken tile pieces being put into woven debris sacks.",
+      "prompt": "Camera and composition: broken tile pieces being put into woven debris sacks. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "타일을 걷어 낸 거실의 시멘트 바닥",
+      "scene": "a bare cement living room floor after the tiles were removed.",
+      "prompt": "Camera and composition: a bare cement living room floor after the tiles were removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

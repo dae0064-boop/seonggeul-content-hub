@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-17-suwon-massage-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "룸 칸막이를 반쯤 걷어 낸 매장 안 (대표사진)",
+      "scene": "inside a shop with room partitions half removed.",
+      "shot": "midway",
+      "prompt": "Camera and composition: inside a shop with room partitions half removed. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "마사지숍\n어디까지",
+        "look": "band",
+        "style": "pop",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "커튼과 칸막이로 나뉜 작은 마사지 룸들",
+      "scene": "small treatment rooms divided by partitions and curtains.",
+      "prompt": "Camera and composition: small treatment rooms divided by partitions and curtains. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "칸막이만과 바닥·샤워실까지 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "칸막이만·바닥까지",
+        "items": [
+          [
+            "칸막이만",
+            "바닥·샤워실까지"
+          ],
+          [
+            "작업 짧음",
+            "기간 늘어남"
+          ],
+          [
+            "폐기물 적음",
+            "폐기물 많음"
+          ],
+          [
+            "바닥 그대로",
+            "맨 상태 가까움"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "타일을 걷어 낸 작은 샤워실",
+      "scene": "a small shower room with tiles removed.",
+      "prompt": "Camera and composition: a small shower room with tiles removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "접어 둔 마사지 침대와 선반",
+      "scene": "a folded massage bed and shelves.",
+      "prompt": "Camera and composition: a folded massage bed and shelves. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 룸 칸막이를 찍는 손",
+      "scene": "a hand photographing room partitions with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing room partitions with a smartphone. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "해체한 칸막이 판을 쌓아 둔 복도",
+      "scene": "dismantled partition panels stacked in a corridor.",
+      "prompt": "Camera and composition: dismantled partition panels stacked in a corridor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "칸막이를 모두 걷어 낸 넓은 매장",
+      "scene": "a wide empty shop after all partitions were removed.",
+      "prompt": "Camera and composition: a wide empty shop after all partitions were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

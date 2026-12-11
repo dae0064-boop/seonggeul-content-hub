@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-15-incheon-ilsikjip-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "쇼케이스 아래 드러난 냉장 배관과 전선 (대표사진)",
+      "scene": "close-up of refrigerant pipes and wires exposed under a removed sushi display case on a wooden bar.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of refrigerant pipes and wires exposed under a removed sushi display case on a wooden bar. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "일식집 철거\n쇼케이스부터"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "긴 나무 바 위에 놓인 유리 쇼케이스",
+      "scene": "a glass sushi display case sitting on a long wooden bar counter.",
+      "prompt": "Camera and composition: a glass sushi display case sitting on a long wooden bar counter. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "일식집 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "일식집 철거 순서",
+        "items": [
+          "짐·식기 빼기",
+          "쇼케이스 회수",
+          "나무 바·주방",
+          "다다미 룸 걷기",
+          "수족관 자리 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "다다미가 깔린 작은 룸과 미닫이문",
+      "scene": "a small tatami room with sliding wooden doors.",
+      "prompt": "Camera and composition: a small tatami room with sliding wooden doors. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "수족관을 빼낸 입구 쪽 바닥과 배수 자리",
+      "scene": "the floor near a restaurant entrance where an aquarium was removed, with a drain spot.",
+      "prompt": "Camera and composition: the floor near a restaurant entrance where an aquarium was removed, with a drain spot. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "나무 마감이 남은 일식집 벽",
+      "scene": "a restaurant wall with wooden finish panels left on it.",
+      "prompt": "Camera and composition: a restaurant wall with wooden finish panels left on it. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "한 토막씩 잘라 낸 나무 바 판재",
+      "scene": "pieces of a long wooden bar counter cut into sections and stacked.",
+      "prompt": "Camera and composition: pieces of a long wooden bar counter cut into sections and stacked. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "룸과 바를 걷어 내고 넓어진 매장",
+      "scene": "a wide empty restaurant after the rooms and bar were removed.",
+      "prompt": "Camera and composition: a wide empty restaurant after the rooms and bar were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

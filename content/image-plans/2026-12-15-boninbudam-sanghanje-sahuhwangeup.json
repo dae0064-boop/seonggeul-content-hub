@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-15-boninbudam-sanghanje-sahuhwangeup",
+ "title": "본인부담상한제 사후환급, 조회하고 받는 3단계 (평균 136만 원)",
+ "source": "12/15(화) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 식탁에서 60대 남성이 휴대폰으로 건강보험 앱 화면을 보는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a home breakfast table by the window in the morning. The hands of a Korean man in his 60s holding a smartphone with a blank app screen beside a sealed blank official envelope and a cup of barley tea. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "cobalt",
+   "thumb_person": "60대 남성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "본인부담상한제\n환급 받으셨나요?"
+   },
+   "anchor": "official envelope",
+   "thumb_mood": "휴대폰"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "본인부담상한제 사후환급 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "본인부담상한제 숫자",
+    "items": [
+     [
+      "58%",
+      "신청 없이 지급",
+      "계좌 등록자"
+     ],
+     [
+      "89.1%",
+      "소득 하위 50%",
+      "대상자 비중"
+     ],
+     [
+      "3년",
+      "소멸시효",
+      "건강보험법"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "본인부담상한제 사후환급 신청 순서 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "사후환급 받는 순서",
+    "sub": "순서대로",
+    "items": [
+     "공단 안내문",
+     "건강보험25시 앱",
+     "본인 명의 계좌",
+     "지급동의계좌"
+    ],
+    "memo": "부모님 휴대폰부터",
+    "hl": 3
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 소파에서 50대 딸이 70대 아버지 옆에서 휴대폰 신청 화면을 함께 보는 모습",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 50s sitting next to her father in his 70s on a living room sofa, both looking at a smartphone with a blank screen together and smiling. Background: a cozy Korean apartment living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy Korean apartment living room in the afternoon",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "주방 식탁 위에 공단 안내문 봉투와 돋보기안경이 놓인 모습",
+   "prompt": "Camera and composition: close-up still life on a kitchen table. A sealed blank official envelope and folded reading glasses resting on a wooden kitchen table, no people. Background: a tidy Korean kitchen with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up still life on a kitchen table",
+   "bg": "a tidy Korean kitchen with soft daylight",
+   "anchor": "official envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "오후 햇살이 드는 거실에서 노부부가 통장을 정리하며 웃는 모습",
+   "prompt": "Camera and composition: medium shot in a living room. An elderly Korean couple in their 70s sitting at a low table organizing a blank bankbook and papers, smiling at each other. Background: a sunny Korean living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a sunny Korean living room in the afternoon",
+   "anchor": "bankbook"
+  }
+ ]
+}

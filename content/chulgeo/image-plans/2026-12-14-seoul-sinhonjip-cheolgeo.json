@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-14-seoul-sinhonjip-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 두 손이 욕실 타일을 걷는 모습 (대표사진)",
+      "scene": "close-up of two gloved hands lifting old wall tiles in a bathroom.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of two gloved hands lifting old wall tiles in a bathroom. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "신혼집 철거\n부분? 전체?",
+        "look": "frame",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "상부장과 싱크대를 뗀 주방 벽",
+      "scene": "a kitchen wall after the sink cabinet and upper cabinets were removed.",
+      "prompt": "Camera and composition: a kitchen wall after the sink cabinet and upper cabinets were removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "욕실·주방만과 집 전체 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "신혼집 철거 범위",
+        "items": [
+          [
+            "욕실·주방만",
+            "집 전체"
+          ],
+          [
+            "기간 짧음",
+            "한 번에 정리"
+          ],
+          [
+            "나머지는 그대로",
+            "배관·전기도 손봄"
+          ],
+          [
+            "경계 마감 확인",
+            "입주 여유 필요"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽에 붙은 달력과 빈 거실",
+      "scene": "a wall calendar hanging in an empty living room.",
+      "prompt": "Camera and composition: a wall calendar hanging in an empty living room. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "엘리베이터 안에 붙인 보양재",
+      "scene": "protective padding inside an apartment elevator.",
+      "prompt": "Camera and composition: protective padding inside an apartment elevator. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "문과 바닥이 낡은 오래된 방",
+      "scene": "an old room with worn doors and flooring.",
+      "prompt": "Camera and composition: an old room with worn doors and flooring. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "거실 바닥에 보양재를 까는 작업자 옆모습",
+      "scene": "a worker seen from the side laying protective sheets on a living room floor.",
+      "prompt": "Camera and composition: a worker seen from the side laying protective sheets on a living room floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비운 신혼집 거실",
+      "scene": "an empty apartment living room ready for renovation.",
+      "prompt": "Camera and composition: an empty apartment living room ready for renovation. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

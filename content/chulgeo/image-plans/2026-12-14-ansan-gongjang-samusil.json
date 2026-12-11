@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-14-ansan-gongjang-samusil",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "공장 바닥에 놓인 철거 공구와 장갑 (대표사진)",
+      "scene": "demolition tools and work gloves on a factory floor in front of a white sandwich panel office.",
+      "shot": "tools",
+      "prompt": "Camera and composition: demolition tools and work gloves on a factory floor in front of a white sandwich panel office. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "공장 사무실\n3가지 확인",
+        "look": "band",
+        "style": "pop",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "공장 안에 세운 흰색 판넬 사무실 벽",
+      "scene": "a white sandwich panel office built inside a factory hall.",
+      "prompt": "Camera and composition: a white sandwich panel office built inside a factory hall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "공장 사무실 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "공장 사무실 철거 확인",
+        "items": [
+          "판넬 칸막이 구조",
+          "천장 위 전선·배관",
+          "공장 바닥 범위",
+          "기계 반출 날짜"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "에폭시가 칠해진 넓은 공장 바닥",
+      "scene": "a wide factory floor coated with epoxy paint.",
+      "prompt": "Camera and composition: a wide factory floor coated with epoxy paint. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "지게차가 오가는 공장 통로",
+      "scene": "a factory aisle with a parked forklift.",
+      "prompt": "Camera and composition: a factory aisle with a parked forklift. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 판넬 사무실을 찍는 손",
+      "scene": "a hand photographing a panel office with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing a panel office with a smartphone. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "한 장씩 풀어 쌓아 둔 판넬",
+      "scene": "sandwich panels removed and stacked one by one.",
+      "prompt": "Camera and composition: sandwich panels removed and stacked one by one. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "사무실을 걷어 내고 넓어진 공장 내부",
+      "scene": "a wide factory interior after the office was removed.",
+      "prompt": "Camera and composition: a wide factory interior after the office was removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

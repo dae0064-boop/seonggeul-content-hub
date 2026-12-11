@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-20-silson-cheonggu-seoryu",
+ "title": "카드전표만 챙겨 온 날, 실손보험 청구 서류는 이것부터 봐요",
+ "source": "12/20(일) 11:20 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "약국 계산대 앞에서 카드 영수증 한 장을 손에 들고 보는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean neighborhood pharmacy counter. Close-up of a person's hands holding a single small blank card payment slip in front of a pharmacy counter, a wallet-free tidy counter with a medicine bag behind. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "forest",
+   "thumb_person": "40대 여성의 손",
+   "thumb_place": "약국",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "실손보험 청구 서류\n카드전표로 돼?"
+   },
+   "anchor": "card payment slip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "카드전표와 진료비 계산서·영수증을 비교한 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "뭐가 달라요?",
+    "ask": "카드전표로 돼요?",
+    "heads": [
+     "카드전표",
+     "계산서·영수증"
+    ],
+    "items": [
+     [
+      "결제 금액",
+      "급여·비급여 칸"
+     ],
+     [
+      "카드사 기록",
+      "병원이 발급"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 의원 접수대에서 직원에게 서류를 받아 드는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a clinic reception desk. A Korean woman in her 40s receiving a blank printed document from a smiling receptionist at a small neighborhood clinic counter. Background: a clean bright neighborhood clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception desk",
+   "bg": "a clean bright neighborhood clinic reception",
+   "anchor": "printed document"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 소파에서 휴대폰 앱으로 보험금 청구 화면을 넘겨 보는 30대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 30s sitting on a sofa scrolling a simple claim screen on his smartphone, the screen showing only blank boxes and icons. Background: a modern living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a modern living room in daylight",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 약사에게 처방전과 약국 영수증을 받아 드는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 60s receiving a blank prescription paper and a medicine bag from a pharmacist in a white gown. Background: a clean neighborhood pharmacy with shelves softly blurred. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy with shelves softly blurred",
+   "anchor": "prescription paper"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 식탁에서 영수증 봉투를 정리하고 편하게 웃는 50대 부부",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean couple in their 50s sorting blank receipts into a paper envelope at a dining table and smiling at each other. Background: a warm dining room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm dining room in the evening",
+   "anchor": "paper envelope"
+  }
+ ]
+}

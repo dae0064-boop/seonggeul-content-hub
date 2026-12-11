@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-18-geongangeomjin-misugeom",
+ "title": "건강검진 미수검, 12월 31일 전에 확인할 4가지 (2년마다 1회)",
+ "source": "12/18(금) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "회사 책상 위 달력의 12월 마지막 주를 손가락으로 짚는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: an office desk with a laptop and a paper desk calendar. The hand of a Korean office worker in their 30s pointing at the last week of a blank desk calendar page next to a health checkup envelope. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "rose",
+   "thumb_person": "30대 직장인의 손",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "건강검진 미수검\n올해 넘기면?"
+   },
+   "anchor": "desk calendar"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "건강검진 미수검 핵심 숫자를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "건강검진 미수검 숫자",
+    "items": [
+     [
+      "2년",
+      "일반건강검진 주기",
+      "1회 이상"
+     ],
+     [
+      "1년",
+      "비사무직 주기",
+      "해마다"
+     ],
+     [
+      "20세",
+      "피부양자 대상 나이",
+      "이상"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 소파에서 40대 딸이 70대 엄마에게 건강검진 안내문을 보여 주는 모습",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean daughter in her 40s showing a blank health checkup notice letter to her mother in her 70s, both smiling. Background: a warm living room in winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a warm living room in winter daylight",
+   "anchor": "health checkup notice letter"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 검진센터 접수대에서 50대 남성이 직원에게 예약을 확인하는 모습",
+   "prompt": "Camera and composition: medium shot at a reception desk. A Korean man in his 50s confirming his appointment with a receptionist at a health screening center reception desk. Background: a clean bright health screening center lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a reception desk",
+   "bg": "a clean bright health screening center lobby",
+   "anchor": "reception desk"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "내년 다이어리 첫 장에 메모를 적는 30대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands writing. The hands of a Korean woman in her 30s writing a short note with a pen on the first page of a new diary for next year. Background: a wooden desk with a mug and soft window light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands writing",
+   "bg": "a wooden desk with a mug and soft window light",
+   "anchor": "new diary"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "건강검진 미수검을 스스로 점검하는 자가체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "건강검진 미수검 점검",
+    "items": [
+     "출생 연도 보기",
+     "검진기관 예약하기",
+     "내년 추가 등록"
+    ],
+    "result": "아래 체크리스트를 보세요 👇"
+   }
+  }
+ ]
+}

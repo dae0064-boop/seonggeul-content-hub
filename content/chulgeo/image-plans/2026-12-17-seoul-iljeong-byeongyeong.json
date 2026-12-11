@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-17-seoul-iljeong-byeongyeong",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "달력에 철거 날짜를 고쳐 적는 손 (대표사진)",
+      "scene": "close-up of a hand correcting a demolition date on a paper calendar.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of a hand correcting a demolition date on a paper calendar. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "철거 날짜\n바꿀 때",
+        "look": "frame",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "휴대폰으로 일정 문자를 보내는 손",
+      "scene": "a hand sending a schedule text message on a smartphone.",
+      "prompt": "Camera and composition: a hand sending a schedule text message on a smartphone. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 일정 변경 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "일정 바꿀 때 확인",
+        "items": [
+          "철거 팀에 바로 연락",
+          "공사 신고 다시",
+          "엘리베이터 시간",
+          "다음 공정 날짜"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "엘리베이터 안에 붙은 공사 안내문",
+      "scene": "a construction notice posted inside an apartment elevator.",
+      "prompt": "Camera and composition: a construction notice posted inside an apartment elevator. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "공정표 종이 위에 펜으로 표시한 날짜",
+      "scene": "a schedule sheet with dates marked in pen.",
+      "prompt": "Camera and composition: a schedule sheet with dates marked in pen. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "비어 있는 아파트 현관과 거실",
+      "scene": "an empty apartment entrance and living room.",
+      "prompt": "Camera and composition: an empty apartment entrance and living room. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "현장을 둘러보며 일정을 이야기하는 작업자",
+      "scene": "a worker walking through a site discussing the schedule.",
+      "prompt": "Camera and composition: a worker walking through a site discussing the schedule. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "공사 준비를 마치고 비워 둔 집",
+      "scene": "an emptied home ready for construction.",
+      "prompt": "Camera and composition: an emptied home ready for construction. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

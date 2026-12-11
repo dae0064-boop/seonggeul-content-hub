@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-18-seoul-jubang-byeok",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "주방과 거실 사이 벽을 반쯤 걷어 낸 모습 (대표사진)",
+      "scene": "an apartment wall between kitchen and living room half demolished, opening partly made.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an apartment wall between kitchen and living room half demolished, opening partly made. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "주방 벽\n허물 수 있나",
+        "look": "frame",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "주방과 거실 사이를 막은 벽",
+      "scene": "a solid wall separating the kitchen and living room in a Korean apartment.",
+      "prompt": "Camera and composition: a solid wall separating the kitchen and living room in a Korean apartment. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "주방 벽 허물기 전 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "주방 벽 허물기 순서",
+        "items": [
+          "도면 확인",
+          "관리사무소 문의",
+          "벽 속 배관 정리",
+          "보양 뒤 철거"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽을 걷어 내자 드러난 전선과 배관",
+      "scene": "exposed electrical wiring and a pipe inside a partly removed wall.",
+      "prompt": "Camera and composition: exposed electrical wiring and a pipe inside a partly removed wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "벽을 걷어 낸 자리의 바닥 띠 자국",
+      "scene": "a strip of bare floor where a wall used to stand between two different floor finishes.",
+      "prompt": "Camera and composition: a strip of bare floor where a wall used to stand between two different floor finishes. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "도면을 들고 주방 벽을 살피는 모습",
+      "scene": "a person seen from behind holding a blank floor plan sheet and looking at a kitchen wall.",
+      "prompt": "Camera and composition: a person seen from behind holding a blank floor plan sheet and looking at a kitchen wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨어 낸 벽 조각을 마대에 담는 모습",
+      "scene": "broken wall pieces being put into debris sacks on a protected floor.",
+      "prompt": "Camera and composition: broken wall pieces being put into debris sacks on a protected floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "벽이 사라져 넓어진 주방과 거실",
+      "scene": "a wide open kitchen and living room after the dividing wall was removed.",
+      "prompt": "Camera and composition: a wide open kitchen and living room after the dividing wall was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

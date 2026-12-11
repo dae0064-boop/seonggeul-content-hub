@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-17-seoul-anbang-dressroom",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손으로 시스템 선반 기둥을 푸는 모습 (대표사진)",
+      "scene": "close-up of gloved hands unscrewing a closet system shelf post.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands unscrewing a closet system shelf post. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "드레스룸\n선반만일까"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "안방 안쪽 가벽 뒤에 있는 작은 드레스룸",
+      "scene": "a small walk-in closet behind a partition wall in a master bedroom.",
+      "prompt": "Camera and composition: a small walk-in closet behind a partition wall in a master bedroom. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "선반만과 가벽까지 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "선반만·가벽까지",
+        "items": [
+          [
+            "선반만",
+            "가벽까지"
+          ],
+          [
+            "작업 짧음",
+            "안방 넓어짐"
+          ],
+          [
+            "먼지 적음",
+            "바닥·천장 정리"
+          ],
+          [
+            "수납 그대로",
+            "전선 옮기기"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "가벽을 걷어 내 넓어진 안방",
+      "scene": "a master bedroom widened after a partition wall was removed.",
+      "prompt": "Camera and composition: a master bedroom widened after a partition wall was removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "엘리베이터 앞 바닥에 깐 보호 판",
+      "scene": "protective boards laid on the floor in front of an elevator.",
+      "prompt": "Camera and composition: protective boards laid on the floor in front of an elevator. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "옷걸이 봉과 선반이 빼곡한 드레스룸 안",
+      "scene": "a walk-in closet packed with hanging rods and shelves.",
+      "prompt": "Camera and composition: a walk-in closet packed with hanging rods and shelves. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "침대와 바닥을 덮은 보양재",
+      "scene": "protective covers over a bed and floor.",
+      "prompt": "Camera and composition: protective covers over a bed and floor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "드레스룸이 사라지고 넓어진 안방",
+      "scene": "a spacious master bedroom without the closet.",
+      "prompt": "Camera and composition: a spacious master bedroom without the closet. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

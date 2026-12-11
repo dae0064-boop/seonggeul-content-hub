@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-20-siheung-joripsik-changgo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "창고를 걷어 내고 비워진 마당 (대표사진)",
+      "scene": "an empty house yard where a prefab storage shed was removed, swept concrete ground.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty house yard where a prefab storage shed was removed, swept concrete ground. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "창고 철거\n3가지 확인",
+        "look": "band",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "짐이 가득 쌓인 조립식 창고 안",
+      "scene": "inside a prefab panel storage shed packed with old tools and boxes.",
+      "prompt": "Camera and composition: inside a prefab panel storage shed packed with old tools and boxes. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "조립식 창고 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "창고 철거 전 확인",
+        "items": [
+          "창고 안 짐",
+          "패널과 지붕",
+          "바닥 기초",
+          "전기·수도"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "창고 아래 드러난 시멘트 바닥 기초",
+      "scene": "a concrete base and blocks left on the ground under a removed shed.",
+      "prompt": "Camera and composition: a concrete base and blocks left on the ground under a removed shed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "창고 벽에 달린 콘센트와 전선",
+      "scene": "an outlet and wires on the inner wall of a panel shed.",
+      "prompt": "Camera and composition: an outlet and wires on the inner wall of a panel shed. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "창고 크기를 줄자로 재는 모습",
+      "scene": "a person seen from behind measuring a prefab shed with a tape measure.",
+      "prompt": "Camera and composition: a person seen from behind measuring a prefab shed with a tape measure. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 패널을 차곡차곡 쌓은 마당",
+      "scene": "removed sandwich panels stacked neatly in a yard.",
+      "prompt": "Camera and composition: removed sandwich panels stacked neatly in a yard. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "창고 자리를 깨끗이 정리한 마당 바닥",
+      "scene": "a clean empty yard ground after the shed area was tidied.",
+      "prompt": "Camera and composition: a clean empty yard ground after the shed area was tidied. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-15-seoul-popupstore-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "행사가 끝나고 다 비운 팝업 매장 자리 (대표사진)",
+      "scene": "an empty pop-up store space inside a shopping mall after the event, bare floor and walls.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty pop-up store space inside a shopping mall after the event, bare floor and walls. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "팝업스토어\n행사 끝난 밤",
+        "look": "frame",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "셔터가 내려간 쇼핑몰 복도",
+      "scene": "a shopping mall corridor with shop shutters pulled down.",
+      "prompt": "Camera and composition: a shopping mall corridor with shop shutters pulled down. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "팝업스토어 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "팝업스토어 철거 순서",
+        "items": [
+          "반출 시간 확인",
+          "회수 물건 표시",
+          "조명·진열대 정리",
+          "가벽 해체",
+          "바닥 시트 걷기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "레일 조명과 진열대가 남은 행사 매장",
+      "scene": "an event store with track lights and display stands left behind.",
+      "prompt": "Camera and composition: an event store with track lights and display stands left behind. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥 시트를 걷어 낸 자리의 테이프 자국",
+      "scene": "tape marks left on the floor after a floor sheet was removed.",
+      "prompt": "Camera and composition: tape marks left on the floor after a floor sheet was removed. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "하역장에 대기 중인 작은 트럭",
+      "scene": "a small truck waiting at a loading dock.",
+      "prompt": "Camera and composition: a small truck waiting at a loading dock. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "합판 가벽을 해체하는 작업자 뒷모습",
+      "scene": "a worker from behind taking apart a plywood partition wall.",
+      "prompt": "Camera and composition: a worker from behind taking apart a plywood partition wall. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "원래 바닥이 드러난 빈 매장 자리",
+      "scene": "an empty store space with the original floor exposed.",
+      "prompt": "Camera and composition: an empty store space with the original floor exposed. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

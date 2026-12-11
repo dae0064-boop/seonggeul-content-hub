@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-16-incheon-coin-noraebang",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "해체한 부스 벽판과 마대가 쌓인 매장 입구 (대표사진)",
+      "scene": "dismantled booth wall panels and debris sacks piled at the entrance of a small karaoke shop.",
+      "shot": "debris",
+      "prompt": "Camera and composition: dismantled booth wall panels and debris sacks piled at the entrance of a small karaoke shop. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "코인노래방\n부스 3가지",
+        "look": "frame",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "좁은 복도 양쪽으로 늘어선 노래 부스 문",
+      "scene": "a narrow corridor lined on both sides with small karaoke booth doors.",
+      "prompt": "Camera and composition: a narrow corridor lined on both sides with small karaoke booth doors. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "코인노래방 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "코인노래방 철거 확인",
+        "items": [
+          "기계 회수 날짜",
+          "부스 벽 안쪽부터",
+          "방음문 유리 감싸기",
+          "부스 배선 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "작은 유리창이 달린 두꺼운 방음문",
+      "scene": "a thick soundproof door with a small glass window.",
+      "prompt": "Camera and composition: a thick soundproof door with a small glass window. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장 위로 칸마다 이어진 여러 가닥의 선",
+      "scene": "many bundled wires running above the ceiling to each booth.",
+      "prompt": "Camera and composition: many bundled wires running above the ceiling to each booth. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "부스를 걷어 낸 바닥에 남은 칸 자국",
+      "scene": "marks of booth partitions left on the floor.",
+      "prompt": "Camera and composition: marks of booth partitions left on the floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "부스 벽판을 한 장씩 떼는 장갑 낀 손",
+      "scene": "gloved hands removing a booth wall panel one by one.",
+      "prompt": "Camera and composition: gloved hands removing a booth wall panel one by one. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "부스를 모두 걷어 넓어진 빈 매장",
+      "scene": "a wide empty shop after all booths were removed.",
+      "prompt": "Camera and composition: a wide empty shop after all booths were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

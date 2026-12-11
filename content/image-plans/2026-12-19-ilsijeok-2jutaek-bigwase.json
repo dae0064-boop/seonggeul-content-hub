@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-19-ilsijeok-2jutaek-bigwase",
+  "title": "일시적 2주택 비과세, 신규 주택을 산 뒤 종전 주택은 몇 년 안에 팔아야 할까 (3년)",
+  "source": "12/19 티스토리 원고 21:00 (12/11 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "식탁 위에 놓인 집 열쇠 두 개와 빈 메모지, 볼펜 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Two house keys, a blank memo and a pen resting on a wooden dining table. Color theme: sage green and sand beige tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "핵심 사물 하나 크게 (사람 없음)",
+      "bg": "sage green and sand beige tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "teal",
+      "thumb_person": "없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "일시적 2주택 비과세\n언제까지 팔까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "일시적 2주택 비과세 기한과 요건을 정리한 숫자 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "기한과 요건",
+        "items": [
+          [
+            "1년",
+            "신규 주택 취득",
+            "종전 주택 뒤"
+          ],
+          [
+            "3년",
+            "양도 기한",
+            "기본"
+          ],
+          [
+            "2년",
+            "양도 기한",
+            "둘 다 조정"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "기한 3년과 2년이 갈리는 경우를 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "기한이 갈리는 경우",
+        "ask": "우리 집은 몇 년?",
+        "heads": [
+          "3년",
+          "2년"
+        ],
+        "items": [
+          [
+            "그 밖의 경우",
+            "둘 다 조정대상지역"
+          ],
+          [
+            "신규 주택 취득일부터",
+            "신규 주택 취득일부터"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "해 질 녘 아파트 단지 놀이터 옆 벤치와 가로등",
+      "prompt": "Camera and composition: a bench beside an apartment complex playground under a streetlight at dusk. A bench beside an apartment complex playground under a streetlight at dusk, no people, no text. Background color: teal and warm ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a bench beside an apartment complex playground under a streetlight at dusk",
+      "bg": "teal and warm ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "apartment playground bench streetlight dusk",
+        "scene_en": "a bench beside an apartment complex playground under a streetlight at dusk"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

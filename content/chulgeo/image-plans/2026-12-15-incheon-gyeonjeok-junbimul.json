@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-15-incheon-gyeonjeok-junbimul",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "평면도와 메모지를 들고 빈 거실에 선 사람의 뒷모습 (대표사진)",
+      "scene": "a worker in a safety helmet seen from behind, holding a floor plan and a memo in an empty living room.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind, holding a floor plan and a memo in an empty living room. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "견적 준비물\n세 가지면 돼",
+        "look": "band",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "탁자 위에 펼쳐 둔 아파트 평면도",
+      "scene": "an apartment floor plan spread on a table.",
+      "prompt": "Camera and composition: an apartment floor plan spread on a table. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 견적 준비물 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "철거 견적 준비물",
+        "items": [
+          "평면도 또는 평형",
+          "방마다 사진 두 장",
+          "남길 목록",
+          "끝나야 할 날짜"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "붙박이장 문에 붙인 남길 물건 표시",
+      "scene": "a paper tag marking an item to keep, attached to a built-in wardrobe door.",
+      "prompt": "Camera and composition: a paper tag marking an item to keep, attached to a built-in wardrobe door. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "관리사무소 앞 안내 게시판",
+      "scene": "a notice board in front of an apartment management office.",
+      "prompt": "Camera and composition: a notice board in front of an apartment management office. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 받은 집 사진을 보는 손",
+      "scene": "a hand looking at house photos on a smartphone.",
+      "prompt": "Camera and composition: a hand looking at house photos on a smartphone. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "줄자로 방문 폭을 재는 작업자 옆모습",
+      "scene": "a worker seen from the side measuring a door width with a tape measure.",
+      "prompt": "Camera and composition: a worker seen from the side measuring a door width with a tape measure. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리된 평면도와 사진이 놓인 탁자",
+      "scene": "a neat floor plan and printed photos on a table.",
+      "prompt": "Camera and composition: a neat floor plan and printed photos on a table. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

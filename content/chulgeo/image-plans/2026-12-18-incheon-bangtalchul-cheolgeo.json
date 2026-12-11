@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-18-incheon-bangtalchul-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "테마 방 벽을 반쯤 걷어 낸 매장 안 (대표사진)",
+      "scene": "inside an escape room cafe with themed room walls half torn down, wooden panels and props partly removed.",
+      "shot": "midway",
+      "prompt": "Camera and composition: inside an escape room cafe with themed room walls half torn down, wooden panels and props partly removed. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "방탈출카페\n철거 3가지",
+        "look": "frame",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "나무판과 석고보드로 꾸민 테마 방 벽",
+      "scene": "a themed escape room wall decorated with wooden boards and fake stone over gypsum board.",
+      "prompt": "Camera and composition: a themed escape room wall decorated with wooden boards and fake stone over gypsum board. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "인천 방탈출카페 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "방탈출카페 철거 확인",
+        "items": [
+          "테마 방 개수",
+          "벽 겹 재질",
+          "장치 배선 위치",
+          "소품 처리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "상자에 나눠 담은 테마 소품들",
+      "scene": "themed props sorted into plain cardboard boxes on the floor of a small room.",
+      "prompt": "Camera and composition: themed props sorted into plain cardboard boxes on the floor of a small room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "인조 잔디와 나무 바닥이 섞인 방 바닥",
+      "scene": "a small room floor with artificial grass and wooden decking patches side by side.",
+      "prompt": "Camera and composition: a small room floor with artificial grass and wooden decking patches side by side. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "손전등으로 어두운 테마 방 안을 비추는 손",
+      "scene": "a gloved hand holding a flashlight shining into a dark narrow themed room.",
+      "prompt": "Camera and composition: a gloved hand holding a flashlight shining into a dark narrow themed room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "해체한 테마 벽 자재를 나눠 담은 마대",
+      "scene": "debris sacks filled with broken wooden panels and foam pieces in a shop corridor.",
+      "prompt": "Camera and composition: debris sacks filled with broken wooden panels and foam pieces in a shop corridor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "칸막이를 모두 걷어 낸 빈 매장",
+      "scene": "an empty shop interior after all room partitions were removed, bare walls and floor.",
+      "prompt": "Camera and composition: an empty shop interior after all room partitions were removed, bare walls and floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-15-anyang-yoksil-sunapjang",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손으로 거울장 문을 떼는 모습 (대표사진)",
+      "scene": "close-up of gloved hands removing the mirror door of a bathroom cabinet.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands removing the mirror door of a bathroom cabinet. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "욕실 수납장\n거울장만",
+        "look": "frame",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "세면대 위에 걸린 거울 달린 수납장",
+      "scene": "a mirrored bathroom cabinet hanging above a washbasin.",
+      "prompt": "Camera and composition: a mirrored bathroom cabinet hanging above a washbasin. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "욕실 수납장 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "욕실 수납장 철거",
+        "items": [
+          "장 안 비우기",
+          "거울 문 떼기",
+          "실리콘 자르기",
+          "몸통 내리기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "수납장을 뗀 자리에 남은 나사 구멍과 실리콘 자국",
+      "scene": "screw holes and silicone marks left on bathroom wall tiles after a cabinet was removed.",
+      "prompt": "Camera and composition: screw holes and silicone marks left on bathroom wall tiles after a cabinet was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "세면대 아래 하부장과 벽 배관",
+      "scene": "a vanity cabinet under a washbasin with wall pipes.",
+      "prompt": "Camera and composition: a vanity cabinet under a washbasin with wall pipes. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 욕실 거울장을 찍는 손",
+      "scene": "a hand photographing a bathroom mirror cabinet with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing a bathroom mirror cabinet with a smartphone. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "욕실 문 앞에 감싸 둔 거울 문과 선반 유리",
+      "scene": "a mirror door and glass shelves wrapped in cloth by a bathroom door.",
+      "prompt": "Camera and composition: a mirror door and glass shelves wrapped in cloth by a bathroom door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "거울장을 뗀 뒤 깔끔해진 욕실 벽",
+      "scene": "a clean bathroom wall after the mirror cabinet was removed.",
+      "prompt": "Camera and composition: a clean bathroom wall after the mirror cabinet was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

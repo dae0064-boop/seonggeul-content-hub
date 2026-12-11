@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-19-seoul-cheolgeo-chaeryang",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "골목 입구에 선 작업자와 비어 있는 주차 자리 (대표사진)",
+      "scene": "a worker in a safety helmet seen from behind standing at the entrance of a narrow residential alley.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind standing at the entrance of a narrow residential alley. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "차 세울 곳\n미리 보기"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "좁은 서울 주택가 골목",
+      "scene": "a narrow residential alley lined with low houses in Seoul.",
+      "prompt": "Camera and composition: a narrow residential alley lined with low houses in Seoul. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 차량 주차 준비 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "철거 차 자리 확인",
+        "items": [
+          "골목 폭",
+          "돌아 나갈 길",
+          "쓸 수 있는 자리",
+          "이웃 알림"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "골목에 나란히 선 이웃 차들",
+      "scene": "neighbors' cars parked side by side in a narrow alley.",
+      "prompt": "Camera and composition: neighbors' cars parked side by side in a narrow alley. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "손수레에 마대를 실어 나르는 모습",
+      "scene": "a hand cart loaded with debris sacks being pushed along an alley.",
+      "prompt": "Camera and composition: a hand cart loaded with debris sacks being pushed along an alley. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "골목 폭을 줄자로 재는 손",
+      "scene": "a hand measuring the width of an alley with a tape measure.",
+      "prompt": "Camera and composition: a hand measuring the width of an alley with a tape measure. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "골목 안쪽에 가지런히 모아 둔 폐기물 마대",
+      "scene": "debris sacks neatly gathered against a wall inside an alley without blocking the path.",
+      "prompt": "Camera and composition: debris sacks neatly gathered against a wall inside an alley without blocking the path. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "작업을 마치고 깨끗해진 골목 입구",
+      "scene": "a clean alley entrance after work was finished.",
+      "prompt": "Camera and composition: a clean alley entrance after work was finished. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

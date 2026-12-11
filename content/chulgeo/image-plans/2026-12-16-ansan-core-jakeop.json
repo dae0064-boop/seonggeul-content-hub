@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-16-ansan-core-jakeop",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "원통형 코어 장비를 벽에 대고 있는 작업자 옆모습 (대표사진)",
+      "scene": "a worker seen from the side holding a cylindrical core drill against a concrete wall.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker seen from the side holding a cylindrical core drill against a concrete wall. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "코어 작업\n동그란 구멍",
+        "look": "band",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "콘크리트 벽에 뚫린 매끈한 동그란 구멍",
+      "scene": "a smooth round hole drilled through a concrete wall.",
+      "prompt": "Camera and composition: a smooth round hole drilled through a concrete wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "코어 작업과 벽 컷팅 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "코어 작업·벽 컷팅",
+        "items": [
+          [
+            "코어 작업",
+            "벽 컷팅"
+          ],
+          [
+            "동그란 구멍",
+            "네모난 자리"
+          ],
+          [
+            "배관·덕트",
+            "문·창 자리"
+          ],
+          [
+            "짧게 끝남",
+            "먼지 더 많음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽에 표시해 둔 배관 구멍 위치",
+      "scene": "a marked spot on a wall for a pipe hole.",
+      "prompt": "Camera and composition: a marked spot on a wall for a pipe hole. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "코어 작업 아래 물받이와 비닐 보양",
+      "scene": "a water tray and plastic sheeting under a core drilling spot.",
+      "prompt": "Camera and composition: a water tray and plastic sheeting under a core drilling spot. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 벽 표시 자리를 찍는 손",
+      "scene": "a hand photographing a marked wall spot with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing a marked wall spot with a smartphone. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "뚫어 낸 원통형 콘크리트 조각",
+      "scene": "a cylindrical concrete core piece removed from a wall.",
+      "prompt": "Camera and composition: a cylindrical concrete core piece removed from a wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "배관 구멍이 정리된 깨끗한 벽",
+      "scene": "a clean wall with a neat pipe hole.",
+      "prompt": "Camera and composition: a clean wall with a neat pipe hole. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

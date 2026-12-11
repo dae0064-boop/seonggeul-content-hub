@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-17-seoul-barbershop-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "바닥에 놓인 공구와 장갑, 뒤로 빈 의자 자리 (대표사진)",
+      "scene": "demolition tools and gloves on the floor of a small barbershop, empty chair spots behind.",
+      "shot": "tools",
+      "prompt": "Camera and composition: demolition tools and gloves on the floor of a small barbershop, empty chair spots behind. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "바버샵 철거\n세 곳부터"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "바닥에 볼트로 고정된 묵직한 이발 의자",
+      "scene": "a heavy barber chair bolted to the floor.",
+      "prompt": "Camera and composition: a heavy barber chair bolted to the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "바버샵 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "바버샵 철거 순서",
+        "items": [
+          "제품·도구 정리",
+          "바버 체어 빼기",
+          "거울 벽 내리기",
+          "세면대·배관 막기",
+          "벽·바닥 마감"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽 한 면을 채운 큰 거울과 선반",
+      "scene": "a large mirror covering one wall with a small shelf below.",
+      "prompt": "Camera and composition: a large mirror covering one wall with a small shelf below. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "세면대를 뗀 벽에 드러난 물 배관 끝",
+      "scene": "capped water pipe ends on a wall after a shampoo sink was removed.",
+      "prompt": "Camera and composition: capped water pipe ends on a wall after a shampoo sink was removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "나무 판과 타일이 섞인 매장 벽",
+      "scene": "a shop wall mixing wood panels and tiles.",
+      "prompt": "Camera and composition: a shop wall mixing wood panels and tiles. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "필름을 붙인 거울을 두 사람이 내리는 모습",
+      "scene": "two people lowering a large film-covered mirror.",
+      "prompt": "Camera and composition: two people lowering a large film-covered mirror. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "의자와 거울을 걷어 내고 비어 있는 매장",
+      "scene": "an empty shop after chairs and mirrors were removed.",
+      "prompt": "Camera and composition: an empty shop after chairs and mirrors were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

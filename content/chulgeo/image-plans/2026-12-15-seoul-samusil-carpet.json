@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-15-seoul-samusil-carpet",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "걷어 낸 카펫 타일이 쌓인 사무실 입구 (대표사진)",
+      "scene": "removed carpet tiles stacked and tied near an office entrance.",
+      "shot": "debris",
+      "prompt": "Camera and composition: removed carpet tiles stacked and tied near an office entrance. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사무실 카펫\n타일? 롤?",
+        "look": "band",
+        "style": "pop",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "네모난 카펫 타일이 깔린 사무실 바닥",
+      "scene": "an office floor covered with square carpet tiles.",
+      "prompt": "Camera and composition: an office floor covered with square carpet tiles. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "카펫 타일과 롤 카펫 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "카펫 타일·롤 카펫",
+        "items": [
+          [
+            "카펫 타일",
+            "롤 카펫"
+          ],
+          [
+            "한 장씩 떼기",
+            "잘라서 말기"
+          ],
+          [
+            "가볍고 빠름",
+            "무겁고 부피 큼"
+          ],
+          [
+            "본드 약한 편",
+            "깔개까지 두 번"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "카펫을 걷은 뒤 회색 바닥에 남은 본드 자국",
+      "scene": "adhesive marks left on a grey concrete floor after carpet removal.",
+      "prompt": "Camera and composition: adhesive marks left on a grey concrete floor after carpet removal. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "책상을 빼고 바닥에 남은 전선 몰딩",
+      "scene": "cable covers left on the floor after desks were removed.",
+      "prompt": "Camera and composition: cable covers left on the floor after desks were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "오피스 빌딩 화물용 엘리베이터 앞 복도",
+      "scene": "a corridor in front of a freight elevator in an office building.",
+      "prompt": "Camera and composition: a corridor in front of a freight elevator in an office building. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "말아 묶은 롤 카펫 뭉치들",
+      "scene": "rolled and tied bundles of carpet.",
+      "prompt": "Camera and composition: rolled and tied bundles of carpet. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "카펫을 걷고 본드를 긁어 낸 빈 사무실",
+      "scene": "an empty office with carpet removed and adhesive scraped off.",
+      "prompt": "Camera and composition: an empty office with carpet removed and adhesive scraped off. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

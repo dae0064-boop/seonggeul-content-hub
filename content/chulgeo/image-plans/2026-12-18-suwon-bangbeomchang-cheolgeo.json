@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-18-suwon-bangbeomchang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손으로 녹슨 방범창 볼트를 푸는 모습 (대표사진)",
+      "scene": "close-up of gloved hands loosening a rusty bolt of a metal window security grille.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands loosening a rusty bolt of a metal window security grille. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "방범창 철거\n언제 할까",
+        "look": "band",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "주택 창 바깥에 달린 녹슨 방범창",
+      "scene": "a rusty metal security grille fixed outside the window of an older Korean house.",
+      "prompt": "Camera and composition: a rusty metal security grille fixed outside the window of an older Korean house. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "방범창 철거 시기 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "방범창 언제 뗄까",
+        "items": [
+          [
+            "창 교체 전",
+            "방범창만"
+          ],
+          [
+            "새 창 바로 시공",
+            "창틀 그대로"
+          ],
+          [
+            "하루 이틀 앞",
+            "나사 자국 남음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "2층 창 바깥으로 보이는 방범창과 벽",
+      "scene": "a second-floor window seen from outside with a security grille against a brick wall.",
+      "prompt": "Camera and composition: a second-floor window seen from outside with a security grille against a brick wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "방범창을 뗀 뒤 벽에 남은 볼트 구멍",
+      "scene": "bolt holes and rust stains left on an outer wall around a window after the grille was removed.",
+      "prompt": "Camera and composition: bolt holes and rust stains left on an outer wall around a window after the grille was removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 창 바깥 방범창을 찍는 손",
+      "scene": "a hand holding a smartphone photographing a window grille from inside a room.",
+      "prompt": "Camera and composition: a hand holding a smartphone photographing a window grille from inside a room. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 방범창을 묶어 둔 마당",
+      "scene": "removed metal grilles tied together and laid in a small house yard.",
+      "prompt": "Camera and composition: removed metal grilles tied together and laid in a small house yard. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "방범창을 떼고 밝아진 창가",
+      "scene": "a bright window without a grille, soft light coming into a plain room.",
+      "prompt": "Camera and composition: a bright window without a grille, soft light coming into a plain room. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

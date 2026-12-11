@@ -1,0 +1,102 @@
+{
+ "slug": "2026-12-19-apateu-danche-hwajaeboheom",
+ "title": "관리비에 화재보험료가 있다면, 아파트 단체 화재보험부터 확인해요",
+ "source": "12/19(토) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아파트 현관 앞에서 관리비 고지서를 들고 한 줄을 가리키는 40대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an apartment building entrance hall in winter daylight. A Korean woman in her 40s holding an apartment management fee bill and pointing at one line on it with a friendly smile. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "brick",
+   "thumb_person": "40대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "아파트 단체 화재보험\n우리 집도 될까?"
+   },
+   "anchor": "management fee bill"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "아파트 단체 화재보험과 내 보험의 몫을 비교한 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "화재보험 누구 몫?",
+    "ask": "관리비 보험이면 다 돼요?",
+    "heads": [
+     "단지 보험",
+     "내 증권"
+    ],
+    "items": [
+     [
+      "건물의 손해",
+      "살림살이"
+     ],
+     [
+      "남에게 생긴 손해",
+      "일상배상책임"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "아파트 복도 소화전 옆에서 관리사무소 직원과 이야기하는 60대 남성",
+   "prompt": "Camera and composition: medium shot in an apartment hallway. A Korean man in his 60s calmly talking with an apartment management office staff member next to a fire hydrant cabinet. Background: a clean apartment corridor with a red fire hydrant cabinet. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an apartment hallway",
+   "bg": "a clean apartment corridor with a red fire hydrant cabinet",
+   "anchor": "fire hydrant cabinet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실 식탁에 보험 증권 서류와 관리비 고지서를 나란히 펼쳐 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. A blank insurance policy document and a blank apartment management fee bill laid side by side with reading glasses and a pen. Background: a home dining table in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a home dining table in the evening",
+   "anchor": "insurance policy document"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아파트 단체 화재보험 확인 목록을 담은 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "style": "memo",
+    "title": "오늘 확인할 것",
+    "sub": "관리비 고지서부터",
+    "items": [
+     "화재보험료 줄 찾기",
+     "단지 증권 사본",
+     "일상배상책임 특약"
+    ],
+    "memo": "살림살이는 따로 확인",
+    "hl": 2
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 따뜻한 조명 아래 거실에서 담요를 덮고 쉬는 50대 부부",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean couple in their 50s resting on a sofa under a warm blanket, smiling comfortably. Background: a warm living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room on a winter evening",
+   "anchor": "warm blanket"
+  }
+ ]
+}

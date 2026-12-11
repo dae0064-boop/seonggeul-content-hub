@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-18-bubidongyeom-silbi",
+ "title": "감기 끝났는데 코가 꽉 막힌 저녁, 부비동염 실비는 이렇게 챙겨요",
+ "source": "12/18(금) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실 소파에서 코를 훌쩍이는 30대 남편에게 아내가 따뜻한 차를 건네는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a cozy living room sofa in the evening with warm lamp light. A Korean man in his 30s holding a tissue near his nose, and his wife sitting beside him handing him a warm mug of tea, both relieved and smiling. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "burgundy",
+   "thumb_person": "30대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "부비동염 실비\n받을 수 있어?"
+   },
+   "anchor": "warm mug of tea"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "부비동염 실비 챙기는 순서를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "부비동염 실비 순서",
+    "ask": "코 병도 실비 돼요?",
+    "items": [
+     "첫날 영수증 받기",
+     "다시 간 날도 모으기",
+     "낫고 나서 한 번에 내기"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "이비인후과 진료실에서 의사가 내시경 화면을 가리키며 설명하는 장면",
+   "prompt": "Camera and composition: medium shot in an exam room. A Korean ENT doctor pointing at a blank endoscope monitor screen while a Korean patient in her 30s sits in the exam chair and listens. Background: a clean ENT clinic exam room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an exam room",
+   "bg": "a clean ENT clinic exam room",
+   "anchor": "endoscope monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "아침 부엌에서 약봉투를 열어 약을 챙기는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a kitchen counter. A Korean woman in her 40s opening a white medicine envelope and taking out a pill packet with a glass of water beside her. Background: a bright home kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a kitchen counter",
+   "bg": "a bright home kitchen in the morning",
+   "anchor": "white medicine envelope"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 창가에서 가습기 옆에 앉아 코를 풀고 웃는 10대 딸",
+   "prompt": "Camera and composition: medium shot by a window. A Korean teenage girl sitting next to a small humidifier, holding a tissue and smiling. Background: a bright living room window in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a bright living room window in winter",
+   "anchor": "small humidifier"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 식탁에서 휴대폰 청구 화면과 영수증 묶음을 정리하는 30대 남성",
+   "prompt": "Camera and composition: close-up at a dining table. A Korean man in his 30s scrolling a simple blank form screen on his smartphone, a small pile of paper receipts beside the phone. Background: a dining table under warm evening light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up at a dining table",
+   "bg": "a dining table under warm evening light",
+   "anchor": "pile of paper receipts"
+  }
+ ]
+}

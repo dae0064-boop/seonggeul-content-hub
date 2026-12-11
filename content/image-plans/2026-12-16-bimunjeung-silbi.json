@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-16-bimunjeung-silbi",
+ "title": "눈앞에 날파리 같은 게 떠다녀 안과에 간 날, 비문증 실비 될까요",
+ "source": "12/16(수) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안과 진료실에서 40대 안과 의사가 50대 여성에게 손짓하며 설명하는 모습 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bright ophthalmology clinic consultation room. A Korean woman in her 50s listening while an ophthalmologist in her 40s explains with one hand open, a slit lamp eye examination device on the desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "50대 여성과 40대 안과 의사",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "비문증 실비\n검사비도 될까?"
+   },
+   "anchor": "slit lamp"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "접수대 앞에서 안과 진료비 영수증을 받아 드는 50대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands at an eye clinic reception desk. The hands of a Korean woman in her 50s receiving a blank clinic receipt at a reception counter. Background: a clean eye clinic reception desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at an eye clinic reception desk",
+   "bg": "a clean eye clinic reception desk",
+   "anchor": "blank clinic receipt"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "안과 검사실 의자에 앉아 검사를 기다리는 50대 여성",
+   "prompt": "Camera and composition: medium shot in an eye examination room. A Korean woman in her 50s sitting calmly on a chair in front of an eye examination device. Background: a bright eye clinic examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an eye examination room",
+   "bg": "a bright eye clinic examination room",
+   "anchor": "eye examination device"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "비문증 실비가 되는 경우와 따져 볼 경우를 견준 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "비문증 실비 갈림길",
+    "ask": "검사비도 돼요?",
+    "heads": [
+     "통원으로 봐요",
+     "따져 볼 것"
+    ],
+    "items": [
+     [
+      "진료받은 날",
+      "통원 공제"
+     ],
+     [
+      "약국 영수증",
+      "비급여 검사"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 테이블 위에서 보험 증권의 계약 날짜를 확인하는 50대 여성",
+   "prompt": "Camera and composition: close-up on a living room table. A Korean woman in her 50s pointing at the date on the first page of a blank insurance policy document. Background: a calm living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up on a living room table",
+   "bg": "a calm living room table",
+   "anchor": "insurance policy document"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 창가에서 따뜻한 조명 아래 책을 읽으며 편하게 웃는 50대 여성",
+   "prompt": "Camera and composition: medium shot by a window in the evening. A Korean woman in her 50s smiling comfortably while reading a book under a warm lamp. Background: a cozy home by the window at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window in the evening",
+   "bg": "a cozy home by the window at night",
+   "anchor": "book"
+  }
+ ]
+}

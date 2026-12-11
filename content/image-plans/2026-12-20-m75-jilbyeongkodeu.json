@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-20-m75-jilbyeongkodeu",
+ "title": "M75 질병코드, 오십견과 회전근개는 어떻게 갈릴까요 (M75.0·M75.1)",
+ "source": "12/20(일) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료실 책상 위 어깨 관절 모형과 빈 진단서를 위에서 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: an orthopedic clinic consultation desk. Top-down view of a shoulder joint anatomical model placed large on a clean desk next to a blank medical certificate form and a pen. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "M75 질병코드\n오십견일까?"
+   },
+   "anchor": "shoulder joint anatomical model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "M75 질병코드 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "어깨 코드 숫자",
+    "items": [
+     [
+      "M75.0",
+      "유착성 관절낭염",
+      "흔히 오십견"
+     ],
+     [
+      "M75.1",
+      "회전근개 증후군",
+      "다친 게 아닐 때"
+     ],
+     [
+      "S46.0",
+      "회전근개 손상",
+      "다쳐서 생긴 때"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 진료실에서 의사가 어깨 관절 모형을 들고 50대 남성에게 설명하는 모습",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean orthopedic doctor holding a shoulder joint model and explaining calmly to a Korean man in his 50s who listens with one hand on his shoulder. Background: a bright orthopedic clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a bright orthopedic clinic consultation room",
+   "anchor": "shoulder joint model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병원 대기실에서 어깨를 감싸고 앉아 휴대폰으로 진단서 사진을 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a waiting area. A Korean woman in her 40s sitting in a clinic waiting chair, one hand resting on her shoulder, looking calmly at her smartphone. Background: a clean hospital waiting area with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a waiting area",
+   "bg": "a clean hospital waiting area with soft daylight",
+   "anchor": "waiting chair"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁 위에 어깨 진단서와 처방전을 나란히 펴 놓고 펜으로 표시하는 손",
+   "prompt": "Camera and composition: close-up of hands on a table. Hands marking with a pen on a blank medical certificate laid next to a blank prescription paper. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a table",
+   "bg": "a light wooden dining table",
+   "anchor": "medical certificate"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원 산책길에서 팔을 천천히 돌리며 스트레칭하는 60대 여성",
+   "prompt": "Camera and composition: medium shot outdoors. A Korean woman in her 60s in a padded jacket slowly rolling her shoulders on a park walking path, smiling gently. Background: a winter park path with bare trees on a clear day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot outdoors",
+   "bg": "a winter park path with bare trees on a clear day",
+   "anchor": "park walking path"
+  }
+ ]
+}

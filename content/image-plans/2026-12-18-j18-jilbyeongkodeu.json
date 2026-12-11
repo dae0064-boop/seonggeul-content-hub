@@ -1,0 +1,103 @@
+{
+ "slug": "2026-12-18-j18-jilbyeongkodeu",
+ "title": "J18 질병코드, 폐렴으로 적히면 실비는 어떻게 되나요 (J18.9)",
+ "source": "12/18(금) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상 위에 놓인 흉부 엑스레이 필름과 청진기, 빈 진단서 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a doctor's desk in a respiratory clinic. A chest x-ray film, a stethoscope and a blank diagnosis form neatly arranged on the desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "plum",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "J18 질병코드\n실비 될까?"
+   },
+   "anchor": "chest x-ray film"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "J18 질병코드와 다른 폐렴 코드 차이를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "폐렴 코드 차이",
+    "ask": "J18은 뭐가 달라요?",
+    "heads": [
+     "J18",
+     "J12~J15"
+    ],
+    "items": [
+     [
+      "병원체 안 밝힘",
+      "병원체 밝힘"
+     ],
+     [
+      "J18.9 상세불명",
+      "J13 폐렴구균"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병원 원무과 창구에서 50대 딸이 퇴원 서류를 받는 모습",
+   "prompt": "Camera and composition: medium shot at a hospital billing counter. A Korean woman in her 50s receiving blank discharge documents from a staff member at a hospital billing counter. Background: a bright general hospital administration lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a hospital billing counter",
+   "bg": "a bright general hospital administration lobby",
+   "anchor": "discharge documents"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "호흡기내과 병동 침대에 앉아 산소 튜브를 한 70대 아버지와 대화하는 40대 아들",
+   "prompt": "Camera and composition: medium shot in a hospital room. A Korean man in his 70s sitting up in a hospital bed with a thin nasal oxygen tube, calmly talking with his son in his 40s who sits beside the bed. Background: a clean respiratory ward room with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital room",
+   "bg": "a clean respiratory ward room with soft daylight",
+   "anchor": "nasal oxygen tube"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "폐렴 코드에 대한 O·X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "J18 질병코드 O·X",
+    "items": [
+     "상세불명도 폐렴 진단이에요",
+     "코드를 바꿔 달라 할 수 있어요",
+     "청구 기한은 3년이에요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 햇살이 드는 거실에서 퇴원한 70대 어머니와 딸이 차를 마시며 웃는 모습",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean mother in her 70s and her daughter in her 40s holding tea cups and smiling together after discharge from hospital. Background: a sunny living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a sunny living room in winter",
+   "anchor": "tea cups"
+  }
+ ]
+}

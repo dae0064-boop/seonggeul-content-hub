@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-20-seoul-gyeyakseo-hwagin",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손이 작업 범위 종이를 가리키는 모습 (대표사진)",
+      "scene": "close-up of gloved hands pointing at a blank work-scope sheet on a clipboard, no readable text.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands pointing at a blank work-scope sheet on a clipboard, no readable text. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "계약서 볼 줄\n범위부터",
+        "look": "band",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "방마다 표시를 붙여 둔 철거 전 집 안",
+      "scene": "rooms inside an apartment with blank tape markers on walls before demolition.",
+      "prompt": "Camera and composition: rooms inside an apartment with blank tape markers on walls before demolition. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 계약서 확인 목록 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "철거 계약서 확인",
+        "items": [
+          "공간별 작업 범위",
+          "남기는 것 목록",
+          "날짜와 작업 시간",
+          "폐기물·마무리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "달력에 철거 날짜를 표시하는 손",
+      "scene": "a hand marking dates on a blank wall calendar with no numbers or letters.",
+      "prompt": "Camera and composition: a hand marking dates on a blank wall calendar with no numbers or letters. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "반출을 기다리는 폐기물 마대",
+      "scene": "debris sacks waiting to be carried out by a door.",
+      "prompt": "Camera and composition: debris sacks waiting to be carried out by a door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "집 안을 돌며 범위를 메모하는 모습",
+      "scene": "a person seen from behind writing notes while walking through an empty apartment.",
+      "prompt": "Camera and composition: a person seen from behind writing notes while walking through an empty apartment. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거 전 남길 설비에 테이프를 붙인 모습",
+      "scene": "blue tape stuck on a boiler and pipes to mark items to keep before demolition.",
+      "prompt": "Camera and composition: blue tape stuck on a boiler and pipes to mark items to keep before demolition. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "범위 종이와 현장 사진을 나란히 놓은 책상",
+      "scene": "a blank sheet and printed site photos laid side by side on a desk, no readable text.",
+      "prompt": "Camera and composition: a blank sheet and printed site photos laid side by side on a desk, no readable text. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

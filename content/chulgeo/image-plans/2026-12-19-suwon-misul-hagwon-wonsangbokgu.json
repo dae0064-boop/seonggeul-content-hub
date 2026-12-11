@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-19-suwon-misul-hagwon-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "개수대를 떼어 내다 만 미술 교실 (대표사진)",
+      "scene": "an art classroom halfway through clearing, a large sink partly detached and tools nearby.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an art classroom halfway through clearing, a large sink partly detached and tools nearby. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "미술학원\n어디까지",
+        "look": "frame",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "이젤과 작업대가 놓인 미술 교실",
+      "scene": "an art classroom with easels and work tables.",
+      "prompt": "Camera and composition: an art classroom with easels and work tables. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "개수대만과 바닥까지 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "개수대만·바닥까지",
+        "items": [
+          [
+            "개수대만",
+            "바닥까지"
+          ],
+          [
+            "작업 짧음",
+            "기간 늘어남"
+          ],
+          [
+            "배관 끝 막기",
+            "본드 자국 정리"
+          ],
+          [
+            "폐기물 적음",
+            "폐기물 많음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "물감 얼룩이 짙게 밴 교실 바닥",
+      "scene": "a classroom floor stained with old paint splashes.",
+      "prompt": "Camera and composition: a classroom floor stained with old paint splashes. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "그림 레일을 떼어 낸 벽의 나사 구멍",
+      "scene": "a row of screw holes on a wall where a picture rail was removed.",
+      "prompt": "Camera and composition: a row of screw holes on a wall where a picture rail was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 교실 바닥 얼룩을 찍는 손",
+      "scene": "a hand photographing paint stains on a classroom floor with a smartphone.",
+      "prompt": "Camera and composition: a hand photographing paint stains on a classroom floor with a smartphone. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "떼어 낸 개수대와 작업대를 모아 둔 복도",
+      "scene": "a removed sink and work tables gathered in a school corridor.",
+      "prompt": "Camera and composition: a removed sink and work tables gathered in a school corridor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "모든 집기를 걷어 낸 밝은 빈 교실",
+      "scene": "a bright empty classroom after all furniture was removed.",
+      "prompt": "Camera and composition: a bright empty classroom after all furniture was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

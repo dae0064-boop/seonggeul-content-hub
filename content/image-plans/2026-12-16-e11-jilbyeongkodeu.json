@@ -1,0 +1,91 @@
+{
+ "slug": "2026-12-16-e11-jilbyeongkodeu",
+ "title": "E11 질병코드, 당뇨 진단서에 E14로 적히면 다른가요 (당화혈색소 6.5%)",
+ "source": "12/16(수) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "내과 진료실 책상 위에 놓인 혈당측정기와 진단서 봉투, 약봉투 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: an internal medicine clinic desk. A blood glucose meter large in the frame beside a blank document envelope and a white medicine envelope. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "E11 질병코드\n다른 코드면?"
+   },
+   "anchor": "blood glucose meter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "E11 질병코드와 E14를 견준 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "E11과 E14",
+    "ask": "코드가 달라요?",
+    "heads": [
+     "E11",
+     "E14"
+    ],
+    "items": [
+     [
+      "2형 당뇨병",
+      "상세불명의 당뇨병"
+     ],
+     [
+      "형을 콕 집음",
+      "형을 나누지 않음"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내과 진료실에서 의사가 모니터의 검사 결과를 짚으며 설명하는 모습과 듣는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic consultation room. A Korean doctor pointing at blank test results on a monitor while a Korean man in his 60s listens calmly. Background: a bright internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic consultation room",
+   "bg": "a bright internal medicine clinic",
+   "anchor": "monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "채혈실에서 팔을 걷고 앉아 차분하게 순서를 기다리는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a blood collection room. A Korean man in his 60s sitting calmly with a rolled-up sleeve, waiting for a blood test. Background: a clean hospital blood collection room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a blood collection room",
+   "bg": "a clean hospital blood collection room",
+   "anchor": "rolled-up sleeve"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대에서 당뇨약이 든 약봉투를 받는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a neighborhood pharmacy counter. A Korean man in his 60s receiving a white medicine envelope from a pharmacist. Background: a bright Korean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a neighborhood pharmacy counter",
+   "bg": "a bright Korean neighborhood pharmacy",
+   "anchor": "medicine envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 산책길에서 운동화를 신고 가볍게 걷는 60대 부부",
+   "prompt": "Camera and composition: wide shot of an evening walking path. A Korean couple in their 60s in sneakers walking lightly together. Background: a riverside walking path at dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an evening walking path",
+   "bg": "a riverside walking path at dusk",
+   "anchor": "sneakers"
+  }
+ ]
+}

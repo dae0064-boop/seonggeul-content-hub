@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-17-gwiji-jegeo-silbi",
+ "title": "귀지 제거 실비, 이비인후과 귀 청소도 청구될까요 (청구 기한 3년)",
+ "source": "12/17(목) 17:40 주변 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 진료실 책상 위에 놓인 귀 검사 기구와 작은 약봉투 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean ear-nose-throat clinic desk. An otoscope, a small ear examination tray with cotton swabs, a white medicine envelope and a blank clinic receipt neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "cobalt",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "귀지 제거 실비\n청소도 될까?"
+   },
+   "anchor": "otoscope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "귀지 제거 실비 청구 전 확인할 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "청구 전 확인",
+    "ask": "귀 청소도 돼요?",
+    "items": [
+     "진료받은 날짜",
+     "진료비 영수증",
+     "약국 영수증"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "이비인후과 진료실에서 엄마 무릎에 앉은 아이의 귀를 의사가 살펴보는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean mother in her 30s holding her young child on her lap while a doctor gently looks into the child's ear with an otoscope. Background: a bright ear-nose-throat clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright ear-nose-throat clinic room",
+   "anchor": "otoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "이비인후과 접수대 앞에서 진료비 영수증을 받는 30대 남성",
+   "prompt": "Camera and composition: medium shot at a clinic reception desk. A Korean man in his 30s in a winter jacket calmly receiving a blank receipt from a receptionist. The clinic receipt is clearly visible. Background: a clean ear-nose-throat clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception desk",
+   "bg": "a clean ear-nose-throat clinic reception",
+   "anchor": "clinic receipt"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 소파에서 아빠가 휴대폰으로 아이 병원 영수증을 찍는 모습",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean father in his 30s taking a photo of a blank clinic receipt with his smartphone while his child sits beside him. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "귀지 제거 실비를 스스로 점검해 보는 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "귀지 제거 실비 점검",
+    "items": [
+     "진료받은 날짜별로",
+     "아이 이름 실손",
+     "약국 영수증"
+    ],
+    "result": "아래 체크리스트를 보세요 👇"
+   }
+  }
+ ]
+}

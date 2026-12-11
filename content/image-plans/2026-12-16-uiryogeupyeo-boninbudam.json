@@ -1,0 +1,104 @@
+{
+ "slug": "2026-12-16-uiryogeupyeo-boninbudam",
+ "title": "의료급여 본인부담, 1종·2종이 갈리는 4가지 (의원 1,000원)",
+ "source": "12/16(수) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "식탁 위에 놓인 의료급여증과 약봉투, 진료비 영수증과 돋보기 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a home dining table. A blank medical aid card, a white medicine envelope, a blank clinic receipt and a magnifying glass neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "의료급여 본인부담\n얼마 낼까?"
+   },
+   "anchor": "medical aid card"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "의료급여 본인부담 숫자를 모은 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "의료급여 본인부담",
+    "items": [
+     [
+      "10%",
+      "2종 입원",
+      "급여"
+     ],
+     [
+      "15%",
+      "2종 병원 외래",
+      "병원급"
+     ],
+     [
+      "30%",
+      "365회 넘는 외래",
+      "2026년"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 의원 접수대에서 의료급여증을 내미는 70대 어머니와 옆에 선 40대 딸",
+   "prompt": "Camera and composition: medium shot at a neighborhood clinic reception desk. A Korean mother in her 70s handing a blank medical aid card to a receptionist while her daughter in her 40s stands beside her. Background: a bright neighborhood clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a neighborhood clinic reception desk",
+   "bg": "a bright neighborhood clinic reception",
+   "anchor": "medical aid card"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "의료급여 외래 차등제가 적용되는 순서를 정리한 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "외래 차등제 순서",
+    "sub": "2026년부터",
+    "items": [
+     "1월 1일부터 횟수 세기",
+     "365회 넘는 외래",
+     "본인부담률 30%",
+     "취약계층은 유지"
+    ],
+    "memo": "대부분은 해당 없어요",
+    "hl": 3
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "휴대폰으로 의료급여 환급 안내 문자를 보는 40대 딸의 손",
+   "prompt": "Camera and composition: close-up of hands holding a smartphone. The hands of a Korean woman in her 40s holding a smartphone with a blank message screen. Background: a softly blurred living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands holding a smartphone",
+   "bg": "a softly blurred living room",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 소파에서 70대 어머니와 40대 딸이 영수증을 함께 보며 웃는 모습",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 70s and her daughter in her 40s smiling together on a sofa while looking at blank receipts. Background: a warm apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm apartment living room",
+   "anchor": "blank receipts"
+  }
+ ]
+}

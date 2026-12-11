@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-16-chia-pajeol-boheom",
+ "title": "송년회 뒤 넘어져 앞니가 깨졌다면, 치아 파절 보험 이렇게 챙겨요",
+ "source": "12/16(수) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "동네 치과에서 50대 치과 의사의 설명을 듣고 안심하며 웃는 30대 남성 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bright neighborhood dental clinic consultation area. A Korean man in his 30s sitting in a dental chair and smiling with relief while a dentist in his 50s explains, a small clear container with a tooth fragment on the side tray. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "teal",
+   "thumb_person": "30대 남성과 50대 치과 의사",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "치아 파절 보험\n뭐부터?"
+   },
+   "anchor": "small clear container"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "앞니 깨짐 직후 현장에서 챙길 것을 모은 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "앞니 깨진 직후",
+    "ask": "현장에서 뭐부터?",
+    "items": [
+     "우유에 담그기",
+     "조각 챙기기",
+     "바로 치과로"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 치과 진료실 의자에 앉아 상담을 받는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a dental clinic. A Korean man in his 30s calmly looking at a blank dental x-ray on a monitor in a dental chair. Background: a bright neighborhood dental clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dental clinic",
+   "bg": "a bright neighborhood dental clinic",
+   "anchor": "dental x-ray"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "치과 접수대에서 진료비 영수증과 세부내역서를 받아 드는 손",
+   "prompt": "Camera and composition: close-up of hands at a dental clinic reception desk. Hands receiving a blank clinic receipt and a blank itemized bill across a reception counter. Background: a clean dental clinic reception desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a dental clinic reception desk",
+   "bg": "a clean dental clinic reception desk",
+   "anchor": "blank itemized bill"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "겨울 인도 빙판길 옆 미끄럼 주의 표지판과 모래주머니가 놓인 모습",
+   "prompt": "Camera and composition: eye-level view of a winter sidewalk. An icy sidewalk with a blank yellow caution sign showing only a simple slipping icon and a sandbag placed beside it. Background: a Korean city street on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level view of a winter sidewalk",
+   "bg": "a Korean city street on a winter evening",
+   "anchor": "icy sidewalk"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 식탁에서 웃으며 찻잔을 든 30대 남성",
+   "prompt": "Camera and composition: medium shot at a breakfast table. A Korean man in his 30s smiling and holding a tea cup at a breakfast table. Background: a bright apartment kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a breakfast table",
+   "bg": "a bright apartment kitchen in the morning",
+   "anchor": "tea cup"
+  }
+ ]
+}
