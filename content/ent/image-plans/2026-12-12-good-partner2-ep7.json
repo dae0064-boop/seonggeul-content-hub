@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-12-good-partner2-ep7",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 굿파트너2 7회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 7회 장나라 김혜윤",
+            "must": [
+              "굿파트너"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS Entertainment"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "a quiet law office meeting room with documents on a long table",
+      "prompt": "Scene: a quiet law office meeting room with documents on a long table Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "굿파트너2 장나라 김혜윤 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 장나라 김혜윤",
+            "must": [
+              "굿파트너"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS Entertainment"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "two coffee cups and legal files on a glass desk in a city office",
+      "prompt": "Scene: two coffee cups and legal files on a glass desk in a city office Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 굿파트너2 7회 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "굿파트너2 7회 흐름",
+        "items": [
+          "새 의뢰인 지영준 사건",
+          "좀처럼 안 나오는 증거",
+          "차은경의 여행 작전",
+          "일상 밖에서의 방심 노림",
+          "전남편 이혼 조정 예고"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "늦은 밤 법률 사무소 책상 위 서류철과 스탠드 조명",
+      "scene": "a law office desk at night with file folders and a desk lamp",
+      "prompt": "Scene: a law office desk at night with file folders and a desk lamp Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 굿파트너2 시청률 흐름",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "굿파트너2 시청률 흐름",
+        "items": [
+          [
+            "8.4%",
+            "1회 전국",
+            "첫 출발"
+          ],
+          [
+            "10.5%",
+            "5회 전국",
+            "첫 두 자릿수"
+          ],
+          [
+            "14.6%",
+            "6회 전국",
+            "자체 최고"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "굿파트너2 출연진 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 지승현 김소은 권해효",
+            "must": [
+              "굿파트너"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS Entertainment"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "an empty family court hallway with wooden benches",
+      "prompt": "Scene: an empty family court hallway with wooden benches Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
