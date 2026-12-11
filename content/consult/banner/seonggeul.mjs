@@ -51,6 +51,14 @@ ${badge(1455, 150, 52, house)}${badge(1850, 170, 44, leaf)}${badge(1470, 470, 46
 const dots = (() => { let r = 11; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280; return `<svg class="pat" width="1920" height="${H}">${Array.from({ length: 70 }, () => `<circle cx="${(rnd() * 1920).toFixed(0)}" cy="${(rnd() * H).toFixed(0)}" r="${(2 + rnd() * 5).toFixed(1)}" fill="${['#ffc93c', '#ff9a7a', '#9fd3b4'][Math.floor(rnd() * 3)]}" opacity="${(0.25 + rnd() * 0.3).toFixed(2)}"/>`).join('')}</svg>`; })();
 const chk = `<svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="${TE}"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+// 🖼 바탕 그림 (2026-12-11 사용자 — ChatGPT 로 받은 거실 그림 "이 사진에 맞춰서 성글벙글 다시 위젯까지"): --bgimg <그림> [--bgx 200]
+// 그림을 세로 H 에 맞춰 오른쪽에 붙이고(왼쪽 bgx 픽셀은 잘라 화분을 뺌), 왼쪽 빈자리는 잘린 자리의 세로 한 줄을 늘려 벽·바닥 색을 그대로 잇는다.
+const BGI = A('--bgimg', ''); const BG = BGI && fs.existsSync(BGI) ? `data:image/${/\.webp$/i.test(BGI) ? 'webp' : /\.png$/i.test(BGI) ? 'png' : 'jpeg'};base64,${fs.readFileSync(BGI).toString('base64')}` : '';
+const BGX = +A('--bgx', 200);
+const bgLayer = () => `<canvas id="bgc" style="position:absolute;left:0;top:0;width:1920px;height:${H}px"></canvas><div class="veil"></div>
+<script>(()=>{const S=${+A('--scale', 2)},c=document.getElementById('bgc');c.width=1920*S;c.height=${H}*S;const g=c.getContext('2d');const im=new Image();
+im.onload=()=>{const sc=${H}/im.height,sx=${BGX},w=(im.width-sx)*sc,x0=1920-w;g.scale(S,S);g.imageSmoothingQuality='high';
+g.drawImage(im,sx,0,im.width-sx,im.height,x0,0,w,${H});g.drawImage(im,sx,0,2,im.height,0,0,x0+1,${H});window.__bg=1};im.src='${BG}';})()</script>`;
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:BH;src:url(${font('BlackHanSans-Regular.ttf')})}
 @font-face{font-family:J;src:url(${font('Jua-Regular.ttf')})}
@@ -78,9 +86,10 @@ svg.pat,svg.art{position:absolute;inset:0}
 .card .go{position:absolute;left:0;right:0;bottom:16px;font-family:PB;font-size:15px;color:${TE}}
 .card.k{background:#fff8c9;border-color:#f3e27a}.card.k .ic{background:#fff}.card.k .go{color:#5b4a00}
 .card.i .ic{background:#fdeef3}.card.i .go{color:#c13584}
+.veil{position:absolute;left:0;top:0;width:1300px;height:520px;background:radial-gradient(ellipse 760px 330px at 640px 260px,rgba(255,250,238,.55) 0%,rgba(255,250,238,0) 100%)}
 .guide{position:absolute;top:${321 + D}px;width:170px;height:279px;border:2px dashed rgba(220,40,40,.85)}
 </style></head><body><div class="bn">
-${dots}<div class="wave"></div>${art}
+${BG ? bgLayer() : `${dots}<div class="wave"></div>${art}`}
 <div class="tag">성대의 <b>싱글벙글</b> 생활 이야기</div>
 <div class="ttl">성글<span>벙글</span></div>
 <div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>
@@ -91,5 +100,5 @@ ${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></
 const OUTN = A('--out', GUIDE ? 'seonggeul-banner-guide.png' : 'seonggeul-banner.png');
 const SCALE = +A('--scale', 2);
 const b = await launch(); const p = await b.newPage({ viewport: { width: 1920, height: H }, deviceScaleFactor: SCALE });
-await p.setContent(html); await p.waitForTimeout(400);
+await p.setContent(html); if (BG) await p.waitForFunction(() => window.__bg === 1, null, { timeout: 15000 }); await p.waitForTimeout(400);
 await p.screenshot({ path: path.resolve(HERE, OUTN) }); await b.close(); console.log('ok', OUTN);
