@@ -1,0 +1,620 @@
+{
+  "slug": "2026-12-21-tongsangsigeup-gyesanbeop",
+  "title": "통상시급 계산법, 월급 300만 원은 209시간으로 나눌까 (14,354원)",
+  "category": "생활정보",
+  "tags": [
+    "통상시급계산법",
+    "209시간",
+    "주휴시간",
+    "월통상임금",
+    "월급을시급으로바꾸기",
+    "통상시급",
+    "통상임금",
+    "근로기준법시행령6조",
+    "월소정근로시간",
+    "시급계산",
+    "주35시간",
+    "최저임금월급",
+    "2026최저임금",
+    "생활정보",
+    "직장인"
+  ],
+  "publishAt": "2026-12-21 10:20",
+  "relatedUrls": [
+    "https://seongdaeeyo.com/entry/%EC%95%BC%EA%B0%84%EC%88%98%EB%8B%B9-%EA%B3%84%EC%82%B0-%ED%86%B5%EC%83%81%EC%8B%9C%EA%B8%89-50%EB%A5%BC-%EB%8D%94%ED%95%98%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%EC%97%B0%EC%9E%A5%EA%B7%BC%EB%A1%9C%EC%88%98%EB%8B%B9-%EB%B0%A4-10%EC%8B%9C6%EC%8B%9C",
+    "https://seongdaeeyo.com/entry/%EC%A3%BC%ED%9C%B4%EC%88%98%EB%8B%B9-%EA%B3%84%EC%82%B0-%EC%A3%BC-15%EC%8B%9C%EA%B0%84-%EB%84%98%EC%9C%BC%EB%A9%B4-%EC%96%BC%EB%A7%88-%EB%B0%9B%EC%9D%84%EA%B9%8C-%EC%A3%BC-40%EC%8B%9C%EA%B0%84%EC%9D%B4%EB%A9%B4-8%EC%8B%9C%EA%B0%84%EB%B6%84"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급을 시급으로 바꾸기는 월급을 시간으로"
+        },
+        {
+          "t": "나누면 끝나요. 다만 나누는 숫자가 209예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급명세서를 보다가 \"내 시급은 얼마지?\""
+        },
+        {
+          "t": "하고 계산기를 꺼내는 분이 많아요."
+        },
+        {
+          "t": "그런데 근무일수로 나누면 숫자가 달라지거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통상시급 = 월 통상임금 ÷ 209시간,",
+          "s": "yellow"
+        },
+        {
+          "t": "주 40시간 근무라면 이 한 줄로 구해요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "퇴근 무렵 사무실 책상에서 노트북을 보며 고개를 갸웃하는 30대 직장인 여성 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "통상시급 계산법, 왜 209로 나눌까"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "통상시급 계산법에 쓰는 시간 숫자를 정리한 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "근로기준법 시행령 제6조가 기준이에요.",
+          "segs": [
+            {
+              "t": "근로기준법 시행령 제6조",
+              "s": "blue"
+            },
+            {
+              "t": "가 기준이에요."
+            }
+          ]
+        },
+        {
+          "t": "월급은 한 달 기준시간 수로 나눠 시급을 구해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "한 달 기준시간은 한 주 시간에"
+        },
+        {
+          "t": "1년 평균 주 수를 곱하고 12로 나눠요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "주 40시간 근무자의 한 주 시간은"
+        },
+        {
+          "t": "일하는 40시간에 주휴시간 8시간을 더해"
+        },
+        {
+          "t": "48시간이 돼요. 쉬는 날도 돈을 받으니까요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "48 × 365 ÷ 7 ÷ 12를 하면"
+        },
+        {
+          "t": "208.57시간이 나와요.",
+          "segs": [
+            {
+              "t": "208.57시간",
+              "s": "blue"
+            },
+            {
+              "t": "이 나와요."
+            }
+          ]
+        },
+        {
+          "t": "그래서 실무에서는 209시간으로 써요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "주휴시간을 빼고 174시간으로 나누면",
+          "s": "red"
+        },
+        {
+          "t": "통상시급이 실제보다 높게 나와요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "솔직히 헷갈려요."
+        },
+        {
+          "t": "174시간은 일하는 시간만 센 숫자라서"
+        },
+        {
+          "t": "월급이 주휴수당까지 품고 있다는 걸 놓친 거예요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월 통상임금 300만 원이면"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월 통상임금이 300만 원이라고 해 볼게요."
+        },
+        {
+          "t": "300만 원 ÷ 209시간 = 14,354원이에요.",
+          "segs": [
+            {
+              "t": "300만 원 ÷ 209시간 = "
+            },
+            {
+              "t": "14,354원",
+              "s": "blue"
+            },
+            {
+              "t": "이에요."
+            }
+          ]
+        },
+        {
+          "t": "원 단위 아래는 버린 값이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이 숫자가 연장·야간수당의 바탕이 돼요."
+        },
+        {
+          "t": "연장근로는 통상시급의 1.5배라서"
+        },
+        {
+          "t": "한 시간에 21,531원이 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "하루 8시간 일급으로 바꾸면"
+        },
+        {
+          "t": "14,354원 × 8 = 114,832원이에요."
+        },
+        {
+          "t": "연차수당을 셈할 때 이 일급을 써요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통상시급 계산법으로 나온 숫자는",
+          "s": "yellow"
+        },
+        {
+          "t": "연장수당·연차수당 계산의 출발점이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "2026년 최저임금 시급 10,320원에",
+          "segs": [
+            {
+              "t": "2026년 최저임금 시급 "
+            },
+            {
+              "t": "10,320원",
+              "s": "blue"
+            },
+            {
+              "t": "에"
+            }
+          ]
+        },
+        {
+          "t": "209시간을 곱하면 2,156,880원이에요."
+        },
+        {
+          "t": "최저임금 월급이 이 숫자인 이유예요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "주 40시간과 주 35시간 비교"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "근무시간에 따라 나누는 시간이 달라지는 비교 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "소정근로시간이 짧으면 나누는 숫자도 줄어요."
+        },
+        {
+          "t": "주휴시간도 근무시간에 비례해 줄거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "⭕ 주 40시간: 48시간 기준, 월 209시간"
+        },
+        {
+          "t": "⭕ 주 35시간: 42시간 기준, 월 182.5시간"
+        },
+        {
+          "t": "❌ 근무일수 × 8시간으로만 나누기"
+        },
+        {
+          "t": "❌ 주휴시간을 빼고 나누기"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "같은 월급이라도 주 35시간이면 통상시급이",
+          "s": "yellow"
+        },
+        {
+          "t": "주 40시간보다 높게 나와요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 월 300만 원에 주 35시간이면"
+        },
+        {
+          "t": "300만 원 ÷ 182.5시간 = 16,438원이에요."
+        },
+        {
+          "t": "같은 월급인데 시급이 2천 원 넘게 달라요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월 통상임금에 들어가는 돈"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "사무실 창가 책상 위에 놓인 노트북과 커피잔"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"식대도 월급에 넣고 나눠요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통상시급 계산법은 나누는 시간만큼"
+        },
+        {
+          "t": "나눠지는 돈도 중요해요."
+        },
+        {
+          "t": "소정근로의 대가로 정기적·일률적으로 주는"
+        },
+        {
+          "t": "돈이 월 통상임금이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "기본급은 당연히 들어가요."
+        },
+        {
+          "t": "매달 정해진 금액으로 주는 수당도"
+        },
+        {
+          "t": "통상임금에 들어가는지 살펴봐야 해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "식대도 마찬가지예요. 모든 직원에게 매달"
+        },
+        {
+          "t": "같은 금액을 주는 식대라면"
+        },
+        {
+          "t": "월 통상임금에 들어갈 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "2024년 12월 대법원 전원합의체는"
+        },
+        {
+          "t": "재직 조건이 붙은 정기상여금도"
+        },
+        {
+          "t": "통상임금이 될 수 있다고 판단했어요."
+        },
+        {
+          "t": "상여금이 있다면 이 부분도 같이 봐야 해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "반대로 실제 일한 시간에 따라 달라지는"
+        },
+        {
+          "t": "연장수당은 통상임금이 아니에요."
+        },
+        {
+          "t": "그 달 일한 만큼 바뀌는 돈이니까요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "어떤 수당이 들어가는지는 회사 규정과",
+          "s": "red"
+        },
+        {
+          "t": "근로계약서를 먼저 봐야 정확해요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 주 소정근로시간 확인",
+          "s": "green"
+        },
+        {
+          "t": "✔ 주휴시간 더해 월 기준시간 구하기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 매달 고정으로 받는 수당 모으기",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "통상시급 계산법 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통상시급 계산법에서 자주 나오는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 2월은 짧은데 209시간 그대로예요?"
+        },
+        {
+          "t": "A1: 네, 그대로예요. 1년 평균 주 수로 만든"
+        },
+        {
+          "t": "숫자라서 달마다 바뀌지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 주 15시간 미만이면 주휴시간은요?"
+        },
+        {
+          "t": "A2: 주 15시간 미만 근로자는 주휴일 규정이"
+        },
+        {
+          "t": "적용되지 않아 일한 시간만으로 셈해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "통상시급 계산법 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급명세서의 고정 금액을 모으고"
+        },
+        {
+          "t": "209시간으로 나누면 내 통상시급이 나와요."
+        },
+        {
+          "t": "주 35시간이면 182.5시간이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "나누는 숫자를 잘못 고르면 수당 계산이"
+        },
+        {
+          "t": "줄줄이 어긋나요. 그게 은근 커요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "계약서에 주 소정근로시간이 적혀 있으니"
+        },
+        {
+          "t": "그 숫자에 주휴시간을 더하는 것부터 해요."
+        },
+        {
+          "t": "40시간이면 8시간, 35시간이면 7시간이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 회사는 주 몇 시간 근무예요?"
+        },
+        {
+          "t": "40시간인지 35시간인지 알려 주세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "근로기준법 시행령 제6조 원문에서"
+        },
+        {
+          "t": "확인한 정보를 바탕으로 주 40시간과"
+        },
+        {
+          "t": "35시간 두 경우를 셈했어요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통상시급 계산법, 오늘 명세서로 209부터 나눠 봐요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">월급을 시급으로 바꾸기는 월급을 시간으로<br>나누면 끝나요. 다만 나누는 숫자가 209예요.</blockquote>\n<p data-ke-size=\"size16\">월급명세서를 보다가 &quot;내 시급은 얼마지?&quot;<br>하고 계산기를 꺼내는 분이 많아요.<br>그런데 근무일수로 나누면 숫자가 달라지거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>통상시급 = 월 통상임금 ÷ 209시간,</b></span><br><span style=\"background-color: #ffe94d;\"><b>주 40시간 근무라면 이 한 줄로 구해요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 퇴근 무렵 사무실 책상에서 노트북을 보며 고개를 갸웃하는 30대 직장인 여성 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>통상시급 계산법, 왜 209로 나눌까</h2>\n<p data-ke-size=\"size16\">[이미지 2] 통상시급 계산법에 쓰는 시간 숫자를 정리한 카드</p>\n<p data-ke-size=\"size16\"><span style=\"color: #0078cb;\"><b>근로기준법 시행령 제6조</b></span>가 기준이에요.<br>월급은 한 달 기준시간 수로 나눠 시급을 구해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">한 달 기준시간은 한 주 시간에<br>1년 평균 주 수를 곱하고 12로 나눠요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">주 40시간 근무자의 한 주 시간은<br>일하는 40시간에 주휴시간 8시간을 더해<br>48시간이 돼요. 쉬는 날도 돈을 받으니까요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">48 × 365 ÷ 7 ÷ 12를 하면<br><span style=\"color: #0078cb;\"><b>208.57시간</b></span>이 나와요.<br>그래서 실무에서는 209시간으로 써요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>주휴시간을 빼고 174시간으로 나누면</b></span><br><span style=\"color: #ff0010;\"><b>통상시급이 실제보다 높게 나와요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">솔직히 헷갈려요.<br>174시간은 일하는 시간만 센 숫자라서<br>월급이 주휴수당까지 품고 있다는 걸 놓친 거예요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월 통상임금 300만 원이면</h2>\n<p data-ke-size=\"size16\">월 통상임금이 300만 원이라고 해 볼게요.<br>300만 원 ÷ 209시간 = <span style=\"color: #0078cb;\"><b>14,354원</b></span>이에요.<br>원 단위 아래는 버린 값이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이 숫자가 연장·야간수당의 바탕이 돼요.<br>연장근로는 통상시급의 1.5배라서<br>한 시간에 21,531원이 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">하루 8시간 일급으로 바꾸면<br>14,354원 × 8 = 114,832원이에요.<br>연차수당을 셈할 때 이 일급을 써요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>통상시급 계산법으로 나온 숫자는</b></span><br><span style=\"background-color: #ffe94d;\"><b>연장수당·연차수당 계산의 출발점이에요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">2026년 최저임금 시급 <span style=\"color: #0078cb;\"><b>10,320원</b></span>에<br>209시간을 곱하면 2,156,880원이에요.<br>최저임금 월급이 이 숫자인 이유예요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>주 40시간과 주 35시간 비교</h2>\n<p data-ke-size=\"size16\">[이미지 3] 근무시간에 따라 나누는 시간이 달라지는 비교 카드</p>\n<p data-ke-size=\"size16\">소정근로시간이 짧으면 나누는 숫자도 줄어요.<br>주휴시간도 근무시간에 비례해 줄거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">⭕ 주 40시간: 48시간 기준, 월 209시간<br>⭕ 주 35시간: 42시간 기준, 월 182.5시간<br>❌ 근무일수 × 8시간으로만 나누기<br>❌ 주휴시간을 빼고 나누기</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>같은 월급이라도 주 35시간이면 통상시급이</b></span><br><span style=\"background-color: #ffe94d;\"><b>주 40시간보다 높게 나와요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">예를 들어 월 300만 원에 주 35시간이면<br>300만 원 ÷ 182.5시간 = 16,438원이에요.<br>같은 월급인데 시급이 2천 원 넘게 달라요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월 통상임금에 들어가는 돈</h2>\n<p data-ke-size=\"size16\">[이미지 4] 사무실 창가 책상 위에 놓인 노트북과 커피잔</p>\n<blockquote data-ke-style=\"style3\">&quot;식대도 월급에 넣고 나눠요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">통상시급 계산법은 나누는 시간만큼<br>나눠지는 돈도 중요해요.<br>소정근로의 대가로 정기적·일률적으로 주는<br>돈이 월 통상임금이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">기본급은 당연히 들어가요.<br>매달 정해진 금액으로 주는 수당도<br>통상임금에 들어가는지 살펴봐야 해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">식대도 마찬가지예요. 모든 직원에게 매달<br>같은 금액을 주는 식대라면<br>월 통상임금에 들어갈 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">2024년 12월 대법원 전원합의체는<br>재직 조건이 붙은 정기상여금도<br>통상임금이 될 수 있다고 판단했어요.<br>상여금이 있다면 이 부분도 같이 봐야 해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">반대로 실제 일한 시간에 따라 달라지는<br>연장수당은 통상임금이 아니에요.<br>그 달 일한 만큼 바뀌는 돈이니까요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>어떤 수당이 들어가는지는 회사 규정과</b></span><br><span style=\"color: #ff0010;\"><b>근로계약서를 먼저 봐야 정확해요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 주 소정근로시간 확인</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 주휴시간 더해 월 기준시간 구하기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 매달 고정으로 받는 수당 모으기</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>통상시급 계산법 Q&amp;A</h2>\n<p data-ke-size=\"size16\">통상시급 계산법에서 자주 나오는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 2월은 짧은데 209시간 그대로예요?<br>A1: 네, 그대로예요. 1년 평균 주 수로 만든<br>숫자라서 달마다 바뀌지 않아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 주 15시간 미만이면 주휴시간은요?<br>A2: 주 15시간 미만 근로자는 주휴일 규정이<br>적용되지 않아 일한 시간만으로 셈해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>통상시급 계산법 정리</h2>\n<p data-ke-size=\"size16\">월급명세서의 고정 금액을 모으고<br>209시간으로 나누면 내 통상시급이 나와요.<br>주 35시간이면 182.5시간이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">나누는 숫자를 잘못 고르면 수당 계산이<br>줄줄이 어긋나요. 그게 은근 커요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">계약서에 주 소정근로시간이 적혀 있으니<br>그 숫자에 주휴시간을 더하는 것부터 해요.<br>40시간이면 8시간, 35시간이면 7시간이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 회사는 주 몇 시간 근무예요?<br>40시간인지 35시간인지 알려 주세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">근로기준법 시행령 제6조 원문에서<br>확인한 정보를 바탕으로 주 40시간과<br>35시간 두 경우를 셈했어요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 원문 확인</b><br><a href=\"https://www.law.go.kr/법령/근로기준법시행령/제6조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">통상시급 계산법, 오늘 명세서로 209부터 나눠 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 함께 보면 좋은 글</b><br><a href=\"https://seongdaeeyo.com/entry/%EC%95%BC%EA%B0%84%EC%88%98%EB%8B%B9-%EA%B3%84%EC%82%B0-%ED%86%B5%EC%83%81%EC%8B%9C%EA%B8%89-50%EB%A5%BC-%EB%8D%94%ED%95%98%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%EC%97%B0%EC%9E%A5%EA%B7%BC%EB%A1%9C%EC%88%98%EB%8B%B9-%EB%B0%A4-10%EC%8B%9C6%EC%8B%9C\">야간수당 계산, 통상시급 50%를 더하는 시간과 연장근로수당 (밤 10시~6시)</a><br><a href=\"https://seongdaeeyo.com/entry/%EC%A3%BC%ED%9C%B4%EC%88%98%EB%8B%B9-%EA%B3%84%EC%82%B0-%EC%A3%BC-15%EC%8B%9C%EA%B0%84-%EB%84%98%EC%9C%BC%EB%A9%B4-%EC%96%BC%EB%A7%88-%EB%B0%9B%EC%9D%84%EA%B9%8C-%EC%A3%BC-40%EC%8B%9C%EA%B0%84%EC%9D%B4%EB%A9%B4-8%EC%8B%9C%EA%B0%84%EB%B6%84\">주휴수당 계산, 주 15시간 넘으면 얼마 받을까 (주 40시간이면 8시간분)</a></p>"
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-27-b35-jilbyeongkodeu",
+ "title": "B35 질병코드, 무좀으로 적히면 피부과 진료비도 실비 될까요 (B35.1·B35.3)",
+ "source": "12/27(일) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 햇살 드는 부엌 전체 풍경 속 의자에 앉아 털양말을 신는 20대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a home kitchen counter. A small Korean woman in her 20s sitting on a kitchen stool putting on thick wool socks, the whole bright kitchen visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "olive",
+   "thumb_person": "20대 여성",
+   "thumb_place": "부엌",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "B35 질병코드\n무좀도 실비?"
+   },
+   "anchor": "thick wool socks"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "B35.1 과 B35.3 을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "B35 질병코드 두 칸",
+    "ask": "무좀도 코드가 달라요?",
+    "heads": [
+     "B35.1",
+     "B35.3"
+    ],
+    "items": [
+     [
+      "손발톱 백선",
+      "발 백선"
+     ],
+     [
+      "발톱 무좀",
+      "발가락 사이 무좀"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 피부과 진료실에서 의사가 50대 남성의 발을 살펴보는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean dermatologist calmly examining the bare foot of a Korean man in his 50s sitting on an examination chair. Background: a bright neighborhood dermatology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright neighborhood dermatology clinic room",
+   "anchor": "examination chair"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "피부과 접수대 앞에서 영수증 두 장을 나란히 들고 견주어 보는 손",
+   "prompt": "Camera and composition: close-up of hands at a counter. Two hands holding two blank receipts side by side to compare them at a dermatology clinic reception counter. Background: a clean clinic reception counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a counter",
+   "bg": "a clean clinic reception counter",
+   "anchor": "two blank receipts"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "동네 약국 계산대 위에 처방 약 봉투와 작은 연고 상자가 놓인 모습",
+   "prompt": "Camera and composition: close-up on a pharmacy counter. A white prescription medicine paper bag and a small blank ointment box placed on a neighborhood pharmacy counter. Background: a clean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up on a pharmacy counter",
+   "bg": "a clean neighborhood pharmacy",
+   "anchor": "prescription medicine paper bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "맑은 겨울 아침 현관에서 부츠를 벗고 마른 수건으로 발을 닦는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a front door. A Korean woman in her 40s who just took off her winter boots, calmly drying her feet with a dry towel at an apartment entrance. Background: an apartment front door entrance on a clear winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a front door",
+   "bg": "an apartment front door entrance on a clear winter morning",
+   "anchor": "winter boots"
+  }
+ ]
+}

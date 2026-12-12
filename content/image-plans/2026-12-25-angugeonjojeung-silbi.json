@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-25-angugeonjojeung-silbi",
+  "title": "히터 바람에 눈이 뻑뻑해 안과에 간 날, 안구건조증 실비 챙겨요",
+  "source": "12/25(금) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "안과 대기실에서 눈을 살짝 감고 편하게 웃는 30대 여성 직장인 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. The eye drops is clearly visible. Setting: a whole neighborhood eye clinic waiting room like a small diorama. A Korean office worker woman in her 30s holding small eye drops and smiling on a waiting room bench, small in the frame. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "wide",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "brick",
+      "thumb_person": "30대 여성 직장인",
+      "thumb_place": "주제",
+      "thumb_light": "흰 조명",
+      "thumb_mood": "반가움",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "brick",
+        "font": "jua",
+        "title": "안구건조증 실비\n인공눈물도?"
+      },
+      "anchor": "eye drops"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "안구건조증 실비가 되는 경우와 따져 볼 경우를 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "처방이 있나 없나",
+        "ask": "인공눈물도 돼요?",
+        "heads": [
+          "돼요",
+          "따져 봐요"
+        ],
+        "items": [
+          [
+            "안과 진료비",
+            "처방 없이"
+          ],
+          [
+            "처방조제비",
+            "비급여 치료"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "동네 약국 계산대에서 인공눈물 상자와 약봉투를 받아 드는 40대 남성",
+      "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 40s receiving an eye drops box and a white medicine envelope from a pharmacist. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a pharmacy counter",
+      "bg": "a bright neighborhood pharmacy",
+      "anchor": "eye drops box"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "안과 수납 창구에서 진료비 영수증을 받아 드는 60대 여성",
+      "prompt": "Camera and composition: medium shot at a payment counter. A Korean woman in her 60s receiving a blank clinic receipt at an eye clinic payment counter. Background: a clean eye clinic payment counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a payment counter",
+      "bg": "a clean eye clinic payment counter",
+      "anchor": "clinic receipt"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "집 책상 위에서 안과 영수증을 날짜별 클립으로 묶어 정리하는 손",
+      "prompt": "Camera and composition: close-up of hands at a desk. Hands clipping blank eye clinic receipts together by date with small binder clips. Background: a tidy home desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands at a desk",
+      "bg": "a tidy home desk",
+      "anchor": "binder clips"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "겨울 저녁 거실에서 가습기 옆 소파에 앉아 책을 읽으며 웃는 30대 여성",
+      "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 30s reading a book on a sofa next to a humidifier with soft mist, smiling. Background: a warm Korean living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a living room",
+      "bg": "a warm Korean living room on a winter evening",
+      "anchor": "humidifier"
+    }
+  ]
+}

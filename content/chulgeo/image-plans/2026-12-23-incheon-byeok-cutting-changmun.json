@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-23-incheon-byeok-cutting-changmun",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "먼지 낀 바닥 위의 절단기와 장갑 (대표사진)",
+      "scene": "a wall cutting saw and work gloves resting on a dusty concrete floor next to a marked wall.",
+      "shot": "tools",
+      "prompt": "Camera and composition: a wall cutting saw and work gloves resting on a dusty concrete floor next to a marked wall. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "벽 컷팅으로\n창문 내기"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "창을 내려는 주택 외벽 안쪽 모습",
+      "scene": "the inside of an old Korean house with a plain concrete wall where a new window is planned.",
+      "prompt": "Camera and composition: the inside of an old Korean house with a plain concrete wall where a new window is planned. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "벽 컷팅 창문 내기 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "자르기 전 확인",
+        "items": [
+          "구조 확인",
+          "창 크기·위치",
+          "창틀 치수",
+          "벽 속 배관·전선"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽에 그어 둔 절단선과 보양재",
+      "scene": "a straight cutting outline marked on a concrete wall, floor covered with protective sheets.",
+      "prompt": "Camera and composition: a straight cutting outline marked on a concrete wall, floor covered with protective sheets. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "잘라 낸 벽 구멍의 거친 단면",
+      "scene": "close-up of the rough cut edges of a new rectangular opening in a concrete wall.",
+      "prompt": "Camera and composition: close-up of the rough cut edges of a new rectangular opening in a concrete wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "좁은 골목에 있는 오래된 다가구 주택",
+      "scene": "an old multi-family house on a narrow alley in a quiet neighborhood.",
+      "prompt": "Camera and composition: an old multi-family house on a narrow alley in a quiet neighborhood. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "잘라 낸 콘크리트 조각을 나눠 담은 마대",
+      "scene": "concrete chunks from a cut wall packed into debris sacks.",
+      "prompt": "Camera and composition: concrete chunks from a cut wall packed into debris sacks. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "창을 끼우기 전 깔끔히 정리된 개구부",
+      "scene": "a clean rectangular wall opening ready for a window frame, debris cleared away.",
+      "prompt": "Camera and composition: a clean rectangular wall opening ready for a window frame, debris cleared away. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

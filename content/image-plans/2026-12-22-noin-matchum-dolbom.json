@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-22-noin-matchum-dolbom",
+ "title": "혼자 지내시는 엄마가 걱정되는 겨울, 노인맞춤돌봄서비스부터 봐요",
+ "source": "12/22(화) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "겨울 오후 혼자 사시는 70대 어머니 댁 거실에서 생활지원사와 차를 마시며 고개를 끄덕이는 모습 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a small cozy Korean apartment living room of an elderly woman living alone in winter. A Korean woman in her 70s and a care worker in her 50s sitting at a low table drinking tea and talking warmly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "olive",
+   "thumb_person": "70대 어머니와 생활지원사",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "노인맞춤돌봄서비스\n우리 엄마도?"
+   },
+   "anchor": "low table"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "노인맞춤돌봄서비스 대상인지 확인하는 메모형 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "style": "memo",
+    "title": "우리 부모님도 대상일까?",
+    "ask": "기초연금 받으시면?",
+    "items": [
+     "65세 이상인지",
+     "기초연금 수급자인지",
+     "혼자 사시는지"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 행정복지센터 창구에서 신청서를 쓰는 50대 딸과 옆에 앉은 70대 어머니",
+   "prompt": "Camera and composition: medium shot at a public office counter. A Korean daughter in her 50s filling out a blank form at a counter while her mother in her 70s sits beside her smiling. Background: a bright Korean community service center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a public office counter",
+   "bg": "a bright Korean community service center",
+   "anchor": "blank form"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "주민센터 상담 창구에서 담당자 설명을 들으며 메모하는 50대 아들",
+   "prompt": "Camera and composition: medium shot at a counseling desk. A Korean man in his 50s taking notes on a small notepad while a staff member explains across a desk. Background: a bright Korean community service center counseling desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a counseling desk",
+   "bg": "a bright Korean community service center counseling desk",
+   "anchor": "notepad"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "겨울 아침 생활지원사가 어르신 댁 현관에서 반갑게 인사하는 모습",
+   "prompt": "Camera and composition: medium shot at an apartment entrance. A smiling Korean care worker greeting an elderly man at his front door, both bowing slightly. Background: a Korean apartment hallway on a winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an apartment entrance",
+   "bg": "a Korean apartment hallway on a winter morning",
+   "anchor": "front door"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 휴대폰으로 어머니와 영상통화를 하며 웃는 40대 딸",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 40s smiling while holding a smartphone for a video call, the screen blank and facing away. Background: a warm living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a warm living room in the evening",
+   "anchor": "smartphone"
+  }
+ ]
+}

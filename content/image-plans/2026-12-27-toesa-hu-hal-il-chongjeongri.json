@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-27-toesa-hu-hal-il-chongjeongri",
+  "title": "퇴사 후 할 일 총정리, 퇴직금 지급기한부터 실업급여 신청까지 순서는 (14일)",
+  "source": "12/27 티스토리 원고 15:00 (12/12 미리 씀)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "작은 원룸 전체가 보이는 넓은 장면, 책상에 메모를 펼쳐 두고 결심한 표정으로 계획을 세우는 30대 여성 (대표사진)",
+      "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A wide view of a whole small studio apartment like a diorama, a small Korean woman in her thirties at a desk with a blank memo pad spread out, planning with a determined look. Expression: determined, nodding, sleeves rolled up. Color theme: warm terracotta and cream tones with a soft gold accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "방 전체",
+      "bg": "warm terracotta and cream tones with a soft gold accent",
+      "note": "대표",
+      "thumb_shot": "wide",
+      "thumb_theme": "burgundy",
+      "thumb_person": "30대 여성",
+      "thumb_mood": "결심",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "burgundy",
+        "font": "jua",
+        "title": "퇴사 후 할 일\n무엇부터 챙길까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "퇴사 후 할 일 순서를 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "퇴사 후 할 일 순서",
+        "sub": "기한 짧은 것부터",
+        "items": [
+          "퇴직금",
+          "실업급여 신청",
+          "건강보험",
+          "국민연금",
+          "연말정산"
+        ],
+        "memo": "달력에 적기",
+        "hl": 2
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "퇴사 후 할 일 기한 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "퇴사 뒤 기한",
+        "items": [
+          [
+            "14일",
+            "퇴직금",
+            "퇴직일부터"
+          ],
+          [
+            "12개월",
+            "실업급여",
+            "이직 다음 날부터"
+          ],
+          [
+            "36개월",
+            "임의계속가입",
+            "최대"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아침 햇살이 드는 원룸 책상 위의 달력과 머그잔",
+      "prompt": "Camera and composition: a calendar and a mug on a desk in a small studio apartment in the morning. A calendar and a mug on a desk in a small studio apartment in the morning, no people, no text. Background color: burgundy and soft ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a calendar and a mug on a desk in a small studio apartment in the morning",
+      "bg": "burgundy and soft ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "studio apartment desk calendar mug morning",
+        "scene_en": "a calendar and a mug on a desk in a small studio apartment in the morning"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

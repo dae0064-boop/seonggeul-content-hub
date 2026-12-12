@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-24-anyang-doksilsil-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "칸막이 책상 옆 바닥에 놓인 철거 공구들 (대표사진)",
+      "scene": "close-up of a hammer, a pry bar, a cordless drill and work gloves resting on the floor next to the base of a study cubicle desk in a closed study room.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a hammer, a pry bar, a cordless drill and work gloves resting on the floor next to the base of a study cubicle desk in a closed study room. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "독서실 비우기\n4가지 확인",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "줄지어 놓인 1인용 칸막이 책상",
+      "scene": "rows of single-person study cubicle desks with tall partitions in a quiet Korean study room, chairs removed.",
+      "prompt": "Camera and composition: rows of single-person study cubicle desks with tall partitions in a quiet Korean study room, chairs removed. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "독서실 원상복구 4가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "독서실 원상복구 4가지",
+        "items": [
+          "칸막이 책상",
+          "방음 벽·가벽",
+          "조명·전기 배선",
+          "바닥·출입구"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 촘촘히 박힌 매입등과 늘어진 전선",
+      "scene": "a ceiling with many small recessed lights and a few loose cables hanging down above an empty study room.",
+      "prompt": "Camera and composition: a ceiling with many small recessed lights and a few loose cables hanging down above an empty study room. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "카펫 타일을 걷어 낸 바닥과 본드 자국",
+      "scene": "a concrete floor with carpet tiles partly lifted, leaving grey glue patterns.",
+      "prompt": "Camera and composition: a concrete floor with carpet tiles partly lifted, leaving grey glue patterns. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "계약서와 처음 입주 때 찍은 사진을 놓은 책상",
+      "scene": "a desk with a blank lease document and printed photos of an empty shop laid side by side, no readable text.",
+      "prompt": "Camera and composition: a desk with a blank lease document and printed photos of an empty shop laid side by side, no readable text. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "휴대폰으로 독서실 복도를 찍는 손",
+      "scene": "a hand holding a smartphone to photograph a long narrow corridor lined with small study room doors.",
+      "prompt": "Camera and composition: a hand holding a smartphone to photograph a long narrow corridor lined with small study room doors. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "칸막이를 모두 걷어 낸 넓은 상가 공간",
+      "scene": "a wide empty commercial space after all partitions were removed, bare walls and ceiling frame visible.",
+      "prompt": "Camera and composition: a wide empty commercial space after all partitions were removed, bare walls and ceiling frame visible. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

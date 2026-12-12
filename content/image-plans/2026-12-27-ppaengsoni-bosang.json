@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-27-ppaengsoni-bosang",
+  "title": "눈길 골목에서 차에 부딪혔는데 그냥 가 버렸다면, 뺑소니 보상은 이렇게",
+  "source": "12/27(일) 08:20 시즌 홈판형 (눈길 교통사고 + 정부보장사업·내 보험 다리) — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "눈 쌓인 골목길에서 휴대폰을 들고 차분하게 설명하려는 50대 여성 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a snowy narrow residential alley in a Korean neighborhood at dusk-free daytime, a police patrol car softly blurred far behind. A Korean woman in her 50s in a winter coat standing on the snowy roadside holding a smartphone, face calm and composed. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "burgundy",
+      "thumb_person": "50대 여성과 80대 어머니",
+      "thumb_place": "주제",
+      "thumb_light": "밝은 낮",
+      "thumb_mood": "휴대폰",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "burgundy",
+        "font": "jua",
+        "title": "뺑소니 보상\n차를 못 찾으면?"
+      },
+      "anchor": "smartphone"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "뺑소니 보상을 어디에 물을지 묻는 첫머리 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "뺑소니 보상",
+        "title": "차를 놓쳤다면\n어디에 묻죠?",
+        "ask": "번호도 못 봤어요"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "동네 정형외과 접수대에서 손목 보호대를 한 50대 여성이 접수하는 모습",
+      "prompt": "Camera and composition: medium shot at a clinic reception. A Korean woman in her 50s wearing a wrist support checking in calmly at a neighborhood orthopedic clinic reception desk. Background: a bright neighborhood orthopedic clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a clinic reception",
+      "bg": "a bright neighborhood orthopedic clinic reception",
+      "anchor": "wrist support"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "거실 탁자 위에 서류 봉투와 손목 보호대가 놓여 있는 모습",
+      "prompt": "Camera and composition: close-up of a table. A plain document envelope and a wrist support placed together on a wooden living room table. Background: a calm living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of a table",
+      "bg": "a calm living room in daylight",
+      "anchor": "plain document envelope"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "휴대폰 화면 속 보험 증권을 확대해 보는 손",
+      "prompt": "Camera and composition: close-up of hands. Hands zooming in on a smartphone screen showing a blank document layout with simple icons only. Background: a soft home interior. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands",
+      "bg": "a soft home interior",
+      "anchor": "smartphone screen"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "맑은 겨울 아침 횡단보도 앞에서 딸과 팔짱을 끼고 신호를 기다리는 50대 여성",
+      "prompt": "Camera and composition: medium shot outdoors. A Korean woman in her 50s arm in arm with her daughter in her 20s, waiting calmly at a crosswalk on a clear winter morning. Background: a clean city crosswalk with cleared snow on the sidewalk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot outdoors",
+      "bg": "a clean city crosswalk with cleared snow on the sidewalk",
+      "anchor": "crosswalk"
+    }
+  ]
+}

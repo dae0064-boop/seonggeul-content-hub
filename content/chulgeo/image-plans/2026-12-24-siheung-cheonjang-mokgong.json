@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-24-siheung-cheonjang-mokgong",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "천장 뼈대에 각재를 대는 작업자 (대표사진)",
+      "scene": "a carpenter in a safety helmet seen from the side on a low step ladder fixing wooden battens to a new ceiling frame in an apartment living room.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a carpenter in a safety helmet seen from the side on a low step ladder fixing wooden battens to a new ceiling frame in an apartment living room. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "시흥 천장 목공\n언제 들어갈까",
+        "look": "frame",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "낡은 천장재를 걷어 낸 거실 천장",
+      "scene": "a living room ceiling with the old ceiling boards removed, showing old wooden joists and dust.",
+      "prompt": "Camera and composition: a living room ceiling with the old ceiling boards removed, showing old wooden joists and dust. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "천장 목공 전 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "천장 목공 전 순서",
+        "items": [
+          "천장 철거 범위",
+          "전기·설비 배선",
+          "조명 자리 표시",
+          "천장 목공",
+          "도배·마감"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장 뼈대 사이로 내려온 전선 끝",
+      "scene": "electric cable ends hanging down between new wooden ceiling battens, viewed from below.",
+      "prompt": "Camera and composition: electric cable ends hanging down between new wooden ceiling battens, viewed from below. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장과 벽이 만나는 모서리의 몰딩",
+      "scene": "a corner where a white ceiling meets a wall, with a simple molding strip along the edge.",
+      "prompt": "Camera and composition: a corner where a white ceiling meets a wall, with a simple molding strip along the edge. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "천장 높이를 재는 줄자와 손",
+      "scene": "a gloved hand holding a tape measure up toward a bare ceiling to check the height.",
+      "prompt": "Camera and composition: a gloved hand holding a tape measure up toward a bare ceiling to check the height. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "각재와 석고보드가 정리된 작업 공간",
+      "scene": "neat stacks of wooden battens and gypsum boards leaning against a wall in an empty room.",
+      "prompt": "Camera and composition: neat stacks of wooden battens and gypsum boards leaning against a wall in an empty room. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "석고보드로 마감된 매끈한 새 천장",
+      "scene": "a smooth new gypsum board ceiling with recessed light holes, before wallpaper, in a bright empty room.",
+      "prompt": "Camera and composition: a smooth new gypsum board ceiling with recessed light holes, before wallpaper, in a bright empty room. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

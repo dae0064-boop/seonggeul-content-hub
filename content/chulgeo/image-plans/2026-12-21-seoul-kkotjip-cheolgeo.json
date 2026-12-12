@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-21-seoul-kkotjip-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "다 비워 낸 작은 꽃가게 매장 (대표사진)",
+      "scene": "a small street-level flower shop interior after demolition, bare walls and a clean concrete floor, large front window.",
+      "shot": "empty",
+      "prompt": "Camera and composition: a small street-level flower shop interior after demolition, bare walls and a clean concrete floor, large front window. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "계약 끝난 꽃집\n비울 것 정리",
+        "look": "frame",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "유리 냉장 쇼케이스와 나무 작업대가 놓인 매장",
+      "scene": "a flower shop with a glass refrigerated display case and a wooden work counter, buckets on the floor.",
+      "prompt": "Camera and composition: a flower shop with a glass refrigerated display case and a wooden work counter, buckets on the floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "벽에 붙여 짜 넣은 꽃 보관용 냉장고",
+      "scene": "a built-in walk-in style flower refrigerator fitted into the wall of a small shop, doors open and empty.",
+      "prompt": "Camera and composition: a built-in walk-in style flower refrigerator fitted into the wall of a small shop, doors open and empty. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "물 자국이 남은 꽃가게 바닥과 배수구",
+      "scene": "a tiled shop floor with water stains and a small floor drain near a work counter.",
+      "prompt": "Camera and composition: a tiled shop floor with water stains and a small floor drain near a work counter. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "꽃집 원상복구 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "꽃집 원상복구 확인",
+        "items": [
+          "계약서 특약 문구",
+          "입점 때 사진",
+          "쇼케이스 처분",
+          "간판 처리"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "벽면에 층층이 달린 나무 진열 선반",
+      "scene": "wooden display shelves mounted in rows on one wall of a narrow shop.",
+      "prompt": "Camera and composition: wooden display shelves mounted in rows on one wall of a narrow shop. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거 후 쓸어 둔 상가 바닥과 모아 둔 마대",
+      "scene": "a swept commercial floor with a few tied debris sacks gathered near the door.",
+      "prompt": "Camera and composition: a swept commercial floor with a few tied debris sacks gathered near the door. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "셔터를 반쯤 내린 빈 꽃가게 입구",
+      "scene": "the entrance of an empty small shop with the rolling shutter half lowered, seen from the sidewalk.",
+      "prompt": "Camera and composition: the entrance of an empty small shop with the rolling shutter half lowered, seen from the sidewalk. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

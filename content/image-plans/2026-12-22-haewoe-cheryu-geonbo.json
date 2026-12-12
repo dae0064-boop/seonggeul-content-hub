@@ -1,0 +1,104 @@
+{
+ "slug": "2026-12-22-haewoe-cheryu-geonbo",
+ "title": "해외 체류 건강보험료, 유학·장기 출국이면 면제될까요 (3개월 이상)",
+ "source": "12/22(화) 12:20 제도 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "출국 전날 거실에서 여권과 서류를 챙기며 설명하는 50대 여성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a Korean living room the day before a long trip abroad, a packed suitcase nearby. The hands of a Korean woman in her 50s placing a closed passport with a plain cover on top of blank documents, one hand open as if explaining. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "해외 체류 건강보험료\n면제될까?"
+   },
+   "anchor": "passport"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "해외 체류 건강보험료 기준을 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "해외 체류 건강보험료",
+    "items": [
+     [
+      "3개월",
+      "면제 체류 기간",
+      "국외 체류"
+     ],
+     [
+      "1개월",
+      "업무로 체류",
+      "공단 인정 시"
+     ],
+     [
+      "다음 달",
+      "적용 시작",
+      "출국한 달 다음"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "공항 출국장에서 캐리어를 끌고 가는 20대 학생과 손을 흔드는 엄마",
+   "prompt": "Camera and composition: wide shot in an airport departure hall. A Korean student in their 20s pulling a suitcase toward the gate while the mother waves goodbye with a warm smile. Background: a bright Korean airport departure hall with blank signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an airport departure hall",
+   "bg": "a bright Korean airport departure hall with blank signs",
+   "anchor": "suitcase"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "해외 체류 건강보험료 처리 순서를 메모처럼 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "해외 체류 건강보험료 순서",
+    "sub": "출국 전에 보기",
+    "items": [
+     "3개월 이상 체류인지 확인",
+     "직장가입자는 본인 보험료 면제",
+     "국내 피부양자가 없을 때만",
+     "지역가입자는 그 사람 몫을 뺌"
+    ],
+    "ask": "아이만 나가면 줄어요?"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 달력에 출국일과 귀국일을 표시하는 손",
+   "prompt": "Camera and composition: close-up of hands at a wall calendar. A hand drawing simple circle marks with a pen on a blank wall calendar with no numbers. Background: a living room wall in soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a wall calendar",
+   "bg": "a living room wall in soft daylight",
+   "anchor": "wall calendar"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "귀국 뒤 집 식탁에서 가족과 웃으며 이야기하는 20대 학생",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean student in their 20s back home, laughing and talking with parents around the dining table, a suitcase in the corner. Background: a warm Korean home dining room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm Korean home dining room in winter",
+   "anchor": "dining table"
+  }
+ ]
+}

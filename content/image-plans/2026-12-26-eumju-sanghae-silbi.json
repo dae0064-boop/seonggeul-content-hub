@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-26-eumju-sanghae-silbi",
+  "title": "송년회 뒤 빙판에서 넘어진 밤, 음주 상해 실비는 어떻게 될까",
+  "source": "12/26(토) 21:00 시즌 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 조명이 켜진 집 거실에서 손목에 붕대를 감고 머쓱하게 웃으며 설명하는 30대 남성 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room at night. A Korean man in his 30s with a light bandage on one wrist, smiling a little awkwardly and explaining, his face clearly visible. Key object: bandaged wrist. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "teal",
+      "thumb_person": "30대 남성과 60대 아버지",
+      "thumb_place": "주제",
+      "thumb_light": "저녁 조명",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "음주 상해 실비\n안 될까?"
+      },
+      "anchor": "bandaged wrist"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "음주 상해 실비 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "음주 상해 실비 조문",
+        "items": [
+          [
+            "659조",
+            "고의 사고",
+            "보험자 면책"
+          ],
+          [
+            "732조의2",
+            "중대한 과실",
+            "책임 못 면함"
+          ],
+          [
+            "53조",
+            "건강보험",
+            "급여 제한 조건"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정형외과 접수대에서 직원과 이야기하며 진료비 영수증을 받는 30대 남성",
+      "prompt": "Camera and composition: medium shot at a clinic reception. A Korean man in his 30s with a wrist splint talking with a staff member and receiving a receipt at an orthopedic clinic reception. Key object: wrist splint. Background: a bright orthopedic clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a clinic reception",
+      "bg": "a bright orthopedic clinic reception",
+      "anchor": "wrist splint"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "밤 응급실 접수 창구 앞에서 보호자와 함께 서류를 쓰는 30대 남성",
+      "prompt": "Camera and composition: medium shot at an emergency room reception. A Korean man in his 30s filling out a blank form at an emergency room reception window with a friend standing beside him. Key object: emergency room reception window. Background: a calm hospital emergency room entrance at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at an emergency room reception",
+      "bg": "a calm hospital emergency room entrance at night",
+      "anchor": "emergency room reception window"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 테이블 위에 보험 증권과 깁스 진료 영수증을 펼쳐 놓고 형광펜으로 표시하는 손",
+      "prompt": "Camera and composition: close-up from above on a coffee table. A hand marking a blank insurance policy and a blank clinic receipt with a highlighter on a coffee table. Key object: highlighter on blank documents. Background: a living room coffee table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up from above on a coffee table",
+      "bg": "a living room coffee table",
+      "anchor": "highlighter on blank documents"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "눈 내린 다음 날 아침 미끄럼 방지 신발을 신고 조심스럽게 걷는 30대 남녀",
+      "prompt": "Camera and composition: medium shot on a snowy sidewalk. A Korean man and woman in their 30s walking carefully side by side on a snow-covered sidewalk in winter boots. Key object: winter boots on snow. Background: a residential street the morning after snowfall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot on a snowy sidewalk",
+      "bg": "a residential street the morning after snowfall",
+      "anchor": "winter boots on snow"
+    }
+  ]
+}

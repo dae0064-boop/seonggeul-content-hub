@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-24-ingjihwaldonghyeong-bangmunyoyang",
+  "title": "치매 진단받은 엄마가 종일 TV만 보신다면, 인지활동형 방문요양",
+  "source": "12/24(목) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "밝은 거실 식탁에서 70대 엄마와 40대 딸이 색칠 공부 책을 펴 놓고 웃는 모습 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright Korean apartment living room with a dining table by the window. A Korean daughter in her 40s and her mother in her 70s sitting at the dining table with an open coloring book and colored pencils, both smiling. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "wide",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "navy",
+      "thumb_person": "40대 딸",
+      "thumb_place": "주제",
+      "thumb_light": "아침 햇살",
+      "thumb_mood": "반가움",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "navy",
+        "font": "ptd",
+        "title": "인지활동형 방문요양\n뭐가 다를까?"
+      },
+      "anchor": "coloring book"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "인지활동형 방문요양이 무엇인지 묻는 첫머리 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "인지활동형",
+        "title": "치매 부모님\n뭐가 달라?",
+        "ask": "밥만 챙겨 줘?"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "동네 주민센터 상담 창구 앞 의자에 앉아 안내문을 보는 50대 아들",
+      "prompt": "Camera and composition: medium shot in a community service center. A Korean man in his 50s sitting on a chair near a consultation counter, reading a blank leaflet calmly. Background: a clean neighborhood community service center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a community service center",
+      "bg": "a clean neighborhood community service center",
+      "anchor": "consultation counter"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "요양보호사가 70대 아버지와 식탁에 마주 앉아 사진첩을 함께 넘기는 모습",
+      "prompt": "Camera and composition: medium shot at a dining table. A Korean care worker and a Korean father in his 70s sitting face to face at a table, turning the pages of a photo album together and smiling. Background: a cozy apartment dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a dining table",
+      "bg": "a cozy apartment dining room",
+      "anchor": "photo album"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "인지활동형 방문요양에서 가족이 미리 확인할 것을 정리한 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "신청 전 확인",
+        "items": [
+          "치매가 확인된 분",
+          "치매 확인 서류",
+          "치매전문요양보호사",
+          "하루에는 한 번만"
+        ],
+        "ask": "우리 부모님도 될까?"
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "겨울 오후 거실에서 70대 엄마가 손뜨개를 하며 40대 딸과 웃는 모습",
+      "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 70s knitting with yarn on the sofa and laughing with her daughter in her 40s. Background: a warm living room on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a living room",
+      "bg": "a warm living room on a winter afternoon",
+      "anchor": "yarn"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-27-siheung-bang-hwakjang",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "방과 발코니 사이 창호를 반쯤 걷어 낸 모습 (대표사진)",
+      "scene": "a small apartment room where the window frame between the room and the balcony is half removed, the balcony visible beyond.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a small apartment room where the window frame between the room and the balcony is half removed, the balcony visible beyond. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "창만 vs 벽까지\n방 확장 철거",
+        "look": "frame",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "아침 햇빛이 드는 작은 방과 발코니 창",
+      "scene": "a small empty bedroom with a balcony window, morning sunlight on the floor.",
+      "prompt": "Camera and composition: a small empty bedroom with a balcony window, morning sunlight on the floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "창틀을 떼어 낸 방과 발코니 경계",
+      "scene": "the opening between a room and a balcony after the sliding window frame was taken out, a low wall left below.",
+      "prompt": "Camera and composition: the opening between a room and a balcony after the sliding window frame was taken out, a low wall left below. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "창 아래 낮은 벽을 걷어 낸 자리",
+      "scene": "the floor line where a low wall under a window was removed, joining a room and a balcony.",
+      "prompt": "Camera and composition: the floor line where a low wall under a window was removed, joining a room and a balcony. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "창만 철거와 벽까지 철거 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "창만 vs 벽까지",
+        "items": [
+          [
+            "창만 철거",
+            "벽까지 철거"
+          ],
+          [
+            "턱이 남음",
+            "한 공간처럼"
+          ],
+          [
+            "작업 짧은 편",
+            "작업 늘어남"
+          ],
+          [
+            "폐기물 적음",
+            "폐기물 많음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "확장한 자리 바닥에 드러난 콘크리트",
+      "scene": "bare concrete floor exposed in a former balcony area joined to a room.",
+      "prompt": "Camera and composition: bare concrete floor exposed in a former balcony area joined to a room. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "마대와 해체한 창틀을 모아 둔 아파트 현관 앞",
+      "scene": "tied debris sacks and removed window frames gathered by an apartment front door.",
+      "prompt": "Camera and composition: tied debris sacks and removed window frames gathered by an apartment front door. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "넓어진 방 안쪽에서 본 발코니 쪽 창",
+      "scene": "view from inside a widened room toward the balcony windows, walls bare and unfinished.",
+      "prompt": "Camera and composition: view from inside a widened room toward the balcony windows, walls bare and unfinished. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

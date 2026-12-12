@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-27-dongchang-silbi",
+ "title": "퇴근길 발가락이 붉게 붓고 가렵다면, 동창 실비 청구 전에 볼 것",
+ "source": "12/27(일) 19:00 흔한실비 홈판형 (동창 T69.1 — 한랭질환, 피부과 통원) — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 지하철 칸 전체 풍경 속 손잡이를 잡고 선 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: inside a city bus or subway car by the window. A small Korean man in his 40s in a winter coat standing and holding a hand strap, the whole calm evening subway car visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "brick",
+   "thumb_person": "40대 남성",
+   "thumb_place": "버스·지하철",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "동창 실비\n이것도 될까?"
+   },
+   "anchor": "hand strap"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "동창 실비 청구 전 스스로 확인하는 셀프 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "동창 실비 셀프 체크",
+    "items": [
+     "피부과 진료비 영수증",
+     "약국 영수증",
+     "공제 금액보다 많은지"
+    ],
+    "result": "아래 체크리스트를 보세요 👇"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동네 피부과 진료실에서 의사가 30대 여성의 발을 살펴보는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean dermatologist calmly looking at the foot of a Korean woman in her 30s seated on an exam chair. Background: a bright neighborhood dermatology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright neighborhood dermatology clinic room",
+   "anchor": "dermatologist"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁 위 약국 봉투와 진료비 영수증을 정리하는 손",
+   "prompt": "Camera and composition: close-up of hands on a table. Hands arranging a blank pharmacy paper bag and blank receipts on a dining table. Background: a tidy home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a table",
+   "bg": "a tidy home dining table",
+   "anchor": "pharmacy paper bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "현관에서 두툼한 양말과 방한 부츠를 신는 40대 남성",
+   "prompt": "Camera and composition: medium shot at an entrance. A Korean man in his 40s putting on thick wool socks and warm winter boots at the apartment entrance. Background: a tidy apartment entrance in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an entrance",
+   "bg": "a tidy apartment entrance in winter",
+   "anchor": "thick wool socks"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실 소파에서 담요를 덮고 따뜻한 차를 마시며 웃는 30대 여성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 30s smiling under a blanket on the sofa holding a warm cup of tea. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "warm cup of tea"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-27-anyang-dongmulbyeongwon",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "흐린 날 빈 진료실 바닥에 놓인 철거 공구 (대표사진)",
+      "scene": "demolition tools resting on the floor of an emptied small clinic exam room with bare walls.",
+      "shot": "tools",
+      "prompt": "Camera and composition: demolition tools resting on the floor of an emptied small clinic exam room with bare walls. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "진료실·입원장\n3곳 순서",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "장비가 빠진 동물병원 대기 공간",
+      "scene": "an empty waiting area of a small clinic with equipment removed, plain chairs gone, bare floor.",
+      "prompt": "Camera and composition: an empty waiting area of a small clinic with equipment removed, plain chairs gone, bare floor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "진료대가 빠진 작은 진료실",
+      "scene": "a small exam room with the exam table removed, a built-in cabinet and a sink still on the wall.",
+      "prompt": "Camera and composition: a small exam room with the exam table removed, a built-in cabinet and a sink still on the wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽 쪽에 고정된 철제 입원장",
+      "scene": "stainless steel kennel cages fixed along a wall in a small back room, empty and clean.",
+      "prompt": "Camera and composition: stainless steel kennel cages fixed along a wall in a small back room, empty and clean. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "동물병원 공간별 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "공간별 철거 순서",
+        "items": [
+          "장비·약품 비우기",
+          "진료실 수납장",
+          "입원장 해체",
+          "처치실·접수대",
+          "바닥·간판 정리"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "칸막이를 걷어 낸 넓은 병원 내부",
+      "scene": "a wide open clinic interior after partition walls were removed, concrete floor exposed.",
+      "prompt": "Camera and composition: a wide open clinic interior after partition walls were removed, concrete floor exposed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "해체한 수납장과 마대를 모아 둔 상가 복도",
+      "scene": "dismantled cabinet panels and tied debris sacks gathered in a commercial building corridor.",
+      "prompt": "Camera and composition: dismantled cabinet panels and tied debris sacks gathered in a commercial building corridor. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 동물병원 매장 입구",
+      "scene": "the glass entrance of an emptied small clinic store seen from inside, floor swept clean.",
+      "prompt": "Camera and composition: the glass entrance of an emptied small clinic store seen from inside, floor swept clean. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

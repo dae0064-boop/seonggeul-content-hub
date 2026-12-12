@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-21-kijeukape-sago",
+ "title": "겨울방학 첫 주 트램펄린에서 삐끗한 아이, 키즈카페 사고 병원비는 누가 낼까",
+ "source": "12/21(월) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "키즈카페 트램펄린 앞에서 아이를 살핀 뒤 안심한 표정의 30대 엄마 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright indoor kids cafe with a colorful trampoline area. A Korean mother in her 30s in a casual knit sweater, a colorful trampoline and soft play mats softly blurred behind her. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "teal",
+   "thumb_person": "30대 엄마",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "키즈카페 사고\n병원비는 누가?"
+   },
+   "anchor": "trampoline"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "키즈카페 사고 뒤 누구에게 물어야 하는지 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "키즈카페 사고",
+    "title": "놀다 다친 날\n누가 내요?",
+    "ask": "가게에 말해도 돼?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과 진료실에서 아이 발목 엑스레이를 보며 설명하는 의사와 엄마",
+   "prompt": "Camera and composition: medium shot in a clinic consultation room. A Korean orthopedic doctor in his 40s pointing at a blank light box with a child's ankle x-ray film while a Korean mother in her 30s listens, her young child sitting on her lap. Background: a clean neighborhood orthopedic clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic consultation room",
+   "bg": "a clean neighborhood orthopedic clinic consultation room",
+   "anchor": "x-ray film"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "키즈카페 사고 뒤 챙길 것을 정리한 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "키즈카페 사고 체크",
+    "ask": "뭘 챙겨 둬요?",
+    "items": [
+     "직원에게 알리기",
+     "다친 자리 사진",
+     "진료비 영수증"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 거실 소파에서 발목에 반깁스를 한 아이와 함께 그림책을 읽는 엄마",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean child around six with a white ankle splint resting on a cushion, reading a picture book with a smiling Korean mother in her 30s. Background: a cozy Korean apartment living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy Korean apartment living room in winter",
+   "anchor": "ankle splint"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 오후 동네 공원을 손잡고 천천히 걷는 엄마와 아이",
+   "prompt": "Camera and composition: medium wide shot on a park path. A Korean mother in her 30s and her young child walking slowly hand in hand on a park path, the child wearing warm winter boots and a padded coat. Background: a quiet winter neighborhood park with bare trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium wide shot on a park path",
+   "bg": "a quiet winter neighborhood park with bare trees",
+   "anchor": "winter boots"
+  }
+ ]
+}

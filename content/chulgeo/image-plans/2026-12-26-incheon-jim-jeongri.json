@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-26-incheon-jim-jeongri",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "짐이 반쯤 빠진 거실에 상자와 가구가 남은 모습 (대표사진)",
+      "scene": "an apartment living room half emptied, a few moving boxes and furniture pieces left, some wall finish starting to come off.",
+      "shot": "midway",
+      "prompt": "Camera and composition: an apartment living room half emptied, a few moving boxes and furniture pieces left, some wall finish starting to come off. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "철거 전날 밤\n짐 정리 순서"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "색 테이프로 표시한 상자와 가구",
+      "scene": "moving boxes and furniture marked with plain colored tape in an apartment room.",
+      "prompt": "Camera and composition: moving boxes and furniture marked with plain colored tape in an apartment room. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "베란다 한쪽에 모아 둔 버릴 짐",
+      "scene": "old items to be thrown away gathered in one corner of an apartment balcony.",
+      "prompt": "Camera and composition: old items to be thrown away gathered in one corner of an apartment balcony. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "문을 열어 둔 텅 빈 붙박이장 안쪽",
+      "scene": "an empty built-in wardrobe with its doors open in a bedroom.",
+      "prompt": "Camera and composition: an empty built-in wardrobe with its doors open in a bedroom. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "남길 조명에 붙여 둔 표시 테이프",
+      "scene": "a ceiling light fixture with a plain marking tape attached, in an emptying room.",
+      "prompt": "Camera and composition: a ceiling light fixture with a plain marking tape attached, in an emptying room. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "철거 전 짐 정리 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "철거 전 짐 정리",
+        "items": [
+          "세 갈래로 나누기",
+          "버릴 짐 한곳에",
+          "장 안쪽 비우기",
+          "남길 것 표시"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "비워진 방에서 벽 마감을 걷기 시작한 모습",
+      "scene": "an emptied apartment room where the wall finish has just started to be stripped.",
+      "prompt": "Camera and composition: an emptied apartment room where the wall finish has just started to be stripped. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "짐이 모두 빠지고 철거를 기다리는 빈 거실",
+      "scene": "an empty apartment living room waiting for demolition, soft overcast light from the window.",
+      "prompt": "Camera and composition: an empty apartment living room waiting for demolition, soft overcast light from the window. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-26-janggiyoyang-daerisincheong",
+  "title": "멀리 사는 엄마 대신 서류를 낸다면, 장기요양 대리신청 이렇게 해요",
+  "source": "12/26(토) 16:20 돌봄 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 조명이 켜진 거실에서 휴대폰 영상통화로 어머니와 이야기하며 고개를 끄덕이는 40대 아들 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean man in his 40s sitting on a sofa holding a smartphone for a video call, nodding gently, his face clearly visible. Key object: smartphone video call. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "brick",
+      "thumb_person": "40대 아들",
+      "thumb_place": "거실",
+      "thumb_light": "저녁 조명",
+      "thumb_mood": "끄덕",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "brick",
+        "font": "jua",
+        "title": "장기요양 대리신청\n자녀가 해도?"
+      },
+      "anchor": "smartphone video call"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "장기요양 대리신청 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "장기요양 대리신청",
+        "sub": "자녀가 대신 낼 때",
+        "items": [
+          "대리인 신분증",
+          "신청서 접수",
+          "의사소견서",
+          "방문조사"
+        ],
+        "memo": "우편·팩스도 돼요",
+        "hl": 1
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "국민건강보험공단 지사 창구에서 신분증과 신청서를 함께 내미는 40대 아들",
+      "prompt": "Camera and composition: medium shot at a service counter. A Korean man in his 40s handing an ID card and a blank application form to a staff member at a public health insurance branch counter. Key object: ID card and blank application form. Background: a clean public office service counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a service counter",
+      "bg": "a clean public office service counter",
+      "anchor": "ID card and blank application form"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "동네 의원 진료실에서 의사와 이야기하는 70대 어머니 곁에 앉은 40대 아들",
+      "prompt": "Camera and composition: medium shot in a clinic consultation room. A Korean woman in her 70s talking with a doctor while her son in his 40s sits beside her listening. Key object: doctor consultation desk. Background: a neighborhood clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a clinic consultation room",
+      "bg": "a neighborhood clinic consultation room",
+      "anchor": "doctor consultation desk"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 소파에서 공단 직원의 질문에 답하는 70대 어머니 옆에 앉아 메모하는 40대 아들",
+      "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 70s answering questions from a visiting staff member holding a blank clipboard while her son in his 40s takes notes beside her. Key object: blank clipboard. Background: a warm apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a living room",
+      "bg": "a warm apartment living room",
+      "anchor": "blank clipboard"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "겨울 저녁 부엌 식탁에서 어머니와 아들이 따뜻한 차를 마시며 웃는 모습",
+      "prompt": "Camera and composition: medium shot at a kitchen table. A Korean mother in her 70s and her son in his 40s sharing warm mugs of tea and smiling at the kitchen table. Key object: warm mugs of tea. Background: a cozy kitchen on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a kitchen table",
+      "bg": "a cozy kitchen on a winter evening",
+      "anchor": "warm mugs of tea"
+    }
+  ]
+}

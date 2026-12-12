@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-22-seoul-yogawon-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "바닥재를 걷어 낸 수련실 바닥 (대표사진)",
+      "scene": "high-angle view of a yoga studio floor in a Seoul shop unit where the cushioned flooring has been peeled away, showing bare concrete and old glue marks.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of a yoga studio floor in a Seoul shop unit where the cushioned flooring has been peeled away, showing bare concrete and old glue marks. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "계약 끝나는\n요가원 정리"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "탁자 위에 펼쳐 둔 계약 서류와 평면도",
+      "scene": "lease papers and a simple floor plan spread on a small table in an empty studio, blank pages.",
+      "prompt": "Camera and composition: lease papers and a simple floor plan spread on a small table in an empty studio, blank pages. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "쿠션 바닥재 끝을 들어 아래층을 보는 모습",
+      "scene": "a gloved hand lifting the corner of a cushioned studio floor to show the tile layer underneath.",
+      "prompt": "Camera and composition: a gloved hand lifting the corner of a cushioned studio floor to show the tile layer underneath. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "한쪽 벽을 가득 채운 대형 거울",
+      "scene": "a large mirror wall covering one side of an empty yoga studio, wooden floor in front.",
+      "prompt": "Camera and composition: a large mirror wall covering one side of an empty yoga studio, wooden floor in front. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "요가원 원상복구 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "요가원 원상복구 순서",
+        "items": [
+          "거울·전기 설비 떼기",
+          "칸막이·사물함 철거",
+          "벽 방음재 걷기",
+          "바닥재 걷기"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "빈 수련실 천장 조명 자리를 올려다보는 각도",
+      "scene": "looking up at an empty studio ceiling with removed light fixtures and dangling capped wires.",
+      "prompt": "Camera and composition: looking up at an empty studio ceiling with removed light fixtures and dangling capped wires. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "복도에 깔린 보양재 위로 옮기는 자재",
+      "scene": "materials carried over protective sheets laid along a commercial building corridor.",
+      "prompt": "Camera and composition: materials carried over protective sheets laid along a commercial building corridor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "원상복구를 마치고 비워진 상가 내부",
+      "scene": "a cleared empty commercial unit with bare walls and swept floor, wide view from the entrance.",
+      "prompt": "Camera and composition: a cleared empty commercial unit with bare walls and swept floor, wide view from the entrance. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

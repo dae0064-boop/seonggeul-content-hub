@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-27-jaegageubyeo-hando-chogwa",
+  "title": "방문요양 시간을 늘렸더니 청구서가 달라졌다면, 재가급여 한도 초과부터 봐요",
+  "source": "12/27(일) 16:20 돌봄 홈판형 (재가급여 월 한도액·초과분 본인 부담, 2027 한도 인상) — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "아침 햇살이 드는 현관에서 요양보호사와 인사하며 고개를 끄덕이는 50대 딸 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an apartment front door entrance. A Korean daughter in her 50s nodding warmly while greeting a Korean care worker in her 50s at the apartment entrance. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "duo",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "forest",
+      "thumb_person": "50대 딸과 80대 어머니",
+      "thumb_place": "현관",
+      "thumb_light": "아침 햇살",
+      "thumb_mood": "끄덕",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "forest",
+        "font": "jua",
+        "title": "재가급여 한도\n넘으면 어떻게?"
+      },
+      "anchor": "care worker"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "재가급여 한도 초과를 막는 확인 순서 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "한도 넘기 전 확인",
+        "sub": "재가급여 한도 초과",
+        "items": [
+          "월 한도액 적어 두기",
+          "남은 한도 물어보기",
+          "새 한도로 다시 맞추기"
+        ],
+        "memo": "넘긴 몫은 이용자가 전부",
+        "hl": 1
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "거실 식탁에서 요양보호사와 딸이 이번 달 방문 일정표를 함께 보는 모습",
+      "prompt": "Camera and composition: medium shot at a dining table. A Korean care worker and a Korean daughter in her 50s looking at a blank monthly visit schedule sheet together at a dining table. Background: a warm home dining room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a dining table",
+      "bg": "a warm home dining room in daylight",
+      "anchor": "blank monthly visit schedule sheet"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "냉장고 문에 붙여 둔 방문요양 일정 달력을 가까이서 본 모습",
+      "prompt": "Camera and composition: close-up of a fridge door. A blank wall calendar with a few colored dot stickers attached to a refrigerator door with magnets, no people. Background: a clean home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of a fridge door",
+      "bg": "a clean home kitchen",
+      "anchor": "refrigerator door"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아침 햇살 드는 거실에서 어머니와 딸이 차를 마시며 달력을 보는 모습",
+      "prompt": "Camera and composition: medium shot in a living room. A Korean mother in her 80s and her daughter in her 50s drinking tea together and looking at a blank desk calendar. Background: a living room with warm morning sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a living room",
+      "bg": "a living room with warm morning sunlight",
+      "anchor": "desk calendar"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "현관 앞에서 요양보호사를 배웅하며 손을 흔드는 80대 어머니와 딸",
+      "prompt": "Camera and composition: medium shot at an apartment entrance. A Korean mother in her 80s and her daughter waving goodbye to a care worker at the apartment front door. Background: a tidy apartment entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at an apartment entrance",
+      "bg": "a tidy apartment entrance",
+      "anchor": "waving goodbye"
+    }
+  ]
+}

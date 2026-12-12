@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-26-incheon-banjiha-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "벽지를 반쯤 걷어 낸 반지하 방 (대표사진)",
+      "scene": "a semi-basement room with old wallpaper half peeled off the walls, a small high window above.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a semi-basement room with old wallpaper half peeled off the walls, a small high window above. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "눅눅한 반지하\n어디까지 철거",
+        "look": "frame",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "높은 곳에 작은 창이 난 빌라 반지하 방",
+      "scene": "a Korean villa semi-basement room with a small window placed high on the wall.",
+      "prompt": "Camera and composition: a Korean villa semi-basement room with a small window placed high on the wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "아랫부분에 얼룩이 번진 반지하 벽지",
+      "scene": "close view of stained wallpaper near the bottom of a semi-basement wall.",
+      "prompt": "Camera and composition: close view of stained wallpaper near the bottom of a semi-basement wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "마감을 걷어 내 드러난 반지하 시멘트 벽 아랫부분",
+      "scene": "the lower part of a bare cement wall in a semi-basement after the finish was removed.",
+      "prompt": "Camera and composition: the lower part of a bare cement wall in a semi-basement after the finish was removed. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "반지하로 내려가는 좁은 빌라 계단",
+      "scene": "a narrow villa staircase leading down to a semi-basement door, protective sheet on the steps.",
+      "prompt": "Camera and composition: a narrow villa staircase leading down to a semi-basement door, protective sheet on the steps. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "인천 반지하 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "반지하 철거 확인",
+        "items": [
+          "젖은 벽지 범위",
+          "장판 밑 물기",
+          "창틀 아래 얼룩",
+          "계단 폭과 반출"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "바닥 마감을 걷어 낸 반지하 거실",
+      "scene": "a semi-basement living room with the floor covering removed, bare cement floor.",
+      "prompt": "Camera and composition: a semi-basement living room with the floor covering removed, bare cement floor. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 반지하 방에 들어오는 아침 햇빛",
+      "scene": "an emptied semi-basement room with morning sunlight coming through a small high window.",
+      "prompt": "Camera and composition: an emptied semi-basement room with morning sunlight coming through a small high window. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-26-boiler-baegwan-nusu",
+  "title": "보일러 배관 누수로 아랫집 천장까지 젖었다면, 이 순서로 챙겨요",
+  "source": "12/26(토) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "보일러실 앞에서 물이 고인 바닥을 내려다보며 이야기하는 40대 부부 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a small apartment boiler room next to the veranda with a little water puddle on the tiled floor. A Korean couple in their 40s standing in front of a wall-mounted home boiler, looking down at a small puddle of water under the boiler pipes and talking to each other. Key object: wall-mounted home boiler. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "duo",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "cobalt",
+      "thumb_person": "40대 남성",
+      "thumb_place": "주제",
+      "thumb_light": "아침 햇살",
+      "thumb_mood": "놀람",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "cobalt",
+        "font": "jua",
+        "title": "보일러 배관 누수\n아랫집까지?"
+      },
+      "anchor": "wall-mounted home boiler"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "보일러 배관 누수 첫머리 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "배관 누수",
+        "title": "물 샌 날\n뭐부터 해?",
+        "ask": "수리부터 불러?"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "아파트 아랫집 거실에서 관리사무소 직원과 이웃이 천장 얼룩을 함께 올려다보는 모습",
+      "prompt": "Camera and composition: medium shot looking up in a living room. A Korean apartment maintenance staff member in a work vest and a neighbor in her 50s looking up together at a yellowish water stain on the living room ceiling. Key object: water stain on the ceiling. Background: a tidy apartment living room with a ceiling light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot looking up in a living room",
+      "bg": "a tidy apartment living room with a ceiling light",
+      "anchor": "water stain on the ceiling"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "식탁 위에 보험 증권 서류와 휴대폰을 놓고 특약 목록을 손가락으로 짚어 보는 모습",
+      "prompt": "Camera and composition: close-up from above on a dining table. A hand pointing with one finger at a blank insurance policy document next to a smartphone, a pen and a small notepad. Key object: blank insurance policy document. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up from above on a dining table",
+      "bg": "a light wooden dining table",
+      "anchor": "blank insurance policy document"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 소파에 앉아 휴대폰으로 보험 사고 접수 화면을 보며 메모하는 40대 남성",
+      "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 40s sitting on a living room sofa holding a smartphone and writing a short memo in a small notebook. Key object: smartphone and small notebook. Background: a calm apartment living room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot on a sofa",
+      "bg": "a calm apartment living room in the morning",
+      "anchor": "smartphone and small notebook"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "수리를 마친 보일러 배관에 보온재를 감싸고 웃으며 확인하는 40대 부부",
+      "prompt": "Camera and composition: medium shot in a boiler room. A Korean couple in their 40s smiling and checking boiler pipes newly wrapped in grey foam pipe insulation. Key object: foam pipe insulation. Background: a clean small apartment boiler room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a boiler room",
+      "bg": "a clean small apartment boiler room",
+      "anchor": "foam pipe insulation"
+    }
+  ]
+}

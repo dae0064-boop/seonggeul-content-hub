@@ -1,0 +1,103 @@
+{
+  "slug": "2026-12-27-silbi-jigeup-gigan",
+  "title": "실비 청구하고 일주일째 소식이 없다면, 실비 지급 기간부터 봐요",
+  "source": "12/27(일) 11:20 흔한실비 홈판형 (청구 뒤 지급 기간) — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 거실 소파에 앉아 휴대폰 알림을 확인하며 미소 짓는 30대 여성 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean woman in her 30s sitting on a living room sofa, looking at her smartphone with a gentle relieved smile. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "rose",
+      "thumb_person": "30대 여성",
+      "thumb_place": "거실",
+      "thumb_light": "저녁 조명",
+      "thumb_mood": "휴대폰",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "rose",
+        "font": "jua",
+        "title": "실비 지급 기간\n언제 들어와요?"
+      },
+      "anchor": "smartphone"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "실비 지급 기간이 늦어질 때 확인할 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "늦어질 때 확인 순서",
+        "sub": "실비 지급 기간",
+        "items": [
+          "앱에서 청구 상태 보기",
+          "서류 보완 알림 확인",
+          "세부내역서 냈는지 보기",
+          "지급예정일 묻기"
+        ],
+        "memo": "같은 청구는 다시 넣지 않기",
+        "hl": 1
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "식탁 위에 진료비 영수증과 진료비 세부내역서를 날짜별로 나눠 놓고 정리하는 손",
+      "prompt": "Camera and composition: close-up of hands on a table. Hands sorting medical receipts and itemized bills into small piles by date on a dining table. Background: a tidy home dining table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands on a table",
+      "bg": "a tidy home dining table in daylight",
+      "anchor": "medical receipts"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "보험금 지급이 늦어지는 두 가지를 견준 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "늦어지는 두 가지",
+        "ask": "왜 안 들어와요?",
+        "heads": [
+          "서류 보완",
+          "확인 절차"
+        ],
+        "items": [
+          [
+            "세부내역서 다시",
+            "병원에 진료 기록"
+          ],
+          [
+            "알림부터 확인",
+            "지급예정일 안내"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "겨울 오후 동네 약국 앞 벤치에 앉아 휴대폰으로 입금 문자를 확인하는 60대 남성",
+      "prompt": "Camera and composition: medium shot outdoors. A Korean man in his 60s sitting on a bench in front of a neighborhood pharmacy, checking a text message on his phone with a calm smile. Background: a quiet neighborhood street on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot outdoors",
+      "bg": "a quiet neighborhood street on a winter afternoon",
+      "anchor": "neighborhood pharmacy"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "실비 지급 기간을 줄이는 청구 서류 준비 장면을 담은 거실 탁자 위 서류철과 휴대폰",
+      "prompt": "Camera and composition: close-up of a coffee table. A neat document binder and a smartphone placed side by side on a living room coffee table, no people. Background: a calm living room in soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of a coffee table",
+      "bg": "a calm living room in soft daylight",
+      "anchor": "document binder"
+    }
+  ]
+}
