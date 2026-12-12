@@ -26,6 +26,8 @@ const COLS = [['bill', '보험금·실비', '청구 서류·기한 정리'], ['c
 const X = k => 486 + k * 186;
 
 // 오른쪽 장식: 가는 선으로 그린 해(원 + 빛살) — 이름의 '싱글벙글'을 은은하게
+// 아래 문구 (2026-12-13 사용자 "이 부분이 너무 유치해" → 낱말 줄 빼고 한 줄만, 고딕 가는 글씨)
+const SUB = A('--sub', '꼭 필요한 생활 정보를, 정확하게 정리합니다');
 const SX = 1640, SY = 250;
 const rays = Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, r1 = 132, r2 = i % 2 ? 158 : 176; return `<path d="M${(SX + r1 * Math.cos(a)).toFixed(1)} ${(SY + r1 * Math.sin(a)).toFixed(1)}L${(SX + r2 * Math.cos(a)).toFixed(1)} ${(SY + r2 * Math.sin(a)).toFixed(1)}"/>`; }).join('');
 const deco = `<svg class="deco" width="1920" height="${H}"><g fill="none" stroke="${C.acc}" stroke-linecap="round">
@@ -49,7 +51,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 .eng{position:absolute;left:500px;top:120px;font-family:PO;font-size:17px;letter-spacing:7px;color:${C.acc}}
 .ttl{position:absolute;left:494px;top:158px;font-family:SR;font-size:118px;line-height:1;letter-spacing:10px;color:${C.ink}}
 .bar{position:absolute;left:502px;top:318px;width:56px;height:2px;background:${C.acc}}
-.sub{position:absolute;left:500px;top:344px;font-family:GB;font-size:30px;letter-spacing:1px;color:${C.sub}}
+.sub{position:absolute;left:502px;top:346px;font-family:PM;font-size:24px;letter-spacing:3px;color:${C.sub}}
 .words{position:absolute;left:502px;top:404px;font-family:PM;font-size:17px;letter-spacing:4px;color:${C.mute}}
 .col{position:absolute;top:${321 + D}px;width:170px;height:279px}
 .card{position:absolute;left:4px;right:4px;top:22px;height:232px;border-radius:6px;background:${C.card};text-align:center;padding-top:30px;box-shadow:0 14px 30px rgba(0,0,0,${LOOK === 'green' ? '.28' : '.08'});${LOOK === 'green' ? '' : 'border:1px solid #e4dccd;'}}
@@ -63,8 +65,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 <div class="eng">SEONGGEUL · LIFE NOTE</div>
 <div class="ttl">성글벙글</div>
 <div class="bar"></div>
-<div class="sub">오늘 필요한 생활 정보를, 쉽고 정확하게</div>
-<div class="words">살림 · 제철 · 병원비 · 보험금 · 지원 제도</div>
+<div class="sub">${SUB}</div>
 ${COLS.map(([ic, t, s], k) => `<div class="col" style="left:${X(k)}px"><div class="card"><div class="ic">${IC[ic]}</div><div class="t">${t}</div><div class="s">${s}</div><div class="ln"></div><div class="go">바로가기</div></div></div>`).join('')}
 ${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></div>`).join('') : ''}
 </div></body></html>`;
