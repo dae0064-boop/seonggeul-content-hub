@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-27-incheon-hof-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 작업등 아래 입구에 쌓아 둔 마대와 해체한 의자 (대표사진)",
+      "scene": "tied debris sacks and dismantled wooden bench frames stacked by the entrance of a closed small bar.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks and dismantled wooden bench frames stacked by the entrance of a closed small bar. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "호프집 철거\n바 테이블은?",
+        "look": "band",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "의자와 테이블이 한쪽에 모인 호프집 홀",
+      "scene": "a small pub hall with chairs and tables pushed together to one side, plain walls.",
+      "prompt": "Camera and composition: a small pub hall with chairs and tables pushed together to one side, plain walls. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "바닥에 고정된 나무 바 테이블과 의자",
+      "scene": "a long wooden bar table fixed to the floor with high stools in an empty pub.",
+      "prompt": "Camera and composition: a long wooden bar table fixed to the floor with high stools in an empty pub. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "튀김기와 조리대가 빠진 좁은 주방",
+      "scene": "a narrow commercial kitchen with fryers and counters removed, gas pipe capped on the wall.",
+      "prompt": "Camera and composition: a narrow commercial kitchen with fryers and counters removed, gas pipe capped on the wall. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "호프집 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "호프집 철거 순서",
+        "items": [
+          "빌린 장비 회수",
+          "바 테이블·의자",
+          "호프집 주방",
+          "바닥·벽·간판"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 복도에 모아 둔 해체한 나무 틀",
+      "scene": "dismantled wooden frames leaning in a commercial building corridor.",
+      "prompt": "Camera and composition: dismantled wooden frames leaning in a commercial building corridor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "바 테이블을 걷어 낸 넓은 홀 바닥",
+      "scene": "a wide empty pub hall floor after bar tables were removed, marks left on the floor.",
+      "prompt": "Camera and composition: a wide empty pub hall floor after bar tables were removed, marks left on the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 호프집 매장 입구",
+      "scene": "the entrance of an emptied small pub seen from inside, floor swept clean.",
+      "prompt": "Camera and composition: the entrance of an emptied small pub seen from inside, floor swept clean. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

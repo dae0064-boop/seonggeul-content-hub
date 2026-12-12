@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-26-tonghapdolbom-sincheong",
+  "title": "통합돌봄 신청, 접수하는 곳 2군데와 이후 순서 (65세 이상)",
+  "source": "12/26(토) 12:20 제도 검색형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "흐린 날 주민센터 창구 앞 탁자 위에 놓인 신청서와 볼펜 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a community service center counter. A blank application form and a ballpoint pen placed large in the frame on a counter desk, a small number ticket machine softly blurred behind. Key object: blank application form. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "object",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "plum",
+      "thumb_person": "없음",
+      "thumb_place": "주민센터",
+      "thumb_light": "흐린 날",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "plum",
+        "font": "ptd",
+        "title": "통합돌봄 신청\n어디서 해?"
+      },
+      "anchor": "blank application form"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "통합돌봄 신청 대상 스스로 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "selfcheck",
+        "title": "통합돌봄 대상 점검",
+        "items": [
+          "65세 이상으로",
+          "복합적인 지원",
+          "심한 장애인"
+        ],
+        "result": "아래 순서를 보세요 👇"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "국민건강보험공단 지사 상담 창구에서 서류를 내미는 50대 딸과 70대 어머니",
+      "prompt": "Camera and composition: medium shot at a service counter. A Korean woman in her 50s and her mother in her 70s handing documents to a staff member at a public health insurance branch counter. Key object: documents on the counter. Background: a clean public office service counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a service counter",
+      "bg": "a clean public office service counter",
+      "anchor": "documents on the counter"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "통합돌봄 신청 이후 순서를 정리한 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "통합돌봄 신청 순서",
+        "sub": "신청 뒤 흐름",
+        "items": [
+          "공단 지사에 신청",
+          "조사",
+          "개인별 지원계획",
+          "서비스 연결"
+        ],
+        "memo": "상태 바뀌면 다시 조정",
+        "hl": 1
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 탁자에 약 봉투와 진료 기록, 수첩을 나란히 놓고 메모하는 50대 딸의 손",
+      "prompt": "Camera and composition: close-up of hands on a coffee table. A woman's hands writing in a small notebook next to medicine bags and a blank medical record folder neatly arranged. Key object: small notebook and medicine bags. Background: a living room coffee table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands on a coffee table",
+      "bg": "a living room coffee table",
+      "anchor": "small notebook and medicine bags"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "집 거실에서 방문한 돌봄 담당자와 웃으며 이야기 나누는 70대 어머니와 50대 딸",
+      "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 70s and her daughter in her 50s smiling and talking with a visiting care worker holding a blank clipboard. Key object: blank clipboard. Background: a warm tidy apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a living room",
+      "bg": "a warm tidy apartment living room",
+      "anchor": "blank clipboard"
+    }
+  ]
+}

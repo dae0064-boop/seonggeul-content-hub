@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-22-silbi-cheonggu-gihan",
+ "title": "서랍 속 병원 영수증을 정리하는 연말, 실비 청구 기한부터 봐요",
+ "source": "12/22(화) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "연말 아침 거실 서랍에서 꺼낸 병원 영수증을 함께 들여다보는 40대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a Korean living room in a winter morning with an open drawer. A Korean couple in their 40s sitting by an open living room drawer, the wife showing a handful of blank clinic receipts to the husband and explaining. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "40대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "실비 청구 기한\n지난 영수증도?"
+   },
+   "anchor": "clinic receipts"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "지난 병원 영수증을 지금 내도 되는지 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "실비 청구 기한",
+    "title": "작년 영수증\n지금 낼까?",
+    "ask": "이거 작년 건데 내도 되나?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 탁자 위에 날짜순으로 펼쳐 놓은 병원 영수증과 달력",
+   "prompt": "Camera and composition: top-down view of a living room table. Blank clinic receipts laid out in a neat row by date next to a simple desk calendar with no numbers and a pencil. Background: a wooden living room table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a living room table",
+   "bg": "a wooden living room table in daylight",
+   "anchor": "clinic receipts"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "지난 병원 영수증을 정리할 때 확인할 것을 담은 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "영수증 정리 체크",
+    "ask": "어떤 것부터 볼까?",
+    "items": [
+     "진료 날짜가 3년 안쪽인지",
+     "약국 영수증과 짝이 맞는지",
+     "이미 낸 영수증은 아닌지"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 휴대폰으로 병원 영수증 사진을 찍는 손",
+   "prompt": "Camera and composition: close-up of hands at a dining table. Hands taking a photo with a smartphone of a blank clinic receipt and a blank pharmacy receipt side by side. Background: a bright home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a dining table",
+   "bg": "a bright home dining table",
+   "anchor": "smartphone"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 정리를 마치고 깨끗해진 서랍을 닫으며 웃는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 40s smiling while closing a tidy drawer, a small folder of receipts on top of the cabinet. Background: a clean bright living room in winter morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a clean bright living room in winter morning light",
+   "anchor": "drawer"
+  }
+ ]
+}

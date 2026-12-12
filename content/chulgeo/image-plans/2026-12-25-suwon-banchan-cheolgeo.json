@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-25-suwon-banchan-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "가게 출입구 옆에 묶여 쌓인 폐기물 마대 (대표사진)",
+      "scene": "neatly tied debris sacks and bundled shelving stacked beside the glass entrance of a small side-dish shop.",
+      "shot": "debris",
+      "prompt": "Camera and composition: neatly tied debris sacks and bundled shelving stacked beside the glass entrance of a small side-dish shop. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "반찬가게 정리\n어떤 순서로",
+        "look": "band",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "냉장 쇼케이스가 남아 있는 작은 반찬가게",
+      "scene": "a small Korean side-dish shop with an empty refrigerated glass display case along one wall.",
+      "prompt": "Camera and composition: a small Korean side-dish shop with an empty refrigerated glass display case along one wall. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "전원이 꺼진 채 비워진 냉장 쇼케이스",
+      "scene": "an emptied refrigerated display case with its glass doors open and the power off, in a small shop.",
+      "prompt": "Camera and composition: an emptied refrigerated display case with its glass doors open and the power off, in a small shop. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "화구와 개수대가 남은 좁은 조리 공간",
+      "scene": "a narrow back cooking area with gas burners, a stainless steel sink and a work table, cleared of food.",
+      "prompt": "Camera and composition: a narrow back cooking area with gas burners, a stainless steel sink and a work table, cleared of food. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "진열대를 떼어 낸 가게 벽면",
+      "scene": "a shop wall after display shelves were removed, showing screw holes and outlines on the wall.",
+      "prompt": "Camera and composition: a shop wall after display shelves were removed, showing screw holes and outlines on the wall. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "반찬가게 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "반찬가게 철거 순서",
+        "items": [
+          "범위 확인",
+          "쇼케이스 정리",
+          "매장 철거",
+          "조리 공간 철거",
+          "반출·청소"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "저녁 작업등 아래 비워지는 가게 내부",
+      "scene": "a small shop interior half emptied in the evening, lit by a bright work lamp, a worker seen from behind carrying a board.",
+      "prompt": "Camera and composition: a small shop interior half emptied in the evening, lit by a bright work lamp, a worker seen from behind carrying a board. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 작은 가게 내부",
+      "scene": "a fully emptied small shop interior with a bare floor and walls, lit by a work lamp.",
+      "prompt": "Camera and composition: a fully emptied small shop interior with a bare floor and walls, lit by a work lamp. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

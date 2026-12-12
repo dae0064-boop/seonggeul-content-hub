@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-23-isajim-pason-bosang",
+  "title": "새집에서 박스를 풀다 식탁 모서리가 깨졌다면, 이삿짐 파손 보상부터 챙겨요",
+  "source": "12/23(수) 08:20 시즌 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "새집 거실에서 이삿짐 상자를 풀다 모서리가 깨진 식탁을 살피는 30대 여성 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a new Korean apartment living room full of moving boxes in the evening. A Korean woman in her 30s looking closely at a chipped corner of a wooden dining table next to opened moving boxes. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "navy",
+      "thumb_person": "30대 여성",
+      "thumb_place": "주제",
+      "thumb_light": "저녁 조명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "navy",
+        "font": "jua",
+        "title": "이삿짐 파손 보상\n어디에 말할까?"
+      },
+      "anchor": "chipped corner of a wooden dining table",
+      "thumb_mood": "결심"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "이삿짐 파손 보상 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "이삿짐 파손 보상 확인",
+        "ask": "이사 끝나고 뭘 볼까?",
+        "items": [
+          "파손 사진",
+          "30일 안에 업체에",
+          "사고증명서",
+          "견적서·계약서"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "이사 당일 현관 앞에서 이사업체 직원과 함께 가구 상태를 살펴보는 30대 부부",
+      "prompt": "Camera and composition: medium shot at an apartment entrance. A Korean couple in their 30s checking the condition of a wrapped wardrobe together with a moving company worker in uniform on moving day. Background: a Korean apartment hallway with moving blankets. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at an apartment entrance",
+      "bg": "a Korean apartment hallway with moving blankets",
+      "anchor": "wrapped wardrobe"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "깨진 식탁 모서리를 휴대폰으로 가까이 찍는 손",
+      "prompt": "Camera and composition: close-up of hands. Hands holding a smartphone to take a close photo of a chipped corner of a wooden dining table. Background: a bright Korean living room with moving boxes. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands",
+      "bg": "a bright Korean living room with moving boxes",
+      "anchor": "chipped corner of a wooden dining table"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 탁자에서 노트북으로 분쟁조정 신청 화면을 보는 40대 남성",
+      "prompt": "Camera and composition: medium shot at a living room table. A Korean man in his 40s looking at a blank form on a laptop screen with printed papers beside him. Background: a calm Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a living room table",
+      "bg": "a calm Korean living room",
+      "anchor": "laptop screen"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "새집 현관에서 손목에 붕대를 감은 채 상자를 내려놓는 30대 남성과 아내",
+      "prompt": "Camera and composition: medium shot at a home entrance. A Korean man in his 30s with a light bandage on his wrist putting down a cardboard box while his wife helps him. Background: the entrance of a newly moved Korean apartment. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a home entrance",
+      "bg": "the entrance of a newly moved Korean apartment",
+      "anchor": "cardboard box"
+    }
+  ]
+}

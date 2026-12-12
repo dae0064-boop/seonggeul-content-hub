@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-21-siheung-sanggajutaek-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "벽을 걷어 드러난 배관과 전선 (대표사진)",
+      "scene": "close-up of old water pipes and electrical conduits exposed on a bare wall inside a small mixed-use building.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of old water pipes and electrical conduits exposed on a bare wall inside a small mixed-use building. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "따로 vs 같이\n상가주택 철거"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "1층 가게 위로 주거층이 올라간 건물",
+      "scene": "exterior of a small Korean mixed-use building with a ground-floor shop and two residential floors above.",
+      "prompt": "Camera and composition: exterior of a small Korean mixed-use building with a ground-floor shop and two residential floors above. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "위층 욕실 타일을 걷어 낸 모습",
+      "scene": "an upstairs bathroom with the wall and floor tiles stripped down to bare cement.",
+      "prompt": "Camera and composition: an upstairs bathroom with the wall and floor tiles stripped down to bare cement. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "영업을 이어 가는 1층 가게 입구",
+      "scene": "the glass front of a ground-floor shop still open for business, a plastic dust sheet hung over the side stair door.",
+      "prompt": "Camera and composition: the glass front of a ground-floor shop still open for business, a plastic dust sheet hung over the side stair door. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장 속으로 지나가는 위층 배수관",
+      "scene": "looking up into an opened ceiling on the ground floor where drain pipes from the floor above run through.",
+      "prompt": "Camera and composition: looking up into an opened ceiling on the ground floor where drain pipes from the floor above run through. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "따로 할 때와 같이 할 때 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "따로 vs 같이",
+        "items": [
+          [
+            "같이 할 때",
+            "따로 할 때"
+          ],
+          [
+            "반출 한 번에",
+            "영업·생활 유지"
+          ],
+          [
+            "일정 짧은 편",
+            "기간 길어질 수"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "계단에 깔아 둔 보양재와 내려가는 마대",
+      "scene": "protective sheets laid on a narrow interior staircase with debris sacks waiting on the landing.",
+      "prompt": "Camera and composition: protective sheets laid on a narrow interior staircase with debris sacks waiting on the landing. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "마감을 걷어 내고 비워진 주거층 거실",
+      "scene": "an upstairs living room stripped of wallpaper and flooring, empty and swept.",
+      "prompt": "Camera and composition: an upstairs living room stripped of wallpaper and flooring, empty and swept. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

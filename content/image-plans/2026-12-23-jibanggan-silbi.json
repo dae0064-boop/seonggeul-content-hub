@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-23-jibanggan-silbi",
+  "title": "연말 검진표에 지방간 소견이 찍혔다면, 지방간 실비 이렇게 챙겨요",
+  "source": "12/23(수) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 식탁에서 건강검진 결과지를 펼쳐 보며 반갑게 웃는 50대 남성 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a Korean dining table in the evening. A Korean man in his 50s holding an open health checkup result booklet with blank pages and smiling. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "face",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "rose",
+      "thumb_person": "50대 남성",
+      "thumb_place": "주제",
+      "thumb_light": "저녁 조명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "rose",
+        "font": "jua",
+        "title": "지방간 실비\n재검은 될까?"
+      },
+      "anchor": "health checkup result booklet",
+      "thumb_mood": "반가움"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "지방간 실비 첫머리 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "지방간 실비",
+        "title": "검진 말고\n재검부터",
+        "ask": "지방간 실비, 어디서부터 될까?"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "동네 내과에서 의사가 50대 여성의 배에 초음파 기구를 대고 화면을 보는 모습",
+      "prompt": "Camera and composition: medium shot in an exam room. A Korean doctor holding an ultrasound probe over the abdomen of a calm woman in her 50s lying on an exam bed, looking at a monitor. Background: a Korean internal medicine clinic exam room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in an exam room",
+      "bg": "a Korean internal medicine clinic exam room",
+      "anchor": "ultrasound probe"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "내과 채혈실에서 간호사가 40대 남성의 팔에 채혈을 준비하는 모습",
+      "prompt": "Camera and composition: medium shot in a blood draw room. A Korean nurse preparing a tourniquet on the arm of a relaxed man in his 40s. Background: a clean Korean clinic blood draw room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a blood draw room",
+      "bg": "a clean Korean clinic blood draw room",
+      "anchor": "tourniquet"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "거실 탁자에서 부부가 영수증을 날짜별로 정리하며 이야기하는 모습",
+      "prompt": "Camera and composition: medium shot at a living room table. A Korean couple in their 50s sorting blank receipts into small piles on a table and chatting. Background: a warm Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a living room table",
+      "bg": "a warm Korean living room",
+      "anchor": "blank receipts"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "동네 약국에서 처방전을 내고 약 봉투를 받는 60대 여성",
+      "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean woman in her 60s receiving a white medicine bag from a pharmacist. Background: a neighborhood Korean pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a pharmacy counter",
+      "bg": "a neighborhood Korean pharmacy",
+      "anchor": "white medicine bag"
+    }
+  ]
+}

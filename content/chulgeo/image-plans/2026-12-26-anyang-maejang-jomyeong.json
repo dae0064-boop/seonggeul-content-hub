@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-26-anyang-maejang-jomyeong",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "조명을 떼어 낸 천장 구멍에서 늘어진 전선 (대표사진)",
+      "scene": "close-up of a ceiling hole in a shop where a light fixture was removed, wires hanging out with taped ends.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of a ceiling hole in a shop where a light fixture was removed, wires hanging out with taped ends. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "조명 종류 3가지\n매장 조명 철거",
+        "look": "band",
+        "style": "pop",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "상가 벽에 달린 분전함과 차단기",
+      "scene": "an electrical panel box with circuit breakers on a shop wall, door open.",
+      "prompt": "Camera and composition: an electrical panel box with circuit breakers on a shop wall, door open. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "석고 천장에 줄지어 박힌 둥근 매입등",
+      "scene": "rows of round recessed downlights set into a gypsum ceiling in a shop.",
+      "prompt": "Camera and composition: rows of round recessed downlights set into a gypsum ceiling in a shop. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장 레일에 나란히 걸린 스포트 조명",
+      "scene": "spotlights hanging in a line on a ceiling track rail above empty display shelves.",
+      "prompt": "Camera and composition: spotlights hanging in a line on a ceiling track rail above empty display shelves. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "카운터 위로 늘어진 펜던트 조명 세 개",
+      "scene": "three pendant lamps hanging over a shop counter.",
+      "prompt": "Camera and composition: three pendant lamps hanging over a shop counter. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "매장 조명 철거 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "매장 조명 철거 확인",
+        "items": [
+          "차단기 내리기",
+          "매입등 구멍 처리",
+          "레일 나사 자국",
+          "배선 끝 감싸기",
+          "남길 등 표시"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "조명이 빠지고 형광등 몇 개만 남은 빈 매장",
+      "scene": "an emptied shop interior with only a few ceiling fluorescent lights left on.",
+      "prompt": "Camera and composition: an emptied shop interior with only a few ceiling fluorescent lights left on. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "사다리 옆에 모아 둔 떼어 낸 조명과 레일",
+      "scene": "removed light fixtures and track rails gathered beside a stepladder on a shop floor.",
+      "prompt": "Camera and composition: removed light fixtures and track rails gathered beside a stepladder on a shop floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

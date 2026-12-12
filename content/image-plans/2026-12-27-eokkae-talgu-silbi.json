@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-27-eokkae-talgu-silbi",
+ "title": "어깨 탈구 실비, 빠졌다 끼운 날 응급실 비용도 될까요 (S43.0)",
+ "source": "12/27(일) 10:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "침대 위에 가지런히 놓인 파란 팔걸이 보조대와 얼음주머니 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy bedroom by the bed. A blue arm sling shoulder support neatly folded on a tidy bed next to a small ice pack, no people. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "navy",
+   "thumb_person": "없음",
+   "thumb_place": "침실",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "어깨 탈구 실비\n응급실도 될까?"
+   },
+   "anchor": "blue arm sling shoulder support"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "어깨 탈구 실비를 O·X 로 풀어 보는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "어깨 탈구 실비 O·X",
+    "items": [
+     "처음 빠지면 S43.0",
+     "응급실은 통원 한 번",
+     "자주 빠져도 상해 코드"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ],
+    "where": "본문 아래"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "밤 응급실 접수 창구 앞 의자에 팔걸이 보조대를 한 채 앉아 있는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a hospital emergency waiting area. A Korean man in his 30s wearing an arm sling sitting calmly on a chair near the emergency reception window at night. Background: a clean hospital emergency department waiting area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital emergency waiting area",
+   "bg": "a clean hospital emergency department waiting area",
+   "anchor": "arm sling"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 진료실에서 의사가 30대 남성의 어깨 움직임을 살펴보는 모습",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean orthopedic doctor gently checking the shoulder movement of a calm Korean man in his 30s sitting on an examination bed. Background: a bright orthopedic examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a bright orthopedic examination room",
+   "anchor": "examination bed"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 계산대 옆 진열대에 놓인 여러 크기의 팔걸이 보조대",
+   "prompt": "Camera and composition: close-up of a pharmacy display. Several arm sling supports in different sizes displayed on a shelf beside a neighborhood pharmacy counter, no people. Background: a clean neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of a pharmacy display",
+   "bg": "a clean neighborhood pharmacy",
+   "anchor": "arm sling supports"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 집 앞에서 팔 보조대를 풀고 가볍게 어깨를 돌려 보는 30대 남성",
+   "prompt": "Camera and composition: medium shot outdoors. A Korean man in his 30s without a sling gently rolling his shoulder with a relaxed smile in front of his apartment building. Background: a winter morning apartment entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot outdoors",
+   "bg": "a winter morning apartment entrance",
+   "anchor": "apartment building"
+  }
+ ]
+}

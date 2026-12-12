@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-24-seoul-core-jakeop",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "콘크리트 바닥에 놓인 코어 기계와 공구 (대표사진)",
+      "scene": "close-up of a concrete core drilling machine with a round diamond core bit, a cut concrete cylinder and work gloves lying on a dusty concrete floor near a wall.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a concrete core drilling machine with a round diamond core bit, a cut concrete cylinder and work gloves lying on a dusty concrete floor near a wall. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "서울 코어 작업\n뚫기 전 확인",
+        "look": "band",
+        "theme": "charcoal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "벽에 뚫린 동그란 구멍으로 지나가는 배관",
+      "scene": "an air conditioner pipe passing through a neat round hole in an apartment concrete wall, viewed from inside.",
+      "prompt": "Camera and composition: an air conditioner pipe passing through a neat round hole in an apartment concrete wall, viewed from inside. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "코어 작업 전 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "코어 작업 전 확인",
+        "items": [
+          "구멍 쓰임·크기",
+          "벽 속 전선·배관",
+          "기둥·보 위치",
+          "관리사무소 문의"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "기둥과 보가 지나가는 콘크리트 천장 모서리",
+      "scene": "a bare concrete ceiling corner where a beam and a column meet in an empty apartment.",
+      "prompt": "Camera and composition: a bare concrete ceiling corner where a beam and a column meet in an empty apartment. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "실외기 쪽으로 기울게 뚫린 벽 구멍",
+      "scene": "a round hole in an exterior wall seen from the balcony side, slightly angled downward toward the outside.",
+      "prompt": "Camera and composition: a round hole in an exterior wall seen from the balcony side, slightly angled downward toward the outside. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "벽 컷팅 기계로 콘크리트에 일자 선을 낸 모습",
+      "scene": "a straight saw cut line in a concrete wall made by a wall cutting machine, close view.",
+      "prompt": "Camera and composition: a straight saw cut line in a concrete wall made by a wall cutting machine, close view. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "흐린 날 창가 벽에 연필로 표시한 동그라미",
+      "scene": "a pencil circle marked on a plain concrete wall next to a window on a cloudy day.",
+      "prompt": "Camera and composition: a pencil circle marked on a plain concrete wall next to a window on a cloudy day. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "매끈하게 뚫린 동그란 구멍 둘레",
+      "scene": "close-up of the smooth edge of a freshly drilled round core hole in a thick concrete wall.",
+      "prompt": "Camera and composition: close-up of the smooth edge of a freshly drilled round core hole in a thick concrete wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

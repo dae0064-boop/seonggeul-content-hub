@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-23-anyang-yoksil-mun",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "문틀을 떼어 낸 욕실 입구 가장자리 (대표사진)",
+      "scene": "close-up of a bathroom doorway edge after the door frame was removed, rough wall edge, cut tile ends and the threshold.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of a bathroom doorway edge after the door frame was removed, rough wall edge, cut tile ends and the threshold. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "문짝만 vs\n문틀까지",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "아래쪽이 부풀어 오른 욕실 문짝",
+      "scene": "the lower part of an old bathroom door swollen and peeling from moisture.",
+      "prompt": "Camera and composition: the lower part of an old bathroom door swollen and peeling from moisture. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "문짝만 vs 문틀까지 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "문짝만 vs 문틀까지",
+        "items": [
+          [
+            "문짝만",
+            "문틀까지"
+          ],
+          [
+            "틀 단단할 때",
+            "틀 물렀을 때"
+          ],
+          [
+            "둘레 그대로",
+            "타일 끝 손봄"
+          ],
+          [
+            "짧게 끝남",
+            "시간 더 걸림"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "문틀을 걷어 낸 벽 단면과 타일 끝",
+      "scene": "a wall edge with tile ends exposed where a bathroom door frame was taken out.",
+      "prompt": "Camera and composition: a wall edge with tile ends exposed where a bathroom door frame was taken out. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "욕실 문틀 아래를 손으로 눌러 보는 모습",
+      "scene": "a hand pressing the bottom of a wooden bathroom door frame to check if it is soft.",
+      "prompt": "Camera and composition: a hand pressing the bottom of a wooden bathroom door frame to check if it is soft. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "휴대폰으로 욕실 문 둘레를 찍는 손",
+      "scene": "a hand holding a phone with a blank screen photographing a bathroom door frame.",
+      "prompt": "Camera and composition: a hand holding a phone with a blank screen photographing a bathroom door frame. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "바닥을 덮은 보양재 위에 놓인 떼어 낸 문짝",
+      "scene": "a removed bathroom door lying on protective sheets on the floor.",
+      "prompt": "Camera and composition: a removed bathroom door lying on protective sheets on the floor. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "문틀을 떼어 내고 정리한 욕실 입구",
+      "scene": "a bathroom entrance neatly cleaned after the frame was removed, ready for a new door.",
+      "prompt": "Camera and composition: a bathroom entrance neatly cleaned after the frame was removed, ready for a new door. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

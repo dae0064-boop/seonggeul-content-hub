@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-25-seoul-wonsangbokgu-sajin",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "반쯤 철거가 진행된 상가 내부 (대표사진)",
+      "scene": "a commercial shop space halfway through restoration demolition, some ceiling panels and partitions removed and others still in place.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a commercial shop space halfway through restoration demolition, some ceiling panels and partitions removed and others still in place. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "원상복구 사진\n세 번 남기기"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "맨바닥과 맨벽으로 된 입점 전 상가 공간",
+      "scene": "an empty bare commercial unit with a plain concrete floor and unfinished walls, as it looks before a tenant moves in.",
+      "prompt": "Camera and composition: an empty bare commercial unit with a plain concrete floor and unfinished walls, as it looks before a tenant moves in. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 전 상가 천장과 조명 모습",
+      "scene": "the ceiling of a small shop with lighting fixtures and ceiling panels still in place before demolition.",
+      "prompt": "Camera and composition: the ceiling of a small shop with lighting fixtures and ceiling panels still in place before demolition. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장재를 걷어 낸 뒤 드러난 상가 천장 안",
+      "scene": "an opened shop ceiling showing ducts, capped pipes and bundled wiring after the ceiling panels were removed.",
+      "prompt": "Camera and composition: an opened shop ceiling showing ducts, capped pipes and bundled wiring after the ceiling panels were removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥을 쓸어 정리한 빈 상가",
+      "scene": "an emptied and swept commercial unit with a clean concrete floor and bare walls.",
+      "prompt": "Camera and composition: an emptied and swept commercial unit with a clean concrete floor and bare walls. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "원상복구 사진 기록 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "원상복구 사진 기록",
+        "items": [
+          "입점 사진 모으기",
+          "철거 전 한 바퀴",
+          "철거 중 덮일 곳",
+          "철거 후 같은 자리"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "출입구 쪽에 정리된 폐기물 마대",
+      "scene": "tied debris sacks neatly gathered by the glass entrance of a commercial unit.",
+      "prompt": "Camera and composition: tied debris sacks neatly gathered by the glass entrance of a commercial unit. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "흐린 날 창가 빛이 드는 빈 상가 내부",
+      "scene": "an empty commercial unit lit by soft overcast light from a large front window.",
+      "prompt": "Camera and composition: an empty commercial unit lit by soft overcast light from a large front window. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

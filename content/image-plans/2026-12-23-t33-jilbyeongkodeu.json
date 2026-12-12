@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-23-t33-jilbyeongkodeu",
+  "title": "T33 질병코드, 손발 동상으로 적히면 실비는 어떻게 될까요 (T33.0~T33.9)",
+  "source": "12/23(수) 13:40 코드기준 검색형 — 생활보장, 실사풍",
+  "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "겨울 산행 뒤 산장 탁자에서 붉어진 손가락을 살펴보는 50대 남성 (대표사진)",
+      "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a wooden mountain lodge table on a cloudy winter day. The hands of a Korean man in his 50s with slightly reddened fingertips resting next to a pair of winter gloves, one finger pointing at the fingertips. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "hands",
+      "bg": "natural colors of the real place",
+      "note": "대표",
+      "thumb_shot": "hands",
+      "thumb_theme": "teal",
+      "thumb_person": "50대 남성의 손",
+      "thumb_place": "주제",
+      "thumb_light": "흐린 날",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "T33 질병코드\n동상이면 될까?"
+      },
+      "anchor": "pair of winter gloves",
+      "thumb_mood": "가리킴"
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "T33 질병코드 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "동상 코드 비교",
+        "ask": "T33과 T34, 뭐가 달라요?",
+        "heads": [
+          "T33",
+          "T34"
+        ],
+        "items": [
+          [
+            "표재성 동상",
+            "조직괴사"
+          ],
+          [
+            "피부 겉 손상",
+            "조직이 상한 동상"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "동네 피부과 진료실에서 의사가 30대 여성의 발가락을 살펴보는 모습",
+      "prompt": "Camera and composition: medium shot in a clinic room. A Korean doctor gently examining the toes of a woman in her 30s seated on an examination chair. Background: a clean Korean dermatology clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a clinic room",
+      "bg": "a clean Korean dermatology clinic",
+      "anchor": "examination chair"
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "병원 처치실에서 간호사가 50대 남성의 손에 따뜻한 물 찜질을 준비하는 모습",
+      "prompt": "Camera and composition: medium shot in a treatment room. A Korean nurse preparing a basin of warm water for the hands of a calm man in his 50s. Background: a Korean clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot in a treatment room",
+      "bg": "a Korean clinic treatment room",
+      "anchor": "basin of warm water"
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "동네 의원 접수대에서 진료비 영수증과 처방전을 받는 40대 여성",
+      "prompt": "Camera and composition: medium shot at a reception desk. A Korean woman in her 40s receiving a blank receipt and prescription at a clinic reception desk. Background: a neighborhood Korean clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "medium shot at a reception desk",
+      "bg": "a neighborhood Korean clinic lobby",
+      "anchor": "prescription"
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "거실 탁자 위에 영수증과 처방전을 날짜별로 집게로 묶어 둔 모습과 메모하는 손",
+      "prompt": "Camera and composition: close-up of hands on a table. Hands writing in a small notebook next to blank receipts clipped together with binder clips. Background: a wooden Korean living room table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "close-up of hands on a table",
+      "bg": "a wooden Korean living room table",
+      "anchor": "binder clips"
+    }
+  ]
+}

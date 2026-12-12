@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-24-siheung-namen-jajae",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "늦은 오후 햇살 속 베란다에 쌓인 자재 마대와 박스 (대표사진)",
+      "scene": "tied debris sacks and leftover material boxes stacked neatly on an apartment balcony after an interior renovation.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks and leftover material boxes stacked neatly on an apartment balcony after an interior renovation. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "공사 끝난 집\n남은 자재는?",
+        "look": "band",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "상자에 담아 이름을 적을 자리를 비워 둔 여분 타일",
+      "scene": "a cardboard box of spare floor tiles with a blank label area, placed on a utility room shelf.",
+      "prompt": "Camera and composition: a cardboard box of spare floor tiles with a blank label area, placed on a utility room shelf. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "남은 자재 나누기 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "남은 자재 나누기",
+        "items": [
+          "여분 타일·바닥재",
+          "나무·석고보드",
+          "타일 조각",
+          "박스·비닐",
+          "페인트·본드 통"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "뚜껑을 닫아 한쪽에 모아 둔 페인트 통",
+      "scene": "several closed paint cans and glue buckets grouped together in a corner of a laundry room floor.",
+      "prompt": "Camera and composition: several closed paint cans and glue buckets grouped together in a corner of a laundry room floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아파트 출입구 옆에 모아 둔 폐자재 마대",
+      "scene": "white debris sacks gathered beside the ground-floor entrance of an apartment building.",
+      "prompt": "Camera and composition: white debris sacks gathered beside the ground-floor entrance of an apartment building. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "엘리베이터 앞 복도에 대기 중인 마대",
+      "scene": "debris sacks waiting in an apartment corridor in front of a closed elevator door.",
+      "prompt": "Camera and composition: debris sacks waiting in an apartment corridor in front of a closed elevator door. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "트럭 짐칸에 차곡차곡 실린 마대",
+      "scene": "the cargo bed of a small truck loaded neatly with tied debris sacks, parked by a residential street.",
+      "prompt": "Camera and composition: the cargo bed of a small truck loaded neatly with tied debris sacks, parked by a residential street. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "자재를 치우고 깨끗해진 베란다 바닥",
+      "scene": "a clean empty apartment balcony floor after leftover materials were cleared out, warm sunlight.",
+      "prompt": "Camera and composition: a clean empty apartment balcony floor after leftover materials were cleared out, warm sunlight. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

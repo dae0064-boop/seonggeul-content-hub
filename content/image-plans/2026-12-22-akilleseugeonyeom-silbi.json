@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-22-akilleseugeonyeom-silbi",
+ "title": "아킬레스건염 실비, 물리치료와 체외충격파 청구 차이 (M76.6)",
+ "source": "12/22(화) 15:00 흔한실비 검색형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "러닝화와 발목 테이프, 찜질팩이 놓인 현관 바닥 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: the entrance floor of a Korean apartment on a bright winter day. A pair of well-used running shoes with a roll of plain athletic tape and a cold pack beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "아킬레스건염 실비\n치료마다 달라?"
+   },
+   "anchor": "running shoes"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "정형외과 진료실에서 발목 뒤쪽을 짚으며 설명을 듣는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic exam room. A Korean woman in her 30s in sportswear sitting on an exam bed while a doctor gently points at the back of her ankle. Background: a bright neighborhood orthopedic clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic exam room",
+   "bg": "a bright neighborhood orthopedic clinic",
+   "anchor": "back of her ankle"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "물리치료와 체외충격파 청구 차이를 나란히 비교한 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "물리치료 vs 체외충격파",
+    "ask": "같은 날인데 왜 달라요?",
+    "heads": [
+     "급여 물리치료",
+     "체외충격파"
+    ],
+    "items": [
+     [
+      "기본 계약",
+      "비급여 특약"
+     ],
+     [
+      "질병 통원",
+      "특약 가입 여부부터"
+     ],
+     [
+      "찜질·전기치료",
+      "도수·증식과 같은 묶음"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과 치료실에서 발뒤꿈치에 체외충격파 치료를 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A calm Korean man in his 40s lying face down on a treatment bed while a therapist applies a handheld shockwave device to his heel. Background: a clean physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean physical therapy room",
+   "anchor": "heel"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 식탁 위에 진료비 영수증과 진료비 세부내역서를 날짜순으로 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. Several blank clinic receipts and blank itemized bills arranged in a neat row by date with a paper clip. Background: a light wooden dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a light wooden dining table",
+   "anchor": "paper clip"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 아침 공원에서 천천히 걷기 운동을 하며 웃는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a park. A Korean woman in her 30s in a warm running jacket walking slowly and smiling on a park path. Background: a Korean city park on a clear winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a park",
+   "bg": "a Korean city park on a clear winter morning",
+   "anchor": "park path"
+  }
+ ]
+}

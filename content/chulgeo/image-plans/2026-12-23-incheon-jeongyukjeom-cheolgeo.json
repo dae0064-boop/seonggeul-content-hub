@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-23-incheon-jeongyukjeom-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "설비를 뺀 정육점 바닥의 배관과 배수 자리 (대표사진)",
+      "scene": "close-up of floor drains and capped pipes left on a tiled butcher shop floor after the equipment was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of floor drains and capped pipes left on a tiled butcher shop floor after the equipment was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "정육점 철거\n설비부터 정리",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "길게 놓인 냉장 쇼케이스와 진열대",
+      "scene": "a long refrigerated meat display case and counter inside a small Korean butcher shop, empty shelves.",
+      "prompt": "Camera and composition: a long refrigerated meat display case and counter inside a small Korean butcher shop, empty shelves. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "패널로 지어진 가게 안 저온 창고",
+      "scene": "a walk-in cold storage room made of white insulated panels at the back of a small shop.",
+      "prompt": "Camera and composition: a walk-in cold storage room made of white insulated panels at the back of a small shop. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "인천 정육점 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "정육점 철거 순서",
+        "items": [
+          "냉장 설비 분리",
+          "저온 창고 해체",
+          "작업대·선반 떼기",
+          "타일·배수 정리"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "기름때가 남은 작업대 뒤 벽면",
+      "scene": "a tiled wall behind a stainless work table with old grease stains, in a closed shop.",
+      "prompt": "Camera and composition: a tiled wall behind a stainless work table with old grease stains, in a closed shop. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "셔터를 반쯤 내린 저녁의 상가 입구",
+      "scene": "a small shop entrance with the rolling shutter half down at dusk, market alley outside.",
+      "prompt": "Camera and composition: a small shop entrance with the rolling shutter half down at dusk, market alley outside. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거 후 비워진 가게 바닥을 쓰는 모습",
+      "scene": "a worker seen from the side sweeping the bare floor of an emptied shop.",
+      "prompt": "Camera and composition: a worker seen from the side sweeping the bare floor of an emptied shop. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "떼어 낸 스테인리스 선반을 모아 둔 모습",
+      "scene": "removed stainless steel shelves and racks stacked neatly in a corner.",
+      "prompt": "Camera and composition: removed stainless steel shelves and racks stacked neatly in a corner. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

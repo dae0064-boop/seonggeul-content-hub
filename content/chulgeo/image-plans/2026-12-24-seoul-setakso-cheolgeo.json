@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-24-seoul-setakso-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "세탁기를 빼낸 자리에 드러난 배관 (대표사진)",
+      "scene": "close-up of capped water and steam pipes sticking out of a tiled floor and wall where a large laundry machine used to stand in a small dry-cleaning shop.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of capped water and steam pipes sticking out of a tiled floor and wall where a large laundry machine used to stand in a small dry-cleaning shop. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "세탁소 정리\n기계부터?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "형광등 아래 나란히 놓인 대형 세탁 기계",
+      "scene": "a row of large commercial washing and drying machines standing in a small Korean dry-cleaning shop under ceiling lights.",
+      "prompt": "Camera and composition: a row of large commercial washing and drying machines standing in a small Korean dry-cleaning shop under ceiling lights. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "세탁소 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "세탁소 철거 순서",
+        "items": [
+          "기계 거취 정하기",
+          "가스·전기 막기",
+          "배관 정리",
+          "행거·카운터 철거",
+          "원상복구 확인"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 매달린 옷걸이 레일",
+      "scene": "a long metal garment rail hanging from the ceiling of a laundry shop, with empty hangers pushed to one side.",
+      "prompt": "Camera and composition: a long metal garment rail hanging from the ceiling of a laundry shop, with empty hangers pushed to one side. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "임대차 계약서를 펼쳐 둔 카운터",
+      "scene": "a lease document lying open on a wooden shop counter next to a pen, papers blank without readable text.",
+      "prompt": "Camera and composition: a lease document lying open on a wooden shop counter next to a pen, papers blank without readable text. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "바닥에 남은 기계 받침 자국",
+      "scene": "rectangular marks and bolt holes left on a concrete floor where heavy machines were removed.",
+      "prompt": "Camera and composition: rectangular marks and bolt holes left on a concrete floor where heavy machines were removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨끗하게 비워진 작은 상가 내부",
+      "scene": "a small empty storefront interior swept clean, bare walls and ceiling, viewed from the glass entrance.",
+      "prompt": "Camera and composition: a small empty storefront interior swept clean, bare walls and ceiling, viewed from the glass entrance. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "형광등 아래 텅 빈 세탁소 매장",
+      "scene": "a wide view of an empty laundry shop floor with only the counter base left, cool ceiling lights on.",
+      "prompt": "Camera and composition: a wide view of an empty laundry shop floor with only the counter base left, cool ceiling lights on. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

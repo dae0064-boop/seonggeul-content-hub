@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-22-saengseongasi-silbi",
+ "title": "저녁 생선구이 먹다 목에 가시가 걸렸다면, 생선가시 실비 챙기는 법",
+ "source": "12/22(화) 19:00 흔한실비 홈판형 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 생선구이를 먹다 목을 만지며 놀란 50대 아내와 걱정스레 바라보는 남편 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a Korean family dinner table in the evening with a grilled mackerel dish, rice and side dishes. A Korean woman in her 50s lightly touching her throat with a surprised look while her husband leans toward her, a grilled fish plate between them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "burgundy",
+   "thumb_person": "50대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "생선가시 실비\n청구될까?"
+   },
+   "anchor": "grilled fish"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "목에 걸린 생선가시 진료비를 실비로 낼 수 있는지 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "생선가시 실비",
+    "title": "목에 가시\n실비 돼요?",
+    "ask": "가시 빼는 것도 청구돼요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "밤늦은 시간 이비인후과 진료실에서 목 안을 살펴보는 의사와 50대 여성",
+   "prompt": "Camera and composition: medium shot in an ENT clinic exam room. A calm Korean woman in her 50s sitting in an ENT chair while a doctor with a head light gently checks her throat. Background: a clean ENT clinic exam room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an ENT clinic exam room",
+   "bg": "a clean ENT clinic exam room at night",
+   "anchor": "head light"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁 위에 응급실 진료비 영수증과 약국 영수증을 나란히 놓은 모습",
+   "prompt": "Camera and composition: top-down view of a dining table. A blank hospital receipt and a blank pharmacy receipt placed side by side next to a cup of water. Background: a cleared home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down view of a dining table",
+   "bg": "a cleared home dining table",
+   "anchor": "pharmacy receipt"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "저녁 소아 진료실에서 엄마 무릎에 앉아 진료를 기다리는 아이",
+   "prompt": "Camera and composition: medium shot in a clinic waiting area. A calm young Korean child sitting on the mother's lap in a clinic waiting area in the evening, the mother gently patting the child's back. Background: a warmly lit pediatric clinic waiting area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic waiting area",
+   "bg": "a warmly lit pediatric clinic waiting area",
+   "anchor": "mother's lap"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "다음 날 아침 거실에서 휴대폰으로 실비를 청구하며 웃는 50대 부부",
+   "prompt": "Camera and composition: medium shot on a sofa. A smiling Korean couple in their 50s looking at a smartphone with a blank screen together on the sofa. Background: a bright living room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a bright living room in the morning",
+   "anchor": "smartphone"
+  }
+ ]
+}

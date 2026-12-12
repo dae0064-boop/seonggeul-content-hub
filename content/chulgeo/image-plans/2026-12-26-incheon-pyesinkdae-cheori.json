@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-26-incheon-pyesinkdae-cheori",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "위에서 내려다본 떼어 낸 싱크대 자리와 드러난 벽면 (대표사진)",
+      "scene": "high-angle view of an apartment kitchen floor where the old sink cabinet was removed, bare wall and floor.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of an apartment kitchen floor where the old sink cabinet was removed, bare wall and floor. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "폐싱크대 처리\n어떻게 버릴까",
+        "look": "frame",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "분리해 바닥에 내려놓은 상부장과 하부장",
+      "scene": "separated upper and lower kitchen cabinets laid on a floor after removal.",
+      "prompt": "Camera and composition: separated upper and lower kitchen cabinets laid on a floor after removal. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "아파트 분리수거장 옆에 세워 둔 싱크대 문짝",
+      "scene": "old kitchen cabinet doors leaned near an apartment complex recycling area.",
+      "prompt": "Camera and composition: old kitchen cabinet doors leaned near an apartment complex recycling area. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "두 조각으로 나뉜 인조대리석 싱크대 상판",
+      "scene": "an artificial marble kitchen countertop cut into two pieces resting on protective sheets.",
+      "prompt": "Camera and composition: an artificial marble kitchen countertop cut into two pieces resting on protective sheets. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "엘리베이터 앞에 보양재를 깔고 묶어 둔 싱크대 조각",
+      "scene": "bundled kitchen cabinet pieces in front of an apartment elevator lined with protective board.",
+      "prompt": "Camera and composition: bundled kitchen cabinet pieces in front of an apartment elevator lined with protective board. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "폐싱크대 처리 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "폐싱크대 처리 순서",
+        "items": [
+          "작은 금속 떼기",
+          "몸통·상판 나누기",
+          "지역 안내 확인",
+          "반출·수거"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "싱크대를 떼어 내고 드러난 주방 벽과 배관 끝",
+      "scene": "a kitchen wall with capped water pipe ends after the sink cabinet was taken out.",
+      "prompt": "Camera and composition: a kitchen wall with capped water pipe ends after the sink cabinet was taken out. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 싱크대를 기다리는 깨끗한 빈 주방",
+      "scene": "a clean empty kitchen space waiting for a new sink cabinet.",
+      "prompt": "Camera and composition: a clean empty kitchen space waiting for a new sink cabinet. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
