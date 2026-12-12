@@ -103,7 +103,7 @@ ${BG ? `
 .words{position:absolute;left:502px;top:406px;display:flex;align-items:center;gap:18px;font-family:PB;font-size:24px;letter-spacing:2px;color:#8a6a4f}
 .words i{width:6px;height:6px;border-radius:50%;background:#e3a77f}
 .bn .sub em{color:#2f7474}
-${TOP !== 'warm' ? `
+${TOP === 'A' || TOP === 'B' ? `
 /* ✨ 깔끔판 (2026-12-11 사용자 "너무 조잡해, 더 깔끔하게") — 손글씨·점·꾸밈을 빼고 제목·한 줄·작은 낱말만 */
 .hand{display:none}
 .bn .ttl{font-size:136px;top:146px;letter-spacing:6px;text-shadow:0 2px 0 rgba(255,255,255,.8)}
@@ -118,9 +118,28 @@ ${TOP === 'B' ? '.words{display:none}' : ''}` : ''}
 .bn .chip svg circle{fill:#2f7474}
 .veil{background:radial-gradient(ellipse 820px 360px at 700px 270px,rgba(255,250,238,.7) 0%,rgba(255,250,238,0) 100%) !important}
 ` : ''}
+${TOP === 'C' || TOP === 'D' ? `
+/* 🧸 클레이판 (2026-12-11 사용자 "배경이랑 안 어울려") — 바탕 그림의 클레이 3D 느낌으로: 두툼한 입체 글씨 */
+.bn .ttl{font-family:J;font-size:150px;top:120px;letter-spacing:4px;color:#ffc24a;text-shadow:0 1px 0 #e79a2a,0 2px 0 #e79a2a,0 3px 0 #e79a2a,0 4px 0 #e79a2a,0 5px 0 #e79a2a,0 6px 0 #e79a2a,0 7px 0 #e79a2a,0 8px 0 #e79a2a,0 9px 0 #e79a2a,0 16px 22px rgba(150,90,30,.35)}
+.bn .ttl span{color:#f58a68;text-shadow:0 1px 0 #d0654a,0 2px 0 #d0654a,0 3px 0 #d0654a,0 4px 0 #d0654a,0 5px 0 #d0654a,0 6px 0 #d0654a,0 7px 0 #d0654a,0 8px 0 #d0654a,0 9px 0 #d0654a,0 16px 22px rgba(150,90,30,.35)}
+.bar{display:none}
+.hand{display:none}
+.bn .sub{top:318px;font-family:J;font-size:36px;letter-spacing:1px;color:#7a5236}
+.words{top:376px;font-family:J;font-size:22px;letter-spacing:2px;color:#9a7356;gap:14px}
+.words i{width:7px;height:7px;border-radius:50%;background:#f2b0a0}
+` : ''}
+${TOP === 'D' ? `
+/* 🪧 벽 액자판 — 둥근 나무 테 크림 판 위에 글씨 */
+.board{position:absolute;left:452px;top:78px;width:640px;height:392px;border-radius:44px;background:linear-gradient(180deg,#fffaf0,#fff2dc);border:14px solid #d9a46c;box-shadow:inset 0 4px 0 rgba(255,255,255,.8),0 6px 0 #b98450,0 22px 40px rgba(140,85,30,.28)}
+.board:before,.board:after{content:'';position:absolute;top:-30px;width:22px;height:22px;border-radius:50%;background:#f58a68;box-shadow:0 4px 0 #c9654a}
+.board:before{left:120px}.board:after{right:120px}
+.bn .ttl{left:0;width:1544px;text-align:center;top:136px;font-size:132px}
+.bn .sub{left:452px;width:640px;text-align:center;top:308px;font-size:32px}
+.words{left:452px;width:640px;justify-content:center;top:366px;font-size:21px}
+` : ''}
 .guide{position:absolute;top:${321 + D}px;width:170px;height:279px;border:2px dashed rgba(220,40,40,.85)}
 </style></head><body><div class="bn">
-${BG ? bgLayer() : `${dots}<div class="wave"></div>${art}`}
+${BG && TOP === 'D' ? '' : ''}${BG ? bgLayer() + (TOP === 'D' ? '<div class="board"></div>' : '') : `${dots}<div class="wave"></div>${art}`}
 ${BG ? '' : `<div class="tag">${BG ? '<svg viewBox="0 0 32 32"><g stroke="#f2b632" stroke-width="2.6" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="7" fill="#ffd24a"/></svg>' : ''}성대의 <b>싱글벙글</b> 생활 이야기</div>`}
 <div class="ttl">성글<span>벙글</span></div>${BG ? '<div class="hand">오늘도 싱글벙글!</div>' : ''}
 ${BG ? '<div class="bar"></div><div class="sub">오늘 필요한 생활 정보를, <em>쉽고 정확하게</em></div>' : '<div class="sub">살림 노하우부터 <em>병원비·보험금</em>까지, 쉽게 풀어요</div>'}
