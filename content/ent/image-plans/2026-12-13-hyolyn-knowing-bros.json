@@ -1,0 +1,122 @@
+{
+  "slug": "2026-12-13-hyolyn-knowing-bros",
+  "brand": "연예",
+  "mood": "studio",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 아는형님 555회 효린 출연 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "아는형님 효린 555회",
+            "must": [
+              "아는형님",
+              "효린"
+            ],
+            "channels": [
+              "JTBC",
+              "JTBC Entertainment",
+              "아는형님 Knowing Bros"
+            ]
+          },
+          "owner": "JTBC",
+          "program": "아는 형님"
+        }
+      },
+      "scene": "a bright TV studio classroom set with wooden desks",
+      "prompt": "Scene: a bright TV studio classroom set with wooden desks Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "아는형님 555회 출연진 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "아는형님 555회 변진섭 이승기 효린",
+            "must": [
+              "아는형님"
+            ],
+            "channels": [
+              "JTBC",
+              "JTBC Entertainment",
+              "아는형님 Knowing Bros"
+            ]
+          },
+          "owner": "JTBC",
+          "program": "아는 형님"
+        }
+      },
+      "scene": "a row of microphones on stands in a bright studio",
+      "prompt": "Scene: a row of microphones on stands in a bright studio Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 씨스타 대기실 소문 정리",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "씨스타 대기실 소문",
+        "heads": [
+          "소문",
+          "효린의 대답"
+        ],
+        "items": [
+          [
+            "대기실 앞 조용",
+            "조용하긴 했다"
+          ],
+          [
+            "멤버는 몰랐다",
+            "안에 있어서 모름"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "방송국 복도 끝 조명이 켜진 빈 대기실 문",
+      "scene": "an empty backstage hallway with a lit dressing room door at the end",
+      "prompt": "Scene: an empty backstage hallway with a lit dressing room door at the end Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아는형님 이승기 출연 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "아는형님 이승기 555회",
+            "must": [
+              "아는형님",
+              "이승기"
+            ],
+            "channels": [
+              "JTBC",
+              "JTBC Entertainment",
+              "아는형님 Knowing Bros"
+            ]
+          },
+          "owner": "JTBC",
+          "program": "아는 형님"
+        }
+      },
+      "scene": "an emergency staircase in a broadcast building with soft light",
+      "prompt": "Scene: an emergency staircase in a broadcast building with soft light Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "연말 콘서트 무대 위 반짝이는 조명과 스탠드 마이크",
+      "scene": "a year-end concert stage with sparkling lights and a stand microphone",
+      "prompt": "Scene: a year-end concert stage with sparkling lights and a stand microphone Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
