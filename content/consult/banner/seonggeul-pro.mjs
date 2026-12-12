@@ -28,15 +28,10 @@ const X = k => 486 + k * 186;
 // 오른쪽 장식: 가는 선으로 그린 해(원 + 빛살) — 이름의 '싱글벙글'을 은은하게
 // 아래 문구 (2026-12-13 사용자 "이 부분이 너무 유치해" → 낱말 줄 빼고 한 줄만, 고딕 가는 글씨)
 const SUB = A('--sub', '꼭 필요한 생활 정보를, 정확하게 정리합니다');
-const SX = 1640, SY = 250;
-const rays = Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, r1 = 132, r2 = i % 2 ? 158 : 176; return `<path d="M${(SX + r1 * Math.cos(a)).toFixed(1)} ${(SY + r1 * Math.sin(a)).toFixed(1)}L${(SX + r2 * Math.cos(a)).toFixed(1)} ${(SY + r2 * Math.sin(a)).toFixed(1)}"/>`; }).join('');
-const deco = `<svg class="deco" width="1920" height="${H}"><g fill="none" stroke="${C.acc}" stroke-linecap="round">
-<circle cx="${SX}" cy="${SY}" r="110" stroke-width="2" opacity=".9"/><circle cx="${SX}" cy="${SY}" r="96" stroke-width="1" opacity=".5"/>
-<g stroke-width="2" opacity=".75">${rays}</g>
-<circle cx="${SX}" cy="${SY}" r="250" stroke-width="1" opacity=".22"/><circle cx="${SX}" cy="${SY}" r="330" stroke-width="1" opacity=".14"/>
-</g>
-<path d="M0 ${H - 330} H1920" stroke="${C.line}" stroke-width="1"/>
-</svg>`;
+// 2026-12-13 사용자 "seonggeul life note 빼고 해 그림도 빼고, 더 전문가스럽지만 친근하게" → 영문·해 없이 가운데 정렬, 제목 아래 금색 미소 곡선 하나
+const TF = A('--tf', 'p'); // p 프리텐다드(단정) · g 고운바탕(부드러운 명조)
+const CX = 943; // 카드 5칸 가운데 (490~1396)
+const deco = `<svg class="deco" width="1920" height="${H}"><path d="M${CX - 46} 300 Q${CX} 330 ${CX + 46} 300" fill="none" stroke="${C.acc}" stroke-width="3.5" stroke-linecap="round"/><path d="M0 ${H - 330} H1920" stroke="${C.line}" stroke-width="1"/></svg>`;
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:SR;src:url(${font('NotoSerifKR-Black.ttf')})}
@@ -48,10 +43,9 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}body{width:1920px;height:${H}px}
 .bn{position:relative;width:1920px;height:${H}px;overflow:hidden;background:linear-gradient(180deg,${C.bg} 0%,${C.bg2} 100%);color:${C.ink};font-family:PM}
 .deco{position:absolute;left:0;top:0}
-.eng{position:absolute;left:500px;top:120px;font-family:PO;font-size:17px;letter-spacing:7px;color:${C.acc}}
-.ttl{position:absolute;left:494px;top:158px;font-family:SR;font-size:118px;line-height:1;letter-spacing:10px;color:${C.ink}}
-.bar{position:absolute;left:502px;top:318px;width:56px;height:2px;background:${C.acc}}
-.sub{position:absolute;left:502px;top:346px;font-family:PM;font-size:24px;letter-spacing:3px;color:${C.sub}}
+.ttl{position:absolute;left:0;width:${CX * 2}px;text-align:center;top:${TF === 'g' ? 150 : 148}px;font-family:${TF === 'g' ? 'GB' : 'PB'};font-size:${TF === 'g' ? 120 : 116}px;line-height:1;letter-spacing:${TF === 'g' ? 8 : 4}px;color:${C.ink}}
+.ttl span{color:${C.acc}}
+.sub{position:absolute;left:0;width:${CX * 2}px;text-align:center;top:364px;font-family:PM;font-size:25px;letter-spacing:2px;color:${C.sub}}
 .words{position:absolute;left:502px;top:404px;font-family:PM;font-size:17px;letter-spacing:4px;color:${C.mute}}
 .col{position:absolute;top:${321 + D}px;width:170px;height:279px}
 .card{position:absolute;left:4px;right:4px;top:22px;height:232px;border-radius:6px;background:${C.card};text-align:center;padding-top:30px;box-shadow:0 14px 30px rgba(0,0,0,${LOOK === 'green' ? '.28' : '.08'});${LOOK === 'green' ? '' : 'border:1px solid #e4dccd;'}}
@@ -62,9 +56,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 .card .go{margin-top:14px;font-family:PS;font-size:13px;letter-spacing:2px;color:${C.go}}
 .guide{position:absolute;top:${321 + D}px;width:170px;height:279px;border:2px dashed rgba(220,40,40,.85)}
 </style></head><body><div class="bn">${deco}
-<div class="eng">SEONGGEUL · LIFE NOTE</div>
-<div class="ttl">성글벙글</div>
-<div class="bar"></div>
+<div class="ttl">성글<span>벙글</span></div>
 <div class="sub">${SUB}</div>
 ${COLS.map(([ic, t, s], k) => `<div class="col" style="left:${X(k)}px"><div class="card"><div class="ic">${IC[ic]}</div><div class="t">${t}</div><div class="s">${s}</div><div class="ln"></div><div class="go">바로가기</div></div></div>`).join('')}
 ${GUIDE ? [0, 1, 2, 3, 4].map(k => `<div class="guide" style="left:${X(k)}px"></div>`).join('') : ''}
