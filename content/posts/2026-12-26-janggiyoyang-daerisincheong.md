@@ -1,5 +1,5 @@
 ---
-title: 멀리 사는 엄마 대신 서류를 낸다면, 장기요양 대리신청 이렇게 해요
+title: 장기요양 대리신청, 자녀가 해도 되나요 (법 제22조)
 category: 생활보장
 main_keyword: 장기요양 대리신청
 sub_keywords: 대리인 신분증, 의사소견서, 방문조사
@@ -7,12 +7,11 @@ lead_keyword: 부모님 요양등급 신청
 format: 체크리스트형
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 1
 close: 2
 heads: 짧은형
 emph: A
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-26 16:20
 related: 장기요양등급 신청, 부모님 등급은 어떻게 받나요 (판정 30일) | 공단에서 방문조사 연락을 받은 날, 장기요양 인정조사 이렇게 준비해요
 source_url: https://www.nhis.or.kr/static/html/wbda/c/wbdac02.html

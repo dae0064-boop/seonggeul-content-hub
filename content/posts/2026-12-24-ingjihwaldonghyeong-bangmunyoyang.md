@@ -1,5 +1,5 @@
 ---
-title: 치매 진단받은 엄마가 종일 TV만 보신다면, 인지활동형 방문요양
+title: 인지활동형 방문요양, 한 번에 몇 시간 받나요 (120분 이상)
 category: 생활보장
 main_keyword: 인지활동형 방문요양
 sub_keywords: 치매 부모님, 치매전문요양보호사, 재가급여
@@ -7,12 +7,11 @@ lead_keyword: 치매 방문요양
 format: 순서형
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 3
 close: 2
 heads: 짧은형
 emph: A
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-24 16:20
 related: 요양보호사가 처음 오는 날, 방문요양 시간부터 정해요 | 장기요양 5등급, 치매 진단이 꼭 있어야 받나요 (45점 이상 51점 미만)
 source_url: https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=1637 | https://www.law.go.kr/법령/노인장기요양보험법

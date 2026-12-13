@@ -1,5 +1,5 @@
 ---
-title: 방문요양 시간을 늘렸더니 청구서가 달라졌다면, 재가급여 한도 초과부터 봐요
+title: 재가급여 한도 초과, 넘은 몫은 얼마나 내나요 (한도 안 15%)
 category: 생활보장
 main_keyword: 재가급여 한도 초과
 sub_keywords: 월 한도액, 본인부담금, 방문요양
@@ -7,12 +7,11 @@ lead_keyword: 장기요양 등급별 한도
 format: 기본
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 6
 close: 2
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-27 16:20
 related: 장기요양 월한도액, 1등급은 내년에 얼마 쓰나요 (289만 1,400원 · 2027년) | 장기요양 본인부담금, 방문요양은 몇 %를 내나요 (재가 15% · 2026년)
 source_url: https://www.law.go.kr/법령/노인장기요양보험법 | https://www.korea.kr/news/policyNewsView.do?newsId=148974757

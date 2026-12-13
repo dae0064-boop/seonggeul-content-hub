@@ -1,5 +1,5 @@
 ---
-title: 욕실에서 오래 서 계시기 힘든 엄마, 노인복지용구 목욕의자부터 봐요
+title: 노인복지용구 목욕의자, 본인부담 얼마일까요 (15%)
 category: 생활보장
 main_keyword: 노인복지용구
 sub_keywords: 목욕의자, 연간 한도, 본인부담
@@ -7,12 +7,11 @@ lead_keyword: 노인 샤워의자
 format: 기본
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 6
 close: 2
 heads: 짧은형
 emph: A
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-21 16:20
 related: 아빠 보행기를 알아보는 날, 복지용구 연간 한도부터 봐 두세요
 source_url: https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=96 | https://www.law.go.kr/법령/노인장기요양보험법
