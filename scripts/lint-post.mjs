@@ -205,6 +205,8 @@ const VARY2_SCENE_RE = /(면[\s,.]|면$|예를 들어|이맘때|이런 분|기 �
 const VARY2 = { greet: 2, close: 2, heads: 4, emphMin: 2, bracket: 5, titleType: 4, cardShape: 2, homefeed: 3, day: 10 };
 // 2026-11-14 사용자 "앞으로 블로그 조회수 홈판 유입되도록 시도해보자" — 11/23 원고부터 홈판형 하루 5편(검색형 5편), 상황 제목도 5편까지. 일요일 주간 보고에서 판정
 const HF5_FROM = '2026-11-23';
+// 📅 2026-12-13 주간 보고 — 돌봄 칸이 홈판형(상황 제목)으로 쓰여 2주 내리 30위 안 0편. 12/21 원고부터 돌봄 칸은 검색형(키워드로 시작 + 끝 괄호), 홈판형은 하루 4편 (시즌 2 + 2)
+const CARE_SEARCH_FROM = '2026-12-21';
 const SEARCH_BR_FROM = '2026-11-30'; // 📅 11/29 주간 보고 — 검색형은 끝 괄호(숫자·기준) 제목, 괄호 없는 검색형 하루 1편까지
 const OLD_TAIL = /hospital waiting room, pharmacy counter, community center, home living room|do not add other large objects/i;
 const VAR = { theme: 1, place: 1, light: 3, evening: 2, shot: 2, mood: 2, faceTouch: 2, olds: 3, papers: 2 };
@@ -941,7 +943,8 @@ for (const file of files) {
     const sib = daySibs(dir, dated);
     const sibs = sib.map((f) => { try { return parsePost(fs.readFileSync(dir + f, 'utf8')); } catch { return { blocks: [] }; } });
     const done = sib.length >= VARY2.day;
-    const hfN = dated >= HF5_FROM ? 5 : VARY2.homefeed;
+    const hfN = dated >= CARE_SEARCH_FROM ? 4 : dated >= HF5_FROM ? 5 : VARY2.homefeed;
+    if (!tistory && dated >= CARE_SEARCH_FROM && post.lane === '돌봄' && post.slot === '홈판') errors.push(`돌봄 칸은 ${CARE_SEARCH_FROM} 원고부터 검색형 — slot 줄을 지우고 "메인 키워드, 질문 (숫자·기준)" 제목으로 (📅 12/13 주간 보고: 돌봄 홈판형 2주 내리 30위 안 0편)`);
     const qn = (p) => (p.blocks || []).filter((b) => b.type === 'quote').length;
     const myQ = qn(post);
     const same = (fn) => sibs.filter(fn).length;
