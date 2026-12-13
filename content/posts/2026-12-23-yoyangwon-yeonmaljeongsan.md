@@ -1,5 +1,5 @@
 ---
-title: 엄마 요양원 영수증을 모아 둔 연말, 요양원 연말정산은 이렇게 챙겨요
+title: 요양원 연말정산, 본인부담금도 공제될까요 (공제율 15%)
 category: 생활보장
 main_keyword: 요양원 연말정산
 sub_keywords: 장기요양 본인부담금, 의료비 공제, 요양원 식비
@@ -7,12 +7,11 @@ lead_keyword: 의료비 세액공제
 format: 순서형
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 3
 close: 2
 heads: 짧은형
 emph: A
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-23 16:20
 related: 아버지 병원비를 내 카드로 냈다면, 부모님 의료비 공제부터 챙기세요 | 엄마 요양원 첫 달 청구서를 받아 든 아들이라면, 요양원 비용 줄부터 봐요
 source_url: https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874 | https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=32

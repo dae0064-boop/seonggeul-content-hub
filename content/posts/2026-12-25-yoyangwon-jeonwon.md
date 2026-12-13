@@ -1,5 +1,5 @@
 ---
-title: 엄마를 다른 요양원으로 모시기로 한 날, 요양원 전원 순서와 서류
+title: 요양원 전원, 옮기면 본인부담금도 달라질까요 (시설급여 20%)
 category: 생활보장
 main_keyword: 요양원 전원
 sub_keywords: 본인부담금, 식사재료비, 장기요양인정서
@@ -7,12 +7,11 @@ lead_keyword: 장기요양급여 계약
 format: 순서형
 tone: 공감형
 lane: 돌봄
-slot: 홈판
 greet: 2
 close: 2
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-25 16:20
 related: 엄마 요양원 자리 기다린다면, 요양원 대기 중 챙길 것
 source_url: https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=32 | https://www.nhis.or.kr/static/html/wbda/c/wbdac05.html
