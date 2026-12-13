@@ -1,5 +1,5 @@
 ---
-title: 부모님 보험료 영수증을 챙기는 연말, 장애인전용 보험료 공제 따로 있어요
+title: 장애인전용 보험료 공제, 일반 보험료 공제와 차이 (12%·15%)
 category: 생활보장
 main_keyword: 장애인전용 보험료 공제
 sub_keywords: 보장성 보험료, 연말정산, 기본공제대상자
@@ -7,12 +7,11 @@ lead_keyword: 장애인 보험 세액공제
 format: 체크리스트형
 tone: 수다형
 lane: 시즌
-slot: 홈판
 greet: 4
 close: 4
 heads: 기본
 emph: C
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-25 21:00
 related: 연말정산 장애인 공제, 암 치료 중인 부모님도 될까요 (추가 200만 원)
 source_url: https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874

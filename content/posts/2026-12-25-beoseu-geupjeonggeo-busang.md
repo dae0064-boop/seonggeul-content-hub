@@ -1,5 +1,5 @@
 ---
-title: 빙판길 버스가 급히 서서 넘어진 날, 버스 급정거 부상 치료비는 누가 낼까
+title: 버스 급정거 부상, 버스 대인배상과 내 상해 실비 차이 (1만 원)
 category: 생활보장
 main_keyword: 버스 급정거 부상
 sub_keywords: 대인배상, 상해 실비, 사고 접수
@@ -7,12 +7,11 @@ lead_keyword: 승객 부상 배상
 format: 체크리스트형
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-25 08:20
 related: 빙판길에서 넘어지신 엄마, 낙상 실비는 이렇게 챙겨요
 source_url: https://www.law.go.kr/법령/자동차손해배상보장법 | https://www.fsc.go.kr/no010101/76157

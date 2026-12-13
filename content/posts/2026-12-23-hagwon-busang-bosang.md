@@ -1,5 +1,5 @@
 ---
-title: 방학 특강 첫 주에 아이가 학원에서 다쳤다면, 학원 부상 보상부터 봐요
+title: 학원 부상 보상, 학원 배상책임보험으로 될까요 (1억 5천만 원)
 category: 생활보장
 main_keyword: 학원 부상 보상
 sub_keywords: 학원 배상책임보험, 아이 실비, 사고 경위
@@ -7,12 +7,11 @@ lead_keyword: 학원법
 format: 체크리스트형
 tone: 수다형
 lane: 시즌
-slot: 홈판
 greet: 4
 close: 5
 heads: 기본
 emph: A
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-23 21:00
 related: 아이 열에 출근 전 소아과를 들른 날, 소아과 실비 챙기는 법
 source_url: https://www.easylaw.go.kr/CSA/template/hwp/ordin/2088/1-1-2-2/parsed/content.view.html

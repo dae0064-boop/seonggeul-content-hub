@@ -1,5 +1,5 @@
 ---
-title: 연말 대청소하다 사다리 낙상, 병원비 청구는 이렇게 챙겨요
+title: 사다리 낙상, 상해 실비 청구는 3년 안에 (공제 1만 원)
 category: 생활보장
 main_keyword: 사다리 낙상
 sub_keywords: 상해 실비, 연말 대청소, 상해 통원
@@ -7,12 +7,11 @@ lead_keyword: 집안 낙상
 format: 체크리스트형
 tone: 공감형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-24 08:20
 related: 골절 진단비, 깁스를 풀고 청구해도 되나요 (청구 3년 · 2026년)
 source_url: https://www.fsc.go.kr/no010101/76157 | https://www.law.go.kr/법령/상법

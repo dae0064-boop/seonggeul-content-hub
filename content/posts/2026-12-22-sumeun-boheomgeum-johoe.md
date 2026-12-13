@@ -1,5 +1,5 @@
 ---
-title: 연말에 보험 서랍을 정리하다 멈칫했다면, 내 숨은 보험금 조회부터
+title: 내 숨은 보험금 조회, 만기보험금과 휴면보험금 차이 (10.3조원)
 category: 생활보장
 main_keyword: 내 숨은 보험금 조회
 sub_keywords: 내보험찾아줌, 만기보험금, 휴면보험금
@@ -7,12 +7,11 @@ lead_keyword: 보험 가입내역 조회
 format: 순서형
 tone: 공감형
 lane: 시즌
-slot: 홈판
 greet: 4
 close: 4
 heads: 기본
 emph: B
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-22 21:00
 related: 숨은 보험금 찾기, 늦게 찾아가도 이자가 붙나요 (만기 3년 뒤 0% · 2026년)
 source_url: https://www.fsc.go.kr/no010101/87270

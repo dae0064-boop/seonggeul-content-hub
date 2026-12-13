@@ -1,5 +1,5 @@
 ---
-title: 눈길 골목에서 차에 부딪혔는데 그냥 가 버렸다면, 뺑소니 보상은 이렇게
+title: 뺑소니 보상, 가해자 못 찾아도 받을 수 있나요 (1544-0049)
 category: 생활보장
 main_keyword: 뺑소니 보상
 sub_keywords: 정부보장사업, 자동차손해배상진흥원, 교통사고 사실확인원
@@ -7,12 +7,11 @@ lead_keyword: 무보험차 사고
 format: 체크리스트형
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 질문
 publish_at: 2026-12-27 08:20
 source_url: https://www.korea.kr/news/policyNewsView.do?newsId=148931290 | https://www.law.go.kr/법령/자동차손해배상보장법
 tags: 뺑소니 보상, 뺑소니 사고 보상, 뺑소니 피해, 무보험차 사고, 무보험차 보상, 정부보장사업, 정부보장사업 청구, 자동차손해배상진흥원, 교통사고 사실확인원, 보행자 교통사고, 눈길 교통사고, 겨울 교통사고, 교통사고 치료비, 무보험차 상해, 생활보장, 서이추, 이웃추가, 서이추환영

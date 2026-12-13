@@ -1,5 +1,5 @@
 ---
-title: 올해 병원비 영수증을 모으다 실비 받은 게 생각났다면, 실손보험금 연말정산
+title: 실손보험금 연말정산, 받은 실비는 의료비에서 빼요 (총급여 3%)
 category: 생활보장
 main_keyword: 실손보험금 연말정산
 sub_keywords: 의료비 세액공제, 연말정산 간소화, 총급여 3%
@@ -7,12 +7,11 @@ lead_keyword: 실비 받은 병원비
 format: 순서형
 tone: 수다형
 lane: 시즌
-slot: 홈판
 greet: 1
 close: 4
 heads: 짧은형
 emph: A
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-27 21:00
 source_url: https://m.korea.kr/news/interviewView.do?newsId=148827537 | https://www.law.go.kr/법령/소득세법
 tags: 실손보험금 연말정산, 실비 받은 병원비, 실비 연말정산, 의료비 세액공제, 의료비 공제, 연말정산 간소화, 연말정산 의료비, 총급여 3%, 연말정산 준비, 13월의 월급, 부모님 병원비 공제, 실손보험, 직장인 연말정산, 의료비 영수증, 생활보장, 서이추, 이웃추가, 서이추환영
