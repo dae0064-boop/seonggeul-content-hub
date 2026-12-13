@@ -1,5 +1,5 @@
 ---
-title: 겨울방학 첫 주 트램펄린에서 삐끗한 아이, 키즈카페 사고 병원비는 누가 낼까
+title: 키즈카페 사고, 업체 배상과 내 상해 실비 차이 (30일)
 category: 생활보장
 main_keyword: 키즈카페 사고
 sub_keywords: 사고배상책임보험, 상해 실비, 어린이놀이시설
@@ -7,12 +7,11 @@ lead_keyword: 놀이시설 보험 가입 의무
 format: 기본
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-21 08:20
 related: 아이 이마가 찢어져 꿰매고 온 날, 상처 봉합 실비는 어떻게 될까요
 source_url: https://www.law.go.kr/법령/어린이놀이시설안전관리법 | https://www.fsc.go.kr/no010101/76157

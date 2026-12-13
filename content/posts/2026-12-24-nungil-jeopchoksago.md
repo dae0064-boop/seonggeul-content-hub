@@ -1,5 +1,5 @@
 ---
-title: 퇴근길 눈길에 앞차와 툭 부딪혔다면, 눈길 접촉사고 사진부터 찍어요
+title: 눈길 접촉사고, 자동차보험 접수 전 찍을 사진 (5가지)
 category: 생활보장
 main_keyword: 눈길 접촉사고
 sub_keywords: 사고 현장 사진, 자동차보험 사고접수, 인적 사항
@@ -7,12 +7,11 @@ lead_keyword: 빙판길 교통사고
 format: 체크리스트형
 tone: 공감형
 lane: 시즌
-slot: 홈판
 greet: 4
 close: 4
 heads: 기본
 emph: C
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-24 21:00
 related: 눈길에 넘어져 다친 날, 시민안전보험 청구부터 살펴보세요
 source_url: https://www.easylaw.go.kr/CSA/template/hwp/csm/684/4-1-1-10/parsed/content.view.html

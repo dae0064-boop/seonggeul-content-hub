@@ -207,6 +207,13 @@ const VARY2 = { greet: 2, close: 2, heads: 4, emphMin: 2, bracket: 5, titleType:
 const HF5_FROM = '2026-11-23';
 // 📅 2026-12-13 주간 보고 — 돌봄 칸이 홈판형(상황 제목)으로 쓰여 2주 내리 30위 안 0편. 12/21 원고부터 돌봄 칸은 검색형(키워드로 시작 + 끝 괄호), 홈판형은 하루 4편 (시즌 2 + 2)
 const CARE_SEARCH_FROM = '2026-12-21';
+// 📅 2026-12-14 사용자 "네, 바꿔줘" — 시즌·제도 칸도 검색형. 12/7~12/12 시즌·제도 칸이 블로그 탭 31위 밖만(긴급견인 32·노로 38·폐기능 100·국민연금 추납 79),
+// 같은 기간 실비·질병코드 검색형은 7일째 1~3위 5/10. 홈판 유입은 12/12 하루 8.8%(약 38건)로 작다.
+// 12/21 원고부터: 시즌·제도는 slot 없이 "메인 키워드, 질문 (숫자·기준)" 제목, 시즌 제목엔 보험 다리 말. 홈판형은 하루 2편(흔한실비·주변 중)
+// 12/28 원고부터: 시즌 칸 메인 키워드 자체에 보험 다리 말(실비·보험·보상·배상·청구·병원비·치료비·산재) — '저체온증 증상'처럼 병원·기관이 답하는 말 금지
+const SEASON_SEARCH_FROM = '2026-12-21';
+const SEASON_KW_FROM = '2026-12-28';
+const SEASON_BRIDGE = /실비|실손|보험|보상|배상|청구|병원비|치료비|진료비|산재|환급/;
 const SEARCH_BR_FROM = '2026-11-30'; // 📅 11/29 주간 보고 — 검색형은 끝 괄호(숫자·기준) 제목, 괄호 없는 검색형 하루 1편까지
 const OLD_TAIL = /hospital waiting room, pharmacy counter, community center, home living room|do not add other large objects/i;
 const VAR = { theme: 1, place: 1, light: 3, evening: 2, shot: 2, mood: 2, faceTouch: 2, olds: 3, papers: 2 };
@@ -943,7 +950,12 @@ for (const file of files) {
     const sib = daySibs(dir, dated);
     const sibs = sib.map((f) => { try { return parsePost(fs.readFileSync(dir + f, 'utf8')); } catch { return { blocks: [] }; } });
     const done = sib.length >= VARY2.day;
-    const hfN = dated >= CARE_SEARCH_FROM ? 4 : dated >= HF5_FROM ? 5 : VARY2.homefeed;
+    const hfN = dated >= SEASON_SEARCH_FROM ? 2 : dated >= CARE_SEARCH_FROM ? 4 : dated >= HF5_FROM ? 5 : VARY2.homefeed;
+    if (!tistory && dated >= SEASON_SEARCH_FROM && (post.lane === '시즌' || post.lane === '제도')) {
+      if (post.slot === '홈판') errors.push(`${post.lane} 칸은 ${SEASON_SEARCH_FROM} 원고부터 검색형 — slot 줄을 지우고 "메인 키워드, 질문 (숫자·기준)" 제목으로 (📅 12/14: 시즌·제도 칸 12/7~12/12 블로그 탭 31위 밖만)`);
+      if (post.lane === '시즌' && !SEASON_BRIDGE.test(post.title || '')) errors.push(`시즌 칸 제목에 보험 다리 말(실비·보험·보상·배상·청구·병원비·치료비)이 없습니다 — 검색하는 사람이 '내 보험으로 되나'를 치는 말로 (🌨→📅 ${SEASON_SEARCH_FROM})`);
+      if (post.lane === '시즌' && dated >= SEASON_KW_FROM && !SEASON_BRIDGE.test(post.mainKeyword || '')) errors.push(`시즌 칸 메인 키워드에 보험 다리 말이 없습니다 — "○○ 실비"·"○○ 보상"·"○○ 배상"처럼 (${SEASON_KW_FROM} 원고부터, 증상·원인 말은 병원·기관이 상단을 차지)`);
+    }
     if (!tistory && dated >= CARE_SEARCH_FROM && post.lane === '돌봄' && post.slot === '홈판') errors.push(`돌봄 칸은 ${CARE_SEARCH_FROM} 원고부터 검색형 — slot 줄을 지우고 "메인 키워드, 질문 (숫자·기준)" 제목으로 (📅 12/13 주간 보고: 돌봄 홈판형 2주 내리 30위 안 0편)`);
     const qn = (p) => (p.blocks || []).filter((b) => b.type === 'quote').length;
     const myQ = qn(post);
@@ -955,7 +967,9 @@ for (const file of files) {
     const ttMax = post.titleType === '상황' ? Math.max(VARY2.titleType, hfN) : VARY2.titleType;
     if (post.titleType && (n = same((p) => p.titleType === post.titleType)) > ttMax) errors.push(`같은 날(${dated}) 제목 모양 '${post.titleType}' ${n}편 — 같은 모양 ${ttMax}편까지 (질문·숫자·상황·비교)`);
     const brNum = (p) => { const tb = titleBracket(p.title || ''); return !!tb && /\d/.test(tb[1]); };
-    if (brNum(post) && (n = same(brNum)) > VARY2.bracket) errors.push(`같은 날(${dated}) 끝 괄호 숫자 제목이 ${n}편 — 하루 ${VARY2.bracket}편까지 (나머지는 괄호 없이)`);
+    // 📅 12/21 원고부터 검색형이 하루 8편(홈판형 2) — 괄호 숫자 한도도 검색형 수에 맞춘다 (괄호 없는 검색형 1편 + 괄호 7편)
+    const brMax = dated >= SEASON_SEARCH_FROM ? VARY2.day - hfN - 1 : VARY2.bracket;
+    if (brNum(post) && (n = same(brNum)) > brMax) errors.push(`같은 날(${dated}) 끝 괄호 숫자 제목이 ${n}편 — 하루 ${brMax}편까지 (나머지는 괄호 없이)`);
     if (dated >= SEARCH_BR_FROM) {
       const plainSearch = (p) => p.slot !== '홈판' && !titleBracket(p.title || '');
       if (plainSearch(post) && (n = same(plainSearch)) > 1) errors.push(`같은 날(${dated}) 끝 괄호 없는 검색형 제목이 ${n}편 — 하루 1편까지. 검색형은 "메인 키워드, 질문 (숫자·기준)" 으로 (📅 11/29 주간 보고: 10위 안에 든 글 10편 중 9편이 끝 괄호 제목)`);

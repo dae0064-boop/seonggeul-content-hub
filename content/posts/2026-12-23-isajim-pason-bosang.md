@@ -1,5 +1,5 @@
 ---
-title: 새집에서 박스를 풀다 식탁 모서리가 깨졌다면, 이삿짐 파손 보상부터 챙겨요
+title: 이삿짐 파손 보상, 알리는 기한과 배상 기한 차이 (30일·1년)
 category: 생활보장
 main_keyword: 이삿짐 파손 보상
 sub_keywords: 이사화물 표준약관, 이사업체 배상, 파손 사진
@@ -7,12 +7,11 @@ lead_keyword: 포장이사
 format: 체크리스트형
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-23 08:20
 source_url: https://www.easylaw.go.kr/CSA/template/hwp/csm/629/3-1-1-8/parsed/content.view.html | https://www.easylaw.go.kr/CSA/template/hwp/csm/1704/2-3-1-5/parsed/content.view.html
 tags: 이삿짐 파손 보상, 이삿짐 파손, 이사 파손 보상, 포장이사, 포장이사 파손, 이사화물 표준약관, 이사업체 배상, 이사업체 파손, 파손 사진, 사고증명서, 이사 분쟁조정, 겨울 이사, 연말 이사, 이사 체크리스트, 생활보장, 서이추, 이웃추가, 서이추환영

@@ -1,5 +1,5 @@
 ---
-title: 송년회 뒤 빙판에서 넘어진 밤, 음주 상해 실비는 어떻게 될까
+title: 음주 상해 실비, 술 마시고 다쳐도 될까요 (상법 제732조의2)
 category: 생활보장
 main_keyword: 음주 상해 실비
 sub_keywords: 상해보험, 건강보험 급여, 응급실 기록
@@ -7,12 +7,11 @@ lead_keyword: 술 마시고 넘어짐
 format: 기본
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 5
 close: 4
 heads: 기본
 emph: A
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-26 21:00
 related: 빙판길에서 넘어지신 엄마, 낙상 실비는 이렇게 챙겨요 | 겨울 산에서 미끄러져 발목을 접질렸다면, 등산 부상 실비부터 봐요
 source_url: https://www.law.go.kr/법령/상법 | https://www.law.go.kr/법령/국민건강보험법

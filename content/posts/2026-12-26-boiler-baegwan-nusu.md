@@ -1,5 +1,5 @@
 ---
-title: 보일러 배관 누수로 아랫집 천장까지 젖었다면, 이 순서로 챙겨요
+title: 보일러 배관 누수, 내 집 수리와 아랫집 배상 차이 (상법 제719조)
 category: 생활보장
 main_keyword: 보일러 배관 누수
 sub_keywords: 일상생활배상책임, 아랫집 피해, 사고 접수
@@ -7,12 +7,11 @@ lead_keyword: 보일러 물 샘
 format: 체크리스트형
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 5
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 비교
 publish_at: 2026-12-26 08:20
 related: 아랫집 누수, 일상생활배상책임 보험 되는 경우와 누수 원인 확인하는 법 | 한파에 수도가 얼어 터졌다면, 동파 누수 배상부터 확인해요
 source_url: https://www.law.go.kr/법령/상법

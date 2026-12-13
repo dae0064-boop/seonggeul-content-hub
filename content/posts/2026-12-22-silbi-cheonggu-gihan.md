@@ -1,5 +1,5 @@
 ---
-title: 서랍 속 병원 영수증을 정리하는 연말, 실비 청구 기한부터 봐요
+title: 실비 청구 기한, 지난 영수증도 아직 될까요 (3년)
 category: 생활보장
 main_keyword: 실비 청구 기한
 sub_keywords: 보험금 청구권, 병원 영수증, 실손 청구 기간
@@ -7,12 +7,11 @@ lead_keyword: 소멸시효 3년
 format: 체크리스트형
 tone: 이야기형
 lane: 시즌
-slot: 홈판
 greet: 6
 close: 1
 heads: 짧은형
 emph: C
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-22 08:20
 related: 실손보험 청구 기간 3년, 소멸시효 지나기 전 실손24로 챙기기
 source_url: https://www.law.go.kr/법령/상법 | https://www.fsc.go.kr/no010101/76157

@@ -1,5 +1,5 @@
 ---
-title: 한겨울 밤 산책 뒤 멍해진 아빠, 저체온증 증상부터 봐요
+title: 저체온증 증상, 응급실 실비는 청구될까요 (35℃ 아래)
 category: 생활보장
 main_keyword: 저체온증 증상
 sub_keywords: 저체온증 응급처치, 한랭질환, 응급실 실비
@@ -7,12 +7,11 @@ lead_keyword: 저체온증 온도
 format: 순서형
 tone: 공감형
 lane: 시즌
-slot: 홈판
 greet: 4
 close: 4
 heads: 기본
 emph: A
-title_type: 상황
+title_type: 숫자
 publish_at: 2026-12-21 21:00
 related: 한랭질환, 집 근처 외출에도 걸릴 수 있나요 (환자 65세 이상 57.5%)
 source_url: https://www.kdca.go.kr/bbs/kdca/41/313616/artclView.do | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3690
