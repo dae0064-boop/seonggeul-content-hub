@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-17-nine-to-six-ep7",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 나인 투 식스 7회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 7회 박민영 육성재",
+            "must": [
+              "나인 투 식스",
+              "나인투식스"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS 드라마",
+              "스브스캐치"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "a crackling campfire under a starry sky in a quiet mountain village",
+      "prompt": "Scene: a crackling campfire under a starry sky in a quiet mountain village Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "나인 투 식스 박민영 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 박민영 입맞춤",
+            "must": [
+              "나인 투 식스",
+              "나인투식스"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS 드라마",
+              "스브스캐치"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "a quiet office at night with desk lamps still on",
+      "prompt": "Scene: a quiet office at night with desk lamps still on Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 나인 투 식스 7회 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "나인 투 식스 7회 흐름",
+        "items": [
+          "6회 엔딩, 기습 입맞춤",
+          "강원도 산골 업무 출장",
+          "일바지 커플룩 촌캉스",
+          "모닥불 옆 별 보기",
+          "감사팀장 서안나 등장"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "나인 투 식스 옥자연 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "나인 투 식스 옥자연 서안나",
+            "must": [
+              "나인 투 식스",
+              "나인투식스"
+            ],
+            "channels": [
+              "SBS",
+              "SBS Drama",
+              "SBS 드라마",
+              "스브스캐치"
+            ]
+          },
+          "owner": "SBS",
+          "program": "나인 투 식스"
+        }
+      },
+      "scene": "a quiet office meeting table stacked with audit binders under cool light",
+      "prompt": "Scene: a quiet office meeting table stacked with audit binders under cool light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 나인 투 식스 남은 회차",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "나인투식스 회차",
+        "items": [
+          [
+            "12부작",
+            "전체 회차",
+            "7회까지 방송"
+          ],
+          [
+            "5회",
+            "남은 회차",
+            "8~12회"
+          ],
+          [
+            "17일",
+            "8회 방송",
+            "목요일 밤 9시 SBS"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "별이 가득한 시골 밤하늘 아래 꺼져 가는 모닥불",
+      "scene": "a dying campfire under a sky full of stars in the countryside",
+      "prompt": "Scene: a dying campfire under a sky full of stars in the countryside Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}

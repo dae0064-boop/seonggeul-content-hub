@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-17-hemsworth-youquiz",
+  "mood": "studio",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 유퀴즈 크리스 헴스워스 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "유퀴즈 크리스 헴스워스 크리스 에반스",
+            "must": [
+              "유퀴즈",
+              "유 퀴즈"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN",
+              "tvN D ENT"
+            ]
+          },
+          "owner": "tvN",
+          "program": "유 퀴즈 온 더 블럭"
+        }
+      },
+      "scene": "a bright TV talk show set with two empty chairs and soft lights",
+      "prompt": "Scene: a bright TV talk show set with two empty chairs and soft lights Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — 유퀴즈 373회 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "유퀴즈 373회 한눈에",
+        "items": [
+          "12월 16일 수요일 밤 방송",
+          "어벤져스 둠스데이 주역 출연",
+          "내한 일정 하루 연장",
+          "같은 회차 배두나 출연",
+          "12월 2일 tvN 출연 확정"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "유퀴즈 크리스 헴스워스 유재석 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "유퀴즈 크리스 헴스워스 유재석",
+            "must": [
+              "유퀴즈",
+              "유 퀴즈"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN",
+              "tvN D ENT"
+            ]
+          },
+          "owner": "tvN",
+          "program": "유 퀴즈 온 더 블럭"
+        }
+      },
+      "scene": "two coffee mugs on a talk show table under studio lights",
+      "prompt": "Scene: two coffee mugs on a talk show table under studio lights Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "거실 탁자 위에 놓인 작은 저금통과 영화 대본",
+      "scene": "a small piggy bank next to a movie script on a living room table",
+      "prompt": "Scene: a small piggy bank next to a movie script on a living room table Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "크리스 에반스 유퀴즈 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "유퀴즈 크리스 에반스",
+            "must": [
+              "유퀴즈",
+              "유 퀴즈"
+            ],
+            "channels": [
+              "유 퀴즈 온 더 튜브",
+              "tvN",
+              "tvN D ENT"
+            ]
+          },
+          "owner": "tvN",
+          "program": "유 퀴즈 온 더 블럭"
+        }
+      },
+      "scene": "a quiet London street at night seen through a hotel window",
+      "prompt": "Scene: a quiet London street at night seen through a hotel window Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 유퀴즈 두 크리스 이야기",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "유퀴즈 두 크리스",
+        "items": [
+          [
+            "헴스워스",
+            "에반스"
+          ],
+          [
+            "딸 로즈와 출연",
+            "복귀를 비밀로"
+          ],
+          [
+            "출연료는 21살에",
+            "런던서 숨어 지냄"
+          ],
+          [
+            "유재석에 손하트",
+            "다우니 소식에 설렘"
+          ]
+        ]
+      }
+    }
+  ],
+  "brand": "연예"
+}
