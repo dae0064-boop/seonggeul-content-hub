@@ -17,6 +17,8 @@ $rankDone = Test-Path (Join-Path $out 'rank.txt')   # 2026-11-13 새 글 검색 
 if ($statsDone -and $nurakNew -and $rankDone) { exit 0 }  # 오늘 이미 했음
 if (-not $statsDone) {
   Write-Host "`n[내 블로그 통계] $id" -ForegroundColor Cyan
+  # 2026-12-16 고장 — 글을 미리 다 예약해 둔 날은 draft-day·tistory-day 가 크롬을 켜기 전에 끝나, 쉬는 크롬이 꺼진 채로 통계를 읽다 실패했다 (12/7~12/13·12/16 통계 없음). 먼저 켠다
+  . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChromeIfDown
   & node scripts/blog-stats.mjs $id --out $out 2>&1 | ForEach-Object { Write-Host $_ }
 }
 # 검색 누락 검사 (2026-11-03 사용자 승인) — 어제·그제 글이 네이버 블로그 검색에 나오는지. 결과 nurak.txt 가 같은 폴더로 Drive 에 올라간다. 실패해도 넘어간다

@@ -10,6 +10,7 @@ $date = Get-Date -Format 'yyyy-MM-dd'
 $out = "dumps\tistory-stats\$date"
 if (Test-Path (Join-Path $out 'index.json')) { exit 0 }  # 오늘 이미 했음
 Write-Host "`n[티스토리 상태] $blog.tistory.com" -ForegroundColor Cyan
+. (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChromeIfDown   # 2026-12-16 — 글을 미리 다 예약한 날은 크롬이 꺼져 있어 못 읽었다
 & node scripts/tistory-stats.mjs $blog --out $out 2>&1 | ForEach-Object { Write-Host $_ }
 . (Join-Path $PSScriptRoot 'lib-drive.ps1')
 $drive = Find-MyDrive
