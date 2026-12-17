@@ -10,6 +10,7 @@
  *   → 달력에서 날짜 칸('2026년 11월 15일') → 시·분 칸 → 다시 읽어 확인 → '완료' → 창에 그 날짜·시각이 보이는지 확인
  *   → 그때만 마지막 버튼(예약)을 누른다 → 예약 표시(marks/<날짜>.tsv)에 한 줄. daily-post.mjs 는 이 표에 있는 글을 올리지 않는다.
  * 지키는 것: 날짜·시각 확인이 하나라도 안 되면 마지막 버튼을 누르지 않고 '취소 → 삭제'로 버린다(지금 바로 게시가 되면 되돌릴 수 없다).
+ *   --check 는 크롬 없이 새로 걸 글이 있는지만 본다: 코드 0 = 있음, 3 = 없음 (threads-blog.ps1 이 크롬을 켜기 전에 부른다, 2026-12-17)
  *   --dry 는 '완료'까지 하고 화면을 찍은 뒤 버린다. 시각이 지금부터 30분 안쪽인 글은 걸지 않는다.
  */
 import { chromium } from 'playwright';
@@ -33,7 +34,7 @@ if ((!dates.length && !insSpec.length && !blogDates.length) || argv.includes('--
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (s) => console.log(s);
-fs.mkdirSync(OUT, { recursive: true });
+if (!argv.includes('--check')) fs.mkdirSync(OUT, { recursive: true });
 const norm = (s) => String(s || '').replace(/\s+/g, '');
 
 /** 일상 묶음 읽기: '## N' 아래 '시각: HH:MM', '주제: …', 빈 줄 뒤 본문 */
@@ -115,8 +116,7 @@ async function discard(page) {
 
 async function scheduleOne(ctx, it) {
   const tag = `${it.date} ${it.time}`;
-  const when = Date.parse(`${it.date}T${it.time}:00+09:00`);
-  if (when - Date.now() < 30 * 60000) return { ok: true, skip: true, why: '시각이 30분 안쪽이거나 지나 건너뜀' };
+  if (tooLate(it)) return { ok: true, skip: true, why: '시각이 30분 안쪽이거나 지나 건너뜀' };
   const page = await ctx.newPage();
   try {
     await page.setViewportSize({ width: 1280, height: 900 }).catch(() => {});
@@ -250,6 +250,23 @@ async function scheduleOne(ctx, it) {
     await page.close().catch(() => {});
     log(`  (${tag} 탭 닫음)`);
   }
+}
+
+const tooLate = (it) => Date.parse(`${it.date}T${it.time}:00+09:00`) - Date.now() < 30 * 60000;
+
+// --check: 새로 걸 글이 있는지만 본다 — 크롬을 켜지 않는다 (2026-12-17 사용자 "작업 안 해도 왜 맨날 켜지지?")
+//   모르겠으면(목록 읽기 실패 등) '있음'으로 끝내 예전처럼 돌게 한다 — 예약이 빠지는 것보다 창이 한 번 뜨는 게 낫다
+if (argv.includes('--check')) {
+  let need = 0;
+  try {
+    for (const [kind, ds] of [['일상', dates], ['블로그 유입', blogDates]]) for (const d of ds) {
+      const items = kind === '일상' ? readDaily(d) : await readBlog(d);
+      const todo = items.filter((it) => !marked(it) && !tooLate(it) && !it.noLink);
+      if (items.length) log(`${d} ${kind} ${items.length}편 · 새로 걸 글 ${todo.length}편${items.some((it) => it.noLink && !marked(it)) ? ' (네이버 공개 기다리는 글 있음)' : ''}`);
+      need += todo.length;
+    }
+  } catch (e) { log(`확인 실패 — 걸 글이 있는 것으로 본다: ${String(e.message || e).split('\n')[0]}`); process.exit(0); }
+  process.exit(need ? 0 : 3);
 }
 
 // 두 번 동시에 돌면 같은 글이 두 번 걸린다 — 30분 안의 잠금이 있으면 쉰다 (2026-12-03)

@@ -60,12 +60,8 @@ if (-not (Test-Path (Join-Path $drive "ClaudeWorkspace\issues\$today\issues.json
 # 2026-11-07 고장 고침: 멈춘 자동화 크롬을 먼저 되살린다 (홈판·통계·예약이 모두 크롬을 쓴다)
 . (Join-Path $PSScriptRoot 'lib-detach.ps1')
 try { $hn = Repair-HungChrome; if ($hn) { Note $hn } } catch {}
-# 2026-11-13 고장 고침: PC 를 켠 직후라 아침 실행·지킴이를 건너뛴 날(lib-boot)은 자동화 크롬이 꺼져 있어
-#   10:03 블로그 통계·티스토리 상태가 연결 실패로 비고, 10:16 색인 요청이 그제야 크롬을 켰다. 오늘 통계가 아직 없으면 먼저 켠다(최소화, Start-AutoChrome)
-try {
-  & node (Join-Path $repo 'scripts\cdp-probe.mjs') 9222 8000 2>&1 | Out-Null
-  if ($LASTEXITCODE -eq 2) { Start-AutoChrome -Repo $repo; Note '자동화 크롬이 꺼져 있어 켬 (최소화)' }
-} catch { Note "자동화 크롬 켜기 실패: $($_.Exception.Message)" }
+# 2026-12-17 사용자 "작업 안 해도 왜 맨날 켜지지? 고쳐줘": 여기서 크롬을 미리 켜지 않는다 (하루 8번 빈 창이 떴다).
+#   통계·티스토리·주간 자료·색인·예약 스크립트는 할 일이 있을 때 저마다 크롬을 켠다. 홈판 읽기만 아래에서 하루 한 번 켠다
 # 2026-11-13 사용자 "16일부터 다시, 모두 수정해": Claude 가 Drive 에 reserved-look-request.txt 를 두면 예약 글이 어디 보이는지 읽기만 한다(reserved-look.ps1)
 try {
   $rq = Join-Path $drive 'ClaudeWorkspace\reserved-look-request.txt'
@@ -73,16 +69,18 @@ try {
 } catch { Note "예약 글 찾기 실패: $($_.Exception.Message)" }
 # 2026-11-09: 위에서 다른 작업이 돌지 않는 것을 확인했으니 쌓인 탭을 정리한다 (11/8 72개로 크롬 멈춤)
 try { $tn = Clear-ExtraTabs 15; if ($tn) { Note $tn } } catch {}
-try {
+# 홈판은 하루 한 번만 (2026-12-17 사용자) — 로그인 화면까지 읽은 기록(*-login.json)이 오늘 Drive 에 있으면 건너뛴다
+$hfDest = Join-Path $drive "ClaudeWorkspace\homefeed\$today"
+if (-not (Test-Path (Join-Path $hfDest '*-login.json'))) { try {
+  Start-AutoChromeIfDown
   $hm = $now.ToString('HHmm')
   $hfOut = Join-Path $repo "dumps\homefeed\$today\$hm"
   New-Item -ItemType Directory -Force -Path (Split-Path $hfOut) | Out-Null
   & node scripts/homefeed-snapshot.mjs --out $hfOut 2>&1 | Out-Null
-  $hfDest = Join-Path $drive "ClaudeWorkspace\homefeed\$today"
   New-Item -ItemType Directory -Force -Path $hfDest | Out-Null
   Get-ChildItem "$hfOut*" | Copy-Item -Destination $hfDest -Force
   Note "홈판 화면 읽기 → Drive homefeed\$today\$hm"
-} catch { Note "홈판 화면 읽기 실패: $($_.Exception.Message)" }
+} catch { Note "홈판 화면 읽기 실패: $($_.Exception.Message)" } }
 # 2026-11-05 고장 고침: 아침 블로그 통계가 크롬이 닫혀 중간에 끊긴 날은 여기서 다시 읽는다 (다 읽은 날은 blog-stats.ps1 이 바로 끝냄)
 try { & (Join-Path $PSScriptRoot 'blog-stats.ps1') | Out-Null } catch { Note "블로그 통계 다시 읽기 실패: $($_.Exception.Message)" }
 # 2026-11-07 고장 고침: 아침에 크롬이 멈춰 티스토리 상태·구글 색인 요청을 못 한 날은 여기서 다시 한다 (오늘 이미 했으면 두 스크립트가 바로 끝냄)

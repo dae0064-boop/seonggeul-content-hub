@@ -5,15 +5,6 @@ param([switch]$Force)
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 Set-Location (Join-Path $PSScriptRoot '..\..')
-function CdpUp { try { Invoke-RestMethod http://localhost:9222/json/version -TimeoutSec 3 | Out-Null; $true } catch { $false } }
-if (-not (CdpUp)) {
-  Write-Host '자동화용 크롬을 켜는 중...'
-  $chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
-  if (-not (Test-Path $chrome)) { $chrome = 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe' }
-  if (-not (Test-Path $chrome)) { $chrome = "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe" }
-  . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChrome $chrome
-  for ($i = 0; $i -lt 20 -and -not (CdpUp); $i++) { Start-Sleep -Seconds 1 }
-}
 . (Join-Path $PSScriptRoot 'lib-drive.ps1')
 $drive = Find-MyDrive
 $date = Get-Date -Format 'yyyy-MM-dd'
@@ -23,6 +14,16 @@ $dayMark = if ($drive) { Join-Path $drive "ClaudeWorkspace\index-requests\$date\
 if ((Test-Path $dayMark) -and -not $Force) {
   try { $j = Get-Content $dayMark -Raw -Encoding UTF8 | ConvertFrom-Json } catch { $j = $null }
   if ($j -and ($j.requested.Count -ge 10 -or $j.stop -eq 'quota' -or $j.left -eq 0)) { Write-Host '[색인 생성 요청] 오늘은 이미 했어요.'; exit 0 }
+}
+# 크롬은 할 일이 있을 때만 켠다 — 예전에는 '오늘 이미 했음'을 보기 전에 켰다 (2026-12-17 사용자)
+function CdpUp { try { Invoke-RestMethod http://localhost:9222/json/version -TimeoutSec 3 | Out-Null; $true } catch { $false } }
+if (-not (CdpUp)) {
+  Write-Host '자동화용 크롬을 켜는 중...'
+  $chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+  if (-not (Test-Path $chrome)) { $chrome = 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe' }
+  if (-not (Test-Path $chrome)) { $chrome = "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe" }
+  . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChrome $chrome
+  for ($i = 0; $i -lt 20 -and -not (CdpUp); $i++) { Start-Sleep -Seconds 1 }
 }
 # 기록은 Drive 에 바로 쓴다 — 글 하나마다 갱신되어, 도중에 창을 닫아도 Claude 가 어디까지 됐는지 본다 (2026-10-26)
 $out = if ($drive) { Join-Path $drive "ClaudeWorkspace\index-requests\$date" } else { "dumps\sc-request\$date" }
