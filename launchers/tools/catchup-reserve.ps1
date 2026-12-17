@@ -38,8 +38,6 @@ if ($drive) {
     } catch { Note "사진 찾기 시험 실패: $($_.Exception.Message)" }
   }
 }
-# 새 배너로 Drive Word 전부 바꾸기 — 한 번만 (2026-11-03 사용자, 보험글\banner-swap-d-warm.txt 가 있으면 건너뜀)
-try { $bs = & (Join-Path $PSScriptRoot 'banner-swap.ps1') -IfNeeded | Select-Object -Last 1; if ($bs) { Note "새 배너 Word: $bs" } } catch { Note "새 배너 Word 실패: $($_.Exception.Message)" }
 # 오늘 글은 21시 이후면 넣을 자리가 없다 — 내일·모레 글은 밤에도 예약한다 (22시 실행이 마지막 기회가 되게)
 $late = ($now.Hour -lt 5 -or $now.Hour -ge 21)
 # 실제로 글을 만들거나 예약하는 일이 돌 때만 쉰다. 기다리기만 하는 auto-day.cmd·wait-turn 은 세지 않는다
