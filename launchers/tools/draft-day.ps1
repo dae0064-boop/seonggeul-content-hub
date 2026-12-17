@@ -100,7 +100,7 @@ if ($Reserve -and $Date -eq (Get-Date -Format 'yyyy-MM-dd')) {
 $posts = Get-ChildItem "content\posts\$Date-*.json" | Sort-Object @{ Expression = { (Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt } }, Name
 $Only = @($Only | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
 if ($Only.Count) { $posts = $posts | Where-Object { $s = $_.BaseName.Substring(11); $Only -contains $s } }
-# 확인용 원고(draft_only:)는 예약하지 않는다 — launchers\draft-test.cmd 가 임시저장만 한다 (2026-11-03 사용자)
+# 확인용 원고(draft_only:)는 예약하지 않는다 (2026-11-03 사용자)
 if ($Reserve) { $posts = @($posts | Where-Object { -not (Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).draftOnly }) }
 # 이미 예약된 글의 시각 — 늦은 글을 옮길 때 그 자리를 피한다 (2026-11-04: 이슈 글이 이미 예약된 11:20 글과 같은 11:20 으로 옮겨졌다)
 $doneTimes = New-Object System.Collections.ArrayList
