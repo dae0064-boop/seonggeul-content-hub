@@ -28,6 +28,8 @@
 
 **🧹 2026-12-17 "새 배너 Word 실패" 오류 고침**: 11/26 에 지운 곰스 심의 배너 작업의 남은 호출이었다(원본 그림·word-banner.mjs 는 이미 없음). `banner-swap.ps1` 과 catchup-reserve 의 호출을 지움.
 
+**🧹 2026-12-17 사용자 "사용하지 않는 cmd나 폴더 모두 정리"**: 아무 데서도 부르지 않는 부품 지움 — launchers/tools 의 banner-2x·banner-now·draft-test·photo-test·threads-read·threads-web-test·usage-pin(.ps1), scripts 의 cardnews·brief-render·threads/read-accounts(.mjs), 빈 schedule 폴더. PC 의 끝난 작업 폴더 4개, 끝난 일회성 작업 SeonggeulAdvance1210a·b, Drive banner-styles·threads-read·threads-web 도 정리. 되살리려면 git 기록에서. (threads-web 은 threads-probe 요청이 오면 저절로 다시 생긴다)
+
 ## 📅 이번 주 기록 (12/14 월 ~ 12/19 토 → 12/20 일 아침 주간 보고)
 
 2026-11-14 사용자 "월~토 매일 확인, 일요일 아침마다 종합 보고하고 검색 유입·노출이 안 되면 바꾸자". 아침 확인이 매일 한 줄씩 채운다 (`routines/morning-check.md` 📅). 지난주 표(12/6~12/13)는 STATUS-archive 맨 아래.
