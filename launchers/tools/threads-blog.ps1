@@ -20,6 +20,12 @@ if (-not $env:THREADS_ACCESS_TOKEN) {
   $days = (0..4 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','
   $webArgs = @('scripts\threads\web-schedule.mjs', '--daily', $days, '--marks', (Join-Path $drive 'ClaudeWorkspace\threads-scheduled'))
   if (-not (Test-Path 'content\threads\PAUSE-BLOG')) { $webArgs += @('--blog', $days) }
+  # 새로 걸 글이 없으면 크롬을 켜지 않고 끝낸다 (2026-12-17 사용자 — 하루 12번 '이미 예약됨'만 보려고 크롬이 켜졌다). 코드 3 = 없음
+  $chk = @(& node @webArgs --check 2>&1 | ForEach-Object { "$_" })
+  if ($LASTEXITCODE -eq 3) {
+    @("", "===== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') · $env:COMPUTERNAME · 스레드 웹 예약 · 새로 걸 글 없음 (크롬 안 켬)") + $chk | Add-Content -Encoding UTF8 (Join-Path $dir "$(Get-Date -Format 'yyyy-MM-dd').log")
+    exit 0
+  }
   . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChromeIfDown   # 쉬는 크롬은 꺼 두므로 먼저 켠다 (2026-12-03)
   $webLog = @(& node @webArgs 2>&1 | ForEach-Object { "$_" })
   $webCode = $LASTEXITCODE
