@@ -29,7 +29,8 @@ if ($drive) {
     @{ Sub = 'run-logs'; Cut = $old }, @{ Sub = 'run-locks'; Cut = $old }, @{ Sub = 'run-logs\threads'; Cut = $old },
     @{ Sub = 'keyword-volume'; Cut = $old }, @{ Sub = 'issues'; Cut = $old }, @{ Sub = 'homefeed'; Cut = $old },
     @{ Sub = 'index-requests'; Cut = $old }, @{ Sub = 'threads-web'; Cut = $old }, @{ Sub = 'threads-read'; Cut = $old },
-    @{ Sub = 'blog-stats'; Cut = $old35 }, @{ Sub = 'tistory-stats'; Cut = $old35 }
+    @{ Sub = 'blog-stats'; Cut = $old35 }, @{ Sub = 'tistory-stats'; Cut = $old35 },
+    @{ Sub = 'blog-stats-past'; Cut = $old35 }
   )
   foreach ($r in $rules) {
     $dir = Join-Path $drive "ClaudeWorkspace\$($r.Sub)"

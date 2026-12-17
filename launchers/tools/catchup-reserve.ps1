@@ -87,6 +87,7 @@ try {
 try { & (Join-Path $PSScriptRoot 'blog-stats.ps1') | Out-Null } catch { Note "블로그 통계 다시 읽기 실패: $($_.Exception.Message)" }
 # 2026-11-07 고장 고침: 아침에 크롬이 멈춰 티스토리 상태·구글 색인 요청을 못 한 날은 여기서 다시 한다 (오늘 이미 했으면 두 스크립트가 바로 끝냄)
 try { & (Join-Path $PSScriptRoot 'tistory-stats.ps1') | Out-Null } catch { Note "티스토리 상태 다시 읽기 실패: $($_.Exception.Message)" }
+try { & (Join-Path $PSScriptRoot 'weekly-report.ps1') | Out-Null } catch { Note "주간 리포트 자료 실패: $($_.Exception.Message)" }
 try { & (Join-Path $PSScriptRoot 'sc-request.ps1') | Out-Null } catch { Note "색인 생성 요청 다시 하기 실패: $($_.Exception.Message)" }
 $pendingFor = {
   param($date, $folder, $prefix)
