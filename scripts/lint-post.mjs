@@ -122,7 +122,11 @@ const LANES_OLD = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 금�
 //   조회 칸은 보험과 이어지는 생활 이슈로만). 근거: 금융 칸 11/30~12/1 블로그 탭 30위 안 0편·통합검색에도 안 보임.
 const LANE2_FROM = '2026-12-07';
 const LANES_NEW = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시즌: 2, 제도: 1 };
-const LANES_OF = (d) => (d >= LANE2_FROM ? LANES_NEW : LANES_OLD);
+// 💰 2026-12-28 원고부터 시즌 2 → 시즌 1 + 금융 1 (2026-12-20 사용자 "금융 1편 되살리기" — 11/9~12/18 분석: 가장 많이 읽힌 새 글이
+//   금융 칸 「국민연금 추납」 첫 7일 432회·홈판 하루 최고 약 400건. 금융은 검색형 "키워드, 계산 질문 (숫자)" 제목, routines/naver-daily.md 💰)
+const LANE3_FROM = '2026-12-28';
+const LANES_V3 = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시즌: 1, 금융: 1, 제도: 1 };
+const LANES_OF = (d) => (d >= LANE3_FROM ? LANES_V3 : d >= LANE2_FROM ? LANES_NEW : LANES_OLD);
 const SPLIT_SEASON = { 생활정보: 10, 생활보장: 10 };
 const HF_SEASON = { 생활정보: 9, 생활보장: 6 };
 // 같은 날 같은 값 몇 편까지 (20편 날)
@@ -1175,7 +1179,7 @@ if (!tistory && dated >= LANE_FROM && !post.extra) {
     const d0 = file.replace(/[^\\/]+$/, '') || './';
     const cnt = {};
     for (const f of daySibs(d0, dated)) { let l = ''; try { l = parsePost(fs.readFileSync(d0 + f, 'utf8')).lane; } catch {} if (l) cnt[l] = (cnt[l] || 0) + 1; }
-    for (const [l, n] of Object.entries(cnt)) if (LANES[l] && n > LANES[l]) errors.push(`${dated}: ${l} 칸이 ${n}편 — 하루 ${LANES[l]}편까지 (📌 ${dated >= LANE2_FROM ? LANE2_FROM : LANE_FROM})`);
+    for (const [l, n] of Object.entries(cnt)) if (LANES[l] && n > LANES[l]) errors.push(`${dated}: ${l} 칸이 ${n}편 — 하루 ${LANES[l]}편까지 (📌 ${dated >= LANE3_FROM ? LANE3_FROM : dated >= LANE2_FROM ? LANE2_FROM : LANE_FROM})`);
   }
   if (post.lane === '시즌') {
     const n = (bodyOf(post).match(/보험|실비|실손|배상|보상|청구/g) || []).length;
