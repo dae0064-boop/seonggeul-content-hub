@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-21-gift-ep6",
+  "mood": "daylight",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 기프트 6회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "기프트 6회 김우빈",
+            "must": [
+              "기프트"
+            ],
+            "channels": [
+              "tvN drama",
+              "tvN DRAMA",
+              "tvN"
+            ]
+          },
+          "owner": "tvN",
+          "program": "기프트"
+        }
+      },
+      "scene": "an empty high school baseball field with a scoreboard in soft daylight",
+      "prompt": "Scene: an empty high school baseball field with a scoreboard in soft daylight Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "기프트 김우빈 덕천고 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "기프트 김우빈 덕천고 야구부",
+            "must": [
+              "기프트"
+            ],
+            "channels": [
+              "tvN drama",
+              "tvN DRAMA",
+              "tvN"
+            ]
+          },
+          "owner": "tvN",
+          "program": "기프트"
+        }
+      },
+      "scene": "baseball gloves and bats lined up on a dugout bench",
+      "prompt": "Scene: baseball gloves and bats lined up on a dugout bench Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 기프트 6회 경기 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "6회 영인고전 흐름",
+        "items": [
+          "선발 차태훈 손가락 부상",
+          "김찬영 구원 등판",
+          "고로이 타석 뒤 연속 실책",
+          "허승일 홈런으로 추격",
+          "11대10 한 점 차 패배"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "비 갠 야구장 더그아웃과 빈 벤치",
+      "scene": "an empty dugout bench after rain on a baseball field",
+      "prompt": "Scene: an empty dugout bench after rain on a baseball field Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "기프트 첫 승 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "기프트 6회 첫 승 양동근",
+            "must": [
+              "기프트"
+            ],
+            "channels": [
+              "tvN drama",
+              "tvN DRAMA",
+              "tvN"
+            ]
+          },
+          "owner": "tvN",
+          "program": "기프트"
+        }
+      },
+      "scene": "a baseball resting on fresh infield dirt at sunset",
+      "prompt": "Scene: a baseball resting on fresh infield dirt at sunset Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 기프트 시청률",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "기프트 시청률",
+        "items": [
+          [
+            "7.0%",
+            "4회",
+            "직전 회"
+          ],
+          [
+            "5.7%",
+            "5회 12/19",
+            "동시간대 1위"
+          ],
+          [
+            "7.5%",
+            "5회 수도권",
+            "순간 최고"
+          ]
+        ]
+      }
+    }
+  ],
+  "brand": "연예"
+}
