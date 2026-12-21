@@ -149,8 +149,12 @@ async function scheduleOne(ctx, it) {
       const tf = dlg.locator('input').first();
       if (await tf.isVisible().catch(() => false)) {
         await tf.click().catch(() => {}); await tf.fill(it.topic).catch(() => {}); await sleep(2000);
-        const opt1 = page.locator('[role="option"], [role="listbox"] [role="button"]').first();
-        if (await opt1.isVisible().catch(() => false)) { await opt1.click().catch(() => {}); await sleep(1000); }
+        // 맨 위 항목을 무조건 고르면 '연말' 이 '연말정산' 으로 붙는다 (2026-12-21) — 첫 줄이 똑같은 것만 고르고, 없으면 주제 없이
+        const opts = page.locator('[role="option"], [role="listbox"] [role="button"]');
+        const names = (await opts.allInnerTexts().catch(() => [])).map((t) => t.trim().split('\n')[0]);
+        const hitI = names.findIndex((t) => norm(t) === norm(it.topic));
+        if (hitI >= 0) { await opts.nth(hitI).click().catch(() => {}); await sleep(1000); }
+        else if (names.length) { log(`  주제 '${it.topic}' 와 같은 항목 없음: ${names.slice(0, 6).join(' · ')}`); await tf.fill('').catch(() => {}); await sleep(500); await box.click().catch(() => {}); await sleep(500); }
         else { await page.keyboard.press('Enter').catch(() => {}); await sleep(1000); }
         topicOk = norm(await dlg.innerText().catch(() => '')).includes(norm(it.topic));
       }
