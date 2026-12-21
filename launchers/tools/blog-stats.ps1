@@ -12,6 +12,13 @@ $out = "dumps\blog-stats\$date"
 # 오늘 통계를 이미 읽었어도, 누락 검사가 예전 방식(1페이지 밖을 나누지 않음)이면 누락 검사만 다시 한다 (2026-11-09 — 바뀐 검사를 그날 낮 catchup 이 바로 돌리게)
 $nurak = Join-Path $out 'nurak.txt'
 $statsDone = Test-Path (Join-Path $out 'index.json')
+# 2026-12-21 고장 — 네이버 로그인이 풀린 채 읽은 날은 index.json 이 남아(내용은 로그인 화면) 로그인한 뒤에도 '오늘 이미 했음'으로 건너뛰었다. 로그인 화면이 찍혔으면 다시 읽는다
+$todayTxt = Join-Path $out '01-today.txt'
+if ($statsDone -and (Test-Path $todayTxt) -and ((Get-Content $todayTxt -Raw -Encoding UTF8) -match 'nidlogin')) {
+  Write-Host '[내 블로그 통계] 아까는 로그인 화면이었어요 — 다시 읽어요' -ForegroundColor Yellow
+  Get-ChildItem $out -File | Where-Object { $_.Name -notmatch '^(nurak|rank)\.' } | Remove-Item -Force -ErrorAction SilentlyContinue
+  $statsDone = $false
+}
 $nurakNew = (Test-Path $nurak) -and ((Get-Content $nurak -Raw -Encoding UTF8) -match '1페이지 밖')
 $rankDone = Test-Path (Join-Path $out 'rank.txt')   # 2026-11-13 새 글 검색 순위 추적
 if ($statsDone -and $nurakNew -and $rankDone) { exit 0 }  # 오늘 이미 했음
