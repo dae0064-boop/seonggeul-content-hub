@@ -132,6 +132,7 @@ async function scheduleOne(ctx, it) {
     await sleep(1500);
     const dlg = page.locator('[role="dialog"]').first();
     const box = dlg.locator('[role="textbox"][contenteditable="true"]').first();
+    await box.waitFor({ state: 'visible', timeout: 12000 }).catch(() => {}); // 창이 늦게 뜨는 날이 있다 (2026-12-20 '글 칸 못 찾음')
     if (!(await box.isVisible().catch(() => false))) return { ok: false, why: '글 칸 못 찾음' };
     await box.click();
     const lines = it.text.split('\n');
@@ -195,8 +196,12 @@ async function scheduleOne(ctx, it) {
       }
     }
 
-    if (!(await clickText(dlg, /^더 보기$/))) { await discard(page); return { ok: false, why: "'더 보기' 못 찾음" }; }
-    if (!(await clickText(page, /^예약(\.{3}|…)?$/))) { await shot(page, `${it.time.replace(':', '')}-no-sched`); await discard(page); return { ok: false, why: "'예약...' 메뉴 못 찾음" }; }
+    let schedOpen = null;
+    for (let k = 0; k < 3 && !schedOpen; k++) { // 메뉴가 안 열리거나 늦는 때가 있다 (2026-12-21) — 세 번까지
+      if (!(await clickText(dlg, /^더 보기$/))) { await discard(page); return { ok: false, why: "'더 보기' 못 찾음" }; }
+      for (let w = 0; w < 4 && !schedOpen; w++) { schedOpen = await clickText(page, /^예약(\.{3}|…)?$/); if (!schedOpen) await sleep(700); }
+    }
+    if (!schedOpen) { await shot(page, `${it.time.replace(':', '')}-no-sched`); await discard(page); return { ok: false, why: "'예약...' 메뉴 못 찾음" }; }
     await sleep(1200);
     const [Y, M, D] = it.date.split('-').map(Number);
     const label = `${Y}년 ${M}월 ${D}일`;
