@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-22-1n2d-viewer-tour",
+  "brand": "연예",
+  "mood": "daylight",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 1박 2일 대구 편 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "1박 2일 대구",
+            "must": [
+              "1박"
+            ],
+            "channels": [
+              "KBS Entertain",
+              "1박2일",
+              "KBS 예능",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "1박 2일 시즌4"
+        }
+      },
+      "scene": "a scenic mountain trail in winter daylight with stone steps",
+      "prompt": "Scene: a scenic mountain trail in winter daylight with stone steps Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — 1박 2일 시청자 투어 신청 정리",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "시청자 투어 신청",
+        "items": [
+          "2011년 이후 16년 만",
+          "2027년 진행 예정",
+          "2인 이상 단체 누구나",
+          "2027년 1월 19일 마감",
+          "공식 홈페이지에서 신청"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "배낭과 침낭이 놓인 시골 민박집 마루",
+      "scene": "backpacks and sleeping bags on the wooden floor of a countryside guesthouse",
+      "prompt": "Scene: backpacks and sleeping bags on the wooden floor of a countryside guesthouse Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "1박 2일 대구 편 갓바위 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "1박 2일 갓바위 김종민",
+            "must": [
+              "1박",
+              "갓바위"
+            ],
+            "channels": [
+              "KBS Entertain",
+              "1박2일",
+              "KBS 예능",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "1박 2일 시즌4"
+        }
+      },
+      "scene": "stone steps leading up to a mountain temple in winter",
+      "prompt": "Scene: stone steps leading up to a mountain temple in winter Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 1박 2일 대구 편 시청률",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "대구 편 시청률",
+        "items": [
+          [
+            "7.0%",
+            "12/20 전국",
+            "동시간대 1위"
+          ],
+          [
+            "10.3%",
+            "분당 최고",
+            "갓바위 장면"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "1박 2일 멤버 여행 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "1박 2일 시즌4 복불복",
+            "must": [
+              "1박"
+            ],
+            "channels": [
+              "KBS Entertain",
+              "1박2일",
+              "KBS 예능",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "1박 2일 시즌4"
+        }
+      },
+      "scene": "a countryside road with a parked travel van at sunrise",
+      "prompt": "Scene: a countryside road with a parked travel van at sunrise Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}

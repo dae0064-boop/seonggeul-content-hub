@@ -1,0 +1,121 @@
+{
+  "slug": "2026-12-22-leesia-solo2",
+  "brand": "연예",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 솔로라서2 이시아 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 이시아",
+            "must": [
+              "솔로라서",
+              "이시아"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널",
+              "SBS Plus 플러스"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        },
+        "person": [
+          "Lee Si-a",
+          "이시아"
+        ]
+      },
+      "scene": "a cozy gaming desk with a monitor glow and headphones at night",
+      "prompt": "Scene: a cozy gaming desk with a monitor glow and headphones at night Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "솔로라서2 이시아 일상 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 이시아 일상",
+            "must": [
+              "솔로라서"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널",
+              "SBS Plus 플러스"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        }
+      },
+      "scene": "a small apartment kitchen with a wooden shelf in soft light",
+      "prompt": "Scene: a small apartment kitchen with a wooden shelf in soft light Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 솔로라서2 이시아 일상 정리",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "이시아의 하루",
+        "items": [
+          "35만 게임 유튜버",
+          "촬영·편집·썸네일 직접",
+          "황톳길 맨발 걷기",
+          "인생 목표는 무병장수",
+          "솔로 생활 100점"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "겨울 공원의 황톳길 산책로와 나무 벤치",
+      "scene": "a red clay walking path in a winter park with a wooden bench",
+      "prompt": "Scene: a red clay walking path in a winter park with a wooden bench Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아침 식탁에 놓인 따뜻한 차와 건강한 아침상",
+      "scene": "a breakfast table with warm tea and a healthy morning meal by a window",
+      "prompt": "Scene: a breakfast table with warm tea and a healthy morning meal by a window Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "솔로라서2 3회 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "솔로라서2 3회 이시아 유이",
+            "must": [
+              "솔로라서"
+            ],
+            "channels": [
+              "SBS Plus",
+              "E채널",
+              "티캐스트 E채널",
+              "SBS Plus 플러스"
+            ]
+          },
+          "owner": "SBS Plus·E채널",
+          "program": "솔로라서2"
+        }
+      },
+      "scene": "a bright TV studio sofa with soft lights",
+      "prompt": "Scene: a bright TV studio sofa with soft lights Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
