@@ -1,0 +1,121 @@
+{
+  "slug": "2026-12-22-kimsoyu-wedding",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 김소유 미스트롯 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "미스트롯 김소유",
+            "must": [
+              "미스트롯",
+              "김소유"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선",
+              "TV CHOSUN 미스트롯"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "내일은 미스트롯"
+        },
+        "person": [
+          "Kim So-yu",
+          "김소유"
+        ]
+      },
+      "scene": "a hotel wedding hall with white flowers and soft candlelight",
+      "prompt": "Scene: a hotel wedding hall with white flowers and soft candlelight Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — 김소유 결혼 정리",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "김소유 결혼 정리",
+        "items": [
+          "12월 20일 서울 호텔 예식",
+          "남편은 비연예인",
+          "팬카페에 직접 발표",
+          "축가 송가인·박구윤"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "하얀 꽃장식과 촛불이 놓인 호텔 웨딩홀",
+      "scene": "a hotel wedding hall with white floral decorations and lit candles",
+      "prompt": "Scene: a hotel wedding hall with white floral decorations and lit candles Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "송가인 미스트롯 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "미스트롯 송가인 김소유",
+            "must": [
+              "미스트롯",
+              "송가인"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선",
+              "TV CHOSUN 미스트롯"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "내일은 미스트롯"
+        }
+      },
+      "scene": "a microphone on stage under warm spotlight",
+      "prompt": "Scene: a microphone on stage under warm spotlight Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "트로트 무대 조명과 빈 마이크",
+      "scene": "an empty trot music stage with colorful lights and a standing microphone",
+      "prompt": "Scene: an empty trot music stage with colorful lights and a standing microphone Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "김소유 미스트롯 출연 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "내일은 미스트롯 김소유 무대",
+            "must": [
+              "미스트롯"
+            ],
+            "channels": [
+              "TV CHOSUN",
+              "TV CHOSUN JOY",
+              "TV조선",
+              "TV CHOSUN 미스트롯"
+            ]
+          },
+          "owner": "TV CHOSUN",
+          "program": "내일은 미스트롯"
+        }
+      },
+      "scene": "a bouquet of white roses on a chair",
+      "prompt": "Scene: a bouquet of white roses on a chair Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
