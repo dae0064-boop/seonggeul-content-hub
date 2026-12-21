@@ -122,10 +122,11 @@ const LANES_OLD = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 금�
 //   조회 칸은 보험과 이어지는 생활 이슈로만). 근거: 금융 칸 11/30~12/1 블로그 탭 30위 안 0편·통합검색에도 안 보임.
 const LANE2_FROM = '2026-12-07';
 const LANES_NEW = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시즌: 2, 제도: 1 };
-// 💰 2026-12-28 원고부터 시즌 2 → 시즌 1 + 금융 1 (2026-12-20 사용자 "금융 1편 되살리기" — 11/9~12/18 분석: 가장 많이 읽힌 새 글이
-//   금융 칸 「국민연금 추납」 첫 7일 432회·홈판 하루 최고 약 400건. 금융은 검색형 "키워드, 계산 질문 (숫자)" 제목, routines/naver-daily.md 💰)
+// 🔢 2026-12-28 원고부터 코드기준 3 · 주변 2, 시즌·돌봄·금융 0 (2026-12-21 사용자 "바꿔줘" — 11/30~12/13 원고 첫 7일 조회 중앙값
+//   코드기준 41 · 주변 33 · 흔한실비 20.5 · 제도 19 · 시즌 15.5 · 돌봄 8 · 금융 8. 12/20 의 '금융 1편 되살리기'는 추납 글 한 편에
+//   치우친 근거라 시작 전에 거둠. routines/naver-daily.md 🔢)
 const LANE3_FROM = '2026-12-28';
-const LANES_V3 = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시즌: 1, 금융: 1, 제도: 1 };
+const LANES_V3 = { 흔한실비: 4, 주변: 2, 코드기준: 3, 제도: 1 };
 const LANES_OF = (d) => (d >= LANE3_FROM ? LANES_V3 : d >= LANE2_FROM ? LANES_NEW : LANES_OLD);
 const SPLIT_SEASON = { 생활정보: 10, 생활보장: 10 };
 const HF_SEASON = { 생활정보: 9, 생활보장: 6 };
@@ -670,6 +671,8 @@ for (const file of files) {
   if (!tistory && dated >= VOLUME_FROM && post.mainKeyword) {
     const v = volumeOf(post.mainKeyword);
     if (v == null) notes.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — keyword-queue.txt 에 넣어 조회해 두세요`);
+    // 🔢 "○○ 질병코드"는 낱말 하나의 검색량은 작아도(F32 70·F51 20) 여러 모양으로 찾아 들어와 첫 7일 중앙 41회 — 코드기준 칸은 막지 않고 알림만
+    else if (v < minVolume(dated) && dated >= LANE3_FROM && post.lane === '코드기준' && /질병코드|[A-Z]\d{2}/i.test(post.mainKeyword)) notes.push(`질병코드 메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} (코드기준 칸은 하한 없음)`);
     else if (v < minVolume(dated)) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} — ${minVolume(dated)} 이상인 말로 바꾸세요 (1,000~10,000 우선)`);
     else if (post.issue && dated >= ISSUE_FROM) notes.push(`이슈 글 메인 키워드 "${post.mainKeyword}" 월 검색량 ${v.toLocaleString()} (상한 없음)`);
     else if (dated >= TOPIC_SHIFT_FROM && v > (!tistory && dated >= SPLIT2_FROM && post.category === '생활보장' ? MAIN_MAX_CARE : MAIN_MAX)) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v.toLocaleString()} — ${(!tistory && dated >= SPLIT2_FROM && post.category === '생활보장' ? MAIN_MAX_CARE : MAIN_MAX).toLocaleString()} 넘는 말은 최적화 블로그가 차지해 우리 글이 유입을 못 받았습니다. 서브로 쓰고, 메인은 그 말의 자동완성·연관 중 1,000~10,000 인 구체적인 말로`);
