@@ -1,5 +1,5 @@
 ﻿# 2분 지킴이 — 작업 스케줄러 SeonggeulGomsRequest(이름만 예전 그대로)가 하루 종일 2분마다 부른다. PC 를 깨우지 않는다.
-#   Drive ClaudeWorkspace 의 요청 파일만 본다: reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장).
+#   Drive ClaudeWorkspace 의 요청 파일만 본다: reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장) · stats-request(블로그 통계 다시 읽기).
 #   2026-11-26 사용자: 곰스(GOMS)·심의는 쓰지 않는다 — 예전 goms-request.txt 처리(곰스 로그인·등록·승인 읽기)는 지웠다.
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -93,6 +93,14 @@ if (Test-Path $wbq) {
     Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'wrong-blog-fix.ps1')`"", '-Dates', $wd
   } catch { }
 }
+# 2026-12-21 사용자 "네이버 로그인 했어, 통계 다시 읽어줘": stats-request.txt → 오늘 블로그 통계·누락·순위를 다시 읽어 Drive blog-stats 로 (이미 읽었으면 blog-stats.ps1 이 바로 끝남). 크롬을 쓰니 따로 띄운다
+$stq = Join-Path $ws 'stats-request.txt'
+if (Test-Path $stq) { try {
+  Remove-Item $stq -Force
+  git -C $repo pull -q --ff-only 2>$null
+  . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+  Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'blog-stats.ps1')`""
+} catch { } }
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다
 $rsq = Join-Path $ws 'reserve-request.txt'
 if (Test-Path $rsq) {
