@@ -33,6 +33,9 @@ const OFF_TOPIC = /보험|실손|실비|보장|청구|상담|가입|설계사|�
 const TOPIC_FROM = '2026-11-06';
 const AI_WORDS = /의외로|어느새|그제야|은근 힐링|소소한|하루 피로|하는 시간|사실상|왜 이제|이게 행복/;
 
+// 12/10~12/21 글이 거의 다 이 장면들이었다 (daily.md 💬)
+const STOCK_SCENE = /알람|이불|소파|배달|장보기|장 보|마트|카트|귤|라면|넷플릭스|충전기|와이퍼|히터|우산|주차장|날씨|빗소리|영하|[월화수목금토일]요일|불금|늦잠|메뉴/;
+
 /** 스레드 주제 태그 (2026-11-05 사용자) — 묶음에 '태그:' 가 있으면 그것, 없으면 주제·시각으로. 넓은 말(사람들이 찾는 말)로 */
 export function dailyTopicTag(it) {
   if (it['태그']) return it['태그'];
@@ -128,7 +131,7 @@ export function checkDaily(file) {
   if (day >= '2026-12-10') {
     const bodies = items.map((it) => (it.body || '').trim());
     const mine = bodies.filter((b) => /(^|[\s(])(나|내가|내|나도|나는|난|우리|와이프)(?=[\s는도랑의를한만]|$)/m.test(b)).length;
-    if (items.length >= 4 && mine < 3) errors.push(`경험담(나·내·우리·와이프가 든 글)이 ${mine}편 — 3편 이상 (daily.md 🙋).`);
+    if (day < '2026-12-22' && items.length >= 4 && mine < 3) errors.push(`경험담(나·내·우리·와이프가 든 글)이 ${mine}편 — 3편 이상 (daily.md 🙋).`);
     const frame = bodies.filter((b) => /\bvs\b|[가-힣]+\s?파\s*$|어느\s*쪽|^\s*1\.\s/m.test(b)).length;
     if (frame > 1) errors.push(`고르기(vs·~파·어느 쪽)·목록(1. 2. 3.) 틀이 ${frame}편 — 둘 합쳐 하루 1편 (daily.md 🙋).`);
     const dadeul = bodies.filter((b) => /다들[^\n]*\?\s*$/.test(b)).length;
@@ -137,6 +140,18 @@ export function checkDaily(file) {
       const m = b.match(/([가-힣]+)면\s[^\n]*\n[^\n]*안\s?\1면|([가-힣]+)도 아깝고/);
       if (m) errors.push(`[${items[i].no}] 대구 "${m[0].replace(/\n/g, ' / ')}" — 한쪽 이야기만 (daily.md 🙋).`);
     }
+  }
+  // 2026-12-21 사용자 "너무 형식적이고 인간미가 없다, 공감할 내용이 아니다" — 속마음 먼저, 생활 장면 글은 하루 1편 (daily.md 💬)
+  if (day >= '2026-12-22') {
+    const moods = new Set();
+    for (const it of items) {
+      const m = (it['마음'] || '').trim();
+      if (!m) errors.push(`[${it.no}] '마음:' 줄이 없습니다 — 서운함·걱정·부러움처럼 한 낱말 (daily.md 💬).`);
+      else if (moods.has(m)) errors.push(`[${it.no}] 마음 "${m}" 이 오늘 두 번입니다 (daily.md 💬).`);
+      moods.add(m);
+    }
+    const stock = items.filter((it) => STOCK_SCENE.test(`${it['주제'] || ''}\n${it.body || ''}`));
+    if (stock.length > 1) errors.push(`생활 장면 글이 ${stock.length}편(${stock.map((it) => `[${it.no}]`).join('')}) — 하루 1편까지 (daily.md 💬).`);
   }
   return { errors, notes, items };
 }
