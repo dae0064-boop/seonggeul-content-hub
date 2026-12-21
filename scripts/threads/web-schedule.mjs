@@ -45,7 +45,7 @@ function readDaily(d) {
   return parts.map((p) => {
     const lines = p.split('\n');
     const meta = {}; let i = 0;
-    for (; i < lines.length; i++) { const m = lines[i].match(/^(시각|주제|태그):\s*(.*)$/); if (m) meta[m[1]] = m[2].trim(); else if (lines[i].trim() && Object.keys(meta).length) break; }
+    for (; i < lines.length; i++) { const m = lines[i].match(/^(시각|주제|태그|마음):\s*(.*)$/); if (m) meta[m[1]] = m[2].trim(); else if (lines[i].trim() && Object.keys(meta).length) break; }
     const body = lines.slice(i).join('\n').trim();
     return { date: d, time: meta['시각'], topic: meta['태그'] || meta['주제'] || '', text: body }; // 2026-12-02 '태그:' 가 있으면 그것(넓은 말)
   }).filter((x) => /^\d{2}:\d{2}$/.test(x.time || '') && x.text);
@@ -116,6 +116,9 @@ async function discard(page) {
 
 async function scheduleOne(ctx, it) {
   const tag = `${it.date} ${it.time}`;
+  // 묶음의 머리 줄(마음: 등)이 본문에 섞이면 그대로 올라간다 — 2026-12-21 실제로 12/22 글 4편에 섞여 걸렸다
+  const head = it.text.match(/^(시각|주제|태그|마음|갈래|원고|제목)\s*[:：]/m);
+  if (head) return { ok: false, why: `본문에 '${head[0]}' 줄이 섞였어요` };
   if (tooLate(it)) return { ok: true, skip: true, why: '시각이 30분 안쪽이거나 지나 건너뜀' };
   const page = await ctx.newPage();
   try {
