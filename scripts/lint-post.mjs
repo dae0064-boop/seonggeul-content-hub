@@ -126,7 +126,8 @@ const LANES_NEW = { 흔한실비: 4, 주변: 1, 코드기준: 1, 돌봄: 1, 시�
 //   코드기준 41 · 주변 33 · 흔한실비 20.5 · 제도 19 · 시즌 15.5 · 돌봄 8 · 금융 8. 12/20 의 '금융 1편 되살리기'는 추납 글 한 편에
 //   치우친 근거라 시작 전에 거둠. routines/naver-daily.md 🔢)
 const LANE3_FROM = '2026-12-28';
-const LANES_V3 = { 흔한실비: 4, 주변: 2, 코드기준: 3, 제도: 1 };
+// 💰 같은 12/28 원고부터 제도 1 → 금융 1 (연금·건강보험료 돈 질문, 2026-12-22 사용자 "바꿔줘" — 시험, 판정 1/10)
+const LANES_V3 = { 흔한실비: 4, 주변: 2, 코드기준: 3, 금융: 1 };
 const LANES_OF = (d) => (d >= LANE3_FROM ? LANES_V3 : d >= LANE2_FROM ? LANES_NEW : LANES_OLD);
 const SPLIT_SEASON = { 생활정보: 10, 생활보장: 10 };
 const HF_SEASON = { 생활정보: 9, 생활보장: 6 };
@@ -485,7 +486,7 @@ const minVolume = (dated) => MIN_VOLUME_STEPS.find(([from]) => dated >= from)[1]
 // 🔎 2026-12-28 원고부터 흔한실비·주변 칸은 검색량 자료가 있는 말만, 하한 300 (2026-12-22 분석 — 자료가 없으면 알림만 띄워서
 // 12/21~12/27 원고 60편 중 57편이 확인 없이 지나갔고 53편이 월 100 미만이었다. 실비 글 첫 7일 중앙값: 50 미만 20회 · 300~700 44회 · 1,500~4,000 60회).
 const VOLUME_MUST_FROM = '2026-12-28';
-const VOLUME_MUST_LANES = ['흔한실비', '주변'];
+const VOLUME_MUST_LANES = ['흔한실비', '주변', '금융'];
 const VOLUME_MUST_MIN = 300;
 let VOLUMES = null;
 function volumeOf(kw) {
@@ -680,7 +681,7 @@ for (const file of files) {
     const v = volumeOf(post.mainKeyword);
     const must = dated >= VOLUME_MUST_FROM && VOLUME_MUST_LANES.includes(post.lane);
     const min = must ? VOLUME_MUST_MIN : minVolume(dated);
-    if (v == null && must) errors.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — ${post.lane} 칸은 content/calendar/title-keywords/ 에 월 ${min} 이상으로 나온 말만 메인으로 씁니다 (2026-12-22-hospital-cost.txt 에서 고르세요)`);
+    if (v == null && must) errors.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — ${post.lane} 칸은 content/calendar/title-keywords/ 에 월 ${min} 이상으로 나온 말만 메인으로 씁니다 (${post.lane === '금융' ? '2026-12-22-money-questions.txt' : '2026-12-22-hospital-cost.txt'} 에서 고르세요)`);
     else if (v == null) notes.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — keyword-queue.txt 에 넣어 조회해 두세요`);
     // 🔢 "○○ 질병코드"는 낱말 하나의 검색량은 작아도(F32 70·F51 20) 여러 모양으로 찾아 들어와 첫 7일 중앙 41회 — 코드기준 칸은 막지 않고 알림만
     else if (v < minVolume(dated) && dated >= LANE3_FROM && post.lane === '코드기준' && /질병코드|[A-Z]\d{2}/i.test(post.mainKeyword)) notes.push(`질병코드 메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} (코드기준 칸은 하한 없음)`);
