@@ -3,7 +3,7 @@
  * 티스토리 상태를 하루 한 번 읽어 기록한다 — 방문 통계, 유입 경로·검색어, 애드센스 연동, 구글 색인.
  * 2026-10-14 사용자 요청: "티스토리 조회수가 너무 안 나온다, 왜 안 나오는지 확인하고 애드센스 등록이 됐는지도 확인".
  *
- * 클라우드는 tistory.com·google.com 에 들어가지 못하므로 PC 의 자동화용 크롬(9222, 카카오 로그인 상태)에 붙어 읽는다.
+ * 클라우드는 tistory.com·서치 콘솔에 들어가지 못하므로 PC 의 자동화용 크롬(9222, 카카오 로그인 상태)에 붙어 읽는다.
  * 읽기만 한다 — 글쓰기·설정 바꾸기·버튼 누르기를 하지 않는다 (화면 이동만). 연 탭만 닫는다 (브라우저는 닫지 않는다).
  * 관리 화면 주소를 아직 실제로 확인하지 못했으므로, 화면마다 글자·캡처와 화면이 받은 통계 데이터(JSON)를 그대로 남기고
  * 첫 관리 화면의 메뉴 링크(통계·수익·플러그인)를 모아 따라간다. Claude 가 Drive 에서 보고 읽는 법을 다듬는다.
@@ -14,8 +14,6 @@
  *   NN-<화면>.txt / .jpg   관리 화면 글자·캡처 (통계, 유입, 수익·애드센스)
  *   api-*.json            통계 화면이 받은 데이터
  *   public.json           공개 주소 확인 — ads.txt, robots.txt, sitemap.xml, 첫 화면의 애드센스 코드(ca-pub-)·사이트 확인 태그
- *   google-site.txt/.jpg  구글에서 site:<블로그>.tistory.com 검색 결과 (색인된 글이 있는지)
- *   serp-NN.txt           티스토리 글감 후보(content/calendar/tistory-queue.txt)의 구글 1페이지 — 상위 10개 주소·함께 묻는 질문
  *   index-check.json      색인 진단 — seongdaeeyo.com 이 열리는지·넘어가는지, 사이트맵 주소 갈래(글·목록·/m/)와 글 주소 상태(noindex·canonical)
  *   sc-N.txt / .jpg       서치 콘솔 '페이지'(색인 생성) 보고서 — 자동화용 크롬이 구글에 로그인돼 있을 때만 읽힌다
  *   index.json            무엇을 열었고 무엇이 남았는지
@@ -29,11 +27,9 @@ import { tistoryRelogin, onLoginPage } from './lib/tistory-login.mjs';
 
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d; };
-const blog = argv.find((a, i) => !a.startsWith('--') && !['--out', '--cdp', '--serp-queue'].includes(argv[i - 1]));
+const blog = argv.find((a, i) => !a.startsWith('--') && !['--out', '--cdp'].includes(argv[i - 1]));
 const OUT = opt('--out', `dumps/tistory-stats/${new Date().toISOString().slice(0, 10)}`);
 const CDP = opt('--cdp', 'http://localhost:9222');
-const SERP_QUEUE = opt('--serp-queue', 'content/calendar/tistory-queue.txt');
-const SERP_MAX = 8;
 const INDEX_ONLY = argv.includes('--index-only');  // launchers/index-check.cmd — 색인 진단만 (지금 바로 볼 때)
 if (!blog || argv.includes('--help')) {
   console.log('사용법: node scripts/tistory-stats.mjs <티스토리 아이디> [--out 폴더]   (읽기만 한다)');
@@ -249,48 +245,9 @@ async function main() {
       } catch (e) { log(`  ${name} 읽지 못함: ${e.message.split('\n')[0]}`); index.pages.push({ name, url, error: e.message.split('\n')[0] }); }
     }
 
-    // 3) 구글 색인 — site: 검색 한 번 (읽기만)
-    try {
-      await page.goto(`https://www.google.com/search?q=${encodeURIComponent(`site:${blog}.tistory.com`)}&hl=ko`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-      await sleep(3000);
-      const t = await page.evaluate(() => document.body?.innerText || '');
-      fs.writeFileSync(path.join(OUT, 'google-site.txt'), `${page.url()}\n\n${t}`);
-      await page.screenshot({ path: path.join(OUT, 'google-site.jpg'), type: 'jpeg', quality: 55 }).catch(() => {});
-      const hits = await page.evaluate((b) => new Set([...document.querySelectorAll('a[href]')].map((a) => a.href).filter((h) => h.includes(`${b}.tistory.com/`))).size, blog);
-      index.google = { links: hits, captcha: /sorry\/index|unusual traffic|로봇이 아닙니다/i.test(page.url() + t) };
-      log(`  구글 site: 검색 — 우리 글 링크 ${hits}개${index.google.captcha ? ' (구글 확인 화면이 떠서 못 셈)' : ''}`);
-    } catch (e) { index.google = { error: e.message.split('\n')[0] }; }
+    // 구글 검색 화면 확인(site: 검색, 글감 후보 1페이지)은 2026-12-22 사용자 지시로 뺐다. 색인 수는 아래 서치 콘솔로 본다.
 
-    // 4) 구글 상단 확인 — 티스토리 글감 후보마다 구글 1페이지에 누가 있는지 (2026-10-14 사용자: 티스토리는 구글 상단 노출이 목표)
-    //    content/calendar/tistory-queue.txt (한 줄에 하나, # 은 설명). 하루 SERP_MAX 개까지, 사이에 쉬어 구글 확인 화면을 피한다.
-    const queue2 = fs.existsSync(SERP_QUEUE) ? fs.readFileSync(SERP_QUEUE, 'utf8').split(/\r?\n/).map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean) : [];
-    index.serp = [];
-    for (const [i, q] of queue2.slice(0, SERP_MAX).entries()) {
-      try {
-        await sleep(8000 + Math.floor(Math.random() * 7000));
-        await page.goto(`https://www.google.com/search?q=${encodeURIComponent(q)}&hl=ko&gl=kr`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-        await sleep(2500);
-        const r = await page.evaluate(() => {
-          const res = [];
-          for (const h of document.querySelectorAll('a h3')) {
-            const a = h.closest('a');
-            if (a?.href && !/google\./.test(new URL(a.href).hostname)) res.push({ title: h.innerText.trim().slice(0, 80), url: a.href.slice(0, 200) });
-          }
-          return { res: res.slice(0, 10), text: document.body?.innerText || '' };
-        });
-        const captcha = /sorry\/index|unusual traffic|로봇이 아닙니다/i.test(page.url() + r.text);
-        if (captcha) { index.serp.push({ q, captcha: true }); log(`  구글 "${q}": 확인 화면이 떠서 멈춤`); break; }
-        const hosts = r.res.map((x) => new URL(x.url).hostname);
-        const personal = hosts.filter((h) => /tistory\.com|blog\.naver\.com|brunch\.co\.kr|velog\.io|blogspot\.|wordpress\./.test(h)).length;
-        // '함께 묻는 질문'·'관련 검색어'는 글자 그대로 남긴다 (화면 모양이 자주 바뀐다)
-        const paa = (r.text.match(/(다른 사람들도 질문함|함께 묻는 질문|관련 검색어)[\s\S]{0,900}/) || [''])[0];
-        fs.writeFileSync(path.join(OUT, `serp-${String(i + 1).padStart(2, '0')}.txt`), `${q}\n\n${r.res.map((x, k) => `${k + 1}. ${x.title} — ${x.url}`).join('\n')}\n\n${paa}`);
-        index.serp.push({ q, top: hosts, personal, ours: hosts.filter((h) => h.startsWith(`${blog}.`)).length });
-        log(`  구글 "${q}": 상위 ${hosts.length}개 중 개인 블로그 ${personal}개`);
-      } catch (e) { index.serp.push({ q, error: e.message.split('\n')[0] }); }
-    }
-
-    // 5) 색인 진단 (2026-10-26 사용자 — 구글 메일 "새로운 이유로 인해 seongdaeeyo.com 사이트맵 페이지의 색인이 생성되지 않습니다",
+    // 3) 색인 진단 (2026-10-26 사용자 — 구글 메일 "새로운 이유로 인해 seongdaeeyo.com 사이트맵 페이지의 색인이 생성되지 않습니다",
     //    "너무 어려워, 너가 들어가서 확인해봐"). 클라우드는 못 들어가므로 여기서 읽기만 해 index-check.json·sc-*.txt 로 남긴다.
     try { index.indexCheck = await indexCheck(page, ctx); } catch (e) { index.indexCheck = { error: e.message.split('\n')[0] }; }
   } finally {

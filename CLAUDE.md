@@ -737,8 +737,8 @@ Drive 를 못 찾으면 겹침을 막을 수 없다고 알리고 그대로 진�
   | T3 생활 계산·비교 | 전기요금 누진제, 만 나이, 평수, 연차·주휴수당·퇴직금 계산 | 생활정보 |
   | T4 생활보장 | 실손·의료비 보험 정보 (하루 1편, 비상업 정보글 규칙 그대로) | 생활보장 |
 
-  글감은 `content/calendar/tistory-queue.txt` → 아침 PC 가 구글 1페이지를 읽어(`tistory-stats.ps1`, 하루 8개) Drive 로 올리고,
-  밤 Routine 이 상위 10개 중 개인 블로그가 3개 이상인 말만 고른다 (`routines/tistory-daily.md` 3·4).
+  글감 후보는 `content/calendar/tistory-queue.txt`, 밤 Routine 이 WebSearch 로 판단해 고른다 (`routines/tistory-daily.md` 3·4).
+  아침 PC 의 구글 1페이지 확인(하루 8개)은 2026-12-22 사용자 지시로 뺐다.
   절차·계산식은 공식 도움말·기관 안내로 확인한 것만 쓰고, 가짜 휴대폰·PC 화면 그림은 그리지 않는다(단계는 정보 카드로).
   2026-10-14 까지 티스토리 원고는 네이버 글과 같은 묶음의 다른 키워드로 썼다.
 - **내용·제목·메인 키워드는 네이버와 겹치지 않게 쓴다** (2026-10-02 사용자 지시 — 같으면 유사문서에 걸린다). 게이트는 `scripts/lint-tistory.mjs` — 서식은 `lint-post.mjs --tistory` 로
