@@ -224,6 +224,7 @@ for (const im of todo) {
         "--name", im.overlay ? `${name}.raw` : name,
         "--quality", "low",
         "--size", opt.size,
+        ...(im.overlay?.look === "band" && im.frame !== "card" ? ["--title-band"] : []),
       ], { stdio: "inherit" });
       ok = r.status === 0 && existsSync(raw);
       if (r.status === 3) { noCredit = true; break; } // 크레딧 없음 — 다시 해도 안 된다
