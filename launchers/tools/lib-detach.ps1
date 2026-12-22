@@ -58,6 +58,9 @@ function Start-AutoChrome {
   for ($i = 0; $i -lt 30; $i++) { Start-Sleep 1; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; break } catch {} }
   $probe = Join-Path $Repo 'scripts\cdp-probe.mjs'
   if (Test-Path $probe) { Start-Sleep 2; & node $probe $Port 20000 --trim 1 2>&1 | Out-Null }   # 되살아난 지난 탭 정리 (첫 탭·로그인 화면은 남김)
+  # 2026-12-22 사용자 "작업이 끝나면 이 창은 모두 꺼줘": 이 작업(PID)이 끝나면 바로 크롬을 끄는 지킴이를 띄운다
+  $closer = Join-Path $PSScriptRoot 'close-idle-chrome.ps1'
+  if (Test-Path $closer) { try { Start-Detached 'powershell.exe' -ArgumentList '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', $closer, '-WaitPid', "$PID" } catch {} }
 }
 
 # 크롬이 꺼져 있을 때만 켠다 — 쉬는 크롬은 close-idle-chrome.ps1 이 끄므로 크롬을 쓰는 작업은 먼저 이것을 부른다 (2026-12-03)
