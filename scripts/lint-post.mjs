@@ -488,6 +488,9 @@ const minVolume = (dated) => MIN_VOLUME_STEPS.find(([from]) => dated >= from)[1]
 const VOLUME_MUST_FROM = '2026-12-28';
 const VOLUME_MUST_LANES = ['흔한실비', '주변', '금융'];
 const VOLUME_MUST_MIN = 300;
+// 🧲 2026-12-28 원고부터 흔한실비·주변은 소제목 8개(긴형) 쉼 (2026-12-22 분석 — 세 주 모두 기본보다 첫 7일 평균이 낮았다)
+const NO_LONG_FROM = '2026-12-28';
+const NO_LONG_LANES = ['흔한실비', '주변'];
 let VOLUMES = null;
 function volumeOf(kw) {
   if (!VOLUMES) {
@@ -571,6 +574,7 @@ for (const file of files) {
     if (!VARY2_EMPH[post.emph]) errors.push(`프런트매터 emph(강조 팔레트)가 없거나 A·B·C 밖입니다 ("${post.emph}") — A 지금 규칙 · B 절제형 · C 형광형`);
     if (!VARY2_TITLE_TYPES.includes(post.titleType)) errors.push(`프런트매터 title_type 이 없거나 모르는 값입니다 ("${post.titleType}") — ${VARY2_TITLE_TYPES.join(' / ')}`);
     if (!VARY2_HEADS[post.heads]) errors.push(`프런트매터 heads(소제목 길이)가 없거나 모르는 값입니다 ("${post.heads}") — 짧은형(4~5) / 기본(6~7) / 긴형(8)`);
+    else if (dated >= NO_LONG_FROM && post.heads === '긴형' && NO_LONG_LANES.includes(post.lane)) errors.push(`heads: 긴형(소제목 8개)은 ${post.lane} 칸에 쓰지 않습니다 — 기본(6~7)이나 짧은형(4~5)으로 (routines/naver-daily.md 🧲)`);
     if (post.slot && post.slot !== '홈판') errors.push(`slot 은 "홈판" 만 씁니다 (지금 "${post.slot}")`);
     if (post.slot === '홈판') {
       // 🏠 2026-12-28 원고부터 홈판형도 메인 키워드로 시작하는 질문·숫자·비교 제목 (2026-12-22 분석 — 11/9~12/17 하루 40회 이상 찍은 13편 중 11편이 키워드 제목,
