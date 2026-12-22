@@ -482,6 +482,11 @@ let failed = 0;
 const VOLUME_FROM = '2026-10-06';
 const MIN_VOLUME_STEPS = [['2026-10-15', 500], [VOLUME_FROM, 100]];
 const minVolume = (dated) => MIN_VOLUME_STEPS.find(([from]) => dated >= from)[1];
+// 🔎 2026-12-28 원고부터 흔한실비·주변 칸은 검색량 자료가 있는 말만, 하한 300 (2026-12-22 분석 — 자료가 없으면 알림만 띄워서
+// 12/21~12/27 원고 60편 중 57편이 확인 없이 지나갔고 53편이 월 100 미만이었다. 실비 글 첫 7일 중앙값: 50 미만 20회 · 300~700 44회 · 1,500~4,000 60회).
+const VOLUME_MUST_FROM = '2026-12-28';
+const VOLUME_MUST_LANES = ['흔한실비', '주변'];
+const VOLUME_MUST_MIN = 300;
 let VOLUMES = null;
 function volumeOf(kw) {
   if (!VOLUMES) {
@@ -670,10 +675,13 @@ for (const file of files) {
   }
   if (!tistory && dated >= VOLUME_FROM && post.mainKeyword) {
     const v = volumeOf(post.mainKeyword);
-    if (v == null) notes.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — keyword-queue.txt 에 넣어 조회해 두세요`);
+    const must = dated >= VOLUME_MUST_FROM && VOLUME_MUST_LANES.includes(post.lane);
+    const min = must ? VOLUME_MUST_MIN : minVolume(dated);
+    if (v == null && must) errors.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — ${post.lane} 칸은 content/calendar/title-keywords/ 에 월 ${min} 이상으로 나온 말만 메인으로 씁니다 (2026-12-22-hospital-cost.txt 에서 고르세요)`);
+    else if (v == null) notes.push(`메인 키워드 "${post.mainKeyword}" 검색량 자료가 없어요 — keyword-queue.txt 에 넣어 조회해 두세요`);
     // 🔢 "○○ 질병코드"는 낱말 하나의 검색량은 작아도(F32 70·F51 20) 여러 모양으로 찾아 들어와 첫 7일 중앙 41회 — 코드기준 칸은 막지 않고 알림만
     else if (v < minVolume(dated) && dated >= LANE3_FROM && post.lane === '코드기준' && /질병코드|[A-Z]\d{2}/i.test(post.mainKeyword)) notes.push(`질병코드 메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} (코드기준 칸은 하한 없음)`);
-    else if (v < minVolume(dated)) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} — ${minVolume(dated)} 이상인 말로 바꾸세요 (1,000~10,000 우선)`);
+    else if (v < min) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v} — ${min} 이상인 말로 바꾸세요 (1,000~10,000 우선)`);
     else if (post.issue && dated >= ISSUE_FROM) notes.push(`이슈 글 메인 키워드 "${post.mainKeyword}" 월 검색량 ${v.toLocaleString()} (상한 없음)`);
     else if (dated >= TOPIC_SHIFT_FROM && v > (!tistory && dated >= SPLIT2_FROM && post.category === '생활보장' ? MAIN_MAX_CARE : MAIN_MAX)) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v.toLocaleString()} — ${(!tistory && dated >= SPLIT2_FROM && post.category === '생활보장' ? MAIN_MAX_CARE : MAIN_MAX).toLocaleString()} 넘는 말은 최적화 블로그가 차지해 우리 글이 유입을 못 받았습니다. 서브로 쓰고, 메인은 그 말의 자동완성·연관 중 1,000~10,000 인 구체적인 말로`);
     else notes.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${v.toLocaleString()}`);
