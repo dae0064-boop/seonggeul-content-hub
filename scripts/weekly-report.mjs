@@ -166,11 +166,33 @@ function week(end, nv, ts) {
     from: days[0], to: end,
     views: avg(pick(nv.views)), viewDays: pick(nv.views).length,
     search: avg(ref.map((r) => r.search)), home: avg(ref.map((r) => r.home)), refDays: ref.length,
-    topQueries: top(q, 10), topPosts: top(p, 10), kinds: k, ranks,
+    topQueries: top(q, 10), gaps: findGaps(top(q, 9999), ourPosts()).slice(0, 25), topPosts: top(p, 10), kinds: k, ranks,
     nurak: avg(pick(nv.nurak)),
     tistoryViews: avg(vis.map((v) => v.pv)), tistoryDays: vis.length,
     index: ixDays.length ? { day: ixDays.at(-1), ...ts.index[ixDays.at(-1)] } : null,
   };
+}
+
+/** 유입 검색어 가운데 제목·메인 키워드에 그 말이 다 들어 있는 우리 글이 없는 것 (2026-12-22 — 다음 글감 후보) */
+const GENERIC = /실비보험|실비처리|실비청구|보험청구|실손|실비|보험|청구|비용|가격|금액|질병코드|코드|서류|방법|되나요|병원|치료|수술|검사/g;
+const squash = (s) => String(s || '').toLowerCase().replace(/[\s.]+/g, '');
+export function findGaps(queries, posts) {
+  const texts = posts.map(squash);
+  return queries.filter(([q]) => {
+    if (q === '기타') return false;
+    const words = q.split(/\s+/).map((w) => squash(w).replace(GENERIC, '')).filter((w) => w.length >= 2);
+    return words.length > 0 && !texts.some((t) => words.every((w) => t.includes(w)));
+  });
+}
+export function ourPosts(root = '.') {
+  const out = [], tsv = path.join(root, 'content/archive/published.tsv'), dir = path.join(root, 'content/posts');
+  if (fs.existsSync(tsv)) for (const l of fs.readFileSync(tsv, 'utf8').split(/\r?\n/)) {
+    const c = l.split('\t'); if (c[1] === 'naver' && c[6] !== 'deleted') out.push(`${c[3]} ${c[4]}`);
+  }
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+    out.push([...fs.readFileSync(path.join(dir, f), 'utf8').matchAll(/^(?:title|main_keyword): *(.*)$/gm)].map((m) => m[1]).join(' '));
+  }
+  return out;
 }
 
 const pct = (a, b) => (a == null || !b ? null : Math.round(((a - b) / b) * 100));
@@ -256,6 +278,7 @@ export function render(cur, prev, j) {
   }
   L.push('', '## 많이 본 글 (읽힌 날 합)', '', ...cur.topPosts.slice(0, 7).map(([t, c]) => `- ${c}회 ${t}`));
   L.push('', '## 들어온 검색어', '', cur.topQueries.map(([t, c]) => `${t} ${c}`).join(' · ') || '자료 없음');
+  L.push('', '## 유입은 되는데 딱 맞는 글이 없는 말', '', (cur.gaps || []).map(([t, c]) => `${t} ${c}`).join(' · ') || '없음');
   if (j.adsense.ready) {
     L.push('', '## 애드센스 재신청 준비', '');
     for (const r of Object.values(j.adsense.ready)) L.push(`- ${r.ok === true ? '✅' : r.ok === false ? '❌' : '⚪'} ${r.text}`);
