@@ -152,7 +152,7 @@
 
 | 언제 | 어디서 | 무엇 |
 |---|---|---|
-| 전날 19:43 (1차) · 20:13 (2차) | 클라우드 Routine (`routines/chulgeo-daily.md`) | 다음 날 원고 5편씩 = 10편 + 그림 계획서, 검사기 통과, PR → main |
+| 전날 19:43 (2차 20:13 은 2026-12-22 끔) | 클라우드 Routine (`routines/chulgeo-daily.md`) | 다음 날 원고 10편 + 그림 계획서, 검사기 통과, PR → main |
 | 당일 아침 | 사용자 PC `auto-day.cmd` 끝부분 → `launchers/tools/chulgeo-day.ps1` | 그림 만들기 → **철거 블로그 전용 크롬(9223)** 으로 예약발행. 결과 기록은 Drive run-logs `day-<날짜>-chulgeo.log` |
 
 - 철거 블로그는 **다른 네이버 계정(`breakandbuild`)**이라 자동화용 크롬을 따로 쓴다: 포트 9223, 프로필 `%LOCALAPPDATA%\blog2-chrome`.
