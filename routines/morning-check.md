@@ -89,7 +89,7 @@
      **2주 점검(4-1)은 standards/블로그-성장-전략.md "⚡ 이기는 글감" 표(메인 검색량 구간별 유입)를 새 자료로 다시 내고**, 12,000 상한·글 모양 셋이 맞는지 고친다.
      title-keywords 결과에 "검색 API 401" 이 계속 보이면 사용자에게 docs/KEYWORD-API.md 순서를 한 번만 안내한다.
 3-1. **티스토리 상태 (매일, 2026-10-14 사용자 요청)**: Drive `ClaudeWorkspace/tistory-stats/<오늘>/` 의 public.json(애드센스 코드·ads.txt·sitemap),
-   관리 화면 글자(방문·유입·검색어·수익/애드센스), google-site.txt(구글 색인 글 수)를 본다. stats-log.md 아래 "티스토리" 표에 한 줄
+   관리 화면 글자(방문·유입·검색어·수익/애드센스), sc-N.txt(서치 콘솔 색인 글 수)를 본다. stats-log.md 아래 "티스토리" 표에 한 줄
    (방문·구글/다음 유입·색인 글 수·애드센스 상태). 읽히지 않은 화면은 scripts/tistory-stats.mjs 를 고친다.
    **index-check.json·sc-N.txt (2026-10-27~)**: 서치 콘솔 '페이지가 색인이 생성되지 않는 이유' 표와 사이트맵 진단(seongdaeeyo.com 이 열리는지·tistory.com 으로 넘어가는지, 글 주소 noindex·canonical).
    카테고리·태그·/m/·'대체 페이지'·'발견됨/크롤링됨 - 현재 색인 생성되지 않음'은 정상 또는 기다릴 일 — 사용자에게 넘기지 않는다. 글 주소에 noindex·404·엉뚱한 canonical,
