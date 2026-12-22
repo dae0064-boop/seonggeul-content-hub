@@ -11,18 +11,8 @@ powercfg /SETDCVALUEINDEX SCHEME_CURRENT SUB_SLEEP RTCWAKE 1 2>$null | Out-Null
 powercfg /SETACTIVE SCHEME_CURRENT 2>$null | Out-Null
 # 2026-10-05: 배터리일 때도 돌게 (예전 등록은 '전원 연결 시에만' 이라 노트북 실행이 뜨지 않았다)
 $battery = $t.Settings.DisallowStartIfOnBatteries -or $t.Settings.StopIfGoingOnBatteries
-# 2026-11-02: 아침 이슈 모으기(06:50) 작업이 없으면 등록한다 — 사용자 "오전 7~8시 기사로 이슈 글"
-# 2026-11-02 저녁: 이슈 글을 출근길(08:20~)에 내려고 06:50 으로 당김 — 예전 07:50 으로 등록돼 있으면 다시 등록한다
-$scanTask = Get-ScheduledTask -TaskName 'SeonggeulIssueScan'
-if ($scanTask -and ([datetime]$scanTask.Triggers[0].StartBoundary).ToString('HH:mm') -ne '06:50') { Unregister-ScheduledTask -TaskName 'SeonggeulIssueScan' -Confirm:$false; $scanTask = $null }
-if (-not $scanTask) {
-  $scanAt = '06:50'
-  $act = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$(Join-Path $PSScriptRoot 'hidden.vbs')`" `"$(Join-Path $PSScriptRoot 'issue-scan.ps1')`"" -WorkingDirectory (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent)
-  $set = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 30) -MultipleInstances IgnoreNew
-  Register-ScheduledTask -TaskName 'SeonggeulIssueScan' -Action $act -Trigger (New-ScheduledTaskTrigger -Daily -At $scanAt) -Settings $set -Principal $t.Principal `
-    -Description '성글벙글 아침 이슈 모으기 (구글 트렌드·네이버 랭킹 → Drive issues)' -Force | Out-Null
-  Write-Host "아침 이슈 모으기 작업을 등록했어요 (매일 $scanAt)."
-}
+# 2026-12-22 사용자: 아침 이슈 모으기(06:50)는 쓰는 곳이 없어 뺐다 — 등록돼 있으면 지운다
+Unregister-ScheduledTask -TaskName 'SeonggeulIssueScan' -Confirm:$false
 # 2026-11-02: 스레드 블로그 유입 글 작업(매시간 10~23시)
 & (Join-Path $PSScriptRoot 'threads-blog-setup.ps1') -IfMissing | Out-Null
 try { & (Join-Path $PSScriptRoot 'matjip-watch-setup.ps1') -Remove | Out-Null } catch { }  # 2026-11-13 사용자: 맛집은 요청할 때만 — 지킴이 작업 지움 (catchup 끝에서 봄)

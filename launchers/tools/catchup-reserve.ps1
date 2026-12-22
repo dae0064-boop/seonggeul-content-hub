@@ -45,21 +45,13 @@ $late = ($now.Hour -lt 5 -or $now.Hour -ge 21)
 $busy = @(Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -ne $PID -and $_.CommandLine -match 'draft-day\.ps1|tistory-day\.ps1|publish-naver\.mjs|publish-tistory\.mjs|post-images\.mjs|catchup-reserve\.ps1' })
 if ($busy.Count) { Note ("다른 예약 작업이 돌고 있어 쉼: " + (($busy | ForEach-Object { ($_.CommandLine -replace '\s+', ' ').Substring(0, [Math]::Min(90, ($_.CommandLine -replace '\s+', ' ').Length)) }) -join ' | ')); exit 0 }
 if (-not $drive) { Note 'Drive 를 못 찾아 쉼 (.done 을 볼 수 없어 두 번 예약할 수 있다)'; exit 0 }
-# 2026-11-02 사용자 — "막히면 뚫을 방법", "네이버 홈판을 확인해 봐":
-#   ① 아침 이슈 모으기 작업(SeonggeulIssueScan 07:50) 등록 — 다음 날 아침을 기다리지 않게 여기서도
-#   ② 오늘 이슈를 아직 안 모았으면 모은다 (네이버 랭킹 화면 읽기를 오늘 바로 확인)
-#   ③ 네이버 홈판 화면 읽기 (로그인·비로그인) → Drive homefeed\<날짜>\<시각>
+# 작업 등록 확인 (이슈 모으기·홈판 화면 읽기는 2026-12-22 사용자 지시로 뺐다)
 try { & (Join-Path $PSScriptRoot 'ensure-retry.ps1') | Out-Null } catch { Note "작업 등록 확인 실패: $($_.Exception.Message)" }
-if (-not (Test-Path (Join-Path $drive "ClaudeWorkspace\issues\$today\issues.json"))) {
-  Note '오늘 이슈 모으기 시작'
-  & (Join-Path $PSScriptRoot 'issue-scan.ps1') | Out-Null
-  Note ("오늘 이슈 모으기 끝: " + $(if (Test-Path (Join-Path $drive "ClaudeWorkspace\issues\$today\issues.json")) { 'Drive 에 올림' } else { '실패 — dumps 확인' }))
-}
-# 2026-11-07 고장 고침: 멈춘 자동화 크롬을 먼저 되살린다 (홈판·통계·예약이 모두 크롬을 쓴다)
+# 2026-11-07 고장 고침: 멈춘 자동화 크롬을 먼저 되살린다 (통계·예약이 모두 크롬을 쓴다)
 . (Join-Path $PSScriptRoot 'lib-detach.ps1')
 try { $hn = Repair-HungChrome; if ($hn) { Note $hn } } catch {}
 # 2026-12-17 사용자 "작업 안 해도 왜 맨날 켜지지? 고쳐줘": 여기서 크롬을 미리 켜지 않는다 (하루 8번 빈 창이 떴다).
-#   통계·티스토리·주간 자료·색인·예약 스크립트는 할 일이 있을 때 저마다 크롬을 켠다. 홈판 읽기만 아래에서 하루 한 번 켠다
+#   통계·티스토리·주간 자료·색인·예약 스크립트는 할 일이 있을 때 저마다 크롬을 켠다.
 # 2026-11-13 사용자 "16일부터 다시, 모두 수정해": Claude 가 Drive 에 reserved-look-request.txt 를 두면 예약 글이 어디 보이는지 읽기만 한다(reserved-look.ps1)
 try {
   $rq = Join-Path $drive 'ClaudeWorkspace\reserved-look-request.txt'
@@ -67,18 +59,6 @@ try {
 } catch { Note "예약 글 찾기 실패: $($_.Exception.Message)" }
 # 2026-11-09: 위에서 다른 작업이 돌지 않는 것을 확인했으니 쌓인 탭을 정리한다 (11/8 72개로 크롬 멈춤)
 try { $tn = Clear-ExtraTabs 15; if ($tn) { Note $tn } } catch {}
-# 홈판은 하루 한 번만 (2026-12-17 사용자) — 로그인 화면까지 읽은 기록(*-login.json)이 오늘 Drive 에 있으면 건너뛴다
-$hfDest = Join-Path $drive "ClaudeWorkspace\homefeed\$today"
-if (-not (Test-Path (Join-Path $hfDest '*-login.json'))) { try {
-  Start-AutoChromeIfDown
-  $hm = $now.ToString('HHmm')
-  $hfOut = Join-Path $repo "dumps\homefeed\$today\$hm"
-  New-Item -ItemType Directory -Force -Path (Split-Path $hfOut) | Out-Null
-  & node scripts/homefeed-snapshot.mjs --out $hfOut 2>&1 | Out-Null
-  New-Item -ItemType Directory -Force -Path $hfDest | Out-Null
-  Get-ChildItem "$hfOut*" | Copy-Item -Destination $hfDest -Force
-  Note "홈판 화면 읽기 → Drive homefeed\$today\$hm"
-} catch { Note "홈판 화면 읽기 실패: $($_.Exception.Message)" } }
 # 2026-11-05 고장 고침: 아침 블로그 통계가 크롬이 닫혀 중간에 끊긴 날은 여기서 다시 읽는다 (다 읽은 날은 blog-stats.ps1 이 바로 끝냄)
 try { & (Join-Path $PSScriptRoot 'blog-stats.ps1') | Out-Null } catch { Note "블로그 통계 다시 읽기 실패: $($_.Exception.Message)" }
 # 2026-11-07 고장 고침: 아침에 크롬이 멈춰 티스토리 상태·구글 색인 요청을 못 한 날은 여기서 다시 한다 (오늘 이미 했으면 두 스크립트가 바로 끝냄)
