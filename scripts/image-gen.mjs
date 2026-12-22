@@ -12,6 +12,8 @@
  *   --n       장수 (기본 1)
  *   --out     저장 폴더 (기본 content/images/<오늘>)
  *   --name    파일 이름 (확장자 빼고). 주면 시각 대신 이 이름으로 저장한다
+ *   --engine  openai(기본) | local — local 은 이 PC 그래픽카드로 만든다 (비용 0, lib/local-image.mjs).
+ *             .env 의 IMAGE_ENGINE=local 로 켜고, 그 줄을 지우면 OpenAI 로 돌아간다. local 이 실패해도 OpenAI 를 대신 부르지 않는다 (몰래 돈이 나가지 않게)
  *   --raw     그림 글자 금지 문장을 덧붙이지 않는다 (프롬프트에 이미 들어 있을 때)
  *
  * 그림에 글자를 넣지 말라는 문장을 항상 덧붙인다. 싼 모델은 한글이 깨진다.
@@ -25,6 +27,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { generateLocal } from "./lib/local-image.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const API_BASE = process.env.OPENAI_API_BASE || "https://api.openai.com/v1";
@@ -51,6 +54,8 @@ const { values: opt, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     model: { type: "string" },
+    engine: { type: "string" },
+    "title-band": { type: "boolean" }, // local 에서만: 아래에 색 띠 제목이 올라가는 대표사진
     quality: { type: "string", default: "low" },
     size: { type: "string", default: "1024x1024" },
     n: { type: "string", default: "1" },
@@ -67,8 +72,10 @@ if (opt.help || !positionals.length) {
 }
 
 const env = { ...loadEnv(), ...process.env };
+const engine = (opt.engine || env.IMAGE_ENGINE || "openai").trim();
+if (!["openai", "local"].includes(engine)) die("--engine (IMAGE_ENGINE) 은 openai 나 local 이에요");
 const key = (env.OPENAI_API_KEY || "").trim();
-if (!key) die("OPENAI_API_KEY 가 없어요. 윈도우는 launchers/tools/openai-key.cmd, 그 밖은 .env 에 넣으세요");
+if (engine === "openai" && !key) die("OPENAI_API_KEY 가 없어요. 윈도우는 launchers/tools/openai-key.cmd, 그 밖은 .env 에 넣으세요");
 
 const model = opt.model || env.IMAGE_MODEL || "gpt-image-2";
 const n = Number(opt.n);
@@ -79,11 +86,27 @@ if (!Number.isInteger(n) || n < 1 || n > 4) die("--n 은 1~4 사이로 주세요
 const today = new Date().toISOString().slice(0, 10);
 const outDir = resolve(opt.out || join(ROOT, "content", "images", today));
 
+const prompt = opt.raw ? positionals.join(" ") : `${positionals.join(" ")}\n\n${NO_TEXT}`;
+const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(9, 15);
+const base = opt.name ? opt.name.replace(/[\\/:*?"<>|]/g, "_") : stamp;
+const fileOf = (i, total) => join(outDir, `${base}${total > 1 ? `-${i + 1}` : ""}.png`);
+
+if (engine === "local") {
+  mkdirSync(outDir, { recursive: true });
+  for (let i = 0; i < n; i++) {
+    const file = fileOf(i, n);
+    const sec = await generateLocal({ prompt, size: opt.size, file, titleBand: opt["title-band"], env }).catch((e) => die(e.message));
+    console.log(`🖥  이 PC 에서 만듦 (비용 0) ${opt.size}, ${sec.toFixed(0)}초`);
+    console.log(`✅ ${file}`);
+  }
+  process.exit(0);
+}
+
 console.log(`🎨 ${model} / ${opt.quality} / ${opt.size} × ${n}`);
 // 1분당 장수 한도(429)에 걸리면 기다렸다 다시 보낸다 (2026-10-03 — 5편 40장을 한꺼번에 만들다 절반이 429 로 빠졌다)
 const body = JSON.stringify({
   model,
-  prompt: opt.raw ? positionals.join(" ") : `${positionals.join(" ")}\n\n${NO_TEXT}`,
+  prompt,
   size: opt.size,
   quality: opt.quality,
   n,
@@ -113,11 +136,9 @@ if (!res.ok) {
 
 const { data = [], usage } = JSON.parse(text);
 mkdirSync(outDir, { recursive: true });
-const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(9, 15);
 data.forEach((d, i) => {
   if (!d.b64_json) die("응답에 이미지가 없어요");
-  const base = opt.name ? opt.name.replace(/[\\/:*?"<>|]/g, "_") : stamp;
-  const file = join(outDir, `${base}${data.length > 1 ? `-${i + 1}` : ""}.png`);
+  const file = fileOf(i, data.length);
   writeFileSync(file, Buffer.from(d.b64_json, "base64"));
   console.log(`✅ ${file}`);
 });
