@@ -572,7 +572,10 @@ for (const file of files) {
     if (!VARY2_HEADS[post.heads]) errors.push(`프런트매터 heads(소제목 길이)가 없거나 모르는 값입니다 ("${post.heads}") — 짧은형(4~5) / 기본(6~7) / 긴형(8)`);
     if (post.slot && post.slot !== '홈판') errors.push(`slot 은 "홈판" 만 씁니다 (지금 "${post.slot}")`);
     if (post.slot === '홈판') {
-      if (post.titleType && post.titleType !== '상황') errors.push(`홈판형(slot: 홈판) 제목은 title_type: 상황 — 상황·감정 제목으로 (지금 "${post.titleType}")`);
+      // 🏠 2026-12-28 원고부터 홈판형도 메인 키워드로 시작하는 질문·숫자·비교 제목 (2026-12-22 분석 — 11/9~12/17 하루 40회 이상 찍은 13편 중 11편이 키워드 제목,
+      // 홈판형(상황 제목) 120편 중 2편뿐. 첫 7일 중앙값 키워드 제목 22~30회 · 상황 제목 10~16회)
+      if (dated >= VOLUME_MUST_FROM) { if (post.titleType === '상황') errors.push('홈판형(slot: 홈판) 제목은 2026-12-28 원고부터 메인 키워드로 시작하는 title_type: 질문·숫자·비교 (괄호 없이) — routines/naver-daily.md 🏠🔎'); }
+      else if (post.titleType && post.titleType !== '상황') errors.push(`홈판형(slot: 홈판) 제목은 title_type: 상황 — 상황·감정 제목으로 (지금 "${post.titleType}")`);
       if (post.greet && post.greet !== '6') notes.push(`홈판형은 인사 없이 바로 본론(greet: 6)을 권해요 — 지금 greet: ${post.greet}`);
     }
   }
