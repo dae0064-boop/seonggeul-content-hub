@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-24-viviz-new-group-name",
+  "mood": "cool",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 비비지 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "VIVIZ 엠카운트다운",
+            "must": [
+              "엠카운트다운",
+              "VIVIZ"
+            ],
+            "channels": [
+              "Mnet K-POP",
+              "M2",
+              "Mnet"
+            ]
+          },
+          "owner": "Mnet",
+          "program": "엠카운트다운"
+        }
+      },
+      "scene": "an empty concert stage with cool blue lights and haze",
+      "prompt": "Scene: an empty concert stage with cool blue lights and haze Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — 비비지 새 그룹명까지 흐름",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "새 그룹명까지 흐름",
+        "items": [
+          "3월 전속계약 해지 통보",
+          "6월 가처분 인용",
+          "10월 언코어와 계약",
+          "11월 소송 1심 승소",
+          "24일 오후 6시 새 이름"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "법원 앞 겨울 계단과 빈 벤치",
+      "scene": "winter stone steps and an empty bench in front of a quiet building",
+      "prompt": "Scene: winter stone steps and an empty bench in front of a quiet building Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "비비지 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "VIVIZ MANIAC 엠카운트다운",
+            "must": [
+              "엠카운트다운",
+              "VIVIZ"
+            ],
+            "channels": [
+              "Mnet K-POP",
+              "M2",
+              "Mnet"
+            ]
+          },
+          "owner": "Mnet",
+          "program": "엠카운트다운"
+        }
+      },
+      "scene": "three microphones on stands in an empty rehearsal room",
+      "prompt": "Scene: three microphones on stands in an empty rehearsal room Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "비비지 엠카운트다운 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "VIVIZ 엠카운트다운 무대",
+            "must": [
+              "엠카운트다운"
+            ],
+            "prefer": [
+              "VIVIZ"
+            ],
+            "channels": [
+              "Mnet K-POP",
+              "M2",
+              "Mnet"
+            ]
+          },
+          "owner": "Mnet",
+          "program": "엠카운트다운"
+        }
+      },
+      "scene": "colorful stage lights shining over an empty stage floor",
+      "prompt": "Scene: colorful stage lights shining over an empty stage floor Realistic editorial photograph taken with a full-frame camera, cool blue-toned light, calm and modern, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 은하·신비·엄지 이름의 변화",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "세 사람 팀 이름의 변화",
+        "items": [
+          "여자친구로 데뷔",
+          "2022년 비비지 재데뷔",
+          "SNS는 세 사람 이름",
+          "24일 새 그룹명 공개"
+        ]
+      }
+    }
+  ],
+  "brand": "연예"
+}
