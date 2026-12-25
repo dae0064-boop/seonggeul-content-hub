@@ -1,0 +1,126 @@
+{
+  "slug": "2026-12-26-underdog-jungjaehyung",
+  "brand": "연예",
+  "mood": "daylight",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 언더독 정재형",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "MBN 언더독 정재형 장도연 설채현",
+            "must": [
+              "언더독"
+            ],
+            "prefer": [
+              "정재형"
+            ],
+            "channels": [
+              "MBN Entertainment",
+              "MBN",
+              "MBN 엔터테인먼트"
+            ]
+          },
+          "owner": "MBN",
+          "program": "언더독"
+        }
+      },
+      "scene": "a sunny dog training field with agility hurdles and a red ball on the grass",
+      "prompt": "Scene: a sunny dog training field with agility hurdles and a red ball on the grass Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "언더독 첫 방송 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "MBN 언더독 1회 유기견",
+            "must": [
+              "언더독"
+            ],
+            "channels": [
+              "MBN Entertainment",
+              "MBN",
+              "MBN 엔터테인먼트"
+            ]
+          },
+          "owner": "MBN",
+          "program": "언더독"
+        }
+      },
+      "scene": "a row of empty dog kennels with soft blankets in morning light",
+      "prompt": "Scene: a row of empty dog kennels with soft blankets in morning light Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 정재형 퍼피워킹과 언더독",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "정재형 퍼피워킹과 언더독",
+        "items": [
+          "안내견 될 강아지 돌봄",
+          "사람 사는 곳에 익숙하게",
+          "안내견의 첫 단계",
+          "정재형의 오랜 봉사",
+          "언더독 진행으로 이어짐"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "햇살이 드는 훈련장의 빈 개 목줄과 공",
+      "scene": "an empty dog leash and a ball on a sunlit training ground",
+      "prompt": "Scene: an empty dog leash and a ball on a sunlit training ground Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "언더독 견습생과 메이트",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "MBN 언더독 견습생 메이트",
+            "must": [
+              "언더독"
+            ],
+            "channels": [
+              "MBN Entertainment",
+              "MBN",
+              "MBN 엔터테인먼트"
+            ]
+          },
+          "owner": "MBN",
+          "program": "언더독"
+        }
+      },
+      "scene": "a dog bowl and a training whistle on a wooden bench outdoors",
+      "prompt": "Scene: a dog bowl and a training whistle on a wooden bench outdoors Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 언더독 방송 정보",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "언더독 방송 정보",
+        "items": [
+          "MBN 금 밤 10시 50분",
+          "모두 8부작",
+          "첫 방송 12월 25일",
+          "유기견 6 · 참가자 6",
+          "6개월 훈련사 도전"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "2026-12-26-jisoo-gayo-mc",
+  "brand": "연예",
+  "mood": "stage",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 지수 가요대전 MC",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "2026 SBS 가요대전 지수 MC",
+            "must": [
+              "가요대전",
+              "지수"
+            ],
+            "channels": [
+              "SBS KPOP",
+              "SBS Entertainment",
+              "SBS",
+              "스브스케이팝"
+            ]
+          },
+          "owner": "SBS",
+          "program": "SBS 가요대전"
+        }
+      },
+      "scene": "a grand year-end music show stage with bright spotlights and confetti",
+      "prompt": "Scene: a grand year-end music show stage with bright spotlights and confetti Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "SBS 가요대전 2026 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "2026 SBS 가요대전 30th",
+            "must": [
+              "가요대전"
+            ],
+            "channels": [
+              "SBS KPOP",
+              "SBS Entertainment",
+              "SBS",
+              "스브스케이팝"
+            ]
+          },
+          "owner": "SBS",
+          "program": "SBS 가요대전"
+        }
+      },
+      "scene": "a huge concert hall stage with colorful lights and empty seats",
+      "prompt": "Scene: a huge concert hall stage with colorful lights and empty seats Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 지수 인기가요 MC 이력",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "지수 인기가요 MC 이력",
+        "items": [
+          "2017년 2월 인기가요 MC",
+          "진영·도영과 1년 진행",
+          "별명 엠씨츄",
+          "2018년 2월 마무리",
+          "2026 가요대전 25일 MC"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "빈 무대 위 진행자 마이크와 조명",
+      "scene": "a host microphone on a stand on an empty stage under spotlights",
+      "prompt": "Scene: a host microphone on a stand on an empty stage under spotlights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "SBS 가요대전 MC 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "SBS 가요대전 MC 지수 운학 신유",
+            "must": [
+              "가요대전"
+            ],
+            "prefer": [
+              "지수",
+              "운학",
+              "신유"
+            ],
+            "channels": [
+              "SBS KPOP",
+              "SBS Entertainment",
+              "SBS",
+              "스브스케이팝"
+            ]
+          },
+          "owner": "SBS",
+          "program": "SBS 가요대전"
+        }
+      },
+      "scene": "three empty host podiums on a bright music show stage",
+      "prompt": "Scene: three empty host podiums on a bright music show stage Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "연말 무대 위 트로피와 따뜻한 조명",
+      "scene": "festive year-end stage with soft bokeh lights and a trophy table",
+      "prompt": "Scene: festive year-end stage with soft bokeh lights and a trophy table Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
