@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-26-slowly-intensely-part3",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 천천히 강렬하게 파트3 송혜교 공유",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "천천히 강렬하게 파트3 예고편 송혜교 공유",
+            "must": [
+              "천천히 강렬하게"
+            ],
+            "prefer": [
+              "파트3",
+              "송혜교"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "Netflix Korea",
+              "넷플릭스 코리아"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "천천히 강렬하게"
+        }
+      },
+      "scene": "an old radio studio with a vintage microphone under warm amber light",
+      "prompt": "Scene: an old radio studio with a vintage microphone under warm amber light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "천천히 강렬하게 파트3 예고 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "천천히 강렬하게 파트3 예고편",
+            "must": [
+              "천천히 강렬하게"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "Netflix Korea",
+              "넷플릭스 코리아"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "천천히 강렬하게"
+        }
+      },
+      "scene": "a retro nightclub stage with a standing microphone and red curtains",
+      "prompt": "Scene: a retro nightclub stage with a standing microphone and red curtains Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 천천히 강렬하게 공개 순서",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "천천히 강렬하게 공개 순서",
+        "items": [
+          "파트1 공개",
+          "파트2 공개",
+          "파트3: 16~22화",
+          "12월 25일 오후 5시",
+          "모두 22부작으로 마무리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "오래된 라디오와 레코드판이 놓인 탁자",
+      "scene": "an old radio and vinyl records on a wooden table in warm light",
+      "prompt": "Scene: an old radio and vinyl records on a wooden table in warm light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천천히 강렬하게 등장인물 예고 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "천천히 강렬하게 김설현 차승원",
+            "must": [
+              "천천히 강렬하게"
+            ],
+            "prefer": [
+              "김설현",
+              "차승원"
+            ],
+            "channels": [
+              "Netflix Korea 넷플릭스 코리아",
+              "Netflix Korea",
+              "넷플릭스 코리아"
+            ]
+          },
+          "owner": "넷플릭스",
+          "program": "천천히 강렬하게"
+        }
+      },
+      "scene": "a vintage stage with glittering lights and an empty spotlight",
+      "prompt": "Scene: a vintage stage with glittering lights and an empty spotlight Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 천천히 강렬하게 등장인물",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "천천히 강렬하게 등장인물",
+        "items": [
+          "송혜교: 민자 · 공유: 동구",
+          "김설현: 가수 민희",
+          "차승원: 작곡가 석길여",
+          "김정우: 라디오 PD 손재관",
+          "김국희: 가수 제인킴"
+        ]
+      }
+    }
+  ]
+}
