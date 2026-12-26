@@ -1,0 +1,101 @@
+{
+ "slug": "2027-01-13-gichoyeongeum-nai",
+ "title": "기초연금 나이 65세, 64년생 국민연금 수령나이 63세와 왜 다를까요",
+ "source": "2027-01-13 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "카페 창가에서 빈 안내문을 보는 60대 초반 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a sunny cafe table by a large window. A Korean man in his early 60s in a mustard sweater holding a blank folded leaflet near his face. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "60대 초반 남성",
+   "thumb_place": "카페",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "기초연금 나이\n왜 다를까?"
+   },
+   "anchor": "mustard sweater"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "태어난 해마다 받는 나이를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "연금 시작 나이",
+    "items": [
+     [
+      "63세",
+      "국민연금",
+      "64년생이라면"
+     ],
+     [
+      "64세",
+      "국민연금",
+      "65년생이라면"
+     ],
+     [
+      "65세",
+      "기초연금",
+      "누구나 같아요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "연금공단 창구에서 신분증을 꺼내는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a service counter. A Korean woman in her early 60s taking a blank card out of a brown leather handbag at a public service counter. Background: a bright public office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a service counter",
+   "bg": "a bright public office",
+   "anchor": "brown leather handbag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "연금 청구 전에 챙길 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "연금 청구 전에",
+    "ask": "뭐부터 챙겨?",
+    "items": [
+     "신분증",
+     "내 이름 통장",
+     "가입기간"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "작업장에서 일하는 60대 초반 남성",
+   "prompt": "Camera and composition: medium shot in a workshop. A Korean man in his early 60s wearing a gray work apron measuring a wooden board in a small workshop. Background: a sunlit woodworking shop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a workshop",
+   "bg": "a sunlit woodworking shop",
+   "anchor": "gray work apron"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 달력을 보며 이야기하는 60대 부부",
+   "prompt": "Camera and composition: eye-level shot across a table. A Korean couple in their early 60s looking at a desk calendar without numbers beside two tea cups. Background: a warm dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot across a table",
+   "bg": "a warm dining room",
+   "anchor": "desk calendar without numbers"
+  }
+ ]
+}

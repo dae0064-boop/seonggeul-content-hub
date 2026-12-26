@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-13-m62-jilbyeongkodeu",
+ "title": "M62 질병코드, 근육통 M79와 무슨 차이가 있을까요 (M62.6·M79.1)",
+ "source": "2027-01-13 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 접수대에서 빈 처방전과 온찜질팩을 정돈하는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright orthopedic clinic reception counter. Hands of a Korean woman in her 40s placing a blue heat pack next to a blank prescription sheet on a counter. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "40대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "M62 질병코드\n근육통과 달라?"
+   },
+   "anchor": "blue heat pack"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "M62 와 M79 두 코드를 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "근육 두 코드",
+    "ask": "무슨 차이가 있어?",
+    "heads": [
+     "M62",
+     "M79.1"
+    ],
+    "items": [
+     [
+      "근육 장애",
+      "근육통"
+     ],
+     [
+      "근육 긴장",
+      "증상"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 어깨 상태를 설명 듣는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean man in his 40s listening to an orthopedic doctor beside a muscle anatomy model of a shoulder. Background: a clean orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a clean orthopedic clinic room",
+   "anchor": "muscle anatomy model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "풋살장 벤치에서 종아리를 붙잡고 있는 30대 남성",
+   "prompt": "Camera and composition: low side shot on a bench. A Korean man in his 30s in sportswear sitting on a bench holding his calf, a white soccer ball at his feet. Background: an indoor futsal court. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low side shot on a bench",
+   "bg": "an indoor futsal court",
+   "anchor": "white soccer ball"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "물리치료실에서 온열치료를 받는 50대 여성",
+   "prompt": "Camera and composition: medium shot beside a treatment bed. A Korean woman in her 50s lying face down on a treatment bed with a warm pad on her back while a therapist adjusts it. Background: a quiet physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a treatment bed",
+   "bg": "a quiet physical therapy room",
+   "anchor": "warm pad"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 영수증을 봉투에 나눠 담는 40대 여성",
+   "prompt": "Camera and composition: eye-level shot across a table. A Korean woman in her 40s putting blank receipts into a yellow paper envelope at a dining table. Background: a tidy kitchen with morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot across a table",
+   "bg": "a tidy kitchen with morning light",
+   "anchor": "yellow paper envelope"
+  }
+ ]
+}
