@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-29-janggiyoyang-deunggeup-4deunggeup",
+ "title": "장기요양등급4등급, 집에서 어떤 도움을 받나요 (월 140만 9,700원)",
+ "source": "2026-12-29 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "창가에 놓인 지팡이와 무릎 담요, 빈 서류 봉투 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a quiet window side at home. A wooden walking cane leaning on a chair with a folded knee blanket and a blank envelope. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "장기요양등급\n집에서 될까?"
+   },
+   "anchor": "wooden walking cane"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "집에서 받는 돌봄이 무엇인지 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "방문요양",
+    "title": "요양원 말고\n집에서도?",
+    "ask": "어떤 도움이 있나요"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "부엌에서 어머니의 식사를 돕는 요양보호사",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean caregiver in an apron setting a porridge bowl in front of a Korean woman in her 80s. Background: a small home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a small home kitchen",
+   "anchor": "porridge bowl"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 달력을 보며 이야기하는 어머니와 50대 딸",
+   "prompt": "Camera and composition: side view in a living room. A Korean woman in her 80s and her daughter in her 50s looking at a blank desk calendar. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a living room",
+   "bg": "a warm living room",
+   "anchor": "blank desk calendar"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "욕실 문 앞에서 손잡이를 살펴보는 50대 딸",
+   "prompt": "Camera and composition: medium shot near a doorway. A Korean woman in her 50s testing a wall grab bar with one hand. Background: a clean home bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot near a doorway",
+   "bg": "a clean home bathroom",
+   "anchor": "wall grab bar"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에 둘러앉아 메모하는 어머니와 남매",
+   "prompt": "Camera and composition: wide shot around a dining table. A Korean mother in her 80s with her adult son and daughter around a table with a blank notebook and tangerines. Background: a family dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot around a dining table",
+   "bg": "a family dining room",
+   "anchor": "tangerines"
+  }
+ ]
+}

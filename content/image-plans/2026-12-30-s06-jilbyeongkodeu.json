@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-30-s06-jilbyeongkodeu",
+ "title": "S06 질병코드, 뇌진탕과 뇌출혈 숫자 차이 (S06.0·S06.5)",
+ "source": "2026-12-30 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "뇌 모형 옆에서 빈 진단서를 짚어 보는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright emergency clinic desk. A Korean man in his 30s, hands only, resting next to a plastic brain model and a blank medical certificate on a desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "S06 질병코드\n뇌를 다친 걸까?"
+   },
+   "anchor": "plastic brain model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "뇌진탕과 경막하출혈을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "S06 두 숫자",
+    "ask": "둘이 뭐가 달라?",
+    "heads": [
+     "뇌진탕",
+     "경막하출혈"
+    ],
+    "items": [
+     [
+      "S06.0",
+      "S06.5"
+     ],
+     [
+      "구조 이상 없음",
+      "피가 고임"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 뇌 사진을 함께 보는 의사와 30대 남성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean doctor and a Korean man in his 30s calmly looking at a brain scan film on a light box. Background: a neurology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a neurology clinic room",
+   "anchor": "brain scan film"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "소파에서 쉬는 할머니 곁을 지키는 손녀",
+   "prompt": "Camera and composition: eye-level shot in a living room. A Korean woman in her 70s resting on a sofa with a soft blanket while her granddaughter in her 20s sits beside her watching over her. Background: a warm apartment living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a living room",
+   "bg": "a warm apartment living room in the evening",
+   "anchor": "soft blanket"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "보험 증권 책자의 뒷장을 넘겨 보는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder view at a desk. A Korean woman in her 50s turning to the back pages of a thick blank insurance policy booklet. Background: a tidy home study. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder view at a desk",
+   "bg": "a tidy home study",
+   "anchor": "insurance policy booklet"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "눈 쌓인 골목을 손잡고 천천히 걷는 부부",
+   "prompt": "Camera and composition: wide shot from the front. A Korean couple in their 60s in winter coats walking slowly hand in hand on a snowy alley, both wearing sturdy winter boots. Background: a quiet residential street after snow. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot from the front",
+   "bg": "a quiet residential street after snow",
+   "anchor": "sturdy winter boots"
+  }
+ ]
+}

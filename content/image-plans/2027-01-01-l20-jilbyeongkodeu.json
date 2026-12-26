@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-01-l20-jilbyeongkodeu",
+ "title": "L20 질병코드, 아토피와 습진 L30은 어떤 차이일까 (L20.9·L30.9)",
+ "source": "2027-01-01 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "피부과 책상에서 연고와 빈 처방전 두 장을 나란히 놓는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright dermatology clinic desk. A Korean man in his 30s, hands only, placing a small white ointment tube between two blank prescription sheets on a desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "L20 질병코드\n습진과 다를까?"
+   },
+   "anchor": "small white ointment tube"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "L20과 L30을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "피부염 코드 두 칸",
+    "ask": "아토피야, 습진이야?",
+    "heads": [
+     "L20.9",
+     "L30.9"
+    ],
+    "items": [
+     [
+      "아토피피부염",
+      "종류를 정하지 않은"
+     ],
+     [
+      "세부 표시 없는",
+      "습진"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "피부과에서 팔 안쪽을 보여 주는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a dermatology clinic. A Korean woman in her 30s showing the inner side of her elbow to a dermatologist holding a round dermatoscope. Background: a clean dermatology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dermatology clinic",
+   "bg": "a clean dermatology clinic room",
+   "anchor": "round dermatoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "피부과 접수대에서 처방전을 받는 40대 남성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean man in his 40s receiving a blank prescription sheet across a clinic reception desk. Background: a bright neighborhood clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a bright neighborhood clinic lobby",
+   "anchor": "clinic reception desk"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "처방전 두 장을 날짜순으로 투명 파일에 넣는 손",
+   "prompt": "Camera and composition: top-down close-up of hands. Hands sliding two blank paper sheets into a clear plastic file folder. Background: a light wooden desk at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down close-up of hands",
+   "bg": "a light wooden desk at home",
+   "anchor": "clear plastic file folder"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "겨울 저녁 아이 팔에 보습제를 발라 주는 아빠",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean father in his 30s gently applying cream from a wide moisturizer jar to his young son's arm, both in pajamas. Background: a cozy child bedroom with a small humidifier. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a cozy child bedroom with a small humidifier",
+   "anchor": "wide moisturizer jar"
+  }
+ ]
+}

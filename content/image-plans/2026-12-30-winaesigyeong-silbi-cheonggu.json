@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-30-winaesigyeong-silbi-cheonggu",
+ "title": "위내시경 실비청구, 조직검사비도 같이 낼 수 있나요 (기한 3년)",
+ "source": "2026-12-30 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "탁자 위에 놓인 내시경 관과 빈 영수증 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean white table in a clinic seen from above. A coiled black endoscope tube, a long blank receipt, a plastic stomach model and a pen neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "위내시경실비\n조직검사비도?"
+   },
+   "anchor": "coiled black endoscope tube"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "명치를 짚으며 증상을 설명하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean man in his 40s touching his upper abdomen while talking with a doctor, a plastic stomach model on the desk. Background: a gastroenterology clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a gastroenterology clinic",
+   "anchor": "plastic stomach model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "작은 검체 용기에 뚜껑을 닫는 간호사의 손",
+   "prompt": "Camera and composition: close-up of gloved hands. Gloved hands of a nurse closing the lid of a small clear specimen container without any label. Background: a clean endoscopy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of gloved hands",
+   "bg": "a clean endoscopy room",
+   "anchor": "small clear specimen container"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "위내시경 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "내시경 청구 순서",
+    "sub": "수납 창구부터 네 걸음",
+    "memo": "3번을 많이 빼놓아요",
+    "hl": 3,
+    "items": [
+     "증상인지 검진인지",
+     "급여와 비급여 칸",
+     "진료비 세부내역서",
+     "조직검사 결과지"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "접수 창구에서 서류를 묻는 30대 여성",
+   "prompt": "Camera and composition: side view at a hospital counter. A Korean woman in her 30s asking a clerk about a blank document at a hospital reception counter. Background: a bright hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a hospital counter",
+   "bg": "a bright hospital lobby",
+   "anchor": "hospital reception counter"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "검사를 마치고 보호자와 병원을 나서는 부부",
+   "prompt": "Camera and composition: medium wide shot at a hospital entrance. A Korean couple in their 50s walking out of a hospital entrance arm in arm, the husband holding a paper medicine bag. Background: a hospital entrance with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium wide shot at a hospital entrance",
+   "bg": "a hospital entrance with soft daylight",
+   "anchor": "paper medicine bag"
+  }
+ ]
+}

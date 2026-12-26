@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-29-n40-jilbyeongkodeu",
+ "title": "N40 질병코드, 전립선비대증과 전립선염 코드 차이 (N40·N41)",
+ "source": "2026-12-29 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 전립선 모형과 빈 메모지, 볼펜 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean wooden desk seen from above. A plastic prostate model, a blank notepad and a ballpoint pen neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "N40 질병코드\n나이 탓일까?"
+   },
+   "anchor": "plastic prostate model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "처방전을 들고 이야기하는 70대 아버지와 40대 아들",
+   "prompt": "Camera and composition: medium shot at a kitchen table. A Korean father in his 70s and his son in his 40s holding two blank prescription sheets next to a pill organizer. Background: a home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a kitchen table",
+   "bg": "a home kitchen",
+   "anchor": "pill organizer"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 의사의 설명을 듣는 70대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot. A Korean doctor holding a plastic bladder model in front of a Korean man in his 70s. Background: a urology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot",
+   "bg": "a urology clinic room",
+   "anchor": "plastic bladder model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료 전에 적어 둘 것을 묻고 답하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "진료 전에 적을 것",
+    "ask": "뭐부터 말하지?",
+    "items": [
+     "밤에 깨는 횟수",
+     "먹고 있는 약 이름",
+     "언제부터 불편했는지"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약 봉투를 받는 70대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean pharmacist handing a plain paper medicine bag to a Korean man in his 70s. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "paper medicine bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 달력에 표시하는 70대 부부",
+   "prompt": "Camera and composition: side view in a living room. A Korean couple in their 70s marking a blank wall calendar with a red pencil. Background: a bright living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a living room",
+   "bg": "a bright living room",
+   "anchor": "blank wall calendar"
+  }
+ ]
+}

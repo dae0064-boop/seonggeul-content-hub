@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-29-mokdiseukeu-susul-biyong",
+ "title": "목디스크수술비용, 유합술과 인공디스크 어느 쪽이 더 들까",
+ "source": "2026-12-29 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 어깨를 나란히 하고 안심하는 50대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean couple in their 50s sitting close on a sofa, the husband wearing a soft neck brace. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "50대 부부",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "목디스크수술비용\n어느 쪽일까?"
+   },
+   "anchor": "soft neck brace"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 목뼈 모형을 보며 설명을 듣는 50대 부부",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean doctor holding a cervical spine model in front of a Korean couple in their 50s. Background: a spine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a spine clinic room",
+   "anchor": "cervical spine model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "두 수술에 관한 짧은 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "목 수술 O X",
+    "where": "진료 전날",
+    "items": [
+     "유합술은 마디가 멈춘다",
+     "인공디스크는 늘 된다",
+     "먼저 약을 써 본다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병원 복도 의자에 앉아 메모하는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a corridor. A Korean woman in her 50s writing in a small blank notebook on a hospital corridor bench. Background: a quiet hospital corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a corridor",
+   "bg": "a quiet hospital corridor",
+   "anchor": "small blank notebook"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "침실에서 입원 가방을 함께 싸는 50대 부부",
+   "prompt": "Camera and composition: high angle over a bed. A Korean couple in their 50s folding pajamas into an open travel bag. Background: a softly lit bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a bed",
+   "bg": "a softly lit bedroom",
+   "anchor": "open travel bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 공원을 천천히 걷는 50대 부부",
+   "prompt": "Camera and composition: wide shot outdoors. A Korean couple in their 50s in winter coats walking slowly past a wooden park bench. Background: a neighborhood park at dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot outdoors",
+   "bg": "a neighborhood park at dusk",
+   "anchor": "wooden park bench"
+  }
+ ]
+}

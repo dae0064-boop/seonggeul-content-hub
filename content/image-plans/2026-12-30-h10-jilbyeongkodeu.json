@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-30-h10-jilbyeongkodeu",
+ "title": "H10 질병코드, 눈곱 끼는 결막염은 다 옮나요 (H10.1·B30.0)",
+ "source": "2026-12-30 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "하얀 선반 위 안약 병과 접힌 수건 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a white shelf in a bright eye clinic. An unlabeled white eye drop bottle standing beside a neatly folded blue towel and a plastic eye model. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "H10 질병코드\n가족에게 옮을까?"
+   },
+   "anchor": "eye drop bottle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "안과에서 눈 검사를 받는 30대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 30s resting her chin on a slit lamp microscope while an eye doctor examines her eye. Background: a dim eye examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "a dim eye examination room",
+   "anchor": "slit lamp microscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "약국에서 처방전을 건네는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 40s handing a blank prescription sheet to a pharmacist. Background: a bright pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright pharmacy",
+   "anchor": "blank prescription sheet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "우리 집 눈병 점검 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "옮는 눈병일까",
+    "items": [
+     "한쪽 눈부터 시작",
+     "눈병 앓는 사람",
+     "B로 시작하는지"
+    ],
+    "result": "하나라도 있으면 수건부터 따로"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "욕실에 색이 다른 수건을 나눠 거는 손",
+   "prompt": "Camera and composition: close-up of hands in a bathroom. Hands hanging three different colored towels on separate hooks. Background: a clean bright bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands in a bathroom",
+   "bg": "a clean bright bathroom",
+   "anchor": "three different colored towels"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "봉투에 영수증을 모으는 아이 엄마",
+   "prompt": "Camera and composition: high-angle shot of a kitchen table. A Korean mother in her 30s putting blank receipts into a large paper envelope while her child draws beside her. Background: a bright kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a kitchen table",
+   "bg": "a bright kitchen",
+   "anchor": "large paper envelope"
+  }
+ ]
+}

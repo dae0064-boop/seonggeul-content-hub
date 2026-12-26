@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-30-geongangboheomryo-jojeongsincheong",
+ "title": "건강보험료 조정신청, 퇴직했다면 서류 2가지부터 챙겨요",
+ "source": "2026-12-30 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "베란다에서 고지서 봉투를 들고 갸웃하는 50대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright apartment balcony with plants. A Korean man in his 50s in a gray knit sweater holding a plain opened envelope near his shoulder. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 남성",
+   "thumb_place": "베란다",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "건강보험료\n그대로 낼까?"
+   },
+   "anchor": "plain opened envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "건강보험료 조정에서 볼 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "조정신청 숫자",
+    "items": [
+     [
+      "7.19%",
+      "올해 기준",
+      "2026년 요율"
+     ],
+     [
+      "90일",
+      "신청한 날부터",
+      "거둬들일 수 있다"
+     ],
+     [
+      "12회",
+      "정산할 때",
+      "나눠 낼 수도"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "가게 문에 걸린 빈 팻말을 정리하는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a small shop front. A Korean woman in her 50s taking down a blank wooden door sign from the glass door of her small shop. Background: a quiet neighborhood street. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a small shop front",
+   "bg": "a quiet neighborhood street",
+   "anchor": "blank wooden door sign"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "상황별 증명서를 정리한 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "style": "memo",
+    "title": "상황별 증명서",
+    "sub": "내 경우 하나만 고르기",
+    "memo": "동의서는 누구나 내요",
+    "hl": 1,
+    "items": [
+     "퇴직증명서",
+     "해촉증명서",
+     "폐업 사실증명",
+     "휴업 사실증명"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "공단 창구에서 서류를 내는 60대 남성",
+   "prompt": "Camera and composition: side view at a public service counter. A Korean man in his 60s handing a blank form to a clerk across a public service counter. Background: a bright public office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a public service counter",
+   "bg": "a bright public office",
+   "anchor": "public service counter"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "책상에서 달력과 봉투를 놓고 메모하는 부부",
+   "prompt": "Camera and composition: over-the-shoulder shot at a home desk. A Korean couple in their 50s writing on a blank memo pad next to a desk calendar without numbers. Background: a tidy home desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a home desk",
+   "bg": "a tidy home desk by a window",
+   "anchor": "blank memo pad"
+  }
+ ]
+}

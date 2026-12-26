@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-29-maengjang-susul-biyong",
+ "title": "맹장수술비용, 1월부터 35만 원 줄어드는 경우",
+ "source": "2026-12-29 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 휴대폰을 든 채 놀란 40대 어머니 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean mother in her 40s holding a smartphone near her face, a hot water bottle on her lap. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "40대 어머니",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "맹장수술비용\n언제 줄어들까?"
+   },
+   "anchor": "hot water bottle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "밤에 해야 할 일을 차례로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "응급실 가기 전",
+    "ask": "뭐부터 해야 하지?",
+    "items": [
+     "물과 음식을 더 먹이지 않기",
+     "언제부터 아팠는지 적기",
+     "먹은 약 이름 챙기기",
+     "신분증 들고 응급실로"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "응급실 복도에서 의사의 설명을 듣는 40대 부부",
+   "prompt": "Camera and composition: medium shot in a corridor. A Korean doctor in scrubs holding a blank clipboard and talking to a Korean couple in their 40s. Background: an emergency department corridor at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a corridor",
+   "bg": "an emergency department corridor at night",
+   "anchor": "blank clipboard"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병실에서 아이 이마를 짚어 주는 어머니",
+   "prompt": "Camera and composition: close side view of a hospital bed. A Korean mother in her 40s touching the forehead of her teenage son lying in a hospital bed with a striped blanket. Background: a calm hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view of a hospital bed",
+   "bg": "a calm hospital room",
+   "anchor": "striped blanket"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납 창구에서 영수증을 받아 보는 40대 아버지",
+   "prompt": "Camera and composition: medium shot at a counter. A Korean father in his 40s looking at a long blank receipt at a hospital payment counter. Background: a hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a counter",
+   "bg": "a hospital lobby",
+   "anchor": "long blank receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "현관에서 가방을 내려놓는 아이와 어머니",
+   "prompt": "Camera and composition: wide shot in an entryway. A Korean teenage boy and his mother putting down a canvas duffel bag at home. Background: an apartment entryway in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an entryway",
+   "bg": "an apartment entryway in the morning",
+   "anchor": "canvas duffel bag"
+  }
+ ]
+}

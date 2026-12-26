@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-01-n20-jilbyeongkodeu",
+ "title": "N20 질병코드, 돌이 콩팥에 있을까 요관에 있을까 (N20.0·N20.1)",
+ "source": "2027-01-01 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "비뇨의학과 책상 위 콩팥 해부 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy urology clinic desk. A large anatomical model of a human kidney with a ureter standing on a clinic desk next to a glass of water. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "N20 질병코드\n돌은 어디에?"
+   },
+   "anchor": "anatomical model of a human kidney"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 콩팥 그림판을 보며 설명을 듣는 40대 남성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean urologist pointing at a simple kidney illustration board without text while a Korean man in his 40s listens. Background: a calm urology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a calm urology clinic room",
+   "anchor": "kidney illustration board"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "초음파 검사를 받으며 화면을 보는 50대 남성",
+   "prompt": "Camera and composition: medium shot in an examination room. A Korean doctor holding an ultrasound probe on the side of a Korean man in his 50s lying relaxed on a bed. Background: a quiet ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an examination room",
+   "bg": "a quiet ultrasound room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "쇄석실에서 기계 옆 침대에 앉아 안내받는 40대 여성",
+   "prompt": "Camera and composition: wide shot of a treatment room. A Korean nurse explaining to a Korean woman in her 40s sitting on a padded treatment table beside a large medical machine. Background: a bright modern treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a treatment room",
+   "bg": "a bright modern treatment room",
+   "anchor": "padded treatment table"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "부엌에서 큰 물병에 물을 따르는 40대 남성",
+   "prompt": "Camera and composition: eye-level shot in a kitchen. A Korean man in his 40s pouring water from a glass pitcher into a tall cup. Background: an apartment kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a kitchen",
+   "bg": "an apartment kitchen in the morning",
+   "anchor": "glass pitcher"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "지켜봐도 될지 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "기다려도 될까?",
+    "items": [
+     "열이나 오한이 나거나",
+     "소변이 안 나오면",
+     "막힌 채 감염이"
+    ],
+    "result": "하나라도 있으면 응급실"
+   }
+  }
+ ]
+}

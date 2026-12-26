@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-01-i20-jilbyeongkodeu",
+ "title": "I20 질병코드, 쉬면 괜찮은 협심증도 진단비를 볼까요 (I20.0·I20.8)",
+ "source": "2027-01-01 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 심장 모형과 청진기, 빈 서류 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden desk seen from above. A palm-sized anatomical heart model, a stethoscope and a blank document neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "I20 질병코드\n진단비도 될까?"
+   },
+   "anchor": "anatomical heart model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "겨울 언덕길에서 잠시 멈춰 숨을 고르는 60대 남성",
+   "prompt": "Camera and composition: medium shot on a hillside path. A Korean man in his 60s in a dark padded coat pausing beside a metal handrail with one hand on his chest, calm expression. Background: a residential uphill path in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a hillside path",
+   "bg": "a residential uphill path in winter",
+   "anchor": "metal handrail"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "심장내과에서 혈관 모형을 보는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean cardiologist showing a cutaway blood vessel model to a Korean woman in her 50s. Background: a cardiology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a cardiology clinic room",
+   "anchor": "cutaway blood vessel model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "협심증 코드에 대한 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "I20 코드 O X",
+    "where": "서류 보기 전",
+    "items": [
+     "끝자리 0은 가볍다",
+     "심근경색은 I21이다",
+     "진단비는 약관을 본다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "러닝머신 위에서 심전도 검사를 받는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a test room. A Korean man in his 50s walking on a treadmill with chest electrodes while a nurse watches kindly. Background: a clean cardiac test room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a test room",
+   "bg": "a clean cardiac test room",
+   "anchor": "treadmill"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 전화기를 드는 40대 딸과 앉아 있는 어머니",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 40s holding a cordless phone while supporting her mother in her 70s seated in an armchair. Background: a living room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a living room in daylight",
+   "anchor": "cordless phone"
+  }
+ ]
+}

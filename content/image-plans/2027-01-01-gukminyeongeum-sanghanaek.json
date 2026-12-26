@@ -1,0 +1,101 @@
+{
+ "slug": "2027-01-01-gukminyeongeum-sanghanaek",
+ "title": "국민연금 상한액 659만 원, 새해 10%로 오르면 월 1만 6,475원 늘어요",
+ "source": "2027-01-01 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "사무실에서 빈 명세서를 들고 고개를 갸웃하는 50대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an office desk with a laptop. A Korean man in his 50s in a light blue shirt holding a blank folded pay slip near his chin. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 남성",
+   "thumb_place": "사무실",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "국민연금 상한액\n나도 오를까?"
+   },
+   "anchor": "blank folded pay slip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "회사 휴게실에서 이야기하는 50대 동료 두 사람",
+   "prompt": "Camera and composition: medium shot by a window table. Two Korean office workers in their 50s talking over two paper coffee cups. Background: an office break room with daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window table",
+   "bg": "an office break room with daylight",
+   "anchor": "two paper coffee cups"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "상한액과 요율을 큰 숫자로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "2027년 1월",
+    "items": [
+     [
+      "659만",
+      "소득의 천장",
+      "6월까지 그대로"
+     ],
+     [
+      "10%",
+      "새해 요율",
+      "1월부터 커졌어요"
+     ],
+     [
+      "13%",
+      "2033년 요율",
+      "해마다 올라요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집 책상에서 우편물을 열어 보는 60대 남성",
+   "prompt": "Camera and composition: eye-level shot at a home desk. A Korean man in his 60s opening a plain white envelope with a letter opener. Background: a quiet study room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a home desk",
+   "bg": "a quiet study room",
+   "anchor": "plain white envelope"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "예상 연금을 보기 전에 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "같이 봐야 할 것",
+    "ask": "많이 내면 많이 받아?",
+    "items": [
+     "가입 달수",
+     "예상 연금액",
+     "언제부터 받는지"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "벽에 걸린 빈 달력에 동그라미를 치는 50대 여성",
+   "prompt": "Camera and composition: medium shot from the side. A Korean woman in her 50s marking a wall calendar without numbers with a red pen. Background: a bright kitchen wall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from the side",
+   "bg": "a bright kitchen wall",
+   "anchor": "wall calendar without numbers"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "2026-12-30-gojiuimu-wiban-jilmunpyo",
+ "title": "보험 고지의무 위반, 3개월·1년·5년으로 물어봐요 (10대 질병)",
+ "source": "2026-12-30 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실에서 서류를 사이에 두고 고개를 끄덕이는 50대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean couple in their 50s sitting on a sofa facing each other with a blank document folder open between them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "50대 부부",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "보험 고지의무\n이것도 말할까?"
+   },
+   "anchor": "blank document folder"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "질문표의 세 기간을 적은 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "질문 세 칸",
+    "items": [
+     [
+      "3개월",
+      "폭넓게 물어요",
+      "진단·의심 소견"
+     ],
+     [
+      "1년",
+      "받았는지",
+      "재검사"
+     ],
+     [
+      "5년",
+      "물어요",
+      "입원과 수술"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "약통을 앞에 두고 생각하는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a kitchen table. A Korean man in his 60s sitting at a table and looking at a plain weekly pill organizer. Background: a quiet kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a kitchen table",
+   "bg": "a quiet kitchen",
+   "anchor": "weekly pill organizer"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "우편으로 온 검진 결과지를 펼치는 40대 남성",
+   "prompt": "Camera and composition: over-the-shoulder view near a doorway. A Korean man in his 40s unfolding a blank health checkup report from an opened envelope. Background: an apartment entrance hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder view near a doorway",
+   "bg": "an apartment entrance hall",
+   "anchor": "blank health checkup report"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "청약서 스스로 점검 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "청약서 점검",
+    "items": [
+     "청약서 사본에서",
+     "카드 내역으로",
+     "건강검진 결과지",
+     "빠진 게 있으면"
+    ],
+    "result": "모르는 칸은 보험회사에 묻기"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "서랍에서 서류 봉투를 꺼내는 50대 여성",
+   "prompt": "Camera and composition: medium shot beside a cabinet. A Korean woman in her 50s taking a brown document envelope out of a wooden drawer. Background: a tidy bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a cabinet",
+   "bg": "a tidy bedroom",
+   "anchor": "brown document envelope"
+  }
+ ]
+}
