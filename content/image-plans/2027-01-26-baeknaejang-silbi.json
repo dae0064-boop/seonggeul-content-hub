@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-26-baeknaejang-silbi",
+ "title": "백내장 실비, 단초점과 다초점 렌즈값에서 벌어지는 차이 (통원 20만 원)",
+ "source": "2027-01-26 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안과 대기실에 팔짱을 끼고 선 60대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright eye clinic waiting area with tall windows. A Korean man in his 60s standing with arms crossed next to a tall green potted plant. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "60대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "백내장 실비\n렌즈값도 될까?"
+   },
+   "anchor": "tall green potted plant"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "단초점과 다초점을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "백내장 렌즈 두 가지",
+    "ask": "차이만큼 나올까요?",
+    "heads": [
+     "단초점",
+     "다초점"
+    ],
+    "items": [
+     [
+      "급여 쪽",
+      "비급여로 고른"
+     ],
+     [
+      "볼 수 있는 돈",
+      "빠질 가능성"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁에서 계산기를 두드리는 60대 부부",
+   "prompt": "Camera and composition: high angle over a dining table. A Korean couple in their 60s using a large desk calculator with blank papers spread out. Background: a sunny home dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a dining table",
+   "bg": "a sunny home dining table",
+   "anchor": "large desk calculator"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "안과 회복실 의자에 앉아 쉬는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a recovery room. A Korean woman in her 60s with a clear plastic eye shield over one eye resting in a reclining chair. Background: a calm eye clinic recovery room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a recovery room",
+   "bg": "a calm eye clinic recovery room",
+   "anchor": "clear plastic eye shield"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "안과 상담실에서 눈 모형을 보는 60대 남성과 아내",
+   "prompt": "Camera and composition: over-the-shoulder shot at a desk. A Korean eye doctor holding an eyeball model for a Korean man in his 60s and his wife. Background: a bright consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a desk",
+   "bg": "a bright consultation room",
+   "anchor": "eyeball model"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 선글라스를 쓰고 쉬는 60대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 60s wearing dark sunglasses indoors and relaxing with a beige knit blanket. Background: a warm living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a warm living room in the afternoon",
+   "anchor": "dark sunglasses"
+  }
+ ]
+}

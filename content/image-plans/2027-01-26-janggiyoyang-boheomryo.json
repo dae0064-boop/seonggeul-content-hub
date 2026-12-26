@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-26-janggiyoyang-boheomryo",
+ "title": "장기요양보험료, 부모님이 안 쓰는데도 왜 떼어 갈까요",
+ "source": "2027-01-26 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 사무실에서 이야기하는 30대와 50대 동료 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an office desk with a laptop. A Korean woman in her 30s and a Korean man in his 50s talking at an office desk, one holding a yellow mug. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "30대와 50대 직장 동료",
+   "thumb_place": "사무실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "장기요양보험료\n왜 나도 낼까?"
+   },
+   "anchor": "yellow mug"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "소파에서 뜨개질하는 어머니와 옆에 앉은 아들",
+   "prompt": "Camera and composition: medium shot on a sofa. A healthy Korean mother in her 60s knitting with red yarn while her son in his 30s sits beside her smiling. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room",
+   "anchor": "red yarn"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "장기요양 상식을 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "장기요양 O X",
+    "where": "월급날 점심에",
+    "items": [
+     "따로 가입한다",
+     "회사와 반씩 낸다",
+     "부모님이 쓰면 오른다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "책상에서 계산기를 누르는 30대 여성",
+   "prompt": "Camera and composition: close view of a desk. A Korean woman in her 30s pressing a white calculator next to a laptop with a blank screen. Background: a bright office desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close view of a desk",
+   "bg": "a bright office desk",
+   "anchor": "white calculator"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "주민센터 상담대에서 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: medium shot at a service counter. A Korean man in his 50s with a wooden cane listening to a clerk across a counter. Background: a public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a service counter",
+   "bg": "a public service office",
+   "anchor": "wooden cane"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집 현관에서 어르신을 맞는 요양보호사",
+   "prompt": "Camera and composition: wide shot at a home entrance. A Korean caregiver in her 50s in a light green vest holding the arm of a Korean woman in her 80s at the door. Background: a tidy apartment entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot at a home entrance",
+   "bg": "a tidy apartment entrance",
+   "anchor": "light green vest"
+  }
+ ]
+}

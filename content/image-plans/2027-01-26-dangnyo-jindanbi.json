@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-26-dangnyo-jindanbi",
+ "title": "당뇨진단비, 검진 수치만 넘으면 바로 나올까요 (당화혈색소 6.5%)",
+ "source": "2027-01-26 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "창가 책상에 놓인 혈당 측정기와 빈 종이 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a wooden desk by a window. A white blood glucose meter with a blank screen on top of blank sheets of paper. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "당뇨진단비\n수치면 될까?"
+   },
+   "anchor": "white blood glucose meter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 의사 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor with a tablet with a blank screen explaining to a Korean man in his 50s in a brown jacket. Background: an internal medicine consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "an internal medicine consultation room",
+   "anchor": "brown jacket"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "당화혈색소에서 볼 점을 적은 요점 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "당화혈색소",
+    "title": "약관 수치\n찾아보기",
+    "ask": "공복혈당이면 돼요?"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 달력과 서류를 보는 50대 부부",
+   "prompt": "Camera and composition: medium shot over a low table. A Korean couple in their 50s comparing a blank desk calendar with blank papers. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a low table",
+   "bg": "a warm living room",
+   "anchor": "blank desk calendar"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "공원 길을 걷는 50대 남성",
+   "prompt": "Camera and composition: wide shot on a park path. A Korean man in his 50s in a sky blue windbreaker walking briskly under bare trees. Background: a winter park in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a park path",
+   "bg": "a winter park in daylight",
+   "anchor": "sky blue windbreaker"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 서류철을 여는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean woman in her 50s opening a thick black ring binder with blank pages. Background: a home dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a home dining room",
+   "anchor": "black ring binder"
+  }
+ ]
+}
