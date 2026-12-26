@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-08-wechsler-geomsa-biyong",
+ "title": "웩슬러지능검사비용, 병원과 상담센터는 어떤 차이가 있을까요",
+ "source": "2027-01-08 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 침실에서 마주 보고 웃는 40대 아빠와 7살 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a tidy bedroom by the bed. A Korean father in his 40s and his 7-year-old daughter smiling at each other over a wooden puzzle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "40대 아빠와 7살 딸",
+   "thumb_place": "침실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "웩슬러지능검사비용\n왜 다를까?"
+   },
+   "anchor": "wooden puzzle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실에서 상담 전화를 하는 아빠",
+   "prompt": "Camera and composition: medium shot on a living room floor. A Korean father in his 40s talking on a phone while his daughter draws with crayons nearby. Background: a lamplit living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room floor",
+   "bg": "a lamplit living room",
+   "anchor": "crayons"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "검사실에서 블록을 맞추는 아이와 선생님",
+   "prompt": "Camera and composition: side view at a small table. A Korean girl of 7 arranging red and white blocks while a Korean psychologist watches kindly. Background: a calm counseling room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a small table",
+   "bg": "a calm counseling room",
+   "anchor": "red and white blocks"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "웩슬러 검사 실비 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "검사 실비 O X",
+    "where": "받기 전에",
+    "items": [
+     "센터에서 받으면 어렵다",
+     "비급여도 다 나온다",
+     "급여인지 먼저 묻는다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "학교 복도에서 선생님과 이야기하는 아빠",
+   "prompt": "Camera and composition: medium shot in a school hallway. A Korean father in his 40s talking with a Korean teacher beside a row of shoe lockers. Background: an elementary school hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a school hallway",
+   "bg": "an elementary school hallway",
+   "anchor": "row of shoe lockers"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침에 손을 잡고 길을 나서는 아빠와 딸",
+   "prompt": "Camera and composition: wide shot on a sidewalk. A Korean father in his 40s and his daughter in a purple winter jacket walking hand in hand. Background: a quiet residential street in winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a sidewalk",
+   "bg": "a quiet residential street in winter morning",
+   "anchor": "purple winter jacket"
+  }
+ ]
+}

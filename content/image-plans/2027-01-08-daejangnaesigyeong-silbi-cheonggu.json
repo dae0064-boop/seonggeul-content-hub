@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-08-daejangnaesigyeong-silbi-cheonggu",
+ "title": "대장내시경 실비청구, 검진 날과 배 아파 간 날의 차이 (공제 1만·2만 원)",
+ "source": "2027-01-08 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "내시경실 앞에서 팔짱을 끼고 선 50대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a hospital endoscopy waiting area with large windows. A Korean man in his 50s standing with arms crossed beside a tall potted plant. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "대장내시경 실비청구\n검진도 될까?"
+   },
+   "anchor": "tall potted plant"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "검진 날과 진료 날의 차이를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "같은 검사, 다른 날",
+    "ask": "어느 쪽에 가까워요?",
+    "heads": [
+     "청구 대상",
+     "보통 빠져요"
+    ],
+    "items": [
+     [
+      "혈변이나 복통",
+      "회사 종합검진"
+     ],
+     [
+      "이상이 나와",
+      "증상 없이"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내시경 장비 옆에서 준비하는 의료진",
+   "prompt": "Camera and composition: wide shot of an endoscopy room. A Korean doctor and nurse in blue gowns preparing an endoscope beside an empty bed. Background: a dim endoscopy room with a blank monitor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an endoscopy room",
+   "bg": "a dim endoscopy room with a blank monitor",
+   "anchor": "endoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "배를 만지며 의사와 이야기하는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean man in his 50s holding his stomach while a Korean doctor points at a colon anatomy model. Background: a gastroenterology clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a gastroenterology clinic",
+   "anchor": "colon anatomy model"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 계산기로 병원비를 더해 보는 남성",
+   "prompt": "Camera and composition: high angle over a dining table. A Korean man in his 50s using a desk calculator beside a bowl of rice porridge. Background: a home kitchen in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a dining table",
+   "bg": "a home kitchen in the afternoon",
+   "anchor": "bowl of rice porridge"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "소파에서 전화로 검사를 예약하는 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 50s talking on a phone with a large water bottle on the side table. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room",
+   "anchor": "large water bottle"
+  }
+ ]
+}

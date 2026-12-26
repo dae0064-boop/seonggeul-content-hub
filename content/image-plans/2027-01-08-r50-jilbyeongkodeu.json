@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-08-r50-jilbyeongkodeu",
+ "title": "R50 질병코드, 열만 나서 간 날의 번호 3가지 (R50.2~R50.9)",
+ "source": "2027-01-08 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "소아과 대기실에서 손을 흔드는 30대 아빠 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a pediatric clinic waiting room with colorful chairs. A Korean father in his 30s waving hello beside a large teddy bear. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 아빠",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "R50 질병코드\n열만 나도 돼?"
+   },
+   "anchor": "large teddy bear"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "밤 침실에서 아이 이마를 짚는 아빠",
+   "prompt": "Camera and composition: medium shot by a child bed. A Korean father in his 30s touching the forehead of his sleepy son under a star-shaped night lamp. Background: a child’s bedroom at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a child bed",
+   "bg": "a child’s bedroom at night",
+   "anchor": "star-shaped night lamp"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "탁자에 놓인 체온계와 물수건",
+   "prompt": "Camera and composition: close view of a bedside table. A digital thermometer with a blank screen beside a folded wet towel and a bowl of water. Background: a softly lit bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close view of a bedside table",
+   "bg": "a softly lit bedroom",
+   "anchor": "digital thermometer"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "소아과에서 아이 가슴에 청진기를 대는 의사",
+   "prompt": "Camera and composition: side view in a clinic. A Korean pediatrician placing a stethoscope on the chest of a small boy sitting on his father’s lap. Background: a pediatric consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a clinic",
+   "bg": "a pediatric consultation room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "열나는 밤에 할 일을 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "열나는 밤 할 일",
+    "sub": "진료실에서 묻는 순서예요",
+    "memo": "휴대폰 메모로도 충분해요",
+    "hl": 2,
+    "items": [
+     "체온과 잰 시각",
+     "해열제 이름",
+     "먹은 시각",
+     "처방전 번호 보기"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "응급실 입구로 아이를 안고 가는 부모",
+   "prompt": "Camera and composition: wide shot at a hospital entrance at night. A Korean father in his 30s carrying his son wrapped in a gray fleece blanket toward automatic glass doors. Background: a hospital emergency entrance at night with no signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot at a hospital entrance at night",
+   "bg": "a hospital emergency entrance at night with no signs",
+   "anchor": "gray fleece blanket"
+  }
+ ]
+}

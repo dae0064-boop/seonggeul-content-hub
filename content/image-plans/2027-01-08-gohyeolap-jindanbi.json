@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-08-gohyeolap-jindanbi",
+ "title": "고혈압진단비, 혈압약을 먹기 시작하면 받을 수 있나요 (I10·140/90)",
+ "source": "2027-01-08 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "창가 식탁에 놓인 혈압계와 약통 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a dining table by a cloudy window. A home blood pressure monitor with a blank screen beside a small pill organizer. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "고혈압진단비\n약만 먹어도?"
+   },
+   "anchor": "home blood pressure monitor"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "고혈압진단비 특약을 먼저 보라는 요점 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "고혈압진단비",
+    "title": "특약부터\n찾아봐요",
+    "ask": "진단비면 다 되나요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 혈압을 재는 남성",
+   "prompt": "Camera and composition: side view at a clinic desk. A Korean nurse wrapping a blood pressure cuff around the arm of a Korean man in his 50s. Background: a small internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a clinic desk",
+   "bg": "a small internal medicine clinic",
+   "anchor": "blood pressure cuff"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국에서 혈압약 봉투를 받는 50대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 50s receiving a plain paper medicine bag from a pharmacist. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "plain paper medicine bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "의사에게 서류를 부탁하는 50대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean man in his 50s with reading glasses in his hand talking to a Korean doctor. Background: a consultation room with a plant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a consultation room with a plant",
+   "anchor": "reading glasses"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 침실에서 혈압을 적는 부부",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean couple in their 50s sitting on a bed, the man writing in a small orange notebook. Background: a bedroom in soft morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a bedroom in soft morning light",
+   "anchor": "small orange notebook"
+  }
+ ]
+}

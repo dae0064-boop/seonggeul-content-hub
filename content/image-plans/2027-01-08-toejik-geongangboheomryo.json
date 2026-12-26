@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-08-toejik-geongangboheomryo",
+ "title": "퇴직 후 건강보험료, 지역가입자가 되면 왜 더 나올까요",
+ "source": "2027-01-08 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 부엌에서 이야기하는 60대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a home kitchen counter. A Korean couple in their 60s talking at a kitchen table with a blue teapot between them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "60대 부부",
+   "thumb_place": "부엌",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "퇴직 후 건강보험료\n왜 더 나올까?"
+   },
+   "anchor": "blue teapot"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "갈림길 앞에 선 60대 남성의 뒷모습",
+   "prompt": "Camera and composition: wide shot from behind in a park. A Korean man in his 60s standing at a fork of three walking paths beside a wooden bench. Background: a winter park in morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot from behind in a park",
+   "bg": "a winter park in morning light",
+   "anchor": "wooden bench"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "회사 짐이 담긴 상자를 들고 나오는 남성",
+   "prompt": "Camera and composition: medium shot at a building entrance. A Korean man in his 60s carrying a cardboard box with a small cactus out of an office building. Background: a glass office entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a building entrance",
+   "bg": "a glass office entrance",
+   "anchor": "small cactus"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 계산기로 두 금액을 견주는 부부",
+   "prompt": "Camera and composition: high angle over a low table. A Korean couple in their 60s using a calculator on a low table beside a plate of sliced pears. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a low table",
+   "bg": "a warm living room",
+   "anchor": "plate of sliced pears"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴직 후 건강보험료 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "건보료 O X",
+    "where": "퇴직한 다음",
+    "items": [
+     "임의계속은 36개월까지",
+     "자동차에도 매긴다",
+     "집 같은 재산도 본다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공단 창구에서 직원에게 묻는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a service counter. A Korean man in his 60s wearing a gray muffler asking a question to a clerk at a public office counter. Background: a bright public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a service counter",
+   "bg": "a bright public service office",
+   "anchor": "gray muffler"
+  }
+ ]
+}

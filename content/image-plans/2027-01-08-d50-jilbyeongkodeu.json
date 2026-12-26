@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-08-d50-jilbyeongkodeu",
+ "title": "D50 질병코드, 철분 빈혈과 D64 빈혈은 차이가 뭘까 (D50.0·D64.9)",
+ "source": "2027-01-08 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "시금치와 알약 접시를 내려다본 탁자 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a linen-covered table seen from above. A bowl of spinach, a small dish of dark red tablets and a sliced orange arranged neatly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "D50 질병코드\n철분 부족일까?"
+   },
+   "anchor": "bowl of spinach"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "계단에서 난간을 잡고 숨을 고르는 40대 여성",
+   "prompt": "Camera and composition: low angle on a stairway. A Korean woman in her 40s catching her breath while holding a metal handrail. Background: a subway station stairway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle on a stairway",
+   "bg": "a subway station stairway",
+   "anchor": "metal handrail"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "팔에서 피를 뽑는 채혈실 장면",
+   "prompt": "Camera and composition: close side view at a blood drawing table. A Korean nurse drawing blood from the arm of a seated patient with a yellow tourniquet. Background: a hospital blood collection room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view at a blood drawing table",
+   "bg": "a hospital blood collection room",
+   "anchor": "yellow tourniquet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국에서 약사에게 철분제를 묻는 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean pharmacist explaining a plain brown medicine bottle to a woman customer. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "plain brown medicine bottle"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "빈혈 서류에서 확인할 세 줄을 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "빈혈 서류 세 줄",
+    "ask": "어디부터 봐요?",
+    "items": [
+     "D50 질병코드인지 D64인지",
+     "혈색소 수치가 얼마인지",
+     "약이 처방으로 나왔는지"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 식탁에서 귤을 까는 여성",
+   "prompt": "Camera and composition: medium shot at a breakfast table. A Korean woman peeling a tangerine at a table with a basket of tangerines and a glass of water. Background: a sunny dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a breakfast table",
+   "bg": "a sunny dining room",
+   "anchor": "basket of tangerines"
+  }
+ ]
+}
