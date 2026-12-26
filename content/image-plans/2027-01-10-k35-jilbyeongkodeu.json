@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-10-k35-jilbyeongkodeu",
+ "title": "K35 질병코드, 맹장이 터졌는지도 번호로 알 수 있나요 (K35.3·K35.8)",
+ "source": "2027-01-10 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "배 속 장기 모형이 놓인 진료실 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy surgical clinic desk. An anatomical abdomen model showing the intestines on a stand next to a folded white towel. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "K35 질병코드\n터진 걸까?"
+   },
+   "anchor": "anatomical abdomen model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "새벽에 배를 감싸고 거실에 앉은 30대 남성",
+   "prompt": "Camera and composition: medium shot in a dark living room. A Korean man in his 30s holding his lower right belly while sitting on a sofa beside a floor lamp. Background: an apartment living room before dawn. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dark living room",
+   "bg": "an apartment living room before dawn",
+   "anchor": "floor lamp"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "K35 뒤 숫자 세 가지를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "K35 뒤 숫자",
+    "items": [
+     [
+      "K35.2",
+      "복막염이",
+      "배 전체로"
+     ],
+     [
+      "K35.3",
+      "복막염이",
+      "한 곳에"
+     ],
+     [
+      "K35.8",
+      "서류에",
+      "복막염 언급 없음"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "응급실 침대에서 배를 진찰받는 30대 남성",
+   "prompt": "Camera and composition: side view of an emergency room bed. A Korean doctor gently pressing the belly of a Korean man in his 30s lying on a bed with metal side rails. Background: an emergency room with curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view of an emergency room bed",
+   "bg": "an emergency room with curtains",
+   "anchor": "metal side rails"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴원하는 날 짐 가방을 드는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a hospital room. A Korean man in his 30s slowly lifting a navy duffel bag from a hospital bed. Background: a sunny hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital room",
+   "bg": "a sunny hospital room",
+   "anchor": "navy duffel bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 서류를 봉투에 담는 부부",
+   "prompt": "Camera and composition: high angle over a dining table. A Korean couple in their 30s putting blank sheets into a brown envelope beside a bowl of rice porridge. Background: a small home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a dining table",
+   "bg": "a small home kitchen",
+   "anchor": "bowl of rice porridge"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-10-ct-biyong",
+ "title": "CT비용, 영수증에서 이 3칸을 보면 왜 비쌌는지 보여요",
+ "source": "2027-01-10 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 병원 로비에서 영수증에 놀란 50대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a hospital lobby in the evening. A Korean woman in her 50s with wide eyes holding a long blank paper slip. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "CT비용\n왜 다를까?"
+   },
+   "anchor": "long blank paper slip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "CT 기계 앞에서 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: wide shot in an imaging room. A Korean radiographer explaining to a Korean woman in her 50s in a hospital gown next to a CT scanner. Background: a bright imaging room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an imaging room",
+   "bg": "a bright imaging room",
+   "anchor": "CT scanner"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "CT 영수증을 읽는 순서를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "CT 영수증 순서",
+    "ask": "어디부터 봐야 해요?",
+    "items": [
+     "CT 진단료 줄에 얼마",
+     "본인부담금만 따로 적기",
+     "비급여 칸에 무엇이",
+     "세부내역서 부탁하기"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁에서 영수증에 자를 대고 읽는 50대 부부",
+   "prompt": "Camera and composition: high angle over a table. A Korean couple in their 50s reading a blank paper slip with a wooden ruler laid across it. Background: a home dining table in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a table",
+   "bg": "a home dining table in the evening",
+   "anchor": "wooden ruler"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 앞 벤치에서 배를 만지는 50대 여성",
+   "prompt": "Camera and composition: medium shot on a street. A Korean woman in her 50s sitting on a bench with a hand on her belly and a knitted hat on her lap. Background: a neighborhood street in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a street",
+   "bg": "a neighborhood street in winter",
+   "anchor": "knitted hat"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "창가 책상에서 달력을 넘기는 50대 여성",
+   "prompt": "Camera and composition: side view by a window. A Korean woman in her 50s turning the page of a blank desk calendar. Background: a quiet room by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view by a window",
+   "bg": "a quiet room by a window",
+   "anchor": "blank desk calendar"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-10-lasik-silbi",
+ "title": "라식 실비, 수술비는 안 되는데 뒤에 간 안과비도 안 될까요 (급여 20%)",
+ "source": "2027-01-10 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안경 옆 달력을 가리키는 20대 여성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean eye clinic table. Hands of a Korean woman in her 20s pointing at a blank calendar next to round eyeglasses. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "teal",
+   "thumb_person": "20대 여성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "라식 실비\n조금은 될까?"
+   },
+   "anchor": "round eyeglasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "침대 옆 탁자에서 안경을 찾는 20대 여성",
+   "prompt": "Camera and composition: side view beside a bed. A Korean woman in her 20s squinting and reaching for glasses next to an alarm clock without numbers. Background: a bedroom in soft morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view beside a bed",
+   "bg": "a bedroom in soft morning light",
+   "anchor": "alarm clock"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "사무실에서 눈을 감고 쉬는 20대 여성",
+   "prompt": "Camera and composition: medium shot at an office desk. A Korean woman in her 20s resting with closed eyes next to a small humidifier. Background: an office in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an office desk",
+   "bg": "an office in the afternoon",
+   "anchor": "small humidifier"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "라식 전에 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "라식 전 점검",
+    "items": [
+     "1년 동안 도수가 그대로",
+     "렌즈를 뺀 지 1주",
+     "눈이 원래 건조한 편",
+     "총비용에 검사와 안약"
+    ],
+    "result": "총비용부터 물어보기"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "창가에서 안약을 넣는 20대 여성",
+   "prompt": "Camera and composition: close side view by a window. A Korean woman in her 20s tilting her head back and using a small eye drop bottle without a label. Background: a sunny window with white curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view by a window",
+   "bg": "a sunny window with white curtains",
+   "anchor": "eye drop bottle"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "선글라스를 쓰고 집에 들어서는 20대 여성",
+   "prompt": "Camera and composition: medium shot at a front door. A Korean woman in her 20s wearing dark sunglasses and taking off her sneakers at the entrance. Background: an apartment entryway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a front door",
+   "bg": "an apartment entryway",
+   "anchor": "dark sunglasses"
+  }
+ ]
+}

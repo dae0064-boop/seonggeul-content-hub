@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-10-toejik-sodeukse",
+ "title": "퇴직소득세, 1억 원을 받으면 10년과 20년 근속이 얼마나 다를까요",
+ "source": "2027-01-10 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 거실에서 이야기하는 50대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean husband and wife in their 50s talking on a sofa, a leather briefcase beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 부부",
+   "thumb_place": "거실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "퇴직소득세\n얼마나 뗄까?"
+   },
+   "anchor": "leather briefcase"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "회사 책상에서 상자에 짐을 담는 50대 남성",
+   "prompt": "Camera and composition: medium shot in an office. A Korean man in his 50s placing a small cactus into a cardboard box on his desk. Background: an office with empty desks. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an office",
+   "bg": "an office with empty desks",
+   "anchor": "cardboard box"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 탁자에서 계산기를 두드리는 50대 부부",
+   "prompt": "Camera and composition: over-the-shoulder shot at a low table. A Korean couple in their 50s using a desk calculator beside a teapot. Background: a living room in morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a low table",
+   "bg": "a living room in morning light",
+   "anchor": "teapot"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "은행 창가 자리에서 서류를 보는 50대 여성",
+   "prompt": "Camera and composition: medium shot by a window. A Korean woman in her 50s reading blank documents in a clear plastic folder. Background: a quiet bank lounge. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a quiet bank lounge",
+   "anchor": "clear plastic folder"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴직소득세에 관한 짧은 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "퇴직소득세 O X",
+    "where": "퇴직하기 전",
+    "items": [
+     "오래 일하면 가벼워진다",
+     "월급과 합쳐 계산한다",
+     "60일 안에 IRP에 넣는다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 수첩에 숫자를 적는 50대 남성",
+   "prompt": "Camera and composition: close side view at a table. A Korean man in his 50s writing in a small notebook with a fountain pen. Background: a kitchen table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view at a table",
+   "bg": "a kitchen table in daylight",
+   "anchor": "fountain pen"
+  }
+ ]
+}

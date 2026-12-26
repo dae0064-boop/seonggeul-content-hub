@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-10-s62-jilbyeongkodeu",
+ "title": "S62 질병코드, 손가락 골절과 손목 골절 S52의 차이 (S62.6·S52.5)",
+ "source": "2027-01-10 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "깁스 붕대와 손뼈 모형을 내려다본 탁자 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a pale wooden table seen from above. A hand skeleton model, a roll of white plaster bandage and a pair of blunt scissors arranged neatly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "S62 질병코드\n손목과 다를까?"
+   },
+   "anchor": "hand skeleton model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "농구공 옆에서 손가락을 감싸 쥔 20대 남성",
+   "prompt": "Camera and composition: medium shot on an outdoor court. A Korean man in his 20s holding his injured finger while sitting next to an orange basketball. Background: an outdoor court on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on an outdoor court",
+   "bg": "an outdoor court on a winter afternoon",
+   "anchor": "orange basketball"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "S62 서류에서 볼 것을 적은 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "손 골절 서류",
+    "ask": "어디를 보면 돼요?",
+    "items": [
+     "S62인지 S52인지",
+     "점 뒤 숫자",
+     "맨 끝자리 0과 1"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료실에서 손 엑스레이를 함께 보는 의사와 20대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot by a light box. A Korean doctor and a Korean man in his 20s looking at a hand X-ray film on a light box. Background: an orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot by a light box",
+   "bg": "an orthopedic clinic room",
+   "anchor": "hand X-ray film"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "책상에서 돋보기로 약관을 읽는 20대 남성",
+   "prompt": "Camera and composition: high angle close view of a desk. A Korean man in his 20s reading a thick blank booklet with a round magnifying glass. Background: a small home desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle close view of a desk",
+   "bg": "a small home desk",
+   "anchor": "round magnifying glass"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "한 손에 깁스를 하고 머그잔을 든 20대 남성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean man in his 20s with a white cast on one hand holding a red mug with the other hand. Background: a bright kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a bright kitchen",
+   "anchor": "red mug"
+  }
+ ]
+}
