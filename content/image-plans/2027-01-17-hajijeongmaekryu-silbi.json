@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-17-hajijeongmaekryu-silbi",
+ "title": "하지정맥류 실비, 초음파·스타킹·레이저 3가지 따로 보기 (20~30mmHg)",
+ "source": "2027-01-17 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "넓은 병원 로비 의자에서 휴대폰을 보는 50대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a spacious hospital lobby with long seats. A Korean woman in her 50s in a burgundy cardigan sitting on a long lobby seat, the whole hospital lobby visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "burgundy",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "ptd",
+    "title": "하지정맥류 실비\n레이저도 될까?"
+   },
+   "anchor": "burgundy cardigan"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "하지정맥류 영수증에서 볼 것을 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "다리 병원비 확인",
+    "ask": "이 중에 뭐가 될까?",
+    "items": [
+     "도플러 초음파",
+     "압박스타킹",
+     "레이저 수술",
+     "발거술"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "검사실에서 종아리에 초음파를 대는 검사자",
+   "prompt": "Camera and composition: close shot in an exam room. A Korean sonographer moving an ultrasound probe along the calf of a seated patient. Background: a dim ultrasound room with a blank monitor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot in an exam room",
+   "bg": "a dim ultrasound room with a blank monitor",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "침실에서 무릎까지 오는 스타킹을 신는 60대 여성",
+   "prompt": "Camera and composition: medium shot on a bed edge. A Korean woman in her 60s pulling on beige knee-high compression stockings. Background: a bright bedroom in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a bed edge",
+   "bg": "a bright bedroom in the morning",
+   "anchor": "compression stockings"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "진료실에서 다리 혈관 그림을 짚는 의사와 40대 남성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean vascular doctor pointing at a leg vein illustration without words while a Korean man in his 40s nods. Background: a tidy vascular clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a tidy vascular clinic room",
+   "anchor": "leg vein illustration"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 쿠션에 다리를 올린 부부",
+   "prompt": "Camera and composition: wide shot of a living room. A Korean couple in their 50s resting on a rug with their legs raised on round cushions. Background: a cozy living room with evening lamps. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a living room",
+   "bg": "a cozy living room with evening lamps",
+   "anchor": "round cushions"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "2027-01-17-1sedae-silson",
+ "title": "1세대 실손보험, 내 계약이 맞는지 어떻게 알까요 (2009년 9월)",
+ "source": "2027-01-17 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 펼친 오래된 서류철과 돋보기를 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a dark wooden desk seen from above. An old faded document folder opened to blank yellowed pages, a round magnifying glass and a pencil neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "1세대 실손보험\n내 것도 맞나?"
+   },
+   "anchor": "magnifying glass"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실에서 바랜 증권을 넘겨 보는 50대 여성",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean woman in her 50s turning yellowed blank pages of an old policy booklet. Background: a tidy living room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a tidy living room in the morning",
+   "anchor": "old policy booklet"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내 계약을 찾는 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "내 세대 찾기",
+    "sub": "날짜만 찾으면 돼요",
+    "memo": "처음 날짜가 기준이에요",
+    "hl": 2,
+    "items": [
+     "계약 목록 열기",
+     "계약 고르기",
+     "날짜 적어 두기",
+     "약관 달라고 하기"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "서로 다른 색 서류철 두 개를 견줘 보는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a desk. A Korean man in his 40s comparing a green folder and a gray folder held side by side. Background: a quiet home study. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a desk",
+   "bg": "a quiet home study",
+   "anchor": "green folder and a gray folder"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 안내 우편을 함께 읽는 60대 부부",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean couple in their 60s reading a blank folded letter together beside two tea cups. Background: a sunny kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a sunny kitchen",
+   "anchor": "blank folded letter"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "동네 의원 접수대에서 영수증을 받는 30대 남성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean man in his 30s in a padded jacket receiving a short blank receipt from a clinic receptionist. Background: a small neighborhood clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a small neighborhood clinic lobby",
+   "anchor": "short blank receipt"
+  }
+ ]
+}

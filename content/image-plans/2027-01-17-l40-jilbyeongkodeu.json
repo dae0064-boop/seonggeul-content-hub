@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-17-l40-jilbyeongkodeu",
+ "title": "L40 질병코드, 건선이면 산정특례도 될까요 (L40.0·7%)",
+ "source": "2027-01-17 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나무 탁자 위 연고와 니트, 빈 처방전을 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a warm wooden table seen from above. A plain unlabeled ointment tube, a folded brick-red knit sweater and a blank prescription sheet neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "L40 질병코드\n지원도 될까?"
+   },
+   "anchor": "ointment tube"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "건선 상식을 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "건선 O X",
+    "where": "청구 전에",
+    "items": [
+     "때를 밀면 낫는다",
+     "등록은 따로 한다",
+     "관절도 아플 수 있다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "피부과에서 팔꿈치를 살펴보는 의사와 50대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean dermatologist looking at the elbow of a Korean man in his 50s through a handheld magnifier lamp. Background: a bright dermatology clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a bright dermatology clinic",
+   "anchor": "handheld magnifier lamp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "광선 치료기 앞에서 보호 안경을 쓴 30대 여성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean woman in her 30s wearing protective goggles standing beside a phototherapy cabinet. Background: a clean phototherapy room with soft violet light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean phototherapy room with soft violet light",
+   "anchor": "protective goggles"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "욕실에서 다리에 보습제를 바르는 40대 여성",
+   "prompt": "Camera and composition: medium shot on a bathroom stool. A Korean woman in her 40s in a bathrobe applying cream from a white jar to her shin. Background: a cozy bathroom with warm light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a bathroom stool",
+   "bg": "a cozy bathroom with warm light",
+   "anchor": "white jar"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 휴대폰으로 처방전을 찍는 60대 남성",
+   "prompt": "Camera and composition: high-angle shot at a low table. A Korean man in his 60s photographing a blank prescription sheet with a smartphone. Background: a sunny living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot at a low table",
+   "bg": "a sunny living room",
+   "anchor": "blank prescription sheet"
+  }
+ ]
+}

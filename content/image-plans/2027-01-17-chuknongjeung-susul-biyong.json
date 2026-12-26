@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-17-chuknongjeung-susul-biyong",
+ "title": "축농증수술비용, 한 군데만 여는 수술과 여러 군데의 차이",
+ "source": "2027-01-17 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 카페 창가에서 생각에 잠긴 30대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a sunny cafe table by a large window. A Korean man in his 30s in a charcoal turtleneck holding a folded tissue and looking out of a window. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "30대 남성",
+   "thumb_place": "카페",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "축농증수술비용\n며칠 쉬어야 해?"
+   },
+   "anchor": "folded tissue"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "축농증 수술 값의 갈림길을 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "축농증수술비용",
+    "title": "부비동은\n몇 군데?",
+    "ask": "어디까지 여는 걸까?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 코 CT 화면을 함께 보는 의사와 환자",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean ENT doctor and a Korean man in his 30s looking at a grayscale sinus scan on a monitor. Background: a modern ENT clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a modern ENT clinic room",
+   "anchor": "grayscale sinus scan"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "세면대 앞에서 코 세척 용기를 든 40대 여성",
+   "prompt": "Camera and composition: medium shot at a sink. A Korean woman in her 40s holding a plain nasal rinse bottle over a white sink. Background: a bright home bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a sink",
+   "bg": "a bright home bathroom",
+   "anchor": "nasal rinse bottle"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "이비인후과 접수대에서 다음 진료를 잡는 30대 남성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean man in his 30s with a backpack talking to a receptionist at an ENT clinic. Background: a clean ENT clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a clean ENT clinic lobby",
+   "anchor": "backpack"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 퇴원 서류를 색깔 집게로 묶는 부부",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean couple in their 40s sorting blank hospital papers with colorful paper clips. Background: a warm dining room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a warm dining room at night",
+   "anchor": "colorful paper clips"
+  }
+ ]
+}

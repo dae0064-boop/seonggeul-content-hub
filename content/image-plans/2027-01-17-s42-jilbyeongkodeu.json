@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-17-s42-jilbyeongkodeu",
+ "title": "S42 질병코드, 쇄골 골절과 어깨 탈구 S43의 차이 (S42.0·S43.0)",
+ "source": "2027-01-17 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 진료대에서 팔걸이 끈을 맞추는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright orthopedic clinic treatment table. Hands of a Korean man in his 50s adjusting the strap of a plain navy arm sling laid over his forearm. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "S42 질병코드\n탈구와 다를까?"
+   },
+   "anchor": "navy arm sling"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "뼈가 부러진 번호와 관절이 빠진 번호를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "어깨 두 번호",
+    "ask": "왜 번호가 다를까?",
+    "heads": [
+     "S42",
+     "S43"
+    ],
+    "items": [
+     [
+      "뼈가 부러진 것",
+      "관절이 빠지거나"
+     ],
+     [
+      "쇄골 골절",
+      "염좌"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 어깨뼈 모형을 짚어 보이는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean orthopedic doctor pointing at a shoulder bone model while a Korean woman in her 40s listens. Background: a clean orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a clean orthopedic clinic room",
+   "anchor": "shoulder bone model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "수납창구에서 진단서를 받아 드는 50대 남성",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean man in his 50s with one arm in a sling taking a single blank certificate from a hospital clerk. Background: a bright hospital payment area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a bright hospital payment area",
+   "anchor": "blank certificate"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실에서 한 팔로 서류를 봉투에 넣는 30대 여성",
+   "prompt": "Camera and composition: high-angle shot of a low table. A Korean woman in her 30s using one hand to slide blank receipts into a large brown envelope. Background: a cozy living room with winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a low table",
+   "bg": "a cozy living room with winter daylight",
+   "anchor": "large brown envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 달력에 진료 날을 적는 부부",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean couple in their 50s marking empty squares on a desk calendar with a red pencil. Background: a warm apartment dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a warm apartment dining room",
+   "anchor": "desk calendar"
+  }
+ ]
+}
