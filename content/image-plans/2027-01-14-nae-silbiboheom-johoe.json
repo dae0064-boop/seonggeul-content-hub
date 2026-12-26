@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-14-nae-silbiboheom-johoe",
+ "title": "내 실비보험 조회, 어디에 들었는지 찾는 방법 3가지 (24시간)",
+ "source": "2027-01-14 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 거실에서 마음먹은 표정의 20대 남성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean man in his 20s with short wavy hair wearing a mustard hoodie. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "20대 남성",
+   "thumb_place": "거실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "내 실비보험 조회\n어디에 있더라?"
+   },
+   "anchor": "mustard hoodie"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "서랍을 뒤지는 20대 남성",
+   "prompt": "Camera and composition: medium shot beside a chest of drawers. A Korean man in his 20s kneeling and searching an open wooden drawer full of blank folders. Background: a small studio apartment. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a chest of drawers",
+   "bg": "a small studio apartment",
+   "anchor": "open wooden drawer"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "침대에 앉아 휴대폰을 보는 30대 여성",
+   "prompt": "Camera and composition: eye-level shot in a bedroom. A Korean woman in her 30s in striped pajamas looking at a smartphone with a dark screen. Background: a cozy bedroom at night with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a bedroom",
+   "bg": "a cozy bedroom at night with a lamp",
+   "anchor": "striped pajamas"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "책상에 서류철을 나눠 놓는 40대 남성",
+   "prompt": "Camera and composition: high angle shot at a desk. A Korean man in his 40s placing blank folders into two separate colored boxes. Background: a home study with shelves. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot at a desk",
+   "bg": "a home study with shelves",
+   "anchor": "two separate colored boxes"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "엄마와 옛 서류를 보는 20대 아들",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean mother in her 50s and her son in his 20s looking through an old leather document case. Background: a bright dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a bright dining room",
+   "anchor": "old leather document case"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "실비를 찾은 뒤 적어 둘 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "찾으면 적어 둘 것",
+    "ask": "무엇을 남길까?",
+    "items": [
+     "고객센터 번호",
+     "증권번호",
+     "가입 날짜와 세대",
+     "비급여 특약이 있는지"
+    ]
+   }
+  }
+ ]
+}

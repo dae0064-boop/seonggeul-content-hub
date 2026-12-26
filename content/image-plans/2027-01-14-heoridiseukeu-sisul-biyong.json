@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-14-heoridiseukeu-sisul-biyong",
+ "title": "허리디스크시술비용, 신경차단술과 신경성형술 차이는 급여에서 갈려요",
+ "source": "2027-01-14 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 식탁에서 마주 앉은 40대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a home dining table in the evening. A Korean couple in their 40s sitting close together with a hot water bottle on the table. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "40대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "허리디스크시술비용\n왜 이리 다를까?"
+   },
+   "anchor": "hot water bottle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "양말을 신다 허리를 짚은 40대 남성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean man in his 40s sitting on the bed edge holding his lower back with one gray sock in hand. Background: a simple bedroom in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a simple bedroom in the morning",
+   "anchor": "gray sock"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "척추 모형으로 설명하는 의사",
+   "prompt": "Camera and composition: close medium shot in a clinic. A Korean doctor pointing to the lower part of a spine model for a Korean man in his 40s. Background: a bright orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot in a clinic",
+   "bg": "a bright orthopedic clinic room",
+   "anchor": "spine model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "물리치료실에서 허리 스트레칭을 하는 40대 남성",
+   "prompt": "Camera and composition: side view in a therapy room. A Korean man in his 40s doing a gentle back stretch on a green exercise mat with a therapist. Background: a clean therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a therapy room",
+   "bg": "a clean therapy room",
+   "anchor": "green exercise mat"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "허리 시술 비용 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "허리 시술 O X",
+    "where": "예약하기 전",
+    "items": [
+     "신경차단술은 급여다",
+     "비급여는 병원마다 같다",
+     "통원은 회당 한도가 있다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원을 천천히 걷는 40대 부부",
+   "prompt": "Camera and composition: wide shot on a park path. A Korean couple in their 40s in light jackets walking slowly on a tree-lined path. Background: a winter park in soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a park path",
+   "bg": "a winter park in soft daylight",
+   "anchor": "tree-lined path"
+  }
+ ]
+}

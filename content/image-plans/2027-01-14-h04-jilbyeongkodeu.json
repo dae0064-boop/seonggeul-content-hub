@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-14-h04-jilbyeongkodeu",
+ "title": "H04 질병코드, 눈이 뻑뻑한데 왜 눈물 코드일까요 (H04.1·H04.2)",
+ "source": "2027-01-14 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안과 진료대에 놓인 눈 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a white eye clinic examination counter. A large anatomical eyeball model on a stand next to a small unlabeled eye drop bottle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "ptd",
+    "title": "H04 질병코드\n눈물병이라고?"
+   },
+   "anchor": "anatomical eyeball model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사무실에서 눈을 비비는 30대 여성",
+   "prompt": "Camera and composition: medium shot at an office desk. A Korean woman in her 30s in a gray cardigan rubbing one tired eye beside a turned-off laptop. Background: a heated office on a winter afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an office desk",
+   "bg": "a heated office on a winter afternoon",
+   "anchor": "gray cardigan"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "H04 뒤 숫자 세 개를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "눈물 코드 셋",
+    "items": [
+     [
+      "H04.1",
+      "눈물샘의 장애",
+      "안구건조증이 이 칸"
+     ],
+     [
+      "H04.2",
+      "눈물흘림",
+      "눈물이 줄줄 흘러요"
+     ],
+     [
+      "H04.5",
+      "눈물길 협착",
+      "길이 좁아진 상태"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "찬 바람에 눈물을 닦는 60대 남성",
+   "prompt": "Camera and composition: medium shot on a winter street. A Korean man in his 60s in a navy padded jacket wiping a watery eye with a white handkerchief. Background: a windy winter street with bare trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a winter street",
+   "bg": "a windy winter street with bare trees",
+   "anchor": "white handkerchief"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "안과에서 눈 검사를 받는 40대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 40s resting her chin on a slit lamp microscope while a Korean eye doctor looks in. Background: a dim quiet eye examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "a dim quiet eye examination room",
+   "anchor": "slit lamp microscope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "가습기를 켜고 쉬는 50대 여성",
+   "prompt": "Camera and composition: eye-level shot in a living room. A Korean woman in her 50s resting on a sofa with eyes closed beside a white humidifier with soft mist. Background: a warm apartment living room in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a living room",
+   "bg": "a warm apartment living room in winter",
+   "anchor": "white humidifier"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-14-boheomgeum-cheonggu-gigan",
+ "title": "보험금 청구기간, 사망·장해·배상은 언제부터 세나요 (3년·180일)",
+ "source": "2027-01-14 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "창가 탁자에 놓인 모래시계와 빈 봉투 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a wooden table by a window. A wooden hourglass with white sand standing next to a stack of blank envelopes. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "보험금 청구기간\n언제부터 셀까?"
+   },
+   "anchor": "wooden hourglass"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "보험마다 세는 날이 다르다는 요점 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "보험금",
+    "title": "시작이\n달라요",
+    "ask": "3년이면 늦은 걸까?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "오래된 사진첩을 보는 50대 형제",
+   "prompt": "Camera and composition: medium shot on a living room floor. Two Korean brothers in their 50s sitting with a closed cloth photo album between them. Background: a quiet living room on a cloudy day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room floor",
+   "bg": "a quiet living room on a cloudy day",
+   "anchor": "closed cloth photo album"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "재활 치료로 무릎을 펴는 70대 엄마",
+   "prompt": "Camera and composition: medium shot in a rehabilitation room. A Korean mother in her 70s stretching her knee with a red exercise band beside a therapist. Background: a bright rehabilitation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a rehabilitation room",
+   "bg": "a bright rehabilitation room",
+   "anchor": "red exercise band"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "젖은 천장을 올려다보는 40대 부부",
+   "prompt": "Camera and composition: low angle shot in an apartment. A Korean couple in their 40s looking up at a damp ceiling stain with a plastic bucket on the floor. Background: an apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle shot in an apartment",
+   "bg": "an apartment living room",
+   "anchor": "plastic bucket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "날짜를 적으며 전화하는 40대 딸",
+   "prompt": "Camera and composition: medium shot at a desk. A Korean woman in her 40s holding a phone to her ear and writing on a blank yellow memo pad. Background: a desk by a rainy window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a desk",
+   "bg": "a desk by a rainy window",
+   "anchor": "blank yellow memo pad"
+  }
+ ]
+}

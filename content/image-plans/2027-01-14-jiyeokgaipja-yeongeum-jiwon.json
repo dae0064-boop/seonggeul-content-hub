@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-14-jiyeokgaipja-yeongeum-jiwon",
+ "title": "지역가입자 연금보험료 지원, 계속 내고 있던 사람도 받을 수 있나요",
+ "source": "2027-01-14 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "꽃집에서 이야기하는 50대 자영업 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a small flower shop counter in the morning. A Korean couple in their 50s in canvas aprons standing beside buckets of fresh tulips. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 자영업 부부",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "지역가입자 연금보험료\n절반 지원될까?"
+   },
+   "anchor": "buckets of fresh tulips"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "우편함 앞에서 봉투를 여는 50대 남성",
+   "prompt": "Camera and composition: medium shot by apartment mailboxes. A Korean man in his 50s opening a plain white envelope in front of metal mailboxes. Background: an apartment entrance hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by apartment mailboxes",
+   "bg": "an apartment entrance hall",
+   "anchor": "metal mailboxes"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "책상에서 서류를 나눠 놓는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a desk. A Korean woman in her 50s sorting blank papers into three wooden trays. Background: a small home office with a plant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a desk",
+   "bg": "a small home office with a plant",
+   "anchor": "three wooden trays"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "가게에서 계산기를 두드리는 60대 남성",
+   "prompt": "Camera and composition: close medium shot behind a shop counter. A Korean man in his 60s in a brown apron pressing a desk calculator with a blank display. Background: a small hardware shop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot behind a shop counter",
+   "bg": "a small hardware shop",
+   "anchor": "desk calculator"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "상담 창구에서 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a service counter. A Korean woman in her 50s with a purple cardigan listening to a clerk across a glass partition. Background: a bright public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a service counter",
+   "bg": "a bright public service office",
+   "anchor": "purple cardigan"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "지역가입자 지원 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "연금 지원 O X",
+    "where": "신청 전에",
+    "items": [
+     "계속 내던 사람도 돼요",
+     "실업크레딧과 겹쳐 받는다",
+     "신청해야 시작돼요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  }
+ ]
+}
