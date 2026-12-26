@@ -209,6 +209,8 @@ async function scheduleOne(ctx, it) {
     let cell = null;
     for (let k = 0; k < 3 && !cell; k++) {
       const cells = page.locator('[role="grid"][aria-label="날짜 선택"] [role="gridcell"]');
+      // 달력이 다 그려지기 전에 찾으면 그 달을 지나쳐 버린다 (2026-12-24 실제: 12월 → 3월)
+      for (let w = 0; w < 12; w++) { const t = await cells.allInnerTexts().catch(() => []); if (t.length >= 28 && t.some((x) => /\d+년 \d+월/.test(x))) break; await sleep(500); }
       const n = await cells.count();
       for (let i = 0; i < n; i++) { const t = (await cells.nth(i).innerText().catch(() => '')) || ''; if (t.startsWith(label + ' ')) { cell = cells.nth(i); break; } }
       if (!cell) { const nx = page.locator('button[aria-label="다음 달"]'); if (await nx.isVisible().catch(() => false)) { await nx.click(); await sleep(800); } }
