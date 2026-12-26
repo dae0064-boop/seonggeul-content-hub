@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-28-j02-jilbyeongkodeu",
+ "title": "J02 질병코드, 목감기인데 왜 편도염 J03이 아닐까요 (J02.0·J02.9)",
+ "source": "2026-12-28 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 책상 위 목 해부 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy ear-nose-throat clinic desk. A large anatomical model of a human throat standing on a clinic desk next to a wooden tongue depressor. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "J02 질병코드\n편도염과 달라?"
+   },
+   "anchor": "anatomical model of a human throat"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "이비인후과에서 입을 벌리고 진찰받는 초등학생과 엄마",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean ENT doctor looking into the open mouth of a calm Korean elementary school boy with a small light, his mother sitting beside him. Background: a cheerful neighborhood ENT clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a cheerful neighborhood ENT clinic",
+   "anchor": "small light"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "약국 앞 의자에서 처방전을 보는 30대 직장인",
+   "prompt": "Camera and composition: medium shot from the side. A Korean office worker in his 30s wearing a scarf and a mask, reading a blank prescription sheet on a bench. Background: the front of a neighborhood pharmacy in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from the side",
+   "bg": "the front of a neighborhood pharmacy in winter",
+   "anchor": "blank prescription sheet"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "면봉 검사가 필요한지 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "면봉 검사할까?",
+    "items": [
+     "열이 높고",
+     "하얀 막이 끼어 있으면",
+     "목만 아픈 날"
+    ],
+    "result": "의사에게 검사를 물어보세요"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 접수대 옆에서 영수증 금액을 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot by a reception desk. A Korean woman in her 40s with a warm coat holding a short blank receipt near a clinic reception desk. Background: a small clinic waiting room with winter light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a reception desk",
+   "bg": "a small clinic waiting room with winter light",
+   "anchor": "clinic reception desk"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "약 봉투와 약국 영수증을 휴대폰으로 찍는 손",
+   "prompt": "Camera and composition: top-down close-up of hands. Hands photographing a white pharmacy paper bag and a small blank receipt with a smartphone. Background: a light wooden table at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down close-up of hands",
+   "bg": "a light wooden table at home",
+   "anchor": "white pharmacy paper bag"
+  }
+ ]
+}

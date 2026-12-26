@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-28-gukminyeongeum-imuigaip",
+ "title": "국민연금 임의가입, 전업주부가 10년 부으면 한 달에 얼마 받을까",
+ "source": "2026-12-28 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "베란다에서 통장을 들고 생각하는 50대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright apartment balcony with plants. A Korean woman in her 50s in a mustard cardigan holding a closed plain bankbook near her shoulder. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 여성",
+   "thumb_place": "베란다",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "국민연금\n지금 해도 될까?"
+   },
+   "anchor": "plain bankbook"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "국민연금 상담 창구에서 안내를 듣는 50대 부부",
+   "prompt": "Camera and composition: medium shot across a service counter. A Korean couple in their 50s listening to a clerk at a public pension office counter. Background: a bright public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a service counter",
+   "bg": "a bright public service office",
+   "anchor": "public pension office counter"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "한 달에 내는 돈과 요율을 큰 숫자로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "임의가입 숫자",
+    "items": [
+     [
+      "9.5%",
+      "2026년 요율",
+      "전부 본인이 내요"
+     ],
+     [
+      "10%",
+      "2027년 요율",
+      "해마다 조금씩"
+     ],
+     [
+      "13%",
+      "2033년 요율",
+      "정해진 끝 요율"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "오래된 직장 사진첩을 펼쳐 보는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot on a sofa. A Korean woman in her 50s looking through an old photo album of her first workplace with a soft smile. Background: a living room with afternoon light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot on a sofa",
+   "bg": "a living room with afternoon light",
+   "anchor": "old photo album"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "신청 전에 볼 것을 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "신청 전에 볼 것",
+    "ask": "뭐부터 봐야 해?",
+    "items": [
+     "내 가입기간부터",
+     "남은 달수 세어 보기",
+     "한 달에 낼 금액"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 휴대폰 앱으로 신청하는 50대 여성의 손",
+   "prompt": "Camera and composition: close-up of hands at a table. Hands of a Korean woman in her 50s tapping a smartphone with a blank screen beside a small desk calendar without numbers. Background: a tidy dining table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a table",
+   "bg": "a tidy dining table",
+   "anchor": "small desk calendar"
+  }
+ ]
+}

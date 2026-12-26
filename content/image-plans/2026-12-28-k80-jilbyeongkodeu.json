@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-28-k80-jilbyeongkodeu",
+ "title": "K80 질병코드, 담석증과 담낭염 코드 차이 (K80.2·K81.0)",
+ "source": "2026-12-28 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "초음파 사진과 빈 진단서를 나란히 놓고 짚어 보는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright gastroenterology clinic room. A Korean man in his 50s, hands only, placing a small ultrasound scan print next to a blank medical certificate on a desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "K80 질병코드\n돌일까 염증일까?"
+   },
+   "anchor": "ultrasound scan print"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "K80 과 K81 을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "쓸개 코드 두 칸",
+    "ask": "돌이야, 염증이야?",
+    "heads": [
+     "K80",
+     "K81"
+    ],
+    "items": [
+     [
+      "담석증",
+      "담낭염"
+     ],
+     [
+      "돌",
+      "염증"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "처방전의 질병분류기호 칸을 돋보기로 보는 60대 여성",
+   "prompt": "Camera and composition: over-the-shoulder view at a kitchen table. A Korean woman in her 60s calmly looking at a blank prescription sheet through a small magnifying glass. Background: a bright apartment kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder view at a kitchen table",
+   "bg": "a bright apartment kitchen in the morning",
+   "anchor": "magnifying glass"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "검사실에서 복부 초음파를 받는 50대 남성과 의사",
+   "prompt": "Camera and composition: medium shot in an examination room. A Korean doctor calmly doing an abdominal ultrasound exam on a Korean man in his 50s lying relaxed on a bed, a blank gray monitor beside them. Background: a quiet hospital ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an examination room",
+   "bg": "a quiet hospital ultrasound room",
+   "anchor": "abdominal ultrasound exam"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납 창구에서 영수증을 받아 살펴보는 40대 여성",
+   "prompt": "Camera and composition: medium shot at a payment desk. A Korean woman in her 40s standing at a hospital payment counter reading a long blank receipt. Background: a clean hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a payment desk",
+   "bg": "a clean hospital lobby",
+   "anchor": "hospital payment counter"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 처음 서류와 마지막 서류를 맞춰 보는 부부",
+   "prompt": "Camera and composition: eye-level shot across a dining table. A Korean couple in their 50s comparing two blank medical papers side by side and nodding. Background: a cozy dining room by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot across a dining table",
+   "bg": "a cozy dining room by a window",
+   "anchor": "two blank medical papers"
+  }
+ ]
+}

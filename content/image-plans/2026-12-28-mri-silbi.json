@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-28-mri-silbi",
+ "title": "MRI실비, 청구 전에 급여인지부터 봐야 할까요 (3만 원·30%)",
+ "source": "2026-12-28 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 MRI 필름과 빈 영수증, 볼펜 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean wooden desk seen from above. A brain MRI film sheet, a long blank receipt, a pen and a pair of glasses neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "MRI실비\n급여야 비급여야?"
+   },
+   "anchor": "brain MRI film sheet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "MRI 기계가 놓인 검사실에서 안내받는 40대 남성",
+   "prompt": "Camera and composition: wide shot of an examination room. A Korean man in his 40s in a hospital gown listening to a radiographer beside a white MRI scanner. Background: a bright clean MRI room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an examination room",
+   "bg": "a bright clean MRI room",
+   "anchor": "white MRI scanner"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 두통이 온 때를 손짓으로 설명하는 30대 여성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean woman in her 30s calmly explaining her headache to a neurologist, a plastic brain model on the desk between them. Background: a neurology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a neurology clinic room",
+   "anchor": "plastic brain model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "보험 증권과 달력을 펼쳐 놓고 날짜를 찾는 손",
+   "prompt": "Camera and composition: close-up of hands on a desk. Hands turning the first page of a blank insurance policy booklet next to a desk calendar without numbers. Background: a tidy home desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands on a desk",
+   "bg": "a tidy home desk",
+   "anchor": "insurance policy booklet"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "MRI 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "MRI 청구 순서",
+    "sub": "검사 전부터 네 걸음",
+    "memo": "2번이 자주 빠져요",
+    "hl": 2,
+    "items": [
+     "급여인지 비급여인지",
+     "진료비 세부내역서",
+     "MRI 특약이 있는지",
+     "처방전이나 확인서"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병원 원무과에서 세부내역서를 받아 드는 50대 여성",
+   "prompt": "Camera and composition: side view at a hospital office window. A Korean woman in her 50s receiving a stack of blank statement papers from a clerk at a hospital office window. Background: a hospital corridor with soft daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a hospital office window",
+   "bg": "a hospital corridor with soft daylight",
+   "anchor": "stack of blank statement papers"
+  }
+ ]
+}

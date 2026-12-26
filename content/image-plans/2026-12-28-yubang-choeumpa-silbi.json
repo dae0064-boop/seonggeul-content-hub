@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-28-yubang-choeumpa-silbi",
+ "title": "유방 초음파 실비, 검진으로 본 날과 진료로 본 날 차이 (본인부담 80%)",
+ "source": "2026-12-28 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "초음파 기기 손잡이를 정돈하는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright breast clinic reception desk. Hands of a female sonographer placing an ultrasound probe back on its holder, a folded pink examination gown beside it. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "40대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "유방 초음파\n검진일까 진료?"
+   },
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "검진으로 본 날과 진료로 본 날을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "같은 초음파 다른 날",
+    "ask": "왜 나만 못 받았지?",
+    "heads": [
+     "검진",
+     "진료"
+    ],
+    "items": [
+     [
+      "증상 없이",
+      "멍울이"
+     ],
+     [
+      "불안해서",
+      "다시 확인한 날"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "유방외과 진료실에서 설명을 듣는 40대 여성",
+   "prompt": "Camera and composition: medium shot of a consultation. A Korean woman in her 40s fully dressed listening to a female doctor pointing at a blank gray ultrasound monitor. Background: a bright breast clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot of a consultation",
+   "bg": "a bright breast clinic consultation room",
+   "anchor": "ultrasound monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "유방촬영 기계 앞에서 안내하는 방사선사",
+   "prompt": "Camera and composition: wide shot of an imaging room. A Korean radiographer standing next to a white mammography machine and explaining with an open hand. Background: a clean modern imaging room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an imaging room",
+   "bg": "a clean modern imaging room",
+   "anchor": "mammography machine"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "검진센터 탈의실 앞에서 결과지를 보는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a corridor. A Korean woman in her 50s in a health checkup gown reading a blank result folder. Background: a health checkup center corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a corridor",
+   "bg": "a health checkup center corridor",
+   "anchor": "health checkup gown"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 탁자에서 지난 영수증을 꺼내 읽는 40대 여성",
+   "prompt": "Camera and composition: high-angle shot in a living room. A Korean woman in her 40s taking folded blank receipts out of a small tin box. Background: a living room table with a cup of tea. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot in a living room",
+   "bg": "a living room table with a cup of tea",
+   "anchor": "small tin box"
+  }
+ ]
+}

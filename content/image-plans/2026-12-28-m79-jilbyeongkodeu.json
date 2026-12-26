@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-28-m79-jilbyeongkodeu",
+ "title": "M79 질병코드, 온몸이 쑤시는데 왜 병명이 근육통일까요 (M79.1·M79.7)",
+ "source": "2026-12-28 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "마루 위에 놓인 온찜질팩과 마사지 공, 폼롤러 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a warm wooden floor seen from above. A hot pack in a fabric cover, two small massage balls and a foam roller neatly arranged on a floor. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "M79 질병코드\n그냥 근육통?"
+   },
+   "anchor": "two small massage balls"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "책상 앞에서 뭉친 어깨를 손으로 누르는 30대 여성",
+   "prompt": "Camera and composition: medium shot from behind at an angle. A Korean woman in her 30s pressing her own shoulder with one hand at a desk with an ergonomic keyboard, calm face. Background: a home office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from behind at an angle",
+   "bg": "a home office",
+   "anchor": "ergonomic keyboard"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 근육 모형을 보며 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor showing a human muscle model to a Korean man in his 50s. Background: an orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "an orthopedic clinic room",
+   "anchor": "human muscle model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "통증의학과에서 등을 눌러 보며 진찰하는 의사",
+   "prompt": "Camera and composition: medium shot of an examination. A Korean doctor gently pressing the upper back of a Korean woman in her 40s sitting on an examination stool. Background: a pain clinic examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot of an examination",
+   "bg": "a pain clinic examination room",
+   "anchor": "examination stool"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "물리치료실에서 온찜질을 받는 50대 여성",
+   "prompt": "Camera and composition: wide shot of a treatment room. A Korean woman in her 50s resting on a physical therapy bed with a warm pack on her shoulder while a therapist adjusts a curtain. Background: a clean physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a treatment room",
+   "bg": "a clean physical therapy room",
+   "anchor": "physical therapy bed"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "근육통 통원에 대한 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "통원 기록 O X",
+    "where": "다음 진료 전",
+    "items": [
+     "M79는 원인이 없다는 뜻",
+     "도수는 대개 비급여",
+     "나아진 정도도 기록감"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  }
+ ]
+}
