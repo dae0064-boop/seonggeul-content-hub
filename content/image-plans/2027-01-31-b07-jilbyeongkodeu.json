@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-31-b07-jilbyeongkodeu",
+ "title": "B07 질병코드, 이름이 닮은 물사마귀와 다른 점 (B07·B08.1)",
+ "source": "2027-01-31 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "피부과 책상에서 손가락에 둥근 밴드를 붙인 50대 남성의 두 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright dermatology clinic desk. A Korean man in his 50s, hands only, resting on a wooden desk with a small round beige bandage on one fingertip. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "B07 질병코드\n물사마귀일까?"
+   },
+   "anchor": "small round beige bandage"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "B07과 B08.1을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "닮은 이름 다른 번호",
+    "ask": "왜 번호가 달라요?",
+    "heads": [
+     "B07",
+     "B08.1"
+    ],
+    "items": [
+     [
+      "사마귀",
+      "물사마귀"
+     ],
+     [
+      "손과 발, 얼굴",
+      "바로 옆 칸"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 아이 배를 살피는 의사와 30대 엄마",
+   "prompt": "Camera and composition: medium shot in a clinic room. A Korean doctor in a white coat gently looking at a 6 year old boy lifting the hem of a yellow striped shirt while his mother in her 30s sits beside him. Background: a calm pediatric skin clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic room",
+   "bg": "a calm pediatric skin clinic",
+   "anchor": "yellow striped shirt"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "피부과 접수대에서 직원에게 종이를 건네는 40대 남성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean man in his 40s with a grey wool scarf handing a blank sheet to a clerk. Background: a neat dermatology lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a neat dermatology lobby",
+   "anchor": "grey wool scarf"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "의사가 냉동치료 통을 들고 치료를 준비하는 모습",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean doctor in gloves holding a small steel cryotherapy canister next to a seated patient. Background: a clean treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean treatment room",
+   "anchor": "small steel cryotherapy canister"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 의자에 앉아 발바닥을 살펴보는 60대 여성",
+   "prompt": "Camera and composition: eye-level shot in a living room. A Korean woman in her 60s sitting on a rattan chair and checking the sole of her foot. Background: a sunny living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a living room",
+   "bg": "a sunny living room",
+   "anchor": "rattan chair"
+  }
+ ]
+}

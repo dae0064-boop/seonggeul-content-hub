@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-31-h66-jilbyeongkodeu",
+ "title": "H66 질병코드, 아이 중이염인데 H65와는 뭐가 다른가요 (H66.0·H66.9)",
+ "source": "2027-01-31 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료 탁자 위 귀 모형과 토끼 인형을 위에서 본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a bright pediatric clinic table seen from above. A plastic ear anatomy model, a small white rabbit doll and a black otoscope neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "H66 질병코드\n왜 바뀌었지?"
+   },
+   "anchor": "plastic ear anatomy model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "이비인후과에서 아이 귀를 들여다보는 의사와 30대 엄마",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor looking into the ear of a 4 year old girl in a pink dotted dress sitting on her mother in her 30s. Background: a bright ear nose and throat clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a bright ear nose and throat clinic",
+   "anchor": "pink dotted dress"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "약국에서 물약 봉투를 받는 30대 아빠와 아이",
+   "prompt": "Camera and composition: side view at a pharmacy counter. A Korean father in his 30s holding his toddler and receiving a plain pouch with a small syrup bottle. Background: a neat pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a pharmacy counter",
+   "bg": "a neat pharmacy",
+   "anchor": "small syrup bottle"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "식탁에서 영수증을 모으는 30대 여성",
+   "prompt": "Camera and composition: high angle shot over a dining table. A Korean woman in her 30s putting blank receipts into a sky blue zipper pouch. Background: a kitchen at evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot over a dining table",
+   "bg": "a kitchen at evening",
+   "anchor": "sky blue zipper pouch"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아이 중이염에 대한 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "중이염 O X",
+    "where": "약 먹이기 전",
+    "items": [
+     "저절로 낫는 아이가 많다",
+     "남은 약을 다시 먹인다",
+     "물은 뒤에도 남는다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "침실에서 아기를 비스듬히 안고 젖병을 물리는 엄마",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean mother in her 30s holding her baby upright and feeding with a baby bottle under a star shaped lamp. Background: a softly lit bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a softly lit bedroom",
+   "anchor": "star shaped lamp"
+  }
+ ]
+}
