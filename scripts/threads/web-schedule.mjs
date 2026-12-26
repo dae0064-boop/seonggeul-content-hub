@@ -30,6 +30,15 @@ const dates = (opt('--daily', '') || '').split(',').map((s) => s.trim()).filter(
 const blogDates = (opt('--blog', '') || '').split(',').map((s) => s.trim()).filter((s) => /^\d{4}-\d{2}-\d{2}$/.test(s));
 // (2026-11-26) 보험 심의글(--insurance) 예약은 곰스·심의를 안 쓰게 되어 지웠다.
 const insSpec = [];
+// 📴 content/threads/STOP-FROM 첫 줄 날짜부터는 걸지 않는다 (2026-12-26 사용자 "1월 25일부터는 중지")
+const stopFile = path.join(ROOT, 'content', 'threads', 'STOP-FROM');
+const stopFrom = fs.existsSync(stopFile) ? (fs.readFileSync(stopFile, 'utf8').match(/\d{4}-\d{2}-\d{2}/) || [''])[0] : '';
+if (stopFrom) {
+  const cut = [...dates, ...blogDates].filter((d) => d >= stopFrom);
+  for (const a of [dates, blogDates]) a.splice(0, a.length, ...a.filter((d) => d < stopFrom));
+  if (cut.length) console.log(`${stopFrom} 부터 멈춤 (STOP-FROM) — ${[...new Set(cut)].join(', ')} 은 걸지 않음`);
+  if (cut.length && !dates.length && !blogDates.length) process.exit(argv.includes('--check') ? 3 : 0);
+}
 if ((!dates.length && !insSpec.length && !blogDates.length) || argv.includes('--help')) { console.log(fs.readFileSync(new URL(import.meta.url)).toString().split('*/')[0]); process.exit(dates.length || insSpec.length || blogDates.length ? 0 : 1); }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -52,12 +61,13 @@ function readDaily(d) {
 }
 
 /** 블로그 유입 묶음: '## N' 아래 '갈래·원고·시각·태그', 빈 줄 뒤 본문. 2/2 = 그 원고의 네이버 주소 */
+let postList = null;
 async function readBlog(d) {
   const f = path.join(ROOT, 'content', 'threads', 'blog', `${d}.md`);
   if (!fs.existsSync(f)) return [];
   const { fetchPostList, readMyBlogId, normTitle } = await import('../lib/naver-related.mjs');
   const blogId = readMyBlogId(path.join(ROOT, 'content', 'research', 'my-blog.txt'));
-  const list = await fetchPostList(blogId, { pages: 10 });
+  const list = await (postList ??= fetchPostList(blogId, { pages: 10 })); // 날짜마다 다시 읽지 않는다 (2026-12-26 — 28일 치 확인이 2분 넘음)
   const parts = fs.readFileSync(f, 'utf8').replace(/\r/g, '').split(/^## \d+\s*$/m).slice(1);
   const out = [];
   for (const p of parts) {
@@ -209,6 +219,8 @@ async function scheduleOne(ctx, it) {
     let cell = null;
     for (let k = 0; k < 3 && !cell; k++) {
       const cells = page.locator('[role="grid"][aria-label="날짜 선택"] [role="gridcell"]');
+      // 달력이 다 그려지기 전에 찾으면 그 달을 지나쳐 버린다 (2026-12-24 실제: 12월 → 3월)
+      for (let w = 0; w < 12; w++) { const t = await cells.allInnerTexts().catch(() => []); if (t.length >= 28 && t.some((x) => /\d+년 \d+월/.test(x))) break; await sleep(500); }
       const n = await cells.count();
       for (let i = 0; i < n; i++) { const t = (await cells.nth(i).innerText().catch(() => '')) || ''; if (t.startsWith(label + ' ')) { cell = cells.nth(i); break; } }
       if (!cell) { const nx = page.locator('button[aria-label="다음 달"]'); if (await nx.isVisible().catch(() => false)) { await nx.click(); await sleep(800); } }
