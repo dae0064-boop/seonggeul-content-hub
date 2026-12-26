@@ -17,6 +17,7 @@ New-Item -ItemType Directory -Force -Path $dir | Out-Null
 # 2026-12-03: 스레드 키가 없으면 자동화용 크롬(@___sd.eyo)의 스레드 '예약'으로 오늘~4일 뒤 글을 건다. 이미 건 글은 건너뛴다 (daily.md 🔥)
 if (-not $env:THREADS_ACCESS_TOKEN) {
   if ((Test-Path 'content\threads\PAUSE-DAILY') -or -not $drive) { exit 0 }
+  # 멈춤 날짜(content\threads\STOP-FROM)는 web-schedule.mjs 가 본다 — 그날부터는 걸 글이 없어 크롬도 켜지 않는다
   $days = (0..4 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','
   $webArgs = @('scripts\threads\web-schedule.mjs', '--daily', $days, '--marks', (Join-Path $drive 'ClaudeWorkspace\threads-scheduled'))
   if (-not (Test-Path 'content\threads\PAUSE-BLOG')) { $webArgs += @('--blog', $days) }
