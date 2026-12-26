@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-16-j01-jilbyeongkodeu",
+ "title": "J01 질병코드, 감기 J00과 다른 점은 열흘이에요 (10일·12주)",
+ "source": "2027-01-16 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "휴지와 유자차가 놓인 탁자를 내려다본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a pale birch table seen from above. A tissue box, a glass cup of yuzu tea and a small nasal spray bottle without label arranged neatly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "J01 질병코드\n감기 아닐까?"
+   },
+   "anchor": "cup of yuzu tea"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "이비인후과에서 코 안을 살피는 의사와 40대 남성",
+   "prompt": "Camera and composition: close side view in a clinic. A Korean doctor wearing a head mirror looking at the nose of a Korean man in his 40s. Background: an ear nose and throat clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view in a clinic",
+   "bg": "an ear nose and throat clinic",
+   "anchor": "head mirror"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "다시 진료받을 때를 적은 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "다시 병원 갈 날",
+    "ask": "더 기다려도 돼요?",
+    "items": [
+     "열흘이 넘어도 그대로",
+     "나아지다 다시 심해진 날",
+     "한쪽 얼굴만 심하게"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 창구에서 설명을 듣는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean pharmacist handing plain pill pouches to a Korean man in his 40s with a bicycle helmet under his arm. Background: a neighborhood pharmacy with blurred shelves. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy with blurred shelves",
+   "anchor": "bicycle helmet"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "책상에서 영수증을 날짜별로 놓는 손",
+   "prompt": "Camera and composition: high angle close view of a desk. Hands arranging small blank slips with colorful paper clips. Background: a walnut desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle close view of a desk",
+   "bg": "a walnut desk",
+   "anchor": "colorful paper clips"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "창가에서 따뜻한 차를 마시는 40대 남성",
+   "prompt": "Camera and composition: medium shot by a window. A Korean man in his 40s in a cable-knit sweater drinking from a steaming cup. Background: a window with winter light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a window with winter light",
+   "anchor": "cable-knit sweater"
+  }
+ ]
+}
