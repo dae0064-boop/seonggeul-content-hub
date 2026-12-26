@@ -1,0 +1,83 @@
+{
+ "slug": "2027-01-25-s83-jilbyeongkodeu",
+ "title": "S83 질병코드, 무릎 다친 서류에 왜 M23도 보이나요 (S83.2·M23.2)",
+ "source": "2027-01-25 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "라커룸 의자에 놓인 무릎 보호대와 목이 긴 운동화 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a wooden bench in a sports locker room. A teal knee brace and a pair of white sneakers placed on a wooden bench. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "S83 질병코드\n연골도 여기야?"
+   },
+   "anchor": "teal knee brace"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "정형외과에서 무릎을 살펴보는 의사와 30대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean orthopedic doctor gently bending the knee of a Korean man in his 30s seated on an exam table. Background: a bright orthopedic clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a bright orthopedic clinic",
+   "anchor": "exam table"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "무릎 모형으로 인대 자리를 짚어 주는 의사",
+   "prompt": "Camera and composition: close shot over a desk. A Korean doctor pointing with a pen at a plastic knee joint model. Background: a consultation desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot over a desk",
+   "bg": "a consultation desk by a window",
+   "anchor": "plastic knee joint model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "다친 날 기록을 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "다친 날 기록",
+    "items": [
+     "다친 날",
+     "상해 항목",
+     "무릎 MRI",
+     "번호 적힌 처방전"
+    ],
+    "result": "넷이 모이면 설명이 쉬워요"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "검사실 앞에서 목발을 옆에 두고 기다리는 20대 여성",
+   "prompt": "Camera and composition: wide shot of a hospital hallway. A Korean woman in her 20s sitting on a hallway chair with a pair of crutches leaning beside her. Background: a quiet imaging department hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a hospital hallway",
+   "bg": "a quiet imaging department hallway",
+   "anchor": "pair of crutches"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "재활실에서 고무 밴드로 다리 운동을 하는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a rehabilitation room. A Korean man in his 40s stretching an elastic exercise band with his foot beside a physical therapist. Background: a spacious rehabilitation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a rehabilitation room",
+   "bg": "a spacious rehabilitation room",
+   "anchor": "elastic exercise band"
+  }
+ ]
+}

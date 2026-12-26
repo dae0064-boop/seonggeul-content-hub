@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-25-toejik-yeonchasudang",
+ "title": "퇴직시연차수당, 하루 더 다니면 11일분이 26일분이 돼요",
+ "source": "2027-01-25 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "사무실에서 탁상 달력을 들고 갸웃하는 30대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an office desk with a laptop. A Korean woman in her 30s in a plum blouse holding an empty desk calendar near her shoulder and tilting her head. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 여성",
+   "thumb_place": "사무실",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "퇴직시연차수당\n하루가 중요해?"
+   },
+   "anchor": "empty desk calendar"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "하루 차이로 달라지는 날수를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "하루 차이",
+    "items": [
+     [
+      "11일분",
+      "365일",
+      "바로 그만두면"
+     ],
+     [
+      "26일분",
+      "366일째",
+      "다니고 있으면"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "책상에서 큰 계산기를 두드리는 40대 남성",
+   "prompt": "Camera and composition: high-angle shot of a desk. A Korean man in his 40s with rolled sleeves pressing keys on a large calculator with a blank display. Background: a quiet home study. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a desk",
+   "bg": "a quiet home study",
+   "anchor": "large calculator"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "회의실에서 인사 담당자와 이야기하는 20대 남성",
+   "prompt": "Camera and composition: medium shot across a table. A Korean man in his 20s talking with a female manager who holds a closed purple folder. Background: a small glass meeting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a table",
+   "bg": "a small glass meeting room",
+   "anchor": "closed purple folder"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴직금에 들어가는 연차를 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "퇴직 전 챙길 것",
+    "ask": "뭘 받아 둬야 하지?",
+    "items": [
+     "급여명세서",
+     "근로계약서",
+     "휴가 기록"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "해 질 녘 정류장에서 짐 상자를 든 30대 남성",
+   "prompt": "Camera and composition: wide shot on a street. A Korean man in his 30s in a long coat holding a cardboard box with a small potted plant at a bus stop. Background: a city street at dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a street",
+   "bg": "a city street at dusk",
+   "anchor": "cardboard box"
+  }
+ ]
+}

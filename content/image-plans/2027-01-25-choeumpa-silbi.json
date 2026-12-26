@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-25-choeumpa-silbi",
+ "title": "초음파 실비, 청구 전에 영수증에서 확인할 것 5가지 (비급여 8만 원)",
+ "source": "2027-01-25 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "넓은 의원 대기실에서 휴대폰을 보는 30대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a wide clinic waiting room with rows of chairs. A Korean man in his 30s in a burgundy padded vest sitting alone among rows of chairs, the whole waiting room visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "burgundy",
+   "thumb_person": "30대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "초음파 실비\n왜 값이 다를까?"
+   },
+   "anchor": "burgundy padded vest"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "초음파 영수증에서 볼 것을 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "초음파 영수증",
+    "ask": "어디부터 봐야 해?",
+    "items": [
+     "증상 때문에",
+     "급여인지 비급여인지",
+     "어느 부위",
+     "몇 세대"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "어두운 검사실에서 배에 초음파를 대는 검사자",
+   "prompt": "Camera and composition: close shot in an exam room. A Korean sonographer moving an ultrasound probe on the upper belly of a lying patient covered with a towel. Background: a dim ultrasound room with a blurred monitor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot in an exam room",
+   "bg": "a dim ultrasound room with a blurred monitor",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "정형외과에서 어깨 초음파를 받는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor placing a probe on the shoulder of a Korean woman in her 50s in a sleeveless gown. Background: a small orthopedic exam room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a small orthopedic exam room",
+   "anchor": "sleeveless gown"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "소파에서 검진 결과 봉투를 여는 40대 부부",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean couple in their 40s opening a large white envelope together. Background: a comfortable living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a comfortable living room",
+   "anchor": "large white envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 가족별로 봉투를 나누는 30대 여성",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean woman in her 30s sorting blank receipts into three colored envelopes. Background: a sunny dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a sunny dining room",
+   "anchor": "three colored envelopes"
+  }
+ ]
+}

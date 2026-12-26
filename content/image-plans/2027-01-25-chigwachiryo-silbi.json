@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-25-chigwachiryo-silbi",
+ "title": "치과치료 실비, 신경치료와 크라운 중 어느 쪽이 될까요 (급여 30%)",
+ "source": "2027-01-25 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "치과 창가에서 치아 모형을 든 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a sunny dental clinic counter. Hands of a Korean woman in her 50s in an olive cardigan holding a white plaster tooth model over a clean counter. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "치과치료 실비\n어디까지 될까?"
+   },
+   "anchor": "white plaster tooth model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "급여와 비급여 치과 치료를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "같은 어금니라도",
+    "ask": "어디까지 되는 거야?",
+    "heads": [
+     "신경치료",
+     "크라운"
+    ],
+    "items": [
+     [
+      "급여",
+      "비급여"
+     ],
+     [
+      "청구할 수 있어요",
+      "빠져요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "치과 의자에서 치료를 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a dental room. A Korean dentist in a mask treating a Korean man in his 40s wearing a pale green dental bib. Background: a modern dental treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dental room",
+   "bg": "a modern dental treatment room",
+   "anchor": "pale green dental bib"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "상담실에서 여러 색 치아 견본을 보는 50대 남성",
+   "prompt": "Camera and composition: close shot over a table. A Korean dental staff member showing a tooth shade guide to a Korean man in his 50s. Background: a small dental consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot over a table",
+   "bg": "a small dental consultation room",
+   "anchor": "tooth shade guide"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "치과 접수대에서 빈 확인서를 받는 30대 여성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean woman in her 30s with a red scarf receiving a blank document from a dental receptionist. Background: a clean dental clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a clean dental clinic lobby",
+   "anchor": "red scarf"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "카페에서 견적 종이를 함께 보는 60대 자매",
+   "prompt": "Camera and composition: medium shot at a cafe table. Two Korean sisters in their 60s looking at a folded blank sheet beside two tea mugs. Background: a quiet cafe with plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a cafe table",
+   "bg": "a quiet cafe with plants",
+   "anchor": "folded blank sheet"
+  }
+ ]
+}

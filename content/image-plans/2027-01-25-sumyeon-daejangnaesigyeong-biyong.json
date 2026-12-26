@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-25-sumyeon-daejangnaesigyeong-biyong",
+ "title": "수면대장내시경비용, 잠드는 값은 왜 영수증에 따로 있을까",
+ "source": "2027-01-25 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 병원 로비에서 웃으며 마주 보는 50대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a sunny hospital lobby by tall windows. A Korean couple in their 50s smiling at each other, the husband handing a folded blue coat to his wife. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "50대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "수면대장내시경\n잠값은 따로야?"
+   },
+   "anchor": "folded blue coat"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "내시경실 앞에서 간호사 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean nurse with a clipboard explaining something to a Korean woman in her 50s in a patient gown. Background: a clean endoscopy waiting area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a clean endoscopy waiting area",
+   "anchor": "clipboard"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "수면대장내시경 상식을 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "수면비 O X",
+    "where": "계산 전에",
+    "items": [
+     "검사와 값이 한 줄이다",
+     "용종 떼면 값이 는다",
+     "당일 운전해도 된다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "부엌에서 큰 물병을 옆에 두고 달력을 보는 60대 남성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean man in his 60s looking at an empty wall calendar with a tall water jug on the counter beside him. Background: a tidy apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a tidy apartment kitchen",
+   "anchor": "tall water jug"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 죽을 먹으며 영수증을 보는 부부",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean couple in their 50s eating bowls of rice porridge with one blank receipt between them. Background: a small warm restaurant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a small warm restaurant",
+   "anchor": "bowls of rice porridge"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "차 조수석에서 쉬는 50대 여성과 운전하는 남편",
+   "prompt": "Camera and composition: side view inside a parked car. A Korean woman in her 50s resting with a gray neck pillow in the passenger seat while her husband fastens his seat belt. Background: a parked car in a daylight parking lot. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view inside a parked car",
+   "bg": "a parked car in a daylight parking lot",
+   "anchor": "gray neck pillow"
+  }
+ ]
+}
