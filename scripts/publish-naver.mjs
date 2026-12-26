@@ -259,8 +259,23 @@ const TAG_INPUT = ['input#tag-input', '[class*="tag_input"] input', 'input[place
  * Enter 를 누르기 전에 커서가 태그 칸에 있는지 매번 확인한다 — 다른 곳(발행 확인 버튼)에
  * 커서가 있으면 Enter 가 발행을 눌러 버린다.
  */
-async function enterTags(page, editor, tags) {
+// 네이버 태그 칸은 글자·숫자·_ 만 받는다. "K80.2" 처럼 점·%·~ 가 든 말은 Enter 가 먹지 않고 글자가 남아
+// 뒤 태그가 모두 한 덩어리로 붙었다 (2026-12-26 화면 확인) → 그런 말은 빼고, 띄어쓰기를 지웠을 때 같은 말도 한 번만.
+function usableTags(tags) {
+  const seen = new Set(), ok = [], dropped = [];
+  for (const raw of tags) {
+    const t = String(raw).replace(/^#/, '').replace(/\s+/g, '');
+    if (!t || seen.has(t)) continue;
+    if (/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_]/.test(t) || /^\d+$/.test(t)) { dropped.push(t); continue; }
+    seen.add(t); ok.push(t);
+  }
+  return { ok, dropped };
+}
+
+async function enterTags(page, editor, rawTags) {
   const { loc } = await findAnywhere(page, editor, TAG_INPUT, { timeout: 5000 });
+  const { ok: tags, dropped } = usableTags(rawTags);
+  if (dropped.length) log(`네이버가 받지 않는 태그 ${dropped.length}개 뺌: ${dropped.join(', ')}`);
   let n = 0;
   for (const t of tags) {
     await loc.click();
@@ -269,6 +284,12 @@ async function enterTags(page, editor, tags) {
     await page.keyboard.insertText(t.replace(/^#/, ''));
     await page.keyboard.press('Enter');
     await sleep(200);
+    const left = await loc.evaluate((el) => ('value' in el ? el.value : el.textContent || '')).catch(() => '');
+    if (left && left.replace(/^#/, '').trim()) {   // 받지 않은 글자를 지워 다음 태그에 붙지 않게
+      log(`⚠ 태그가 들어가지 않아 지움: ${left}`);
+      await loc.fill('').catch(() => {});
+      continue;
+    }
     n++;
   }
   log(`태그 ${n}개 입력`);
