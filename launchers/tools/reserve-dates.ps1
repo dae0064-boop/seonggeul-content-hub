@@ -34,9 +34,9 @@ function Wait-Quiet {
   }
 }
 # 2026-11-23 고장: 날짜 지정 예약이 도는 중에 새 요청이 오면 두 번째 예약이 같이 돌아 철거 11/23 글 7편이 두 번씩 예약됐다.
-#   먼저 시작한 reserve-dates 가 끝날 때까지 기다린다 (시작 시각이 더 이른 것만 기다려 서로 기다리는 일은 없다, 최대 5시간)
+#   먼저 시작한 reserve-dates 가 끝날 때까지 기다린다 (시작 시각이 더 이른 것만 기다려 서로 기다리는 일은 없다, 최대 3일 — 2026-12-26 1월 한 달치처럼 5시간을 넘는 예약과 겹치지 않게)
 $me = Get-CimInstance Win32_Process -Filter "ProcessId=$PID" -ErrorAction SilentlyContinue
-for ($k = 0; $k -lt 300; $k++) {
+for ($k = 0; $k -lt 4320; $k++) {
   # (2026-11-29) bash 같은 다른 셸이 이 스크립트를 띄우면 그 셸의 명령줄에도 reserve-dates.ps1 이 들어 있어 자기 부모를 기다렸다 — PowerShell 만, 부모는 빼고 센다
   $older = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $_.Name -match '^(powershell|pwsh)' -and $_.ProcessId -ne $me.ParentProcessId -and $_.CommandLine -match 'reserve-dates\.ps1' -and $me -and $_.CreationDate -lt $me.CreationDate })
   if (-not $older.Count) { break }
