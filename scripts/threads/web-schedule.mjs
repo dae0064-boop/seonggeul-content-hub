@@ -94,6 +94,18 @@ function mark(it) {
   fs.appendFileSync(f, `${it.time}\t${it.text.split('\n')[0]}\t${new Date().toISOString()}${it.n ? `\t보험 ${it.n}편` : ''}\n`);
 }
 
+// 스레드는 예약을 25개까지만 받는다 (2026-12-26 실제 화면 '스레드를 최대 25개까지 예약할 수 있습니다') — 아직 안 나간 예약 수를 표에서 센다
+const CAP = 25;
+function roomLeft() {
+  if (!MARKS || !fs.existsSync(MARKS)) return CAP;
+  let n = 0;
+  for (const f of fs.readdirSync(MARKS)) {
+    const d = (f.match(/^(\d{4}-\d{2}-\d{2})\.tsv$/) || [])[1]; if (!d) continue;
+    for (const l of fs.readFileSync(path.join(MARKS, f), 'utf8').split(/\r?\n/)) { const t = l.split('\t')[0]; if (/^\d{2}:\d{2}$/.test(t) && Date.parse(`${d}T${t}:00+09:00`) > Date.now()) n++; }
+  }
+  return Math.max(0, CAP - n);
+}
+
 let shotN = 0;
 async function shot(page, name) {
   const base = path.join(OUT, `${String(++shotN).padStart(3, '0')}-${name}`);
@@ -265,6 +277,8 @@ async function scheduleOne(ctx, it) {
     await clickText(dlg, new RegExp(`^${finalBtn}$`));
     await sleep(4000);
     await shot(page, `${it.time.replace(':', '')}-sent`);
+    const capped = await page.evaluate(() => [...document.querySelectorAll('[role="dialog"], [role="alertdialog"]')].some((d) => /최대\s*\d+개까지 예약/.test(d.innerText || ''))).catch(() => false);
+    if (capped) { await clickText(page.locator('[role="dialog"], [role="alertdialog"]').last(), /^확인$/).catch(() => {}); await discard(page); return { ok: true, skip: true, full: true, why: '예약 25개가 꽉 참 — 글이 나가면 다음 실행이 이어서' }; }
     const still = await page.locator('[role="dialog"]').first().isVisible().catch(() => false);
     if (still) return { ok: false, why: '예약 버튼 뒤에도 창이 남아 있어요 — 화면 확인 필요', info };
     mark(it);
@@ -290,7 +304,9 @@ if (argv.includes('--check')) {
       need += todo.length;
     }
   } catch (e) { log(`확인 실패 — 걸 글이 있는 것으로 본다: ${String(e.message || e).split('\n')[0]}`); process.exit(0); }
-  process.exit(need ? 0 : 3);
+  const room = roomLeft();
+  if (need && !room) log(`예약 ${CAP}개가 꽉 참 — 글이 나가면 이어서`);
+  process.exit(need && room ? 0 : 3);
 }
 
 // 두 번 동시에 돌면 같은 글이 두 번 걸린다 — 30분 안의 잠금이 있으면 쉰다 (2026-12-03)
@@ -304,8 +320,12 @@ const result = [];
 try {
   browser = await chromium.connectOverCDP(CDP);
   const ctx = browser.contexts()[0];
-  const jobs = [...dates.map((d) => ['daily', d]), ...blogDates.map((d) => ['blog', d])];
+  // 가까운 날짜부터 (한도 25개 — 2026-12-26)
+  const jobs = [...dates.map((d) => ['daily', d]), ...blogDates.map((d) => ['blog', d])].sort((a, b) => a[1].localeCompare(b[1]));
+  let full = roomLeft() === 0;
+  if (full) log(`예약 ${CAP}개가 꽉 참 — 글이 나가면 다음 실행이 이어서`);
   for (const [kind, d] of (result.some((r) => !r.ok) || (DRY && insSpec.length)) ? [] : jobs) {
+    if (full) break;
     const only = opt('--only', '');
     const items = (kind === 'blog' ? await readBlog(d) : readDaily(d)).filter((x) => !only || x.time === only);
     log(`${d} ${kind === 'blog' ? '블로그 유입' : '일상'} ${items.length}편`);
@@ -321,6 +341,7 @@ try {
       try { r = await scheduleOne(ctx, it); } catch (e) { r = { ok: false, why: String(e.message || e).split('\n')[0] }; }
       log(`  ${r.ok ? '✓' : '✗'} ${it.time} ${it.text.split('\n')[0].slice(0, 20)}${r.dry ? ' (시험)' : ''}${r.why ? ' — ' + r.why : ''}${r.info ? ' ' + JSON.stringify(r.info) : ''}`);
       result.push({ date: it.date, time: it.time, first: it.text.split('\n')[0], ...r });
+      if (r.full || (r.ok && !DRY && roomLeft() === 0)) { full = true; log(`  예약 ${CAP}개가 꽉 참 — 나머지는 다음 실행`); break; }
       if (!r.ok && !r.dry) break; // 하나 실패하면 멈춘다 — 화면을 보고 고친다
       if (DRY) break;             // 시험은 한 편만
     }
