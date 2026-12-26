@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-04-r51-jilbyeongkodeu",
+ "title": "R51 질병코드, 두통 실비와 MRI까지 4단계로 읽기 (G43·G44)",
+ "source": "2027-01-04 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병원 접수대에서 인사하는 30대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright hospital reception desk area (no patients in pain). A Korean woman in her 30s with a gray scarf greeting a clerk at a hospital reception desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 여성",
+   "thumb_place": "병원 접수",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "R51 질병코드\n실비 될까?"
+   },
+   "anchor": "gray scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사무실에서 관자놀이를 누르는 30대 여성",
+   "prompt": "Camera and composition: medium shot at an office desk. A Korean woman in her 30s pressing her temples beside a closed laptop. Background: an office in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an office desk",
+   "bg": "an office in the afternoon",
+   "anchor": "closed laptop"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "두통 서류 읽는 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "두통 서류 4단계",
+    "sub": "위에서부터 내려가며",
+    "memo": "3단계에서 계산이 갈려요",
+    "hl": 3,
+    "items": [
+     "번호가 R인지 G인지",
+     "약만인지 검사도 했는지",
+     "급여인지 비급여인지",
+     "번호가 바뀌었는지"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "MRI 기계 앞에서 설명을 듣는 30대 여성",
+   "prompt": "Camera and composition: wide shot in an imaging room. A Korean radiographer explaining to a Korean woman in her 30s in a hospital gown in front of an MRI scanner. Background: a bright MRI room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an imaging room",
+   "bg": "a bright MRI room",
+   "anchor": "MRI scanner"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "밤에 머리를 감싸 쥔 아내를 부축하는 남편",
+   "prompt": "Camera and composition: medium shot at an entryway. A Korean husband in his 30s supporting his wife who is holding her head, a car key in his hand. Background: an apartment entryway at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an entryway",
+   "bg": "an apartment entryway at night",
+   "anchor": "car key"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "침대 옆에서 작은 수첩에 적는 30대 여성",
+   "prompt": "Camera and composition: side view beside a bed. A Korean woman in her 30s writing in a small notebook next to a glass of water. Background: a bedroom with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view beside a bed",
+   "bg": "a bedroom with soft light",
+   "anchor": "glass of water"
+  }
+ ]
+}

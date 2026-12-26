@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-04-e05-jilbyeongkodeu",
+ "title": "E05 질병코드, 갑상선기능항진증도 실비 되나요 (E05.0·E05.9)",
+ "source": "2027-01-04 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나비 모양 갑상선 모형이 놓인 진료실 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean clinic consultation desk. A butterfly-shaped thyroid gland model on a small stand beside a stethoscope. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "E05 질병코드\n약값도 될까?"
+   },
+   "anchor": "thyroid gland model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "겨울 거실에서 혼자 반팔로 손부채질하는 30대 여성",
+   "prompt": "Camera and composition: wide shot in a living room. A Korean woman in her 30s in a short-sleeved shirt fanning herself by hand next to a folded wool blanket. Background: a winter living room with a frosty window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a living room",
+   "bg": "a winter living room with a frosty window",
+   "anchor": "folded wool blanket"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "목 앞쪽을 초음파로 살펴보는 의사와 30대 여성",
+   "prompt": "Camera and composition: medium side view of an exam bed. A Korean doctor holding an ultrasound probe on the front of the neck of a Korean woman in her 30s lying down. Background: a dim ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium side view of an exam bed",
+   "bg": "a dim ultrasound room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약 먹는 기간을 숫자로 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "약 먹는 기간",
+    "items": [
+     [
+      "6~8주",
+      "수치가",
+      "돌아오는 때"
+     ],
+     [
+      "18개월",
+      "보통 이만큼",
+      "약을 이어 가요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약봉투를 받아 드는 30대 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean woman in her 30s receiving a plain white pill pouch from a pharmacist. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "plain white pill pouch"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "봉투에 처방전을 모아 넣는 손",
+   "prompt": "Camera and composition: high angle close view of a desk. Hands sliding a folded blank sheet into a brown envelope beside a green mug. Background: a wooden desk at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle close view of a desk",
+   "bg": "a wooden desk at home",
+   "anchor": "green mug"
+  }
+ ]
+}

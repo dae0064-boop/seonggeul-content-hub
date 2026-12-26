@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-04-simjeondo-geomsa-biyong",
+ "title": "심전도검사비용, 5분 검사와 24시간 검사는 얼마나 다를까",
+ "source": "2027-01-04 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "밤 침실에서 놀란 얼굴로 옆을 보는 50대 부인 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a tidy bedroom by the bed. A Korean wife in her 50s in pajamas sitting up in bed beside a glowing bedside lamp. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "50대 부인",
+   "thumb_place": "침실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "심전도검사비용\n왜 다를까?"
+   },
+   "anchor": "glowing bedside lamp"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "두근거림으로 병원에 간 날 순서를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "두근거린 날 순서",
+    "ask": "가면 뭐부터 하나요?",
+    "items": [
+     "언제 두근거렸는지 말하기",
+     "누워서 5분 심전도 찍기",
+     "안 잡히면 24시간 기계 달기",
+     "결과 듣고 다음 검사 정하기"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "침대에 누워 심전도 전극을 붙인 50대 남성",
+   "prompt": "Camera and composition: side view of an examination bed. A Korean nurse attaching ECG electrodes to the chest and wrists of a Korean man in his 50s lying down. Background: a calm hospital examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view of an examination bed",
+   "bg": "a calm hospital examination room",
+   "anchor": "ECG electrodes"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "가슴에 작은 기계를 달고 부엌에서 요리하는 남성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean man in his 50s stirring a pot while wearing a small Holter monitor clipped to his belt. Background: a home kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a home kitchen",
+   "anchor": "Holter monitor"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납 창구 앞에서 순서를 기다리는 50대 부부",
+   "prompt": "Camera and composition: wide shot of a hospital lobby. A Korean couple in their 50s sitting on a row of blue chairs near a payment counter. Background: a large general hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a hospital lobby",
+   "bg": "a large general hospital lobby",
+   "anchor": "row of blue chairs"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "현관에서 외투를 걸며 주머니를 살피는 남성",
+   "prompt": "Camera and composition: medium shot in an entryway. A Korean man in his 50s reaching into the pocket of a gray coat on a wall hook. Background: an apartment entryway in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an entryway",
+   "bg": "an apartment entryway in the evening",
+   "anchor": "gray coat"
+  }
+ ]
+}
