@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-24-singyeongchadansul-biyong",
+ "title": "신경차단술비용, 1만 원대 나온 날과 4만 원대 나온 날의 차이",
+ "source": "2027-01-24 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 카페에서 안심한 얼굴로 마주 앉은 50대 자매 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a sunny cafe table by a large window. Two Korean sisters in their 50s smiling with relief over a plate of honey castella. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "50대 자매",
+   "thumb_place": "카페",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "신경차단술비용\n왜 나만 비쌀까?"
+   },
+   "anchor": "plate of honey castella"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 척추 모형을 가리키는 의사와 50대 여성",
+   "prompt": "Camera and composition: side view in a clinic. A Korean doctor pointing at a standing spine model while a Korean woman in her 50s nods. Background: a pain clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a clinic",
+   "bg": "a pain clinic consultation room",
+   "anchor": "standing spine model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "허리 주사를 두고 맞고 틀림을 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "허리 주사 O X",
+    "where": "치료실 앞",
+    "items": [
+     "영상 장비 값은 따로 낸다",
+     "건강보험이 되는 주사다",
+     "매일 맞아도 된다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "저녁 거실에서 허리에 찜질팩을 댄 50대 여성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 50s leaning back with a plaid heating pad behind her waist. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "plaid heating pad"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 현관에서 우편함 봉투를 꺼내는 50대 남성",
+   "prompt": "Camera and composition: medium shot by a doorway. A Korean man in his 50s in a wine colored cardigan taking a plain envelope from a mailbox. Background: a house entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a doorway",
+   "bg": "a house entrance",
+   "anchor": "wine colored cardigan"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병원 대기 의자에서 메모지를 보는 50대 자매",
+   "prompt": "Camera and composition: medium shot in a waiting room. Two Korean sisters in their 50s reading a blank memo, one wearing a knitted mint shawl. Background: a bright clinic waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a waiting room",
+   "bg": "a bright clinic waiting room",
+   "anchor": "knitted mint shawl"
+  }
+ ]
+}

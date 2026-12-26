@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-24-gichoyeongeum-gijun",
+ "title": "기초연금 기준, 월급 받는 부모님도 선정기준액 안에 들까요",
+ "source": "2027-01-24 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 햇살 드는 은행 창구 앞에서 이야기하는 70대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a bank counter with a clerk in soft focus. A Korean husband in his 70s in a brown flat cap explaining something to his wife who holds a blank paper. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "70대 부부",
+   "thumb_place": "은행 창구",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "기초연금 기준\n월급 있어도 될까?"
+   },
+   "anchor": "brown flat cap"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "식탁에서 빈 종이에 계산하는 40대 딸",
+   "prompt": "Camera and composition: medium shot at a table. A Korean woman in her 40s holding a pencil over a blank sheet beside a small desk calculator. Background: a bright dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a table",
+   "bg": "a bright dining room",
+   "anchor": "small desk calculator"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "기초연금 기준을 묻는 짧은 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "기초연금 O X",
+    "where": "월급과 집",
+    "items": [
+     "월급이 있으면 못 받는다",
+     "집이 있어도 될 수 있다",
+     "자녀 월급도 더한다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "아파트 단지 앞 벤치에 앉은 60대 부부",
+   "prompt": "Camera and composition: wide shot outdoors. A Korean couple in their 60s sitting on a bench with a small white dog between them. Background: an apartment garden in winter without signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot outdoors",
+   "bg": "an apartment garden in winter without signs",
+   "anchor": "small white dog"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실에서 전화 통화하며 메모하는 40대 딸",
+   "prompt": "Camera and composition: side view on a sofa. A Korean woman in her 40s on a phone call writing on a blank memo pad on her knee, wearing a lavender cardigan. Background: a tidy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view on a sofa",
+   "bg": "a tidy living room",
+   "anchor": "lavender cardigan"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "주민센터 접수대에서 신분증을 꺼내는 70대 여성",
+   "prompt": "Camera and composition: medium shot at a counter. A Korean woman in her 70s taking a blank card out of a quilted handbag at a service counter. Background: a community center hall without signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a counter",
+   "bg": "a community center hall without signs",
+   "anchor": "quilted handbag"
+  }
+ ]
+}
