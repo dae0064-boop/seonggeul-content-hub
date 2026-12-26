@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-06-k64-jilbyeongkodeu",
+ "title": "K64 질병코드, 치핵 1도부터 4도까지 숫자로 읽는 법 (K64.0~K64.3)",
+ "source": "2027-01-06 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "밝은 병원 로비에서 손을 흔드는 30대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a spacious clinic lobby with large windows. A Korean man in his 30s in a gray hooded coat with a backpack. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "K64 질병코드\n나는 몇 도일까?"
+   },
+   "anchor": "gray hooded coat"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사무실 의자에서 일어나 허리를 펴는 30대 남성",
+   "prompt": "Camera and composition: side view in an office. A Korean man in his 30s stretching his back beside an ergonomic office chair. Background: an office in late afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an office",
+   "bg": "an office in late afternoon",
+   "anchor": "ergonomic office chair"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "점 뒤 숫자와 치핵 도수를 순서로 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "점 뒤 숫자 순서",
+    "sub": "숫자에 하나를 더하면 도수",
+    "memo": "K64.9는 도수가 아니에요",
+    "hl": 2,
+    "items": [
+     "1도, 나오지 않아요",
+     "2도, 나왔다 저절로 들어가요",
+     "3도, 손으로 넣어야 해요",
+     "4도, 넣어도 안 들어가요"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "욕실에 놓인 좌욕 대야와 수건",
+   "prompt": "Camera and composition: overhead shot of a bathroom floor. A shallow round basin of warm water with a folded towel beside it. Background: a clean tiled bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead shot of a bathroom floor",
+   "bg": "a clean tiled bathroom",
+   "anchor": "shallow round basin"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "진료실에서 편하게 이야기하는 50대 여성",
+   "prompt": "Camera and composition: medium shot across a desk. A Korean woman in her 50s speaking calmly with a Korean female doctor who holds a slim clipboard. Background: a private consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a desk",
+   "bg": "a private consultation room",
+   "anchor": "slim clipboard"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "퇴원하며 서류를 가방에 넣는 40대 남성",
+   "prompt": "Camera and composition: medium shot in a hospital lobby. A Korean man in his 40s putting blank papers into a leather tote bag. Background: a bright hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital lobby",
+   "bg": "a bright hospital lobby",
+   "anchor": "leather tote bag"
+  }
+ ]
+}

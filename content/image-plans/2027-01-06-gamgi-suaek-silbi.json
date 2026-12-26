@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-06-gamgi-suaek-silbi",
+ "title": "감기 수액 실비, 급여와 비급여는 돈 차이가 얼마나 날까 (공제 1만·3만 원)",
+ "source": "2027-01-06 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병원 복도에서 팔짱을 끼고 생각하는 20대 직장인 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright clinic corridor with a row of chairs. A Korean woman in her 20s wearing a thick knitted scarf and a padded coat. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "20대 직장인 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "감기 수액 실비\n왜 두 줄일까?"
+   },
+   "anchor": "thick knitted scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "주사실 침대에 기대어 쉬는 20대 여성",
+   "prompt": "Camera and composition: medium shot beside a clinic bed. A Korean woman in her 20s resting under a light blue blanket with an infusion line on her arm. Background: a tidy infusion room with a curtain. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a clinic bed",
+   "bg": "a tidy infusion room with a curtain",
+   "anchor": "light blue blanket"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병원 계산대 앞에서 가방을 여는 30대 남성",
+   "prompt": "Camera and composition: side view at a payment counter. A Korean man in his 30s in a mask opening a canvas shoulder bag at the counter. Background: a neighborhood clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a payment counter",
+   "bg": "a neighborhood clinic lobby",
+   "anchor": "canvas shoulder bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "급여 칸과 비급여 칸을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "감기 수액 두 칸",
+    "ask": "내 건 어느 칸이지?",
+    "heads": [
+     "급여 칸",
+     "비급여 칸"
+    ],
+    "items": [
+     [
+      "진찰료",
+      "영양 수액"
+     ],
+     [
+      "기본 수액",
+      "비타민"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "진료실에서 증상을 이야기하는 40대 남성",
+   "prompt": "Camera and composition: medium shot across a consultation desk. A Korean man in his 40s touching his throat while a Korean doctor listens with a stethoscope around the neck. Background: a warm family clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a consultation desk",
+   "bg": "a warm family clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에 앉아 죽을 먹는 20대 여성",
+   "prompt": "Camera and composition: close medium shot at a small table. A Korean woman in her 20s in a cardigan eating rice porridge from a deep ceramic bowl. Background: a studio apartment kitchen in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot at a small table",
+   "bg": "a studio apartment kitchen in the evening",
+   "anchor": "deep ceramic bowl"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-06-jeonripseon-susul-biyong",
+ "title": "전립선비대증수술비용, 100만 원대 결찰술과 홀렙은 무엇이 다를까",
+ "source": "2027-01-06 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "수술 이야기를 듣고 눈이 커진 70대 아버지 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a homey living room in the evening. A Korean father in his 70s with gray hair wearing a brown knit vest over a shirt. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "70대 아버지",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "전립선비대증수술비용\n왜 다 다를까?"
+   },
+   "anchor": "brown knit vest"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "아침 밥상에서 아버지와 이야기하는 40대 아들",
+   "prompt": "Camera and composition: eye-level shot across a breakfast table. A Korean man in his 40s and his father in his 70s talking over bowls of soup and rice. Background: a small apartment dining room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot across a breakfast table",
+   "bg": "a small apartment dining room in the morning",
+   "anchor": "bowls of soup and rice"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병원에 전화할 때 묻는 순서를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "전화로 묻는 순서",
+    "ask": "무엇부터 물어볼까?",
+    "items": [
+     "수술 이름을 정확히",
+     "급여인지 비급여인지",
+     "재료비와 입원비를 더한 값",
+     "소변줄은 며칠 차는지"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 메모하며 전화하는 40대 딸",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 40s holding a phone to her ear and writing in an open blank notebook. Background: a bright living room with a low table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a bright living room with a low table",
+   "anchor": "open blank notebook"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "비뇨의학과에서 설명을 듣는 아버지와 아들",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor explaining with a small organ model to a Korean man in his 70s and his son in his 40s. Background: a urology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a urology consultation room",
+   "anchor": "small organ model"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병원 정원을 천천히 걷는 부자의 뒷모습",
+   "prompt": "Camera and composition: full shot from behind. A Korean father in his 70s in a long padded coat and his son walking slowly side by side. Background: a hospital garden path in winter sun. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "full shot from behind",
+   "bg": "a hospital garden path in winter sun",
+   "anchor": "long padded coat"
+  }
+ ]
+}
