@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-23-j40-jilbyeongkodeu",
+ "title": "J40 질병코드, 급성도 만성도 아니라는 뜻인가요 (J20·J42)",
+ "source": "2027-01-23 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료 책상 위 폐 모형과 청진기 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean internal medicine clinic desk. A plastic lung and bronchus model standing next to a black stethoscope. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "J40 질병코드\n만성이라고?"
+   },
+   "anchor": "plastic lung and bronchus model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "내과에서 등에 청진기를 대는 의사와 50대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor placing a silver stethoscope on the back of a Korean man in his 50s. Background: a neighborhood internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a neighborhood internal medicine clinic",
+   "anchor": "silver stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 소파에서 따뜻한 물컵을 든 60대 여성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 60s holding a steaming yellow mug with a blanket around her shoulders. Background: a cozy winter living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy winter living room",
+   "anchor": "steaming yellow mug"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료 전에 기침을 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "기침 세어 보기",
+    "items": [
+     "며칠째인지",
+     "가래가 있는지",
+     "작년에도 그랬는지"
+    ],
+    "result": "이 셋이면 설명이 쉬워요"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "지하철 승강장에서 목도리를 여미는 30대 남성",
+   "prompt": "Camera and composition: eye-level shot on a platform. A Korean man in his 30s adjusting a thick orange scarf around his neck. Background: an underground subway platform. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a platform",
+   "bg": "an underground subway platform",
+   "anchor": "thick orange scarf"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "약국 의자에 앉아 봉투를 여는 70대 남성",
+   "prompt": "Camera and composition: medium shot in a pharmacy. A Korean man in his 70s sitting on a round stool and opening a plain medicine pouch. Background: a neat pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a pharmacy",
+   "bg": "a neat pharmacy",
+   "anchor": "round stool"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-23-h40-jilbyeongkodeu",
+ "title": "H40 질병코드, 녹내장 의심과 확정은 뒷자리 하나 차이 (H40.0·H40.1)",
+ "source": "2027-01-23 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안과 책상에서 눈 모형을 감싸 쥔 50대 남성의 두 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright eye clinic desk. A Korean man in his 50s, hands only, gently holding a large plastic eyeball model above a wooden desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "H40 질병코드\n의심일까?"
+   },
+   "anchor": "large plastic eyeball model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "H40.0과 H40.1을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "녹내장 코드 견주기",
+    "ask": "나 녹내장이래?",
+    "heads": [
+     "H40.0",
+     "H40.1"
+    ],
+    "items": [
+     [
+      "녹내장 의심",
+      "녹내장으로 진단"
+     ],
+     [
+      "지켜보는 단계",
+      "치료를 시작"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "안과 진료실에서 눈 단면 모형을 보며 설명하는 의사와 60대 여성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean eye doctor pointing at a cross-section eye model while a Korean woman in her 60s listens. Background: a calm eye clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a calm eye clinic room",
+   "anchor": "cross-section eye model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "검사 기계에 턱을 대고 앉은 40대 여성",
+   "prompt": "Camera and composition: side view in an examination room. A Korean woman in her 40s resting her chin on a white slit lamp machine. Background: a dim eye examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an examination room",
+   "bg": "a dim eye examination room",
+   "anchor": "white slit lamp machine"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 앞에서 안약 봉투를 손에 든 60대 남성",
+   "prompt": "Camera and composition: medium shot on a sidewalk. A Korean man in his 60s holding a small paper pouch with an eye drop bottle peeking out. Background: the front of a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sidewalk",
+   "bg": "the front of a neighborhood pharmacy",
+   "anchor": "eye drop bottle"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 탁자에서 달력에 진료 날을 표시하는 50대 여성",
+   "prompt": "Camera and composition: high angle shot over a low table. A Korean woman in her 50s drawing a circle with a blue marker on a desk calendar with blank squares. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot over a low table",
+   "bg": "a cozy living room",
+   "anchor": "blue marker"
+  }
+ ]
+}

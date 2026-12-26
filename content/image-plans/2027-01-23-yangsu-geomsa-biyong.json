@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-23-yangsu-geomsa-biyong",
+ "title": "양수검사비용, 니프티를 먼저 받은 부부가 알아 둘 다른 점",
+ "source": "2027-01-23 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 병원 로비에서 턱을 괴고 생각하는 30대 임신부 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright hospital reception desk area (no patients in pain). A pregnant Korean woman in her 30s with a low ponytail and a cream turtleneck resting her chin on her hand. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "30대 임신부",
+   "thumb_place": "병원 접수",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "양수검사비용\n꼭 해야 할까?"
+   },
+   "anchor": "cream turtleneck"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "양수검사비용이 다른 까닭을 묻는 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "양수검사비용",
+    "title": "세 칸으로\n물어봐요",
+    "ask": "왜 병원마다 달라?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "상담실에서 의사 설명을 듣는 30대 부부",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean couple in their 30s listening to a female doctor, a small potted fern on the desk. Background: a warm obstetrics consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a warm obstetrics consultation room",
+   "anchor": "small potted fern"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "검사실 침대에 누운 임신부와 초음파를 보는 의사",
+   "prompt": "Camera and composition: medium shot in an ultrasound room. A pregnant Korean woman lying on a bed covered with a peach blanket while a doctor watches an ultrasound machine with a blurred screen. Background: a softly lit ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an ultrasound room",
+   "bg": "a softly lit ultrasound room",
+   "anchor": "peach blanket"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실에서 노트북을 함께 보는 30대 부부",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean couple in their 30s looking at a silver laptop together, the woman is pregnant. Background: a cozy living room with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a cozy living room with a lamp",
+   "anchor": "silver laptop"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "산책로에서 손을 잡고 걷는 임신부와 남편",
+   "prompt": "Camera and composition: wide shot on a park path. A pregnant Korean woman in a long beige coat walking hand in hand with her husband. Background: a quiet winter park path in sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a park path",
+   "bg": "a quiet winter park path in sunlight",
+   "anchor": "long beige coat"
+  }
+ ]
+}

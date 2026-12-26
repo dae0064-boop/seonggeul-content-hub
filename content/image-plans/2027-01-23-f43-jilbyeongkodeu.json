@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-23-f43-jilbyeongkodeu",
+ "title": "F43 질병코드, 회사 일로 잠 못 자 받은 진료도 실비가 되나요 (F43.2)",
+ "source": "2027-01-23 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "창가 책상 위 화분과 찻잔을 위에서 본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden desk by a window seen from above. A cup of herbal tea, a small green succulent and a closed plain notebook neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "F43 질병코드\n우울증일까?"
+   },
+   "anchor": "cup of herbal tea"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 마주 앉아 이야기하는 의사와 30대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean psychiatrist and a Korean man in his 30s talking while sitting on two grey fabric chairs. Background: a calm consultation room with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a calm consultation room with soft light",
+   "anchor": "two grey fabric chairs"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "새벽 침실에서 침대에 걸터앉은 40대 여성",
+   "prompt": "Camera and composition: side view in a bedroom. A Korean woman in her 40s in striped pajamas sitting on the edge of a bed. Background: a dim bedroom at dawn. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a bedroom",
+   "bg": "a dim bedroom at dawn",
+   "anchor": "striped pajamas"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "적응장애에 대한 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "적응장애 O X",
+    "where": "진료 전에",
+    "items": [
+     "피검사로 바로 나온다",
+     "까닭이 되는 일이 있다",
+     "몸이 아프기도 하다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "지하철 의자에 앉아 봉투를 가방에 넣는 20대 여성",
+   "prompt": "Camera and composition: medium shot inside a subway train. A Korean woman in her 20s putting a plain paper pouch into a canvas tote bag. Background: a quiet subway car. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot inside a subway train",
+   "bg": "a quiet subway car",
+   "anchor": "canvas tote bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원 벤치에 앉아 하늘을 보는 50대 남성",
+   "prompt": "Camera and composition: wide shot in a park. A Korean man in his 50s sitting on a wooden park bench and looking up at the sky. Background: a sunny winter park. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a park",
+   "bg": "a sunny winter park",
+   "anchor": "wooden park bench"
+  }
+ ]
+}

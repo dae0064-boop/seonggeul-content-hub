@@ -1,0 +1,86 @@
+{
+ "slug": "2027-01-23-chuna-silbi",
+ "title": "추나 실비, 한 번 받고 나오면 얼마쯤 돌려받나요 (연 20회·1만 원)",
+ "source": "2027-01-23 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "한의원 치료대 위 허리 모형과 접힌 수건을 위에서 본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean Korean medicine clinic treatment table seen from above. A plastic lumbar spine model, a folded cream towel and a small wooden pillow neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "추나 실비\n얼마 남을까?"
+   },
+   "anchor": "plastic lumbar spine model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "치료대 옆에서 어깨를 살피는 한의사와 40대 남성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean traditional medicine doctor checking the shoulder of a Korean man in his 40s sitting on a brown treatment table. Background: a calm Korean medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a calm Korean medicine clinic",
+   "anchor": "brown treatment table"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거울 앞에서 목을 천천히 돌려 보는 30대 여성",
+   "prompt": "Camera and composition: medium shot by a mirror. A Korean woman in her 30s slowly turning her neck in front of a tall standing mirror. Background: a bright bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a mirror",
+   "bg": "a bright bedroom",
+   "anchor": "tall standing mirror"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "추나 받은 날 계산 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "추나 실비 셈하기",
+    "sub": "한 번 받은 날 기준",
+    "memo": "가입한 날짜도 같이 보기",
+    "hl": 2,
+    "items": [
+     "본인부담 찾기",
+     "공제 금액 확인",
+     "남는 돈 보기",
+     "영수증과 합치기"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 계산기를 두드리는 50대 남성",
+   "prompt": "Camera and composition: eye-level shot at a dining table. A Korean man in his 50s pressing a grey calculator with a blank display next to a blank receipt. Background: a quiet dining room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a dining table",
+   "bg": "a quiet dining room at night",
+   "anchor": "grey calculator"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "한의원 접수대에서 직원과 이야기하는 60대 여성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean woman in her 60s with a lilac shawl talking to a clerk at a wooden reception desk. Background: a small Korean medicine clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a small Korean medicine clinic lobby",
+   "anchor": "lilac shawl"
+  }
+ ]
+}
