@@ -209,12 +209,14 @@ function selfGreenHtml(S, c, o) {
 function compareGreenHtml(S, c, o) {
   const k = S / 1024;
   const [h1, h2] = c.heads?.length === 2 ? c.heads : ['이럴 땐 괜찮아요', '이럴 땐 피해요'];
+  // ⭕/❌ 는 '되는 쪽 / 안 되는 쪽' 카드에만. '검진 / 치료', 'L20 / L30' 처럼 둘을 나란히 놓은 카드에 붙으면 오른쪽이 안 된다는 뜻으로 읽힌다 (2026-12-26)
+  const ox = /안 되|안되|빠[져지]|피해|어려운|제외|않아|못 |불가/.test(h2);
   const col = (mk, h, list, bg, fg) => `<div class="col"><div class="ch" style="background:${bg};color:${fg}">${mk} <span class="fitw" style="display:inline-block">${esc(h)}</span></div>${list.map((t) => `<div class="cc"><span class="fitw">${esc(t)}</span></div>`).join('')}</div>`;
   return peekShell(S, c, o, {
     css: `.cols{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:${22 * k}px;align-content:center}
       .ch{border-radius:${16 * k}px;padding:${16 * k}px ${18 * k}px;font-family:"PTD";font-size:${32 * k}px;white-space:nowrap;overflow:hidden;margin-bottom:${12 * k}px}
       .cc{border-radius:${14 * k}px;background:#F3F7F5;padding:${16 * k}px ${18 * k}px;font-family:"PTD";font-size:${32 * k}px;margin-bottom:${12 * k}px;white-space:nowrap;overflow:hidden}`,
-    body: `<div class="cols">${col('⭕', h1, c.items.map((r) => r[0]), G.mint2, G.deep)}${col('❌', h2, c.items.map((r) => r[1]), '#FBE9DF', '#8A3B1C')}</div>`,
+    body: `<div class="cols">${col(ox ? '⭕' : '', h1, c.items.map((r) => r[0]), G.mint2, G.deep)}${col(ox ? '❌' : '', h2, c.items.map((r) => r[1]), ox ? '#FBE9DF' : '#FFF1CC', ox ? '#8A3B1C' : G.deeper)}</div>`,
   });
 }
 
