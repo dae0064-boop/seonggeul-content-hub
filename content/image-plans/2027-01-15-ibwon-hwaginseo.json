@@ -1,0 +1,102 @@
+{
+ "slug": "2027-01-15-ibwon-hwaginseo",
+ "title": "입원확인서, 퇴원 날 받아서 바로 볼 4가지 (50만 원 기준)",
+ "source": "2027-01-15 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "퇴원 창구 앞에서 서류를 보며 고개를 끄덕이는 40대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a hospital discharge counter in the evening. A Korean husband and wife in their 40s nodding while looking at a clear plastic folder with blank paper, a small suitcase beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "40대 부부",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "입원확인서\n병명 있나요?"
+   },
+   "anchor": "clear plastic folder"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "원무과 창구에서 서류를 받는 30대 남성",
+   "prompt": "Camera and composition: side view at a hospital window. A Korean man in his 30s taking a blank document from a clerk through a wide hospital records window. Background: a hospital administration hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a hospital window",
+   "bg": "a hospital administration hall",
+   "anchor": "wide hospital records window"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "입원 서류에서 기억할 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "서류 숫자 셋",
+    "items": [
+     [
+      "50만",
+      "이하일 때",
+      "진단서를 대신"
+     ],
+     [
+      "1~2일",
+      "퇴원 전에",
+      "간호사에게 신청"
+     ],
+     [
+      "3년",
+      "보관하는 곳",
+      "오래되면 물어보기"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병동 데스크에서 간호사에게 말하는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a nurse station. A Korean woman in her 60s in a hospital gown talking to a nurse across a curved white nurse station. Background: a calm hospital ward. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a nurse station",
+   "bg": "a calm hospital ward",
+   "anchor": "curved white nurse station"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "받은 자리에서 볼 네 가지를 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "받자마자 볼 것",
+    "items": [
+     "이름과 생년월일",
+     "진단명",
+     "입원일과 퇴원일",
+     "병원 도장"
+    ],
+    "result": "창구 앞에서 1분이면 돼요"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집 책상에서 서류를 휴대폰으로 찍는 20대 여성",
+   "prompt": "Camera and composition: high angle shot over a desk. A Korean woman in her 20s taking a photo of blank papers with her smartphone under a white desk lamp. Background: a small tidy bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot over a desk",
+   "bg": "a small tidy bedroom",
+   "anchor": "white desk lamp"
+  }
+ ]
+}

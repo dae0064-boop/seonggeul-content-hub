@@ -1,0 +1,101 @@
+{
+ "slug": "2027-01-15-jeoneopjubu-gukminyeongeum",
+ "title": "전업주부 국민연금, 내 이름으로 받으려면 채워야 할 120개월",
+ "source": "2027-01-15 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "부엌에서 봉투를 들고 갸웃하는 50대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a home kitchen counter. A Korean woman in her 50s with short permed hair and a beige apron holding a plain sealed envelope near her cheek. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 주부",
+   "thumb_place": "부엌",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "전업주부 국민연금\n나도 받을까?"
+   },
+   "anchor": "plain sealed envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "전업주부가 챙길 국민연금 숫자를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "주부 연금 숫자",
+    "items": [
+     [
+      "120개월",
+      "채워야 할 기간",
+      "매달 연금 받아요"
+     ],
+     [
+      "119개월",
+      "추후납부",
+      "지난 기간 메우기"
+     ],
+     [
+      "60번",
+      "나눠 내기",
+      "이자가 붙어요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실에서 노트북으로 찾아보는 40대 여성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean woman in her 40s sitting on a sofa with an open white laptop on her knees. Background: a bright living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a bright living room",
+   "anchor": "open white laptop"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "주민센터 창구에서 서류를 떼는 50대 여성",
+   "prompt": "Camera and composition: side view at a public service window. A Korean woman in her 50s receiving a blank document through a low service window from a clerk. Background: a modern community service center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a public service window",
+   "bg": "a modern community service center",
+   "anchor": "low service window"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "확인할 순서를 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "달수부터 세어 보기",
+    "ask": "뭐부터 봐야 해?",
+    "items": [
+     "지금까지 낸 달수",
+     "60세까지 남은 달수",
+     "배우자 연금 예상액"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원 산책로를 걷는 60대 부부",
+   "prompt": "Camera and composition: wide shot in a winter park. A Korean couple in their 60s in padded coats walking side by side with a grey thermos flask. Background: a quiet winter park path. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a winter park",
+   "bg": "a quiet winter park path",
+   "anchor": "grey thermos flask"
+  }
+ ]
+}

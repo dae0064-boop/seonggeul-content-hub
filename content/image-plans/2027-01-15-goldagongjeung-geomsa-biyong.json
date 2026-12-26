@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-15-goldagongjeung-geomsa-biyong",
+ "title": "골다공증검사비용, 어떤 기계로 재느냐에 따라 달라질까요",
+ "source": "2027-01-15 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "의원 대기실에서 뼈 모형을 보며 웃는 60대 어머니와 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a sunny clinic waiting room. A Korean mother in her 60s in a mint cardigan and her daughter in her 30s smiling at each other, a plastic spine model on the table beside them. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "60대 어머니와 30대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "골다공증검사비용\n기계마다 달라?"
+   },
+   "anchor": "plastic spine model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "골밀도 검사대에 누운 60대 여성과 방사선사",
+   "prompt": "Camera and composition: wide shot in an examination room. A Korean woman in her 60s lying on a padded bone density scanner table while a technician stands beside her. Background: a clean imaging room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in an examination room",
+   "bg": "a clean imaging room",
+   "anchor": "bone density scanner table"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "골다공증 검사 비용에 대한 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "뼈 검사 O X",
+    "where": "접수 전에",
+    "items": [
+     "발로 재면 더 싸다",
+     "남성은 대상이 아니다",
+     "다시 재는 간격이 있다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "접수대에서 메모를 건네는 50대 여성",
+   "prompt": "Camera and composition: side view at a clinic reception. A Korean woman in her 50s handing a small yellow memo without writing to a clinic clerk. Background: a neighborhood orthopedic clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a clinic reception",
+   "bg": "a neighborhood orthopedic clinic lobby",
+   "anchor": "small yellow memo"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 탁상 달력을 함께 보는 모녀",
+   "prompt": "Camera and composition: eye-level shot at a dining table. A Korean woman in her 30s and her mother in her 60s looking at a desk calendar with blank squares. Background: a cozy kitchen in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a dining table",
+   "bg": "a cozy kitchen in the evening",
+   "anchor": "desk calendar with blank squares"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "화장실 앞 매트를 치우는 30대 여성",
+   "prompt": "Camera and composition: low angle shot in a hallway. A Korean woman in her 30s rolling up a small blue floor mat in front of a bathroom door. Background: a bright apartment hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle shot in a hallway",
+   "bg": "a bright apartment hallway",
+   "anchor": "small blue floor mat"
+  }
+ ]
+}

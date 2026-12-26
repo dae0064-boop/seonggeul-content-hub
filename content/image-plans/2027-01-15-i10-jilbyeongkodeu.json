@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-15-i10-jilbyeongkodeu",
+ "title": "I10 질병코드, 한 번 높게 나온 R03과 다른 점 (I10·R03.0)",
+ "source": "2027-01-15 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상에서 혈압계 커프를 감은 50대 여성의 팔과 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright internal medicine clinic desk. A Korean woman in her 50s, arms and hands only, wearing a grey blood pressure cuff on her arm beside a blank notepad. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "I10 질병코드\n고혈압 확정?"
+   },
+   "anchor": "grey blood pressure cuff"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "I10과 R03을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "혈압 코드 가르기",
+    "ask": "나 이제 고혈압 환자야?",
+    "heads": [
+     "I10",
+     "R03"
+    ],
+    "items": [
+     [
+      "병 이름",
+      "그날의 결과"
+     ],
+     [
+      "고혈압이라고 진단",
+      "혈압만 높은 날"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁에 앉아 가정용 혈압계로 재는 60대 남성",
+   "prompt": "Camera and composition: eye-level shot at a dining table. A Korean man in his 60s sitting upright and measuring his blood pressure with a white home blood pressure monitor with a blank screen. Background: a quiet dining room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a dining table",
+   "bg": "a quiet dining room in the morning",
+   "anchor": "white home blood pressure monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국에서 약 봉투를 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean man in his 40s receiving a plain white medicine pouch from a pharmacist. Background: a neat neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neat neighborhood pharmacy",
+   "anchor": "plain white medicine pouch"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "심장 모형을 보며 설명하는 의사와 50대 남성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean doctor holding a plastic heart model while a Korean man in his 50s listens. Background: a calm cardiology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a calm cardiology clinic room",
+   "anchor": "plastic heart model"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "의원 접수대에서 빈 종이를 보며 묻는 30대 여성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean woman in her 30s asking a clerk a question while pointing at a blank sheet on a light oak reception desk. Background: a small clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a small clinic lobby",
+   "anchor": "light oak reception desk"
+  }
+ ]
+}

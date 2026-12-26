@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-15-chungchi-chiryo-silbi",
+ "title": "충치치료 실비, 영수증에서 볼 2칸과 어린이 레진 기준 (만 5~12세)",
+ "source": "2027-01-15 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "치과 대기실 전체와 휴대폰을 보는 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a modern dental clinic waiting room. A Korean man in his 40s sitting on a curved grey bench, a large tooth-shaped cushion next to him. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "burgundy",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "충치치료 실비\n레진도 될까?"
+   },
+   "anchor": "tooth-shaped cushion"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "식탁에서 긴 영수증을 살피는 30대 여성",
+   "prompt": "Camera and composition: eye-level shot at a dining table. A Korean woman in her 30s checking a long blank receipt with a green pen in her hand. Background: a warm dining room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a dining table",
+   "bg": "a warm dining room at night",
+   "anchor": "green pen"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "치과 의자에서 진료받는 50대 여성",
+   "prompt": "Camera and composition: medium shot beside a dental chair. A Korean dentist treating a Korean woman in her 50s lying on a mint dental chair. Background: a bright dental clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a dental chair",
+   "bg": "a bright dental clinic",
+   "anchor": "mint dental chair"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "치아 모형을 들고 설명하는 치과의사",
+   "prompt": "Camera and composition: close medium shot over a desk. A Korean dentist showing a large plastic teeth model to a patient in his 40s. Background: a dental consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot over a desk",
+   "bg": "a dental consultation room",
+   "anchor": "large plastic teeth model"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거울 앞에서 이를 닦는 초등학생과 아빠",
+   "prompt": "Camera and composition: medium shot in a bathroom. A Korean father in his 40s and his 8 year old son brushing teeth together, the boy holding a yellow toothbrush. Background: a bright family bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bathroom",
+   "bg": "a bright family bathroom",
+   "anchor": "yellow toothbrush"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "치과 영수증에서 볼 것을 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "치과 영수증 볼 것",
+    "ask": "이거 좀 돌려받나?",
+    "items": [
+     "급여 칸에 숫자",
+     "치료한 날짜",
+     "날짜별 급여 금액",
+     "3년 안쪽인지"
+    ]
+   }
+  }
+ ]
+}
