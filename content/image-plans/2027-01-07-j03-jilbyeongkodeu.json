@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-07-j03-jilbyeongkodeu",
+ "title": "J03 질병코드, 편도염 약값과 주사도 실비 되나요 (J03.0·J03.9)",
+ "source": "2027-01-07 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 책상 위 설압자 통과 따뜻한 물컵 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy ear nose and throat clinic desk. A clear glass jar full of wooden tongue depressors standing beside a steaming white mug. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "J03 질병코드\n실비 될까?"
+   },
+   "anchor": "wooden tongue depressors"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "이비인후과에서 목을 보여 주는 40대 남성",
+   "prompt": "Camera and composition: medium shot in an examination room. A Korean man in his 40s opening his mouth while a Korean doctor looks at his throat with a small penlight. Background: an ear nose and throat clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an examination room",
+   "bg": "an ear nose and throat clinic room",
+   "anchor": "small penlight"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "면봉으로 목 안쪽 검사를 준비하는 간호사",
+   "prompt": "Camera and composition: close-up from the side. A Korean nurse in gloves taking a long cotton swab out of a clear tube. Background: a clean clinic counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up from the side",
+   "bg": "a clean clinic counter",
+   "anchor": "long cotton swab"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "처방전에서 찾을 칸을 묻는 혼자 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "편도염 처방전",
+    "items": [
+     "급성인지 만성인지",
+     "질병코드가 적혔는지",
+     "두 장을 받았는지"
+    ],
+    "result": "빠졌으면 접수대에 묻기"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약봉투를 받으며 설명을 듣는 30대 아빠",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean father in his 30s listening to a pharmacist who holds a strip of medicine sachets, his young son beside him. Background: a warm neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a warm neighborhood pharmacy",
+   "anchor": "strip of medicine sachets"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 처방전을 휴대폰으로 찍는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot. A Korean woman in her 50s taking a photo of a blank sheet with a smartphone, a knitted blanket over her knees. Background: a living room with a floor lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot",
+   "bg": "a living room with a floor lamp",
+   "anchor": "knitted blanket"
+  }
+ ]
+}

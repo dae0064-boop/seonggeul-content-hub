@@ -1,0 +1,101 @@
+{
+ "slug": "2027-01-07-pibuyangja-sodeuk-gijun",
+ "title": "피부양자 소득기준 2,000만 원, 부부 중 한 명만 넘어도 둘 다 빠질까",
+ "source": "2027-01-07 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "은행 창구에서 서류를 들고 고개를 갸웃하는 60대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bank counter with a clerk in soft focus. A Korean woman in her 60s with short wavy hair and a beige cardigan holding an opened blank letter near her chin. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "60대 여성",
+   "thumb_place": "은행 창구",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "피부양자 소득기준\n부부 함께 볼까?"
+   },
+   "anchor": "opened blank letter"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "피부양자 소득기준 숫자 세 칸 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "소득 기준 세 칸",
+    "items": [
+     [
+      "2,000만",
+      "한 사람당",
+      "연 소득 합계"
+     ],
+     [
+      "1,000만",
+      "이자와 배당",
+      "넘으면 전액"
+     ],
+     [
+      "500만",
+      "등록이 없는",
+      "사업소득"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 탁자에서 통장과 우편물을 펼친 60대 부부",
+   "prompt": "Camera and composition: medium shot around a low table. A Korean couple in their 60s sorting plain envelopes and a closed bankbook on a low wooden table. Background: a cozy living room with a sofa. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot around a low table",
+   "bg": "a cozy living room with a sofa",
+   "anchor": "closed bankbook"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "작은 가게 안에서 장부를 넘겨 보는 50대 남성",
+   "prompt": "Camera and composition: three-quarter view behind a shop counter. A Korean man in his 50s in an apron turning the pages of a thick blank ledger. Background: a small tidy hardware shop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "three-quarter view behind a shop counter",
+   "bg": "a small tidy hardware shop",
+   "anchor": "thick blank ledger"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "소득을 더하기 전에 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "더하기 전에 볼 것",
+    "ask": "연금만 보면 되나요?",
+    "items": [
+     "이자와 배당",
+     "주택임대소득",
+     "재산세 과세표준"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "벽에 걸린 빈 달력을 넘기는 50대 여성",
+   "prompt": "Camera and composition: medium shot from the side. A Korean woman in her 50s turning a page of a wall calendar without numbers. Background: a sunny hallway wall at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from the side",
+   "bg": "a sunny hallway wall at home",
+   "anchor": "wall calendar without numbers"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-07-biyeom-susul-biyong",
+ "title": "비염수술비용, 비중격과 비갑개 수술은 얼마나 차이 날까",
+ "source": "2027-01-07 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 조명 아래 코끝에 손을 대고 생각에 잠긴 30대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a tidy bedroom by the bed. A Korean man in his 30s in a gray sweatshirt lightly touching the tip of his nose, a folded tissue in his other hand. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "30대 남성",
+   "thumb_place": "침실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "비염수술비용\n왜 다를까?"
+   },
+   "anchor": "folded tissue"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 코 모형을 보며 설명하는 의사와 30대 남성",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean doctor holding a cross-section nose model while a Korean man in his 30s leans in to look. Background: an ear nose and throat consulting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "an ear nose and throat consulting room",
+   "anchor": "cross-section nose model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "수납창구에서 빈 견적서를 받아 드는 40대 여성",
+   "prompt": "Camera and composition: side view at a clinic desk. A Korean woman in her 40s receiving a blank estimate sheet on a wooden clipboard from a clinic coordinator. Background: a modern clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a clinic desk",
+   "bg": "a modern clinic lobby",
+   "anchor": "wooden clipboard"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "비염수술비용에서 볼 칸을 짚은 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "비급여",
+    "title": "총액 말고\n이 칸부터",
+    "ask": "왜 병원마다 달라?"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "욕실에서 코 세척 용기를 들고 있는 30대 여성",
+   "prompt": "Camera and composition: medium shot by a bathroom sink. A Korean woman in her 30s holding a soft plastic nasal rinse bottle in front of a mirror. Background: a clean white bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a bathroom sink",
+   "bg": "a clean white bathroom",
+   "anchor": "nasal rinse bottle"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "침실에서 편안하게 책을 읽는 30대 부부",
+   "prompt": "Camera and composition: wide shot of a bedroom. A Korean couple in their 30s reading books against pillows, a small white humidifier on the bedside table. Background: a cozy bedroom with warm lamps. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a bedroom",
+   "bg": "a cozy bedroom with warm lamps",
+   "anchor": "small white humidifier"
+  }
+ ]
+}

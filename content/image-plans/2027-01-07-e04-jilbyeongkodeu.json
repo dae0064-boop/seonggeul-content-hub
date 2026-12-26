@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-07-e04-jilbyeongkodeu",
+ "title": "E04 질병코드, 갑상선 결절 초음파도 실비 되나요 (E04.1·E04.2)",
+ "source": "2027-01-07 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "밝은 책상 위 나비 모양 갑상선 모형과 빈 서류 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a sunlit wooden desk seen from above. A butterfly-shaped thyroid model, a blank prescription sheet, a ballpoint pen and a small notebook arranged neatly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "E04 질병코드\n암은 아닐까?"
+   },
+   "anchor": "butterfly-shaped thyroid model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "내과 진료실에서 목을 만져 보는 의사와 50대 여성",
+   "prompt": "Camera and composition: medium shot in a consulting room. A Korean doctor gently feeling the front of the neck of a Korean woman in her 50s wearing a green sweater. Background: a bright internal medicine room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consulting room",
+   "bg": "a bright internal medicine room",
+   "anchor": "green sweater"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "갑상선 번호를 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "갑상선 번호 O X",
+    "where": "처방전 보며",
+    "items": [
+     "E04는 암 번호다",
+     "E04.2는 여러 개다",
+     "E05는 호르몬 과다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "초음파실에서 목 검사를 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot from the side of a bed. A Korean sonographer placing an ultrasound probe on the neck of a Korean man in his 40s lying on a bed. Background: a dim ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from the side of a bed",
+   "bg": "a dim ultrasound room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실에서 검진 결과 봉투를 열어 보는 40대 부부",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean couple in their 40s opening a large brown envelope together. Background: a living room with green plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a living room with green plants",
+   "anchor": "large brown envelope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "부엌 식탁에서 휴대폰으로 서류를 찍는 60대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a table. A Korean man in his 60s photographing two blank paper sheets with a smartphone beside a teapot. Background: a tidy kitchen in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a table",
+   "bg": "a tidy kitchen in the evening",
+   "anchor": "teapot"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-07-s82-jilbyeongkodeu",
+ "title": "S82 질병코드, 발목 골절인데 S93과 무슨 차이일까 (S82.5·S82.6)",
+ "source": "2027-01-07 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실에서 부목을 댄 발목을 두 손으로 받치는 30대 여성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright orthopedic clinic room. A Korean woman in her 30s, hands only, gently supporting her ankle wrapped in a white ankle splint resting on a low stool. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "S82 질병코드\n삔 것과 다를까?"
+   },
+   "anchor": "white ankle splint"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "S82와 S93을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "발목 코드 두 칸",
+    "ask": "부러졌어, 삐었어?",
+    "heads": [
+     "S82",
+     "S93"
+    ],
+    "items": [
+     [
+      "정강이·종아리뼈",
+      "염좌와 탈구"
+     ],
+     [
+      "뼈에 금이",
+      "인대가 늘어"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "발목뼈 모형을 짚으며 설명하는 정형외과 의사",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean orthopedic doctor in his 50s pointing at an anatomical ankle bone model while a Korean woman in her 30s listens. Background: a clean orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a clean orthopedic clinic room",
+   "anchor": "anatomical ankle bone model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "엑스레이 사진 앞에서 이야기를 나누는 의사와 40대 남성",
+   "prompt": "Camera and composition: side view in front of a light box. A Korean doctor and a Korean man in his 40s looking at an ankle x-ray film on a glowing light box. Background: a dim consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in front of a light box",
+   "bg": "a dim consultation room",
+   "anchor": "ankle x-ray film"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "접수대에서 받은 서류를 형광펜으로 표시하는 손",
+   "prompt": "Camera and composition: top-down close-up of hands. Hands marking a blank paper form with a yellow highlighter pen. Background: a hospital waiting room side table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "top-down close-up of hands",
+   "bg": "a hospital waiting room side table",
+   "anchor": "yellow highlighter pen"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "현관에 기대 세운 목발과 겨울 신발",
+   "prompt": "Camera and composition: low-angle still life. A pair of aluminum crutches leaning on the wall beside one winter boot on the entrance floor. Background: a Korean apartment entrance with a wooden shoe cabinet. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low-angle still life",
+   "bg": "a Korean apartment entrance with a wooden shoe cabinet",
+   "anchor": "aluminum crutches"
+  }
+ ]
+}
