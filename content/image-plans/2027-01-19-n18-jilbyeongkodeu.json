@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-19-n18-jilbyeongkodeu",
+ "title": "N18 질병코드, 3단계와 5단계는 어떤 차이가 있나요 (N18.3·N18.5)",
+ "source": "2027-01-19 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "신장내과 접수대에서 검사지를 펴는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright nephrology clinic reception desk. Hands of a Korean man in his 50s unfolding a blank lab result sheet beside a small kidney model on a reception desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "N18 질병코드\n투석해야 할까?"
+   },
+   "anchor": "small kidney model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "콩팥 기능 3단계와 5단계를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "점 뒤 숫자",
+    "ask": "숫자가 크면 뭘까?",
+    "heads": [
+     "N18.3",
+     "N18.5"
+    ],
+    "items": [
+     [
+      "30~59",
+      "말기"
+     ],
+     [
+      "3단계",
+      "5단계"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "콩팥 모형을 짚으며 설명하는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean female doctor pointing at a tabletop kidney anatomy model while a patient listens. Background: a tidy nephrology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a tidy nephrology clinic room",
+   "anchor": "tabletop kidney anatomy model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "동네 의원에서 검사 결과를 듣는 50대 남성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean man in his 50s with a knitted vest nodding while a doctor holds a blank result sheet. Background: a small neighborhood clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a small neighborhood clinic room",
+   "anchor": "blank result sheet"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 로비에서 영수증을 살피는 50대 부부",
+   "prompt": "Camera and composition: eye-level shot in a lobby. A Korean couple in their 50s standing beside a potted plant and reading a long blank receipt together. Background: a hospital lobby with tall windows. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a lobby",
+   "bg": "a hospital lobby with tall windows",
+   "anchor": "long blank receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 검사 수첩에 날짜를 적는 60대 여성",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean woman in her 60s writing in a small plain notebook next to a glass of water. Background: a bright apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a bright apartment kitchen",
+   "anchor": "small plain notebook"
+  }
+ ]
+}

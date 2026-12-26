@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-19-allereugi-geomsa-silbi",
+ "title": "알레르기검사 실비, 피부검사와 피검사 비교하면 뭐가 나을까 (15~20분)",
+ "source": "2027-01-19 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 탁자 위에 팔을 올린 환자의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: an allergy clinic examination table by a window. A Korean woman in her 30s resting her forearm on a soft arm cushion while gloved hands hold a small dropper. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "30대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "알레르기검사 실비\n팔일까 피일까?"
+   },
+   "anchor": "soft arm cushion"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "피부검사와 피검사를 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "두 가지 검사",
+    "ask": "팔에 할까, 피를 뽑을까?",
+    "heads": [
+     "피부검사",
+     "피검사"
+    ],
+    "items": [
+     [
+      "그 자리에서",
+      "며칠 뒤에"
+     ],
+     [
+      "약을 며칠 쉬어",
+      "약을 먹어도"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "팔 안쪽 반응을 살피는 의사와 30대 여성",
+   "prompt": "Camera and composition: close shot over an examination table. A Korean doctor looking at the inner forearm of a Korean woman in her 30s through a round magnifying lamp. Background: a clean allergy clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot over an examination table",
+   "bg": "a clean allergy clinic room",
+   "anchor": "round magnifying lamp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "채혈실에서 팔을 걷은 40대 남성",
+   "prompt": "Camera and composition: medium shot at a blood draw desk. A Korean man in his 40s with a rolled-up sleeve and a rubber strap on his arm sitting in front of a nurse. Background: a bright blood collection room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a blood draw desk",
+   "bg": "a bright blood collection room",
+   "anchor": "rubber strap"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국 앞에서 영수증을 접어 넣는 30대 남성",
+   "prompt": "Camera and composition: eye-level shot outdoors. A Korean man in his 30s in a green padded jacket folding a short blank receipt into his pocket. Background: a quiet street in front of a pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot outdoors",
+   "bg": "a quiet street in front of a pharmacy",
+   "anchor": "green padded jacket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집에서 이불을 털어 정리하는 50대 여성",
+   "prompt": "Camera and composition: medium shot on a balcony. A Korean woman in her 50s shaking out a white duvet near an open window. Background: a sunny apartment balcony. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a balcony",
+   "bg": "a sunny apartment balcony",
+   "anchor": "white duvet"
+  }
+ ]
+}

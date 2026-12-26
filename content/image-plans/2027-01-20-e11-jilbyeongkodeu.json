@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-20-e11-jilbyeongkodeu",
+ "title": "E11 질병코드, 뒷자리 4가지로 읽는 당뇨 합병증 (E11.2~E11.5)",
+ "source": "2027-01-20 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "약국 앞에서 손을 들어 인사하는 70대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright pharmacy entrance with plants. A Korean man in his 70s in a checkered flat cap waving one hand and holding a plain paper bag. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "70대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "E11 질병코드\n뒷자리 뭘까?"
+   },
+   "anchor": "checkered flat cap"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "식탁에서 약 봉투를 들여다보는 70대 남성",
+   "prompt": "Camera and composition: medium shot at a table. A Korean man in his 70s holding a plain paper medicine bag and a magnifying glass. Background: a home dining table in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a table",
+   "bg": "a home dining table in the morning",
+   "anchor": "magnifying glass"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "E11 뒷자리를 순서대로 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "E11 뒷자리 읽기",
+    "sub": "처방전에서 자주 보는 네 개",
+    "memo": "내 번호 하나만 기억하면 충분해요",
+    "hl": 1,
+    "items": [
+     "콩팥에 온 합병증",
+     "눈에 온 합병증",
+     "신경에 온 합병증",
+     "다리 혈관에 온 합병증"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "안과에서 눈 검사를 받는 70대 남성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean man in his 70s looking into a fundus camera beside a technician. Background: an eye clinic exam room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "an eye clinic exam room",
+   "anchor": "fundus camera"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "침대에 앉아 발바닥을 살피는 70대 부부",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean woman in her 70s checking the sole of her husband foot with a small round hand mirror. Background: a calm bedroom in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a calm bedroom in the evening",
+   "anchor": "small round hand mirror"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "서랍에서 보험 서류를 꺼내는 70대 남성과 아들",
+   "prompt": "Camera and composition: medium shot by a drawer. A Korean man in his 70s and his son in his 40s taking blank papers out of a wooden drawer. Background: a tidy study room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a drawer",
+   "bg": "a tidy study room",
+   "anchor": "wooden drawer"
+  }
+ ]
+}

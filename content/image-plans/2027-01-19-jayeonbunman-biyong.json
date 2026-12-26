@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-19-jayeonbunman-biyong",
+ "title": "자연분만비용, 0원인 칸과 그래도 돈 나가는 칸의 차이",
+ "source": "2027-01-19 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 불빛 아래 배를 안고 생각하는 30대 임산부 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a tidy bedroom by the bed. A pregnant Korean woman in her 30s in a cream cardigan hugging a tiny knitted baby hat near her chest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "30대 임산부",
+   "thumb_place": "침실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "자연분만비용\n정말 무료일까?"
+   },
+   "anchor": "tiny knitted baby hat"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "출산 병원비의 두 얼굴을 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "병실료",
+    "title": "분만은 면제\n병실은 따로",
+    "ask": "우리 집은 얼마일까?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "산모 병실에서 식사를 받는 30대 여성",
+   "prompt": "Camera and composition: medium shot beside a bed. A Korean woman in her 30s in a hospital gown receiving a tray with seaweed soup and rice. Background: a clean maternity ward room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a bed",
+   "bg": "a clean maternity ward room",
+   "anchor": "tray with seaweed soup"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 보험 서류를 펼친 30대 부부",
+   "prompt": "Camera and composition: high-angle shot of a rug. A pregnant Korean woman and her husband in their 30s looking at a blank ring binder on the floor. Background: a cozy living room with a baby crib. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a rug",
+   "bg": "a cozy living room with a baby crib",
+   "anchor": "blank ring binder"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납창구 앞에서 아기를 안은 부부",
+   "prompt": "Camera and composition: eye-level shot in a lobby. A Korean couple in their 30s, the mother holding a newborn wrapped in a white swaddle, standing near a payment window. Background: a maternity hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a lobby",
+   "bg": "a maternity hospital lobby",
+   "anchor": "white swaddle"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아기 침대 옆에서 메모를 적는 30대 남성",
+   "prompt": "Camera and composition: side view by a crib. A Korean man in his 30s writing on a small notepad next to a wooden baby crib. Background: a softly lit bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view by a crib",
+   "bg": "a softly lit bedroom",
+   "anchor": "wooden baby crib"
+  }
+ ]
+}

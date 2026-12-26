@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-20-gukminyeongeum-nai",
+ "title": "국민연금 나이, 66년생은 몇 살부터 받을까요",
+ "source": "2027-01-20 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 공원에서 이야기하는 60대 친구 두 명 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a park bench outdoors with trees. Two Korean friends in their early 60s in light padded jackets talking on a park path, one holding a silver thermos. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "60대 친구 두 명",
+   "thumb_place": "공원",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "국민연금 나이\n나는 몇 살부터?"
+   },
+   "anchor": "silver thermos"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "벽 달력을 넘겨 보는 60대 남성",
+   "prompt": "Camera and composition: medium shot by a wall. A Korean man in his early 60s in a navy sweater lifting a page of a blank wall calendar. Background: a bright hallway at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a wall",
+   "bg": "a bright hallway at home",
+   "anchor": "blank wall calendar"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "연금 창구에서 신분증을 꺼내는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a service counter. A Korean man in his early 60s taking a blank card out of a leather card holder in front of a clerk. Background: a public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a service counter",
+   "bg": "a public service office",
+   "anchor": "leather card holder"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "66년생 연금 나이를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "66년생 O X",
+    "where": "동창 모임에서",
+    "items": [
+     "64세부터 받는다",
+     "61세면 82%다",
+     "저절로 들어온다"
+    ],
+    "answers": [
+     "O",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "작업장에서 공구를 정리하는 60대 남성",
+   "prompt": "Camera and composition: wide shot in a workshop. A Korean man in his early 60s hanging a wrench on a tool board. Background: a clean small workshop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a workshop",
+   "bg": "a clean small workshop",
+   "anchor": "tool board"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 태블릿을 함께 보는 60대 부부",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean couple in their early 60s looking at a tablet with a blank screen beside a small orange tree pot. Background: a sunny living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a sunny living room",
+   "anchor": "small orange tree pot"
+  }
+ ]
+}

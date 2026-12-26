@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-20-noknaejang-geomsa-biyong",
+ "title": "녹내장검사비용, 안압만 잰 날과 시신경까지 찍은 날의 차이",
+ "source": "2027-01-20 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 카페에서 마주 웃는 60대 엄마와 30대 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a sunny cafe table by a large window. A Korean mother in her 60s holding her new glasses and her daughter in her 30s sitting together with relieved smiles. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "60대 엄마와 30대 딸",
+   "thumb_place": "카페",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "녹내장검사비용\n왜 달라질까?"
+   },
+   "anchor": "new glasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "안과 기계에 턱을 댄 60대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 60s resting her chin on a slit lamp while a doctor looks through it. Background: a dim eye clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "a dim eye clinic room",
+   "anchor": "slit lamp"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "안압과 시신경을 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "녹내장 O X",
+    "where": "안과 대기실",
+    "items": [
+     "안압이 정상이면 끝",
+     "시신경은 따로 본다",
+     "초기엔 못 느낀다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "어두운 방에서 버튼을 쥔 60대 여성",
+   "prompt": "Camera and composition: medium shot in a dark exam room. A Korean woman in her 60s facing a bowl shaped visual field machine holding a small handheld button. Background: a dark exam room with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dark exam room",
+   "bg": "a dark exam room with soft light",
+   "anchor": "small handheld button"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "진료실에서 눈 모형을 보는 모녀",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor holding an eyeball model for a mother in her 60s and a daughter in her 30s. Background: a bright eye clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a bright eye clinic",
+   "anchor": "eyeball model"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "침대 옆에서 엄마에게 안약을 넣어 주는 딸",
+   "prompt": "Camera and composition: medium shot by a bed. A Korean daughter in her 30s putting eye drops from a small unlabeled bottle for her mother in her 60s. Background: a cozy bedroom with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a bed",
+   "bg": "a cozy bedroom with a lamp",
+   "anchor": "small unlabeled bottle"
+  }
+ ]
+}

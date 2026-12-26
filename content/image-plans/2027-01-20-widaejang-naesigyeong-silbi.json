@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-20-widaejang-naesigyeong-silbi",
+ "title": "위대장내시경 실비, 하루에 둘 다 받은 날 영수증에서 볼 5가지 (수면비 50%)",
+ "source": "2027-01-20 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 현관에서 결심한 얼굴의 50대 남성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: an apartment front door entrance. A Korean man in his 50s in a green parka zipping up his collar with a determined face, a striped umbrella beside him. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "50대 남성",
+   "thumb_place": "현관",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "위대장내시경\n실비 몇 줄일까?"
+   },
+   "anchor": "striped umbrella"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "부엌에서 물약 통을 앞에 둔 50대 남성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean man in his 50s sighing at a large plain white plastic bottle and a measuring cup. Background: a home kitchen at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a home kitchen at night",
+   "anchor": "large plain white plastic bottle"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "영수증에서 찾을 줄을 적은 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "영수증에서 찾기",
+    "ask": "줄이 왜 이리 많죠?",
+    "items": [
+     "위와 대장 검사료",
+     "수면비가 급여인지",
+     "조직검사 줄",
+     "용종을 뗀 시술료"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "회복실 침대에서 눈을 뜬 50대 남성",
+   "prompt": "Camera and composition: side view of a recovery bed. A Korean man in his 50s waking up under a light blue blanket while a nurse checks on him. Background: a quiet endoscopy recovery room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view of a recovery bed",
+   "bg": "a quiet endoscopy recovery room",
+   "anchor": "light blue blanket"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "화면 앞에서 내시경을 잡은 의사",
+   "prompt": "Camera and composition: medium shot in an endoscopy room. A Korean doctor in scrubs holding an endoscope next to a monitor with a blurred pink image. Background: an endoscopy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an endoscopy room",
+   "bg": "an endoscopy room",
+   "anchor": "endoscope"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "죽을 앞에 두고 웃는 50대 부부",
+   "prompt": "Camera and composition: medium shot at a table. A Korean couple in their 50s sharing two bowls of rice porridge. Background: a small bright kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a table",
+   "bg": "a small bright kitchen",
+   "anchor": "bowls of rice porridge"
+  }
+ ]
+}

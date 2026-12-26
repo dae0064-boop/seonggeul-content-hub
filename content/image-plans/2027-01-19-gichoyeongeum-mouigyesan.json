@@ -1,0 +1,102 @@
+{
+ "slug": "2027-01-19-gichoyeongeum-mouigyesan",
+ "title": "기초연금 모의계산, 소득인정액을 6단계로 직접 셈하는 순서",
+ "source": "2027-01-19 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "은행 창구 앞에서 수첩을 보는 60대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bank counter with a clerk in soft focus. A Korean woman in her 60s with short gray hair holding a small checkered notebook near her chin. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "60대 여성",
+   "thumb_place": "은행 창구",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "기초연금 모의계산\n우리 집도 될까?"
+   },
+   "anchor": "small checkered notebook"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "기초연금 셈에 쓰는 숫자 세 가지 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "넣기 전 숫자",
+    "items": [
+     [
+      "247만",
+      "혼자 기준",
+      "2026년 기준"
+     ],
+     [
+      "70%",
+      "월급에서",
+      "빼고 넣는 비율"
+     ],
+     [
+      "4%",
+      "남은 재산",
+      "한 해 환산율"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "경비실 책상에서 일지를 적는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a small desk. A Korean man in his 60s in a gray work jacket writing in a logbook beside a desk lamp. Background: a tidy apartment security office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a small desk",
+   "bg": "a tidy apartment security office",
+   "anchor": "desk lamp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "재산에서 뺄 것을 순서대로 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "재산 칸 채우기",
+    "ask": "집이 있으면 안 될까?",
+    "items": [
+     "집 시가표준액",
+     "기본재산액",
+     "예금 잔액",
+     "남은 빚"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실 탁자에서 계산기를 누르는 부부",
+   "prompt": "Camera and composition: medium shot at a low table. A Korean couple in their 60s sitting on floor cushions with a large-button calculator showing a blank display. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a low table",
+   "bg": "a warm living room",
+   "anchor": "large-button calculator"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "주민센터 창구에서 신청서를 받는 70대 부부",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean couple in their 70s in padded vests receiving a blank form on a clipboard from a community center clerk. Background: a bright community center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a bright community center",
+   "anchor": "clipboard"
+  }
+ ]
+}

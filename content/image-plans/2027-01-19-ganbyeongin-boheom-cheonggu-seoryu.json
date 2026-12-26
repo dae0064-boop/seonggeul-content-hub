@@ -1,0 +1,102 @@
+{
+ "slug": "2027-01-19-ganbyeongin-boheom-cheonggu-seoryu",
+ "title": "간병인보험 청구서류, 퇴원 전에 모아 둘 종이 5가지 (기한 3년)",
+ "source": "2027-01-19 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 서류를 함께 보는 40대 자매 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. Two Korean sisters in their 40s sitting on a rug and sorting blank papers into a clear zip folder. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "40대 자매",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "간병인보험 청구서류\n영수증이면 될까?"
+   },
+   "anchor": "clear zip folder"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "간병 서류에서 기억할 숫자를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "서류 기억법",
+    "items": [
+     [
+      "5가지",
+      "모아 둘 것",
+      "한 봉투에"
+     ],
+     [
+      "3년",
+      "청구 기간",
+      "퇴원 뒤에도"
+     ],
+     [
+      "한두 줄",
+      "간병일지",
+      "날짜와 시간"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병실 탁자에서 봉투에 종이를 담는 50대 여성",
+   "prompt": "Camera and composition: close shot at a bedside table. A Korean woman in her 50s putting blank slips into a large yellow envelope on a bedside table. Background: a hospital room with curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a bedside table",
+   "bg": "a hospital room with curtains",
+   "anchor": "large yellow envelope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "간병 업체 창구에서 종이를 확인하는 40대 남성",
+   "prompt": "Camera and composition: side view at an office counter. A Korean man in his 40s checking a blank sheet with a clerk next to a small desk bell. Background: a small tidy service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at an office counter",
+   "bg": "a small tidy service office",
+   "anchor": "small desk bell"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "우리 집 서류를 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "간병 서류 점검",
+    "items": [
+     "간병인 사용 영수증",
+     "간병인 사용계약서",
+     "날짜별 간병일지",
+     "계좌이체 내역"
+    ],
+    "result": "내 보험사 안내가 기준"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병동 창가에서 간호사와 이야기하는 70대 여성",
+   "prompt": "Camera and composition: medium shot by a window. A Korean woman in her 70s in a wheelchair talking with a smiling nurse in a mint uniform. Background: a hospital ward with daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a hospital ward with daylight",
+   "anchor": "wheelchair"
+  }
+ ]
+}

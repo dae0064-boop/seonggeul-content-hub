@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-20-boheomgeum-cheonggu-seoryu",
+ "title": "보험금 청구서류, 10만 원이 넘으면 무엇을 더 떼야 하나요 (3만·10만 원)",
+ "source": "2027-01-20 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "빈 서류와 집게가 놓인 창가 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a wooden desk by a window. A neat stack of blank papers held by a large red binder clip. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "보험금 청구서류\n뭐부터 뗄까?"
+   },
+   "anchor": "large red binder clip"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "병원 원무과 창구에 선 40대 남성",
+   "prompt": "Camera and composition: medium shot at a hospital counter. A Korean man in his 40s in a beige coat talking with a clerk across a counter with a small plant pot. Background: a hospital administration desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a hospital counter",
+   "bg": "a hospital administration desk",
+   "anchor": "small plant pot"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병실에서 짐을 싸는 60대 여성과 아들",
+   "prompt": "Camera and composition: wide shot in a hospital room. A Korean woman in her 60s sitting on a hospital bed while her son in his 30s packs a brown travel bag. Background: a tidy hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a hospital room",
+   "bg": "a tidy hospital room",
+   "anchor": "brown travel bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "실비와 다른 보험금의 서류 차이를 적은 요점 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "진단서",
+    "title": "영수증과\n이름 확인",
+    "ask": "다 떼야 하나요?"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거실에서 어머니 서류를 챙기는 40대 딸",
+   "prompt": "Camera and composition: high angle over a low table. A Korean daughter in her 40s sorting blank papers beside her mother in her 70s with a teapot on the table. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a low table",
+   "bg": "a warm living room",
+   "anchor": "teapot"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "책상에서 휴대폰으로 종이를 찍는 손",
+   "prompt": "Camera and composition: close view of hands over a desk. Hands holding a smartphone above a blank sheet of paper next to a purple pen. Background: a bright desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close view of hands over a desk",
+   "bg": "a bright desk",
+   "anchor": "purple pen"
+  }
+ ]
+}
