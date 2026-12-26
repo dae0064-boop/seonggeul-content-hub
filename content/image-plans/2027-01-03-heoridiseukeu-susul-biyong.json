@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-03-heoridiseukeu-susul-biyong",
+ "title": "허리디스크수술비용, 내시경과 일반 수술은 얼마나 차이 날까",
+ "source": "2027-01-03 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병원에서 허리 보호대를 들고 생각하는 60대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bright hospital reception desk area (no patients in pain). A Korean man in his 60s holding a folded back support belt against his chest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "60대 남성",
+   "thumb_place": "병원 접수",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "허리디스크수술\n뭐가 더 들까?"
+   },
+   "anchor": "back support belt"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "허리디스크수술비용을 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "일반 척추수술",
+    "title": "내시경은\n정말 쌀까",
+    "ask": "견적서 어디를 봐?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "허리 모형으로 수술 방법을 설명하는 의사",
+   "prompt": "Camera and composition: medium shot over a doctor desk. A Korean surgeon pointing at a plastic lumbar spine model while a Korean couple in their 60s listens. Background: a spine clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a doctor desk",
+   "bg": "a spine clinic consultation room",
+   "anchor": "plastic lumbar spine model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병실 침대와 보호자 의자가 놓인 창가",
+   "prompt": "Camera and composition: wide shot of a hospital room. An empty clean hospital bed beside a folding caregiver chair near a window. Background: a two-bed hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a hospital room",
+   "bg": "a two-bed hospital room",
+   "anchor": "caregiver chair"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "복도에서 천천히 걷는 연습을 하는 50대 여성",
+   "prompt": "Camera and composition: medium wide shot in a hospital corridor. A Korean woman in her 50s walking slowly along a corridor handrail with a physical therapist beside her. Background: a bright hospital corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium wide shot in a hospital corridor",
+   "bg": "a bright hospital corridor",
+   "anchor": "corridor handrail"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "퇴원하며 여행 가방을 끄는 가족",
+   "prompt": "Camera and composition: wide shot at a hospital entrance. A Korean son in his 30s pulling a small suitcase while walking beside his father in his 60s. Background: a hospital entrance in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot at a hospital entrance",
+   "bg": "a hospital entrance in the morning",
+   "anchor": "small suitcase"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-03-j45-jilbyeongkodeu",
+ "title": "J45 질병코드, 천식성 기관지염도 같은 코드일까요 (J45.0·J45.9)",
+ "source": "2027-01-03 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나무 탁자 위 흡입기와 물컵 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a warm wooden bedside table seen from above. A plain unlabeled inhaler, a glass of water, a folded gray scarf and a blank prescription sheet neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "J45 질병코드\n기관지염일까?"
+   },
+   "anchor": "inhaler"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 숨소리를 듣는 의사",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor listening to the back of a Korean woman in her 40s with a stethoscope. Background: a respiratory clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a respiratory clinic room",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "폐기능검사 기계에 숨을 부는 50대 남성",
+   "prompt": "Camera and composition: side view in an examination room. A Korean man in his 50s blowing into the mouthpiece of a spirometry machine. Background: a lung function test room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an examination room",
+   "bg": "a lung function test room",
+   "anchor": "spirometry machine"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국에서 흡입기 쓰는 법을 듣는 60대 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean pharmacist showing a plain inhaler to a Korean woman in her 60s. Background: a bright pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a bright pharmacy",
+   "anchor": "plain inhaler"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "천식 코드 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "J45 O X",
+    "where": "처방전을 볼 때",
+    "items": [
+     "천식성 기관지염도 J45",
+     "급성 기관지염도 J45",
+     "안 아픈 날도 조절제"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "창가에서 스카프를 두르고 숨을 고르는 40대 남성",
+   "prompt": "Camera and composition: eye-level shot by a window. A Korean man in his 40s sitting upright by a window with a knitted scarf around his neck, breathing calmly. Background: a winter morning living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot by a window",
+   "bg": "a winter morning living room",
+   "anchor": "knitted scarf"
+  }
+ ]
+}

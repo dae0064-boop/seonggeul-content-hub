@@ -1,0 +1,86 @@
+{
+ "slug": "2027-01-03-geongang-geomjin-silbi-cheonggu",
+ "title": "건강검진 실비청구, 재검 비용은 어디까지 될까요 (3월 31일 전 확인)",
+ "source": "2027-01-03 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 빈 결과지와 청진기 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean white desk seen from above. A blank health checkup result folder, a stethoscope, a small glass of water and a pen neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "건강검진 실비\n재검도 될까?"
+   },
+   "anchor": "blank health checkup result folder"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "결과지를 들고 진료실에 들어온 40대 남성",
+   "prompt": "Camera and composition: medium shot in a doctor office. A Korean man in his 40s handing a blank result folder to a Korean doctor. Background: a small neighborhood clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a doctor office",
+   "bg": "a small neighborhood clinic",
+   "anchor": "blank result folder"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내시경실에서 검사를 준비하는 간호사",
+   "prompt": "Camera and composition: side view in an endoscopy room. A Korean nurse preparing an endoscope on a clean stainless tray. Background: an endoscopy room with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an endoscopy room",
+   "bg": "an endoscopy room with soft light",
+   "anchor": "endoscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "재검 실비 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "재검 청구 순서",
+    "sub": "예약하는 날부터 네 걸음",
+    "memo": "2번을 많이 건너뛰어요",
+    "hl": 2,
+    "items": [
+     "이상 소견 문장 찾기",
+     "결과지 보여 주기",
+     "세부내역서 같이 받기",
+     "청구서 내기"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납 창구 앞에서 종이를 살펴보는 50대 여성",
+   "prompt": "Camera and composition: medium shot near a hospital payment counter. A Korean woman in her 50s looking closely at a long blank receipt. Background: a bright hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot near a hospital payment counter",
+   "bg": "a bright hospital lobby",
+   "anchor": "long blank receipt"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "혈압을 다시 재는 60대 남성",
+   "prompt": "Camera and composition: close-up at a clinic table. A Korean man in his 60s sitting relaxed with a blood pressure cuff on his arm while a nurse watches. Background: a small clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up at a clinic table",
+   "bg": "a small clinic room",
+   "anchor": "blood pressure cuff"
+  }
+ ]
+}
