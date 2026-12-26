@@ -295,7 +295,7 @@ const RESERVE_DATE = ['input[class*="input_date"]', '[class*="date_area"] input'
 const PUBLISH_CONFIRM = ['button[class*="confirm_btn"]'];
 
 const TOPIC_HOLD_MIN = 150;  // 발행까지 이보다 많이 남았으면 주제가 확인될 때까지 예약을 미룬다 (다시 할 기회가 있다)
-const RESERVE_MAX_DAYS = 7;  // 오늘부터 이 날수 안쪽 날짜만 예약한다
+const RESERVE_MAX_DAYS = 40;  // 오늘부터 이 날수 안쪽 날짜만 예약한다. 네이버 달력은 1년 뒤까지 열려 있다(2026-12-26 화면 확인). 2026-12-26 사용자 "1월 31일까지 예약"으로 7 → 40
 const DATEPICKER_DAY = [
   '.ui-datepicker-calendar td:not(.ui-datepicker-other-month):not(.ui-state-disabled) a',
   '.ui-datepicker-calendar td:not(.ui-datepicker-other-month):not(.ui-state-disabled) button',
@@ -350,7 +350,9 @@ async function pickReserveDate(page, editor, at) {
     await r.loc.click();
   } catch { return { ok: false, why: '날짜 칸을 찾지 못함' }; }
   await sleep(800);
-  if (mo !== new Date().getMonth() + 1) {
+  const nowD = new Date();
+  const hops = (Number(at.ymd.slice(0, 4)) - nowD.getFullYear()) * 12 + mo - (nowD.getMonth() + 1);
+  for (let h = 0; h < hops; h++) {
     try { await findAnywhere(page, editor, DATEPICKER_NEXT, { timeout: 2500 }).then((r) => r.loc.click()); await sleep(600); }
     catch { return { ok: false, why: "달력의 '다음 달' 버튼을 찾지 못함" }; }
   }
@@ -1826,7 +1828,7 @@ async function main() {
   if (args.reserve && !args.at) throw new Error('--reserve 에는 예약 시각이 필요합니다 (--at 또는 원고의 publish_at).');
   const at = args.at ? parseAt(args.at) : null;
   if (args.reserve) {
-    // 자동 예약은 오늘~7일 안쪽 날짜, 20분 뒤 이후, 10분 단위만 한다. 오늘이 아니면 달력에서 날짜를 고르고
+    // 자동 예약은 오늘~RESERVE_MAX_DAYS일 안쪽 날짜, 20분 뒤 이후, 10분 단위만 한다. 오늘이 아니면 달력에서 날짜를 고르고
     // (2026-10-03 사용자 요청 — 전날 밤에 다음 날 글을 예약), 고른 날짜를 다시 읽어 맞지 않으면 누르지 않는다.
     // 조건이 안 맞으면 멈추지 않고 임시저장으로 바꿔 글은 남긴다 (PC 가 늦게 켜진 날 등).
     const today = ymdOf(new Date());

@@ -144,6 +144,9 @@ Say "원고 $($posts.Count)편: $(( $posts | ForEach-Object { $_.BaseName.Substr
 # 1) 이미지
 # 사진 찾기 키(픽사베이·오픈버스 등)를 사용자 환경 변수에서 다시 읽는다 — 방금 넣은 키도 이번 실행에 쓰게 (2026-11-03)
 foreach ($n in 'PIXABAY_API_KEY', 'FLICKR_API_KEY', 'PEXELS_API_KEY', 'OPENVERSE_CLIENT_ID', 'OPENVERSE_CLIENT_SECRET') { $v = [Environment]::GetEnvironmentVariable($n, 'User'); if ($v) { Set-Item "env:$n" $v } }
+# 2026-12-26 사용자: 네이버 12/31 글까지는 API 그림, 1/1 글부터는 이 PC 그림(비용 0). 네이버 그림 단계에서만 잠깐 바꾸고 되돌린다
+$engineWas = $env:IMAGE_ENGINE
+if ($Date -ge '2026-12-28' -and $Date -le '2026-12-31') { $env:IMAGE_ENGINE = 'openai' }
 if (-not $SkipImages) {
   foreach ($p in $posts) {
     $plan = "content\image-plans\$($p.BaseName).json"
@@ -153,6 +156,8 @@ if (-not $SkipImages) {
     if ($code -ne 0) { Say "  이미지 일부 실패 — 이 글은 빈 자리를 표시 줄로 남깁니다" 'Yellow' }
   }
 }
+
+$env:IMAGE_ENGINE = $engineWas
 
 if ($ImagesOnly) { Say "`n이미지만 만들었어요. 네이버는 건드리지 않았어요." 'Green'; Share; exit 0 }
 
