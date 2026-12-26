@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-28-heohyeolseong-simjang-jindanbi",
+ "title": "허혈성심장질환진단비, 심장 CT에서 좁다고만 해도 나올까요 (I20~I25)",
+ "source": "2027-01-28 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "심장 혈관 모형과 빈 서류철이 놓인 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a wooden desk by a window. A heart model showing red vessels standing beside a closed gray document binder. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "허혈성심장질환\n좁다면 나올까?"
+   },
+   "anchor": "heart model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "심장내과에서 설명을 듣는 60대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor explaining to a Korean man in his 60s in a brown corduroy jacket. Background: a bright cardiology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a bright cardiology consultation room",
+   "anchor": "brown corduroy jacket"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진단서와 진단 확정 문장을 적은 요점 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "진단 확정",
+    "title": "사진보다\n진단서",
+    "ask": "좁다면 다 되나요?"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "CT 검사대에 누운 60대 남성과 의료진",
+   "prompt": "Camera and composition: wide shot in a CT room. A Korean technician helping a Korean man in his 60s lie down on a CT scanner table. Background: a clean CT room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a CT room",
+   "bg": "a clean CT room",
+   "anchor": "CT scanner table"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "식탁에서 증권을 펼쳐 보는 60대 부부",
+   "prompt": "Camera and composition: high angle over a dining table. A Korean couple in their 60s reading a thick blank booklet with a magnifying glass. Background: a home dining table in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a dining table",
+   "bg": "a home dining table in daylight",
+   "anchor": "magnifying glass"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "강변을 천천히 걷는 아버지와 딸",
+   "prompt": "Camera and composition: wide shot on a riverside path. A Korean man in his 60s and his daughter in her 30s walking slowly, the daughter wearing a coral scarf. Background: a winter riverside path. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a riverside path",
+   "bg": "a winter riverside path",
+   "anchor": "coral scarf"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-28-mujioebanjeung-susul-biyong",
+ "title": "무지외반증수술비용, 건강보험 수술료와 실제 병원비의 차이는 어디서",
+ "source": "2027-01-28 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 현관에서 신발을 보며 웃는 엄마와 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an apartment front door entrance. A Korean mother in her 50s and her daughter in her 20s smiling with relief, the daughter holding wide beige walking shoes. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "50대 엄마와 20대 딸",
+   "thumb_place": "현관",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "무지외반증\n수술비 얼마일까?"
+   },
+   "anchor": "wide beige walking shoes"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "소파에서 엄마 발을 살펴보는 딸",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean daughter in her 20s looking at the socked feet of her mother in her 50s resting on a mint cushion. Background: a cozy living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a cozy living room in the evening",
+   "anchor": "mint cushion"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "정형외과에서 발 모형을 보는 모녀",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor holding a foot bone model for a mother in her 50s and a daughter in her 20s. Background: a bright orthopedic clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a bright orthopedic clinic",
+   "anchor": "foot bone model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "무지외반증 상식을 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "무지외반증 O X",
+    "where": "신발장 앞에서",
+    "items": [
+     "깔창이 뼈를 되돌려요",
+     "보조기 값은 빠져요",
+     "핀은 나중에 빼기도 해요"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병실에서 치료용 신발을 신어 보는 엄마",
+   "prompt": "Camera and composition: medium shot in a hospital room. A Korean woman in her 50s sitting on a hospital bed trying on a black open-toe surgical shoe with help from a nurse. Background: a clean hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital room",
+   "bg": "a clean hospital room",
+   "anchor": "open-toe surgical shoe"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "현관에서 신발을 고르는 엄마와 딸",
+   "prompt": "Camera and composition: wide shot at a home entrance. A Korean mother in her 50s and her daughter in her 20s comparing shoes in front of an open white shoe cabinet. Background: a warm home entrance. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot at a home entrance",
+   "bg": "a warm home entrance",
+   "anchor": "white shoe cabinet"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-28-s13-jilbyeongkodeu",
+ "title": "S13 질병코드, 목이 뻣뻣한데 왜 염좌라고 적힐까요 (S13.4·M54.2)",
+ "source": "2027-01-28 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "목뼈 모형과 목 보조기가 놓인 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a tidy orthopedic clinic desk. A small neck spine model on a stand beside a folded soft foam neck brace. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "S13 질병코드\n목도 염좌일까?"
+   },
+   "anchor": "neck spine model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "아침 침대에 앉아 목 옆을 잡은 40대 남성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean man in his 40s in striped pajamas sitting on a bed and holding the side of his stiff neck. Background: a bright bedroom in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a bright bedroom in the morning",
+   "anchor": "striped pajamas"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "목 염좌에서 볼 숫자를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "목 염좌 숫자",
+    "items": [
+     [
+      "3~4주",
+      "대개",
+      "없어져요"
+     ],
+     [
+      "S13.4",
+      "목뼈의",
+      "염좌와 긴장"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "사무실에서 목을 천천히 돌려 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot at an office desk. A Korean woman in her 40s stretching her neck gently beside a desk fern. Background: a quiet office with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an office desk",
+   "bg": "a quiet office with soft light",
+   "anchor": "desk fern"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "정형외과 접수대에서 묻는 40대 남성",
+   "prompt": "Camera and composition: medium shot at a clinic reception. A Korean man in his 40s in a navy padded vest talking with a clerk across a reception counter. Background: a bright orthopedic clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic reception",
+   "bg": "a bright orthopedic clinic reception",
+   "anchor": "navy padded vest"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "진료실에서 팔 힘을 확인하는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean doctor holding both hands of a Korean man in his 40s to check his grip strength next to an exam bed. Background: a calm consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a calm consultation room",
+   "anchor": "exam bed"
+  }
+ ]
+}

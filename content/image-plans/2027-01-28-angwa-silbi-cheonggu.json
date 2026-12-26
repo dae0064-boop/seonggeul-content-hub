@@ -1,0 +1,83 @@
+{
+ "slug": "2027-01-28-angwa-silbi-cheonggu",
+ "title": "안과 실비청구, 눈물약만 받아 온 날도 서류를 낼까요 (4세대 공제 1만 원)",
+ "source": "2027-01-28 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "안약과 안경 옆에서 빈 종이를 가리키는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean white clinic counter. Hands of a Korean woman in her 30s pointing at a blank receipt next to a small unlabeled eye drop bottle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "teal",
+   "thumb_person": "30대 여성의 손",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "안과 실비청구\n눈물약도 될까?"
+   },
+   "anchor": "unlabeled eye drop bottle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사무실에서 눈을 비비는 30대 여성",
+   "prompt": "Camera and composition: medium shot at an office desk. A Korean woman in her 30s taking off her glasses and rubbing one eye next to a small humidifier. Background: a dry winter office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an office desk",
+   "bg": "a dry winter office",
+   "anchor": "small humidifier"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "안과 기계에 턱을 대고 앉은 30대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 30s resting her chin on a slit lamp while a doctor looks through it. Background: a dim eye clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "a dim eye clinic room",
+   "anchor": "slit lamp"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "안경점 앞에서 안경을 써 보는 아이와 아빠",
+   "prompt": "Camera and composition: medium shot in an optical shop. A Korean father in his 40s helping his 9-year-old son try on round green glasses. Background: a bright optical shop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an optical shop",
+   "bg": "a bright optical shop",
+   "anchor": "round green glasses"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "안과 영수증을 짝짓는 셀프 체크 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "안과 봉투 체크",
+    "items": [
+     "진료비 영수증",
+     "약국 영수증",
+     "질병코드"
+    ],
+    "result": "같은 날끼리 묶어요"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 책상에서 인공눈물을 넣는 40대 남성",
+   "prompt": "Camera and composition: medium shot by a desk lamp. A Korean man in his 40s tilting his head back and using eye drops beside a brass desk lamp. Background: a warm study room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a desk lamp",
+   "bg": "a warm study room at night",
+   "anchor": "brass desk lamp"
+  }
+ ]
+}
