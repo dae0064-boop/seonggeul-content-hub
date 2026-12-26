@@ -1,0 +1,97 @@
+{
+ "slug": "2027-01-27-hyumyeon-boheomgeum",
+ "title": "휴면보험금, 3년 지나 잠든 돈이 가 있는 곳 2군데 (6,237억 원)",
+ "source": "2027-01-27 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 상자를 함께 보는 아버지와 아들 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean father in his 70s and his son in his 40s opening an old tin box full of blank papers. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "70대 아버지와 40대 아들",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "휴면보험금\n우리 집도 있을까?"
+   },
+   "anchor": "old tin box"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "잠든 보험금에서 기억할 숫자 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "잠든 돈 숫자",
+    "items": [
+     [
+      "3년",
+      "안 찾으면",
+      "휴면이 돼요"
+     ],
+     [
+      "1397",
+      "전화 번호",
+      "서민금융진흥원"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "노트북으로 보험을 찾는 40대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a desk. A Korean woman in her 40s in a pink cardigan looking at a laptop with a blank screen. Background: a small home office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a desk",
+   "bg": "a small home office",
+   "anchor": "pink cardigan"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "상담 창구에 앉은 70대 여성",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean woman in her 70s in a quilted vest talking with a kind clerk at a service desk. Background: a bright public service center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a bright public service center",
+   "anchor": "quilted vest"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "잠든 보험이 있을지 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "우리 집 점검",
+    "items": [
+     "내다 그만둔 보험",
+     "만기 안내 우편",
+     "이사 뒤 옛 주소",
+     "부모님이 든 보험"
+    ],
+    "result": "하나라도 있으면 조회"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "우편함 앞에서 편지를 보는 50대 남성",
+   "prompt": "Camera and composition: eye-level shot in an entrance hall. A Korean man in his 50s in a brown jacket taking a blank letter from a metal mailbox. Background: an apartment entrance hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in an entrance hall",
+   "bg": "an apartment entrance hall",
+   "anchor": "metal mailbox"
+  }
+ ]
+}

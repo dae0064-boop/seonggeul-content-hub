@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-27-g40-jilbyeongkodeu",
+ "title": "G40 질병코드, 경련을 한 번만 해도 뇌전증일까요 (G40.3·R56.8)",
+ "source": "2027-01-27 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 뇌 모형과 전극, 수첩 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a neurology clinic desk seen from above. A brain anatomy model, a few round electrodes with thin wires and a closed notebook arranged on a desk. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "G40 질병코드\n한 번인데도?"
+   },
+   "anchor": "brain anatomy model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "경련과 뇌전증을 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "뇌전증 O X",
+    "where": "진료 뒤에",
+    "items": [
+     "한 번이면 바로 G40",
+     "영상이 진단을 돕는다",
+     "약으로 조절되기도 한다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "교실에서 창밖을 멍하게 보는 아이",
+   "prompt": "Camera and composition: medium shot at a school desk. A Korean elementary school boy with a blue pencil case gazing blankly out of a classroom window. Background: a sunny classroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a school desk",
+   "bg": "a sunny classroom",
+   "anchor": "blue pencil case"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "뇌파검사 모자를 쓴 20대 남성",
+   "prompt": "Camera and composition: side view in a reclining chair. A Korean man in his 20s wearing a soft electrode cap while a technician adjusts a wire. Background: a quiet EEG room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a reclining chair",
+   "bg": "a quiet EEG room",
+   "anchor": "soft electrode cap"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약봉지를 받는 50대 어머니",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean woman in her 50s receiving a large plain paper pharmacy bag from a pharmacist. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "paper pharmacy bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 식탁에서 약을 챙기는 20대 여성",
+   "prompt": "Camera and composition: close shot at a breakfast table. A Korean woman in her 20s opening a weekly pill organizer beside a glass of water. Background: a bright kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a breakfast table",
+   "bg": "a bright kitchen",
+   "anchor": "weekly pill organizer"
+  }
+ ]
+}

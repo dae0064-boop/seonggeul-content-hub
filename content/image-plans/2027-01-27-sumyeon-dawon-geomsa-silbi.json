@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-27-sumyeon-dawon-geomsa-silbi",
+ "title": "수면다원검사 실비, 급여로 잔 날과 비급여로 잔 날의 차이 (20%·30%)",
+ "source": "2027-01-27 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "수면검사실에서 베개를 매만지는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a cozy sleep laboratory bedroom. Hands of a Korean woman in her 50s smoothing a white pillow beside a small bundle of thin colored wires. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "수면다원검사 실비\n급여가 될까?"
+   },
+   "anchor": "white pillow"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "급여로 잔 날과 비급여로 잔 날을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "같은 방 다른 값",
+    "ask": "왜 값이 다를까?",
+    "heads": [
+     "급여",
+     "비급여"
+    ],
+    "items": [
+     [
+      "20%만 내고",
+      "전부 내가"
+     ],
+     [
+      "병을 의심해",
+      "내가 궁금해"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 하품을 참는 40대 남성",
+   "prompt": "Camera and composition: medium shot over a desk. A sleepy Korean man in his 40s in a striped sweater covering a yawn in front of a doctor. Background: a sleep clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a sleep clinic consultation room",
+   "anchor": "striped sweater"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 서류를 살피는 50대 남성",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean man in his 50s with reading glasses looking at a blank sheet beside a sleeping cat. Background: a quiet living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a quiet living room",
+   "anchor": "sleeping cat"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "잠들기 전 센서를 붙이는 30대 남성",
+   "prompt": "Camera and composition: medium shot beside a bed. A Korean technician attaching small round sensors to the forehead of a Korean man in his 30s in pajamas. Background: a sleep laboratory room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a bed",
+   "bg": "a sleep laboratory room at night",
+   "anchor": "small round sensors"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "양압기 사용법을 배우는 60대 남성",
+   "prompt": "Camera and composition: side view at a desk. A Korean man in his 60s holding a soft breathing mask connected to a compact bedside machine while a nurse explains. Background: a bright education room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a desk",
+   "bg": "a bright education room",
+   "anchor": "soft breathing mask"
+  }
+ ]
+}

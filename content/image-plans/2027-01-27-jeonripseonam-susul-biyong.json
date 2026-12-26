@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-27-jeonripseonam-susul-biyong",
+ "title": "전립선암수술비용, 로봇수술과 복강경을 한 표에 놓고 비교하면",
+ "source": "2027-01-27 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 차 안에서 생각에 잠긴 60대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: inside a parked car, driver seat. A Korean man in his 60s with silver hair and a gray wool scarf sitting in a passenger seat. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "60대 남성",
+   "thumb_place": "차 안",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "전립선암수술비용\n로봇이면 얼마?"
+   },
+   "anchor": "gray wool scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "급여 수술과 로봇수술 값을 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "로봇수술",
+    "title": "값은 두 갈래\n칸이 달라요",
+    "ask": "왜 이렇게 벌어질까?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "원무과에서 예상 금액을 묻는 60대 아내",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean woman in her 60s in a burgundy coat talking to a hospital clerk who shows a blank sheet. Background: a hospital administration desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a hospital administration desk",
+   "anchor": "burgundy coat"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료실에서 의사 설명을 듣는 부부",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean couple in their 60s listening to a surgeon who points at a pelvic anatomy model. Background: a urology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a urology consultation room",
+   "anchor": "pelvic anatomy model"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴원 가방을 싸는 60대 부부",
+   "prompt": "Camera and composition: medium shot beside a bed. A Korean couple in their 60s folding clothes into a navy duffel bag on a hospital bed. Background: a hospital room in daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a bed",
+   "bg": "a hospital room in daylight",
+   "anchor": "navy duffel bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 가계부를 적는 50대 딸",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean woman in her 50s writing in a plain ledger notebook beside a teapot. Background: a warm dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a warm dining room",
+   "anchor": "teapot"
+  }
+ ]
+}

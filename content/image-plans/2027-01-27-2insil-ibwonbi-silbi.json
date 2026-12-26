@@ -1,0 +1,86 @@
+{
+ "slug": "2027-01-27-2insil-ibwonbi-silbi",
+ "title": "2인실 입원비 실비, 큰 병원일수록 내 몫이 왜 커질까요 (40%·50%)",
+ "source": "2027-01-27 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병실 탁자 위에 놓인 슬리퍼와 물컵, 수건 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a hospital bedside table seen from above. A pair of folded white towels, a steel tumbler and gray indoor slippers arranged neatly on a pale tray. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "2인실 입원비 실비\n얼마나 낼까?"
+   },
+   "anchor": "gray indoor slippers"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "2인실에서 짐을 푸는 60대 어머니와 딸",
+   "prompt": "Camera and composition: wide shot of a hospital room. A Korean woman in her 60s sitting on a hospital bed while her daughter puts a travel bag into a locker. Background: a hospital room with two beds and a curtain. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a hospital room",
+   "bg": "a hospital room with two beds and a curtain",
+   "anchor": "travel bag"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "큰 병원 앞에 서서 올려다보는 40대 남성",
+   "prompt": "Camera and composition: low-angle shot outdoors. A Korean man in his 40s with a gray backpack looking up at a tall hospital building. Background: a large hospital entrance in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low-angle shot outdoors",
+   "bg": "a large hospital entrance in winter",
+   "anchor": "gray backpack"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "침대 옆에서 계산기를 누르는 40대 딸",
+   "prompt": "Camera and composition: close shot at a bedside table. A Korean woman in her 40s pressing a calculator with a blank display beside a vase of white flowers. Background: a quiet hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a bedside table",
+   "bg": "a quiet hospital room",
+   "anchor": "vase of white flowers"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "퇴원하는 날 챙길 서류를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "퇴원 날 순서",
+    "sub": "입원료 줄부터 봐요",
+    "memo": "병실 옮긴 날도 적기",
+    "hl": 2,
+    "items": [
+     "입원료 줄 찾기",
+     "급여 칸인지 확인하기",
+     "세부내역서 함께 받기",
+     "입퇴원확인서에 병명 넣기"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병동 간호사와 이야기하는 50대 보호자",
+   "prompt": "Camera and composition: medium shot at a nurse station. A Korean man in his 50s holding a paper cup while talking with a nurse in a navy cardigan. Background: a hospital ward nurse station. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a nurse station",
+   "bg": "a hospital ward nurse station",
+   "anchor": "navy cardigan"
+  }
+ ]
+}

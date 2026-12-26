@@ -1,0 +1,102 @@
+{
+ "slug": "2027-01-27-oegugin-geongangboheom",
+ "title": "외국인건강보험, 한 달 15만 원대 고지서가 나오는 이유 3가지",
+ "source": "2027-01-27 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "주민센터에서 봉투를 든 60대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a community service center counter. A Korean woman in her 60s with a lilac scarf holding an opened white envelope near her chin. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "60대 여성",
+   "thumb_place": "주민센터",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "외국인건강보험\n왜 많이 나올까?"
+   },
+   "anchor": "opened white envelope"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "외국인 고지서에서 볼 숫자 세 가지 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "고지서 숫자",
+    "items": [
+     [
+      "6개월",
+      "거주 기간",
+      "다음 날부터"
+     ],
+     [
+      "25일",
+      "내는 날",
+      "매달 미리"
+     ],
+     [
+      "30일",
+      "해외 체류",
+      "이 안이면 유지"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "공항에서 며느리를 맞는 60대 부부",
+   "prompt": "Camera and composition: wide shot of an arrival hall. A Korean couple in their 60s welcoming a smiling Southeast Asian young woman with a yellow suitcase. Background: an airport arrival hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an arrival hall",
+   "bg": "an airport arrival hall",
+   "anchor": "yellow suitcase"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "도서관에서 공부하는 외국인 유학생",
+   "prompt": "Camera and composition: medium shot at a long desk. A foreign student in her 20s with curly hair wearing headphones and reading a thick book. Background: a bright university library. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a long desk",
+   "bg": "a bright university library",
+   "anchor": "headphones"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "세대 합가를 순서대로 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "한 장으로 묶기",
+    "ask": "부부인데 왜 두 장이지?",
+    "items": [
+     "체류자격 기호 보기",
+     "고지서 몇 장인지 세기",
+     "가족관계 서류와 번역본",
+     "공단 지사에 신청하기"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 달력을 보는 30대 다문화 부부",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean man in his 30s and his Southeast Asian wife looking at a blank desk calendar together. Background: a bright small kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a bright small kitchen",
+   "anchor": "blank desk calendar"
+  }
+ ]
+}

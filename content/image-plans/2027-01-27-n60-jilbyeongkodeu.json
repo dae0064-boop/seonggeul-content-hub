@@ -1,0 +1,83 @@
+{
+ "slug": "2027-01-27-n60-jilbyeongkodeu",
+ "title": "N60 질병코드, 유방 물혹이면 나중에 암으로 바뀌나요 (N60.0·D24)",
+ "source": "2027-01-27 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료대 위에 놓인 초음파 탐촉자와 수건 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean breast clinic examination counter. A white ultrasound probe resting on a folded mint towel next to a small gel bottle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "N60 질병코드\n암은 아닐까?"
+   },
+   "anchor": "folded mint towel"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 설명을 듣는 30대 여성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean female doctor smiling gently at a Korean woman in her 30s who holds a knit cap on her lap. Background: a calm clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a calm clinic room",
+   "anchor": "knit cap"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "모니터 앞에서 결과를 짚어 주는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean doctor pointing at a softly blurred gray monitor while a patient in a cardigan watches. Background: a dim reading room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a dim reading room",
+   "anchor": "gray monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "카페에서 이야기 나누는 40대 친구 둘",
+   "prompt": "Camera and composition: medium shot at a cafe table. Two Korean women in their 40s talking over warm tea in ceramic teacups. Background: a quiet neighborhood cafe. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a cafe table",
+   "bg": "a quiet neighborhood cafe",
+   "anchor": "ceramic teacups"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "대기실 의자에서 차례를 기다리는 50대 여성",
+   "prompt": "Camera and composition: eye-level shot along a row of seats. A Korean woman in her 50s in a green coat sitting with a small handbag on her knees. Background: a women clinic waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot along a row of seats",
+   "bg": "a women clinic waiting room",
+   "anchor": "small handbag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "유방 검사 뒤 서류를 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "검사 뒤 서류",
+    "items": [
+     "N60 적힌 종이",
+     "급여 칸 확인",
+     "물을 뺀 날",
+     "다음 검사 날짜"
+    ],
+    "result": "세부내역서까지 한 번에"
+   }
+  }
+ ]
+}

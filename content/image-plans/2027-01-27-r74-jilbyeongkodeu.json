@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-27-r74-jilbyeongkodeu",
+ "title": "R74 질병코드, 간수치만 높은 날과 지방간의 차이 (R74.0·K76.0)",
+ "source": "2027-01-27 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료 책상에서 간 모형을 받쳐 든 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright internal medicine clinic desk by a window. Hands of a Korean man in his 40s holding a small liver model above a blank result sheet. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "R74 질병코드\n지방간일까?"
+   },
+   "anchor": "small liver model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "간수치와 지방간 번호를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "R74와 K76",
+    "ask": "둘이 같은 말일까?",
+    "heads": [
+     "R74",
+     "K76"
+    ],
+    "items": [
+     [
+      "피 수치만",
+      "간의 변화까지"
+     ],
+     [
+      "원인 찾는 중",
+      "초음파로 확인"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "채혈실에서 팔을 내민 30대 남성",
+   "prompt": "Camera and composition: medium shot at a blood draw desk. A Korean man in his 30s in a checked shirt resting his arm on a blue cushion in front of a nurse. Background: a bright blood collection room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a blood draw desk",
+   "bg": "a bright blood collection room",
+   "anchor": "blue cushion"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "초음파실에서 배를 검사받는 50대 남성",
+   "prompt": "Camera and composition: side view beside an examination bed. A Korean doctor holding an ultrasound probe over the upper belly of a Korean man in his 50s lying down. Background: a dim ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view beside an examination bed",
+   "bg": "a dim ultrasound room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수납창구에서 영수증을 받는 40대 여성",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean woman in her 40s in a mustard coat receiving a blank receipt from a clinic clerk. Background: a small neighborhood clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a small neighborhood clinic",
+   "anchor": "mustard coat"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 서류를 살피는 50대 부부",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean couple in their 50s comparing two blank papers next to a bowl of tangerines. Background: a warm apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a warm apartment kitchen",
+   "anchor": "bowl of tangerines"
+  }
+ ]
+}
