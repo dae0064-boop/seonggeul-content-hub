@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-02-j20-jilbyeongkodeu",
+ "title": "J20 질병코드, J40 기관지염과 다른 점은 나이였어요 (15세 기준)",
+ "source": "2027-01-02 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "체온계와 배숙 그릇, 목도리가 놓인 나무 탁자 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden table seen from above. A digital thermometer with a blank display, a bowl of steamed pear and a folded wool scarf neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "J20 질병코드\n기관지염이라고?"
+   },
+   "anchor": "bowl of steamed pear"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "의원에서 청진을 받는 여덟 살 아이",
+   "prompt": "Camera and composition: medium close shot in a clinic. A Korean doctor listening to the chest of an eight-year-old Korean boy with a stethoscope. Background: a pediatric clinic with soft colors. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium close shot in a clinic",
+   "bg": "a pediatric clinic with soft colors",
+   "anchor": "stethoscope"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "나란히 기침하는 아빠와 아들",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean father in his 40s and his young son sitting under one checkered blanket coughing into their elbows. Background: an apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "an apartment living room",
+   "anchor": "checkered blanket"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "기관지 모형을 가리키며 설명하는 의사",
+   "prompt": "Camera and composition: close shot over a desk. A Korean doctor pointing at a lung and bronchial tree model on the desk. Background: a respiratory clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot over a desk",
+   "bg": "a respiratory clinic room",
+   "anchor": "bronchial tree model"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "밤에 침대 끝에 앉아 기침하는 40대 여성",
+   "prompt": "Camera and composition: side view in a bedroom. A Korean woman in her 40s sitting on the edge of a bed coughing beside a steaming humidifier. Background: a dim bedroom at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a bedroom",
+   "bg": "a dim bedroom at night",
+   "anchor": "steaming humidifier"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "기관지염 진료 날 확인할 것 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "기관지염 진료 날",
+    "ask": "약국 가기 전에 뭐 보지?",
+    "items": [
+     "질병코드가 찍혔는지",
+     "영수증이 같은 날짜인지",
+     "세부내역서도"
+    ]
+   }
+  }
+ ]
+}

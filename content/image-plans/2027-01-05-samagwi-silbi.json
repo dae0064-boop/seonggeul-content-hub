@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-05-samagwi-silbi",
+ "title": "사마귀 실비, 손발에 난 것과 얼굴에 난 것의 급여 차이 (2부위)",
+ "source": "2027-01-05 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "피부과 진료대에서 냉동치료 기구를 정돈하는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright dermatology treatment room. Hands of a Korean dermatologist placing a small cryotherapy spray canister on a clean tray beside cotton swabs. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "40대 의사",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "사마귀 실비\n손발만 될까?"
+   },
+   "anchor": "cryotherapy spray canister"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "손발과 다른 부위의 계산 차이를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "어디에 났는지",
+    "ask": "왜 하나만 급여지?",
+    "heads": [
+     "손과 발",
+     "얼굴이나 목"
+    ],
+    "items": [
+     [
+      "급여로 인정",
+      "원칙이 비급여"
+     ],
+     [
+      "2부위까지",
+      "병원이 정하니"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "손가락 냉동치료를 받는 초등학생과 아빠",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean dermatologist touching a cotton swab to the finger of a calm Korean elementary school boy, his father beside him. Background: a friendly dermatology clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a friendly dermatology clinic",
+   "anchor": "cotton swab"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "접수창구에서 영수증을 짚으며 묻는 40대 여성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean woman in her 40s pointing at a blank receipt while talking to a clinic receptionist. Background: a small clinic reception area. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a small clinic reception area",
+   "anchor": "clinic receptionist"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "돋보기로 발바닥을 살피는 60대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 60s sitting on a sofa checking the sole of his foot with a round magnifying glass. Background: a living room with morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a living room with morning light",
+   "anchor": "round magnifying glass"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "피부과 대기실에서 안내문을 읽는 모자",
+   "prompt": "Camera and composition: eye-level shot in a waiting room. A Korean mother in her 30s and her young son reading a blank clinic pamphlet together on a green sofa. Background: a dermatology waiting room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a waiting room",
+   "bg": "a dermatology waiting room",
+   "anchor": "blank clinic pamphlet"
+  }
+ ]
+}

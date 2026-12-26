@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-02-yosilgeum-susul-biyong",
+ "title": "요실금수술비용, 검사 한 장에서 급여와 비급여 차이가 나요",
+ "source": "2027-01-02 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실에서 손을 맞잡은 60대 엄마와 30대 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean mother in her 60s and her daughter in her 30s sitting close under a soft floor lamp holding hands. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "60대 엄마와 30대 딸",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "요실금수술비용\n고쳐도 될까?"
+   },
+   "anchor": "soft floor lamp"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 여의사와 이야기하는 60대 여성",
+   "prompt": "Camera and composition: medium shot across a desk. A Korean woman in her 60s talking calmly with a female Korean doctor beside a pelvic anatomy model. Background: a gynecology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a desk",
+   "bg": "a gynecology clinic room",
+   "anchor": "pelvic anatomy model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁에서 배뇨일기를 적는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot. A Korean woman in her 50s writing in a small blank diary beside a water glass. Background: a kitchen table in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot",
+   "bg": "a kitchen table in the morning",
+   "anchor": "small blank diary"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병원 원무과에서 설명을 듣는 모녀",
+   "prompt": "Camera and composition: side view at a hospital desk. A Korean mother and daughter listening to a hospital clerk who holds a blank clipboard. Background: a bright hospital administration desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a hospital desk",
+   "bg": "a bright hospital administration desk",
+   "anchor": "blank clipboard"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "요실금 수술 전에 풀어 보는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "수술 전 O X",
+    "where": "병원 가기 전",
+    "items": [
+     "검사 없이도 급여다",
+     "복압성은 웃을 때 샌다",
+     "지금 실손에서 된다"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "매트 위에서 골반 운동을 하는 50대 여성",
+   "prompt": "Camera and composition: side view on the floor. A Korean woman in her 50s lying on a yoga mat doing a gentle bridge exercise. Background: a sunlit living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view on the floor",
+   "bg": "a sunlit living room",
+   "anchor": "yoga mat"
+  }
+ ]
+}

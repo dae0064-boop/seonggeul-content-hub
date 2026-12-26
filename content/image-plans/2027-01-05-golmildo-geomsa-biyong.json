@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-05-golmildo-geomsa-biyong",
+ "title": "골밀도검사비용, 몇 살부터 건강보험으로 싸게 받을 수 있나요",
+ "source": "2027-01-05 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실 창가에서 건강 안내문을 함께 보는 엄마와 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean mother in her 60s and her daughter in her 30s smiling over a blank folded health leaflet. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: bright happy smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "cobalt",
+   "thumb_person": "60대 엄마와 30대 딸",
+   "thumb_place": "거실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "반가움",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "jua",
+    "title": "골밀도검사비용\n몇 살부터 될까?"
+   },
+   "anchor": "folded health leaflet"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "검사대에 누워 골밀도 검사를 받는 60대 여성",
+   "prompt": "Camera and composition: wide shot of an examination room. A Korean woman in her 60s lying comfortably on a bone density scanner table while a radiographer stands beside her. Background: a bright clean imaging room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an examination room",
+   "bg": "a bright clean imaging room",
+   "anchor": "bone density scanner table"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "골밀도 검사 상식을 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "뼈 검사 O X",
+    "where": "예약 전 확인",
+    "items": [
+     "여성은 65세부터 적용",
+     "국가검진은 남녀 모두",
+     "정상이면 2년 뒤에"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "검진센터 안내대에서 설명을 듣는 50대 부부",
+   "prompt": "Camera and composition: medium shot at an information desk. A Korean couple in their 50s listening to a staff member at a checkup center information desk. Background: a modern health checkup center. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an information desk",
+   "bg": "a modern health checkup center",
+   "anchor": "checkup center information desk"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "책상 위 척추 모형과 빈 결과지",
+   "prompt": "Camera and composition: close-up still shot. A plastic lumbar spine model standing next to a blank result sheet and a pair of glasses. Background: a tidy clinic desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up still shot",
+   "bg": "a tidy clinic desk by a window",
+   "anchor": "plastic lumbar spine model"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "우유와 두부를 놓고 이야기하는 70대 부부",
+   "prompt": "Camera and composition: eye-level shot at a kitchen table. A Korean couple in their 70s chatting over a glass of milk and a plate of tofu. Background: a sunny apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a kitchen table",
+   "bg": "a sunny apartment kitchen",
+   "anchor": "plate of tofu"
+  }
+ ]
+}

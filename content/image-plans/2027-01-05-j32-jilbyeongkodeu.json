@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-05-j32-jilbyeongkodeu",
+ "title": "J32 질병코드, 축농증 실비 청구는 J01과 차이 날까 (J32.9·J01.9)",
+ "source": "2027-01-05 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과에서 받은 빈 처방전과 코 세척 용기를 정돈하는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright ear-nose-throat clinic counter. Hands of a Korean woman in her 30s placing a white nasal rinse bottle next to a blank prescription sheet on a counter. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "30대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "J32 질병코드\n축농증 맞을까?"
+   },
+   "anchor": "nasal rinse bottle"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "J01 과 J32 를 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "축농증 두 코드",
+    "ask": "급성이냐 만성이냐",
+    "heads": [
+     "J01",
+     "J32"
+    ],
+    "items": [
+     [
+      "급성 쪽",
+      "만성 쪽"
+     ],
+     [
+      "12주 안",
+      "12주 넘게"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "코 내시경 화면을 보며 설명을 듣는 30대 남성",
+   "prompt": "Camera and composition: medium shot over a clinic desk. A Korean man in his 30s listening to an ENT doctor beside a blank gray endoscope monitor. Background: a clean ear-nose-throat clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a clinic desk",
+   "bg": "a clean ear-nose-throat clinic room",
+   "anchor": "endoscope monitor"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 의자에서 처방전을 보는 40대 여성",
+   "prompt": "Camera and composition: side view on a waiting bench. A Korean woman in her 40s with a tissue in one hand reading a blank prescription sheet on a pharmacy bench. Background: a small neighborhood pharmacy in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view on a waiting bench",
+   "bg": "a small neighborhood pharmacy in winter",
+   "anchor": "pharmacy bench"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 수납창구에서 영수증을 받는 50대 남성",
+   "prompt": "Camera and composition: medium shot at a payment window. A Korean man in his 50s receiving a long blank receipt from a clerk at a hospital payment window. Background: a bright hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a payment window",
+   "bg": "a bright hospital lobby",
+   "anchor": "hospital payment window"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "집에서 코 세척을 준비하는 30대 여성",
+   "prompt": "Camera and composition: eye-level shot at a bathroom sink. A Korean woman in her 30s filling a clear squeeze bottle with saline solution beside a sink. Background: a tidy home bathroom with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a bathroom sink",
+   "bg": "a tidy home bathroom with soft light",
+   "anchor": "clear squeeze bottle"
+  }
+ ]
+}

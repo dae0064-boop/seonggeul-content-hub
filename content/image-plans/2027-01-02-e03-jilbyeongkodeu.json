@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-02-e03-jilbyeongkodeu",
+ "title": "E03 질병코드, 매달 타는 갑상선 약값도 실비가 될까요 (E03.9·E89.0)",
+ "source": "2027-01-02 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "하얀 탁자 위에 놓인 갑상선 모형과 약통 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a plain white pharmacy side table. An anatomical thyroid gland model on a small stand next to a plain unlabeled pill bottle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "ptd",
+    "title": "E03 질병코드\n약값도 될까?"
+   },
+   "anchor": "thyroid gland model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "약국 의자에서 처방전을 들여다보는 40대 여성",
+   "prompt": "Camera and composition: medium shot from the side. A Korean woman in her 40s sitting on a pharmacy chair looking at a blank sheet of paper. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot from the side",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "pharmacy chair"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "갑상선 모형을 보며 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot across a desk. A Korean man in his 50s listening to a Korean doctor who points at a neck and thyroid model. Background: an endocrinology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot across a desk",
+   "bg": "an endocrinology clinic room",
+   "anchor": "neck and thyroid model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병원 접수대에서 이야기하는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a reception desk. A Korean woman in her 50s speaking with a clinic receptionist over a rounded white counter. Background: a small clinic lobby with plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a reception desk",
+   "bg": "a small clinic lobby with plants",
+   "anchor": "rounded white counter"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약을 시작한 뒤 검사 때를 숫자로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "갑상선 약 첫해",
+    "items": [
+     [
+      "6~8주",
+      "약 시작한 뒤",
+      "피검사로 확인"
+     ],
+     [
+      "1년",
+      "적어도 한 번",
+      "양이 맞는지"
+     ],
+     [
+      "95%",
+      "일차성 비율",
+      "갑상선 자체 까닭"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "아침 식탁에서 알약과 물컵을 든 40대 남성",
+   "prompt": "Camera and composition: close medium shot at a table. A Korean man in his 40s holding a small pill and a glass of water before breakfast. Background: a sunny apartment kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot at a table",
+   "bg": "a sunny apartment kitchen",
+   "anchor": "glass of water"
+  }
+ ]
+}
