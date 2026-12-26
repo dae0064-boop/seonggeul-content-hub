@@ -1,0 +1,128 @@
+{
+  "slug": "2026-12-27-love-is-coming-ep42",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 사랑이 온다 42회",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "사랑이 온다 42회 하석진 윤하빈",
+            "must": [
+              "사랑이 온다"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS 드라마",
+              "KBS"
+            ],
+            "prefer": [
+              "하석진"
+            ]
+          },
+          "owner": "KBS",
+          "program": "사랑이 온다"
+        }
+      },
+      "scene": "a cozy family dining table with warm lamp light in the evening",
+      "prompt": "Scene: a cozy family dining table with warm lamp light in the evening Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "사랑이 온다 42회 한결과 무진",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "사랑이 온다 42회 무진 아빠",
+            "must": [
+              "사랑이 온다"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS 드라마",
+              "KBS"
+            ],
+            "prefer": [
+              "윤하빈"
+            ]
+          },
+          "owner": "KBS",
+          "program": "사랑이 온다"
+        }
+      },
+      "scene": "a small neighborhood restaurant interior with empty wooden tables at dusk",
+      "prompt": "Scene: a small neighborhood restaurant interior with empty wooden tables at dusk Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 사랑이 온다 42회 줄거리",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "사랑이 온다 42회",
+        "items": [
+          "한결, 무진 아빠라 부름",
+          "친부 이현범에 육개장",
+          "규림·무진 결혼 결심",
+          "두 집 부모의 과거",
+          "석중에게 확인 전화"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "식탁 위 육개장 한 그릇과 수저",
+      "scene": "a steaming bowl of spicy beef soup and a spoon on a wooden table",
+      "prompt": "Scene: a steaming bowl of spicy beef soup and a spoon on a wooden table Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — 사랑이 온다 시청률",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사랑이 온다 시청률",
+        "items": [
+          "39회 18.1% 자체 최고",
+          "40회 16.2%",
+          "41회 17.1%",
+          "토·일 저녁 8시 KBS2"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "사랑이 온다 43회 예고",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "사랑이 온다 43회 예고",
+            "must": [
+              "사랑이 온다"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS 드라마",
+              "KBS"
+            ]
+          },
+          "owner": "KBS",
+          "program": "사랑이 온다"
+        }
+      },
+      "scene": "a quiet hallway with a telephone on a small table under dim warm light",
+      "prompt": "Scene: a quiet hallway with a telephone on a small table under dim warm light Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
