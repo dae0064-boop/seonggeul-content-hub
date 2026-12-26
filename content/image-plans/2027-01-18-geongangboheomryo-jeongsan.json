@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-18-geongangboheomryo-jeongsan",
+ "title": "건강보험료 정산, 4월 월급에서 왜 한꺼번에 빠져나갈까요",
+ "source": "2027-01-18 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 사무실에서 이야기하는 20대 직원과 50대 상사 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an office desk with a laptop. A Korean employee in his 20s and a Korean manager in her 50s talking beside a small desk plant. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "20대 직원과 50대 상사",
+   "thumb_place": "사무실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "건강보험료 정산\n왜 빠져나갈까?"
+   },
+   "anchor": "small desk plant"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "책상에서 계산기를 두드리는 급여 담당자",
+   "prompt": "Camera and composition: side view at an office desk. A Korean payroll clerk in her 30s using a large white calculator. Background: a tidy office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at an office desk",
+   "bg": "a tidy office",
+   "anchor": "large white calculator"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "회사 휴게실에서 이야기하는 동료 두 사람",
+   "prompt": "Camera and composition: medium shot in an office lounge. Two Korean coworkers in their 30s talking while holding paper coffee cups. Background: a bright office lounge. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an office lounge",
+   "bg": "a bright office lounge",
+   "anchor": "paper coffee cups"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "밤 식탁에서 숫자를 셈해 보는 직장인",
+   "prompt": "Camera and composition: over-the-shoulder shot at a table. A Korean office worker in his 20s writing on blank paper with a yellow pencil. Background: a small studio apartment at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a table",
+   "bg": "a small studio apartment at night",
+   "anchor": "yellow pencil"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "건강보험료 정산 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "정산 O X",
+    "where": "4월 월급날",
+    "items": [
+     "덜 냈으면 더 걷는다",
+     "카드 쓴 돈도 본다",
+     "12회 안에서 분할된다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "서류철 두 개를 나란히 놓은 책상",
+   "prompt": "Camera and composition: high angle view of a desk. Two plain folders, one red folder and one blue folder, lying side by side on a wooden desk. Background: an office desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle view of a desk",
+   "bg": "an office desk by a window",
+   "anchor": "one red folder"
+  }
+ ]
+}

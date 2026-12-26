@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-18-m72-jilbyeongkodeu",
+ "title": "M72 질병코드, 족저근막염 서류부터 청구까지 5단계 (M72.2)",
+ "source": "2027-01-18 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "공원에서 손을 흔드는 40대 여성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a park bench outdoors with trees. A Korean woman in her 40s waving hello in cushioned white sneakers. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "40대 여성",
+   "thumb_place": "공원",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "M72 질병코드\n첫발이 아파요?"
+   },
+   "anchor": "cushioned white sneakers"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "침대 옆에서 발바닥을 만지는 40대 여성",
+   "prompt": "Camera and composition: medium shot by a bed. A Korean woman in her 40s sitting on the edge of a bed rubbing her heel above a round floor rug. Background: a bedroom in morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a bed",
+   "bg": "a bedroom in morning light",
+   "anchor": "round floor rug"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "발뼈 모형을 짚으며 설명하는 의사",
+   "prompt": "Camera and composition: close side view at a clinic desk. A Korean orthopedic doctor pointing at the sole of a foot skeleton model. Background: an orthopedic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view at a clinic desk",
+   "bg": "an orthopedic consultation room",
+   "anchor": "foot skeleton model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "초음파로 발뒤꿈치를 살펴보는 진료실",
+   "prompt": "Camera and composition: high angle over an exam bed. A Korean doctor moving an ultrasound probe on the heel of a patient. Background: a small examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over an exam bed",
+   "bg": "a small examination room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수건으로 발가락을 당겨 늘이는 여성",
+   "prompt": "Camera and composition: side view on a floor mat. A Korean woman in her 40s sitting on a mat and pulling her toes with a folded orange towel. Background: a sunny living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view on a floor mat",
+   "bg": "a sunny living room",
+   "anchor": "folded orange towel"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "진료부터 청구까지 다섯 단계 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "청구까지 5단계",
+    "sub": "종이를 모으는 순서예요",
+    "memo": "달마다 모아도 괜찮아요",
+    "hl": 4,
+    "items": [
+     "질병코드 확인",
+     "급여·비급여 나누기",
+     "체외충격파 날짜 세기",
+     "세부내역서 받기",
+     "모아서 한 번에 청구"
+    ]
+   }
+  }
+ ]
+}

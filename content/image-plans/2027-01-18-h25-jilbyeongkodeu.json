@@ -1,0 +1,83 @@
+{
+ "slug": "2027-01-18-h25-jilbyeongkodeu",
+ "title": "H25 질병코드, 젊은 백내장 H26과 비교해 읽는 법 (H25.1·H26.4)",
+ "source": "2027-01-18 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "돋보기안경과 안약을 내려다본 탁자 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden table seen from above. A pair of round reading glasses, a plain eye drop bottle and a folded cloth arranged neatly. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "H25 질병코드\n나이 탓일까?"
+   },
+   "anchor": "round reading glasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "안과에서 눈 검사를 받는 60대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 60s resting her chin on a slit lamp while a Korean eye doctor examines her. Background: a dim eye examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "a dim eye examination room",
+   "anchor": "slit lamp"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "눈 모형을 들고 설명하는 안과 의사",
+   "prompt": "Camera and composition: medium shot at a clinic desk. A Korean eye doctor holding a large eyeball model while explaining. Background: an eye clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a clinic desk",
+   "bg": "an eye clinic consultation room",
+   "anchor": "large eyeball model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "뿌연 창밖을 바라보는 60대 여성",
+   "prompt": "Camera and composition: side view by a window. A Korean woman in her 60s looking through a foggy window with a green knitted cardigan on her shoulders. Background: a living room on a winter day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view by a window",
+   "bg": "a living room on a winter day",
+   "anchor": "green knitted cardigan"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "백내장 서류에서 볼 네 줄을 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "백내장 서류 네 줄",
+    "ask": "어디부터 봐요?",
+    "items": [
+     "H25 질병코드인지",
+     "오른쪽인지 왼쪽인지",
+     "급여인지 비급여인지",
+     "입원인지 통원인지"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "딸이 어머니 눈에 안약을 넣어 주는 모습",
+   "prompt": "Camera and composition: close side view on a sofa. A Korean daughter in her 30s putting eye drops for her mother in her 60s who leans on a striped cushion. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view on a sofa",
+   "bg": "a warm living room",
+   "anchor": "striped cushion"
+  }
+ ]
+}

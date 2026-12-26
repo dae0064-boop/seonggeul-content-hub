@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-18-g51-jilbyeongkodeu",
+ "title": "G51 질병코드, 입이 돌아가면 뇌졸중과 어떻게 가르나요 (G51.0·G51.3)",
+ "source": "2027-01-18 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "얼굴 근육 모형이 놓인 신경과 진료실 책상 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a neurology consultation desk by a window. A facial muscle anatomy model on a stand next to a small round hand mirror. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "G51 질병코드\n입이 돌아갔나?"
+   },
+   "anchor": "facial muscle anatomy model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "세면대 거울 앞에서 한쪽 뺨을 만지는 40대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a bathroom mirror. A Korean woman in her 40s touching one cheek with a worried look beside a green toothbrush cup. Background: a small home bathroom in morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a bathroom mirror",
+   "bg": "a small home bathroom in morning light",
+   "anchor": "green toothbrush cup"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "의사 앞에서 이마에 주름을 잡아 보는 여성",
+   "prompt": "Camera and composition: medium side view in a clinic. A Korean doctor holding a small penlight while a Korean woman in her 40s raises her eyebrows. Background: a neurology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium side view in a clinic",
+   "bg": "a neurology consultation room",
+   "anchor": "small penlight"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "G51 뒤에 붙는 숫자 세 가지를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "G51 뒤 숫자",
+    "items": [
+     [
+      "G51.0",
+      "벨마비",
+      "안 움직이면"
+     ],
+     [
+      "G51.3",
+      "반측 얼굴경련",
+      "저절로 떨리면"
+     ],
+     [
+      "G51.9",
+      "아직 종류를",
+      "못 정한 번호"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "귀 뒤를 짚으며 아파하는 여성",
+   "prompt": "Camera and composition: close side view on a sofa. A Korean woman in her 40s pressing behind her ear while leaning on a yellow cushion. Background: a quiet living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view on a sofa",
+   "bg": "a quiet living room",
+   "anchor": "yellow cushion"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "약국에서 약 설명을 듣는 여성",
+   "prompt": "Camera and composition: medium shot at a pharmacy counter. A Korean pharmacist handing a plain eye drop bottle to a Korean woman in her 40s. Background: a neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a pharmacy counter",
+   "bg": "a neighborhood pharmacy",
+   "anchor": "plain eye drop bottle"
+  }
+ ]
+}

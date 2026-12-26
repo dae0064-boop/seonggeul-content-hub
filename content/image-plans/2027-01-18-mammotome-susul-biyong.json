@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-18-mammotome-susul-biyong",
+ "title": "맘모톰수술비용, 전국 중간값 100만 원과 급여 수술의 차이",
+ "source": "2027-01-18 11:20 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 놀란 얼굴을 한 30대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean woman in her 30s with wide eyes holding a knitted blanket on a sofa. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: pleasantly surprised, eyebrows up, not scared. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "rose",
+   "thumb_person": "30대 여성",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "놀람",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "맘모톰수술비용\n왜 비쌀까?"
+   },
+   "anchor": "knitted blanket"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "유방외과에서 의사 설명을 듣는 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot in a clinic. A Korean female doctor explaining to a Korean woman in her 30s beside an ultrasound machine with a blank screen. Background: a calm breast clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot in a clinic",
+   "bg": "a calm breast clinic consultation room",
+   "anchor": "ultrasound machine"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "견적을 물어볼 순서를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "title": "견적 물어볼 순서",
+    "ask": "뭘 물어봐야 해요?",
+    "items": [
+     "떼는 혹이 몇 개인지",
+     "추가 절제는 얼마인지",
+     "조직검사가 들었는지",
+     "당일 퇴원인지"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "수술 장갑을 끼는 의료진의 손",
+   "prompt": "Camera and composition: close view of hands in a treatment room. Hands of a Korean surgeon putting on light blue surgical gloves. Background: a clean procedure room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close view of hands in a treatment room",
+   "bg": "a clean procedure room",
+   "anchor": "light blue surgical gloves"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "회복실 침대에 앉아 쉬는 여성",
+   "prompt": "Camera and composition: medium shot in a recovery room. A Korean woman in her 30s resting on a bed with a white pillow behind her back. Background: a quiet recovery room with curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a recovery room",
+   "bg": "a quiet recovery room with curtains",
+   "anchor": "white pillow"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 따뜻한 차를 마시며 메모하는 여성",
+   "prompt": "Camera and composition: high angle over a dining table. A Korean woman in her 30s writing in a small notebook beside a steaming ceramic mug. Background: a warm kitchen at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a dining table",
+   "bg": "a warm kitchen at night",
+   "anchor": "steaming ceramic mug"
+  }
+ ]
+}

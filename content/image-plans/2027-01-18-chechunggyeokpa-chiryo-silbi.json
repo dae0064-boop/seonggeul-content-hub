@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-18-chechunggyeokpa-chiryo-silbi",
+ "title": "체외충격파 치료 실비, 되는 부위 7곳과 오십견 비교 (연 12회)",
+ "source": "2027-01-18 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "물리치료실에서 팔짱을 끼고 선 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright physical therapy clinic with treatment beds. A Korean man in his 40s standing with arms crossed beside a large exercise ball. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "체외충격파 치료 실비\n오십견도 될까?"
+   },
+   "anchor": "large exercise ball"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "되는 병과 권하지 않는 병을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "같은 어깨라도",
+    "ask": "내 병은 어느 쪽?",
+    "heads": [
+     "되는 쪽",
+     "권하지 않아요"
+    ],
+    "items": [
+     [
+      "석회성건염",
+      "오십견"
+     ],
+     [
+      "족저근막염",
+      "무혈성 괴사"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "어깨에 체외충격파 치료를 받는 남성",
+   "prompt": "Camera and composition: close side view beside a treatment bed. A Korean therapist holding a handheld shockwave applicator against the shoulder of a seated Korean man in his 40s. Background: an orthopedic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close side view beside a treatment bed",
+   "bg": "an orthopedic treatment room",
+   "anchor": "handheld shockwave applicator"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "집에서 어깨를 돌려 보는 남성",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean man in his 40s stretching his shoulder with a blue elastic band. Background: a tidy living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a tidy living room in the afternoon",
+   "anchor": "blue elastic band"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 창구에서 서류를 받는 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a hospital counter. A Korean man in his 40s receiving a stack of blank papers from a clerk beside a white orchid pot. Background: a small orthopedic clinic reception. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a hospital counter",
+   "bg": "a small orthopedic clinic reception",
+   "anchor": "white orchid pot"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "벽을 짚고 발바닥을 늘이는 남성",
+   "prompt": "Camera and composition: full body side view by a wall. A Korean man in his 40s stretching his calf with both hands on a wall next to gray running shoes. Background: a home entrance hall. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "full body side view by a wall",
+   "bg": "a home entrance hall",
+   "anchor": "gray running shoes"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "2027-01-18-silson24-cheonggu-silpae",
+ "title": "실손24 청구실패, 알림을 받고 3일 안에 할 일 5가지 (72시간)",
+ "source": "2027-01-18 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 지하철에서 마음먹은 표정의 20대 남성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: inside a subway car with large windows. A Korean man in his 20s with a determined look wearing a dark green scarf. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "20대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "실손24 청구실패\n다시 내면 될까?"
+   },
+   "anchor": "dark green scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "침대에서 휴대폰을 보고 놀라 일어난 남성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean man in his 20s sitting up in bed looking at a phone with a blank screen beside a round alarm clock without numbers. Background: a small bedroom in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a small bedroom in the morning",
+   "anchor": "round alarm clock"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "3일 안에 할 일 다섯 가지를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "3일 안에 할 일",
+    "ask": "뭐부터 해요?",
+    "items": [
+     "알림 온 시각 적기",
+     "고객센터 전화 받기",
+     "고쳤으면 재전송하기",
+     "늦어지면 삭제하기",
+     "보험사에 직접 내기"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "불 꺼진 병원 앞을 지나는 남성",
+   "prompt": "Camera and composition: wide shot on a street at night. A Korean man in his 20s walking past a closed clinic with a dark glass door. Background: a quiet street at night with no signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a street at night",
+   "bg": "a quiet street at night with no signs",
+   "anchor": "dark glass door"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "달력을 넘기며 날짜를 짚어 보는 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a desk. A Korean man in his 20s touching a blank wall calendar. Background: a small study room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a desk",
+   "bg": "a small study room",
+   "anchor": "blank wall calendar"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "노트북 앞에서 다시 해 보는 남성",
+   "prompt": "Camera and composition: medium side view at a table. A Korean man in his 20s using a silver laptop with a blank screen. Background: a cafe table by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium side view at a table",
+   "bg": "a cafe table by a window",
+   "anchor": "silver laptop"
+  }
+ ]
+}

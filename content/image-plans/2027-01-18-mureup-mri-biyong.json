@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-18-mureup-mri-biyong",
+ "title": "무릎MRI비용, 다친 무릎과 닳은 무릎은 왜 차이가 날까",
+ "source": "2027-01-18 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 부엌에서 마주 보고 웃는 60대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a home kitchen counter. A Korean couple in their 60s smiling at each other over a black stew pot. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "60대 부부",
+   "thumb_place": "부엌",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "무릎MRI비용\n왜 다를까?"
+   },
+   "anchor": "stew pot"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "MRI 기계에 누운 환자의 무릎을 맞추는 직원",
+   "prompt": "Camera and composition: wide shot of an imaging room. A Korean radiographer adjusting a knee coil on a patient lying on an MRI table. Background: a bright MRI room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of an imaging room",
+   "bg": "a bright MRI room",
+   "anchor": "knee coil"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "계단에서 무릎을 짚고 쉬는 60대 여성",
+   "prompt": "Camera and composition: low angle on outdoor stairs. A Korean woman in her 60s holding her knee and leaning on a wooden handrail. Background: a park stairway at dusk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle on outdoor stairs",
+   "bg": "a park stairway at dusk",
+   "anchor": "wooden handrail"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 서류를 함께 보는 부부",
+   "prompt": "Camera and composition: high angle over a low table. A Korean couple in their 60s looking at blank papers next to a plate of roasted sweet potatoes. Background: a warm living room in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle over a low table",
+   "bg": "a warm living room in the evening",
+   "anchor": "plate of roasted sweet potatoes"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "무릎 MRI 찍기 전 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "무릎 MRI O X",
+    "where": "찍기 전에",
+    "items": [
+     "다친 인대는 급여 가능",
+     "닳은 무릎도 급여다",
+     "비급여도 실손을 본다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "손을 잡고 천천히 걷는 60대 부부",
+   "prompt": "Camera and composition: wide shot from behind on a path. A Korean couple in their 60s walking slowly hand in hand, the woman wearing a red wool hat. Background: a riverside walking path in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot from behind on a path",
+   "bg": "a riverside walking path in winter",
+   "anchor": "red wool hat"
+  }
+ ]
+}
