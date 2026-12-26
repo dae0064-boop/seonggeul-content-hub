@@ -153,6 +153,11 @@ export function checkDaily(file) {
     const stock = items.filter((it) => STOCK_SCENE.test(`${it['주제'] || ''}\n${it.body || ''}`));
     if (stock.length > 1) errors.push(`생활 장면 글이 ${stock.length}편(${stock.map((it) => `[${it.no}]`).join('')}) — 하루 1편까지 (daily.md 💬).`);
   }
+  // 2026-12-26 사용자 "사람들이 글 쓰는 방식을 보고 비슷하게, 너무 AI 같아 정감이 안 간다" — 읽는 사람에게 말을 거는 글이 하루 2편 이상 (daily.md 🗣)
+  if (day >= '2026-12-27' && items.length >= 4) {
+    const talk = items.filter((it) => /\?|알려\s?줘|말해\s?줘|해\s?봐/.test(it.body || '')).length;
+    if (talk < 2) errors.push(`말 거는 글(물어보기·알려줘)이 ${talk}편 — 하루 2편 이상 (daily.md 🗣).`);
+  }
   return { errors, notes, items };
 }
 
