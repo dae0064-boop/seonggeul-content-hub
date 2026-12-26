@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-09-j06-jilbyeongkodeu",
+ "title": "J06 질병코드, 감기 J00·독감 J11로 안 적힌 까닭은 뭘까 (J06.9)",
+ "source": "2027-01-09 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "이비인후과 책상 위 코와 목 단면 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean ENT clinic desk. An anatomical cross-section model of a nose and throat standing next to a box of tissues. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "J06 질병코드\n독감이랑 달라?"
+   },
+   "anchor": "cross-section model of a nose and throat"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "의원에서 목을 진찰받는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a small clinic. A Korean doctor using a small medical penlight to look at the throat of a Korean woman in her 30s. Background: a neighborhood clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a small clinic",
+   "bg": "a neighborhood clinic room",
+   "anchor": "small medical penlight"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "독감 검사 키트를 준비하는 간호사와 20대 남성",
+   "prompt": "Camera and composition: medium shot beside a clinic table. A Korean nurse preparing a thin nasal swab while a Korean man in his 20s wearing a mask waits. Background: a bright clinic test room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a clinic table",
+   "bg": "a bright clinic test room",
+   "anchor": "thin nasal swab"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "점심시간 카페에서 휴대폰을 보는 40대 여성 직장인",
+   "prompt": "Camera and composition: eye-level shot in a cafe. A Korean office worker woman in her 40s looking at her smartphone with a steaming mug on the table. Background: a small cafe at noon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a cafe",
+   "bg": "a small cafe at noon",
+   "anchor": "steaming mug"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "처방전에서 볼 곳을 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "처방전 볼 곳",
+    "items": [
+     "J06 질병코드인지",
+     "진료 날짜",
+     "환자 보관용인지"
+    ],
+    "result": "셋만 보면 웬만큼 풀려요"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "이불 속 아이의 이마를 짚는 30대 엄마",
+   "prompt": "Camera and composition: medium shot in a child bedroom. A Korean mother in her 30s touching the forehead of her young son who is lying under a striped blanket. Background: a cozy child bedroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a child bedroom",
+   "bg": "a cozy child bedroom",
+   "anchor": "striped blanket"
+  }
+ ]
+}

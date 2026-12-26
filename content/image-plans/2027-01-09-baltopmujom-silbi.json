@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-09-baltopmujom-silbi",
+ "title": "발톱무좀 실비, 먹는 약과 레이저 시술은 어떤 차이가 있을까 (B35.1)",
+ "source": "2027-01-09 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "약국에서 약봉투와 빈 처방전을 쥔 60대 여성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean neighborhood pharmacy counter. A Korean woman in her 60s, hands only, holding a plain white medicine pouch and a blank prescription sheet. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "olive",
+   "thumb_person": "60대 여성",
+   "thumb_place": "약국",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "ptd",
+    "title": "발톱무좀 실비\n레이저도 될까?"
+   },
+   "anchor": "plain white medicine pouch"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "먹는 약과 레이저를 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "발톱 치료 두 갈래",
+    "ask": "둘 다 실비 돼요?",
+    "heads": [
+     "먹는 약",
+     "레이저"
+    ],
+    "items": [
+     [
+      "급여 칸",
+      "비급여"
+     ],
+     [
+      "진료비로",
+      "치료 목적부터"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "검사실에서 현미경을 보는 의료진",
+   "prompt": "Camera and composition: side view in a small laboratory. A Korean lab technician in a white coat looking into a black microscope with a glass slide. Background: a clean clinic laboratory. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a small laboratory",
+   "bg": "a clean clinic laboratory",
+   "anchor": "black microscope"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "부엌에서 물과 함께 약을 챙기는 60대 남성",
+   "prompt": "Camera and composition: eye-level shot in a kitchen. A Korean man in his 60s taking a pill from a weekly pill organizer beside a glass of water. Background: a bright kitchen in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a kitchen",
+   "bg": "a bright kitchen in the morning",
+   "anchor": "weekly pill organizer"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "피부과 상담실에서 시술 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean dermatologist explaining to a Korean man in his 50s beside a compact white laser device. Background: a modern dermatology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a modern dermatology consultation room",
+   "anchor": "compact white laser device"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "욕실 앞에서 발수건을 따로 거는 40대 여성",
+   "prompt": "Camera and composition: medium shot by a bathroom door. A Korean woman in her 40s hanging a small green foot towel on a separate hook. Background: a tidy apartment hallway next to a bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a bathroom door",
+   "bg": "a tidy apartment hallway next to a bathroom",
+   "anchor": "small green foot towel"
+  }
+ ]
+}

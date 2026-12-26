@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-09-hanyak-silbi",
+ "title": "한약 실비, 건강보험 첩약 6개 질환과 보약은 어떻게 갈릴까 (한의원 30%)",
+ "source": "2027-01-09 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "한의원 로비 약장 앞에서 휴대폰을 보는 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a traditional Korean medicine clinic lobby with wooden medicine drawers. A Korean man in his 40s sitting and looking at his smartphone in front of a wall of wooden medicine drawers, the whole lobby visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Expression: smiling while checking a smartphone, hands away from the face. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "burgundy",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "thumb_mood": "휴대폰",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "한약 실비\n첩약은 될까?"
+   },
+   "anchor": "wall of wooden medicine drawers"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "한의원 진료실에서 맥을 짚는 한의사와 60대 여성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean traditional medicine doctor taking the pulse of a Korean woman in her 60s whose wrist rests on a small silk cushion. Background: a calm traditional medicine clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a calm traditional medicine clinic room",
+   "anchor": "small silk cushion"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실에서 부모님께 한약 상자를 드리는 40대 딸",
+   "prompt": "Camera and composition: medium shot in a living room. A Korean woman in her 40s handing a plain paper gift box to her parents in their 70s. Background: a warm living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a living room",
+   "bg": "a warm living room",
+   "anchor": "plain paper gift box"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "한약 짓기 전에 물어볼 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "짓기 전에 물어볼 것",
+    "ask": "이 한약 건강보험 돼요?",
+    "items": [
+     "첩약 대상인지",
+     "참여 기관인지",
+     "급여로 찍히는지",
+     "세부내역서를 같이"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "탕전실에서 달인 약을 봉투에 담는 손",
+   "prompt": "Camera and composition: close-up of hands at a work table. Hands arranging sealed brown herbal pouches in a neat row. Background: a clean herbal preparation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close-up of hands at a work table",
+   "bg": "a clean herbal preparation room",
+   "anchor": "sealed brown herbal pouches"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "약국에서 약 상자를 고르는 40대 남성",
+   "prompt": "Camera and composition: side view in a pharmacy. A Korean man in his 40s talking with a pharmacist in front of a white pharmacy shelf with plain boxes. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a pharmacy",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "white pharmacy shelf"
+  }
+ ]
+}
