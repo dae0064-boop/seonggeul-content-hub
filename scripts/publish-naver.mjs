@@ -409,6 +409,17 @@ async function pickReserveDate(page, editor, at) {
   return { ok: false, why: `달력에서 ${d}일 칸을 찾지 못함` };
 }
 
+const RESERVE_MAX = 100;
+/** 글쓰기 화면 위 '예약 발행 N건' 의 N. 단추가 없으면(0건이면 안 보임) null */
+async function reservedCount(page, editor) {
+  for (const scope of [editor, page]) {
+    const t = await scope.locator('button[data-click-area="tpb*t.schedule"], button[class*="reserve_btn"]').first().innerText({ timeout: 1500 }).catch(() => '');
+    const m = /(\d+)\s*건/.exec(t);
+    if (m) return +m[1];
+  }
+  return null;
+}
+
 /**
  * 발행 패널에서 예약발행한다. 순서: 패널 열기 → 카테고리 → 태그 → '예약' → 시·분 → 다시 읽어 확인 → 발행.
  * 예약 라디오가 켜졌는지, 날짜가 원고의 날짜인지, 시·분이 맞는지 하나라도 확인되지 않으면 발행을 누르지 않는다.
@@ -509,6 +520,13 @@ async function reservePublish(page, editor, post, at) {
   await dump(page, 'reserved');
   // 에디터를 벗어났으면(글 목록·글 보기로 이동) 예약이 들어간 것으로 본다
   const left = !/PostWriteForm|postwrite|Redirect=Write/i.test(page.url());
+  if (!left) {
+    // 화면이 그대로면 '발행 오류' 창이 떴는지 본다 — 예전엔 경고만 하고 예약된 것으로 적어, 한도에 막힌 글 8편이 '완료'로 남았다 (2026-12-26)
+    for (const scope of [editor, page]) {
+      const msg = await scope.locator('.se-popup-alert:visible').first().innerText({ timeout: 1500 }).catch(() => '');
+      if (msg.trim()) return { ok: false, full: /예약 글 개수/.test(msg), why: `네이버 안내 창: ${msg.replace(/\s+/g, ' ').trim().slice(0, 80)}` };
+    }
+  }
   if (!left) warn(`발행을 눌렀지만 화면이 그대로예요 (${page.url().slice(0, 80)}). 예약 목록에서 꼭 확인하세요.`);
   return { ok: true, confirmed: left };
 }
@@ -1954,6 +1972,18 @@ async function main() {
     const editor = await resolveEditorFrame(page);
     await dump(page, 'write-page');
 
+    // 네이버는 예약 글을 100개까지만 받는다 (2026-12-26 1월 한 달치 예약 중 "예약 글 개수가 100개가 넘어 …" 로 막힘).
+    // 글쓰기 화면 위 '예약 발행 N건' 을 먼저 읽어, 꽉 찼으면 글을 넣지 않고 종료 코드 4 로 끝낸다 (임시저장 글이 쌓이지 않게)
+    if (args.reserve) {
+      const n = await reservedCount(page, editor);
+      log(`지금 예약된 글: ${n ?? '(못 읽음)'}건 / ${RESERVE_MAX}건`);
+      if (n !== null && n >= RESERVE_MAX) {
+        console.log(`\n⏸ 예약 한도 ${RESERVE_MAX}건이 꽉 차 넣지 않았습니다. 글이 발행돼 자리가 나면 다음 실행이 이어서 합니다.`);
+        process.exitCode = 4;
+        return;
+      }
+    }
+
     step('3. 팝업 정리');
     // 주의: 'button:has-text("취소")' 처럼 넓게 잡으면 툴바의 "취소선" 버튼이 잡힌다
     // (2026-10-01 실제로 그렇게 눌려서 본문 전체에 취소선이 그어졌다). 팝업 안에서만 찾는다.
@@ -2298,7 +2328,7 @@ async function main() {
         const r = await reservePublish(page, editor, post, at);
         if (r.ok) { console.log(`\n✅ 예약발행 완료 — ${at.ymd} ${at.hh}:${at.mm}`); return; }
         console.log(`\n⚠ 예약하지 않았습니다 (${r.why}). 글은 임시저장에 남아 있어요.`);
-        process.exitCode = 2;
+        process.exitCode = r.full ? 4 : 2;
         return;
       }
       console.log('\n✅ 임시저장 완료 — 발행하지 않았습니다.');

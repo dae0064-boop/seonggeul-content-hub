@@ -3,7 +3,8 @@
 #   최신 원고를 받고, 날짜마다 네이버(draft-day -Reserve) → 티스토리(tistory-day -Reserve -RetryDrafts) → 철거(chulgeo-day) 순서로 예약한다.
 #   (2026-12-12 사용자 "동시에 진행되게") 철거는 reserve-chulgeo.ps1 이 9223 크롬으로 나란히 한다 — 이 루프는 네이버·티스토리만.
 #   이미 예약된 글(.done)은 건너뛴다. 도는 동안 절전을 막는다. 기록은 Drive run-logs\reserve-dates-*. 크롬은 일이 끝나고 쉬면 close-idle-chrome.ps1 이 끈다 (2026-12-03).
-param([string]$Dates = '')
+#   -Fill (2026-12-26 — 네이버 예약은 100건까지): 매일 아침 reserve-fill.ps1 이 부른다. 네이버만, 예약 안 된 가장 이른 날짜부터 한도가 찰 때까지. 끝나면 auto-shutdown 을 부른다.
+param([string]$Dates = '', [switch]$Fill)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location $repo
@@ -47,12 +48,14 @@ $list = @($Dates -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ -
 Say "날짜 지정 예약 시작 — $($list -join ', ') (코드 $(git rev-parse --short HEAD 2>$null))"
 Share
 # 철거는 따로 나란히 (9223 크롬) — 기록은 같은 reserve.log 에 [철거] 로
-Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserve-chulgeo.ps1')`"", '-Dates', ($list -join ','), '-Log', "`"$logf`""
-Say "철거는 따로 나란히 시작"
+if (-not $Fill) { Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserve-chulgeo.ps1')`"", '-Dates', ($list -join ','), '-Log', "`"$logf`""
+Say "철거는 따로 나란히 시작" }
 foreach ($d in $list) {
   Wait-Quiet
   Say "$d 네이버"
   & (Join-Path $PSScriptRoot 'draft-day.ps1') -Reserve -Date $d 2>&1 | Select-Object -Last 8 | ForEach-Object { Say "  $_" }
+  $isFull = Select-String -Path (Join-Path $repo "dumps\day-$d.log") -Pattern '예약 한도 꽉 참' -Quiet
+  if ($Fill) { Say "$d 끝$(if ($isFull) { ' — 네이버 예약 한도(100건)가 찼어요' })"; Share; if ($isFull) { break }; continue }
   Say "$d 티스토리"
   & (Join-Path $PSScriptRoot 'tistory-day.ps1') -Reserve -RetryDrafts -Date $d 2>&1 | Select-Object -Last 5 | ForEach-Object { Say "  $_" }
   if ($drive) {
@@ -65,3 +68,4 @@ foreach ($d in $list) {
 }
 Say '끝 — 남은 글은 그날 아침 실행·catchup 이 다시 해요'
 Share
+if ($Fill) { [SgResv.Awake]::SetThreadExecutionState([uint32]'0x80000000') | Out-Null; & (Join-Path $PSScriptRoot 'auto-shutdown.ps1') }

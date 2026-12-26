@@ -255,7 +255,11 @@ foreach ($p in $posts) {
       $atArgs = @('--at', $when)
     }
   }
+  # 글을 넣는 사이 크롬이 닫혔으면 다시 켠다 (2026-12-26 — 12/30·1/6 글 4편이 크롬이 닫혀 빠짐)
+  if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; Start-AutoChrome; for ($w = 0; $w -lt 25 -and -not (CdpUp); $w++) { Start-Sleep 1 }; Start-Sleep 5 }
   $code = Run (@('scripts/publish-naver.mjs', '--post', $p.FullName, '--images', "content\images\$slug", '--color', $mode, '--dump') + $atArgs)
+  # 4 = 네이버 예약 한도(100건)가 꽉 참 — 나머지도 똑같으니 그만하고 표시(.done)도 남기지 않는다. 자리가 나면 reserve-fill.ps1 이 이어서 한다 (2026-12-26)
+  if ($code -eq 4) { Say "예약 한도 꽉 참 — $slug 부터는 자리가 나면 이어서 예약해요." 'Yellow'; $full = $true; break }
   $ok = ($code -eq 0 -or $code -eq 2)
   $msg = if ($code -eq 0 -and $mode -eq '--reserve') { "예약발행 $when" } elseif ($code -eq 0) { '임시저장 완료' } elseif ($code -eq 2) { '임시저장만 (예약 확인 실패)' } else { '실패 — 저장 안 함' }
   $result += [pscustomobject]@{ 글 = $slug; 결과 = $msg }
