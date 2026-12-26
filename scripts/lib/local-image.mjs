@@ -79,6 +79,9 @@ export function localPrompt(prompt, { titleBand = false } = {}) {
   let text = out.filter(Boolean).join(" ").replace(PAPER, (m, adj, noun) => (/s$/i.test(noun) ? "unprinted plain white paper sheets" : "unprinted plain white paper sheet"));
   if (noPeople) text = text.replace(/,?\s*\bno people\b/gi, "").replace(/real Korean people in real Korean places/gi, "a real Korean place");
   else if (handsOnly) text = text.replace(/real Korean people in real Korean places/gi, "a real Korean place");
+  // "calendar" 라고 하면 엉뚱한 연도(2021)를 그려 넣는다 → 빈 네모칸 종이로 부른다 (2026-12-26)
+  text = text.replace(/\b((?:blank|empty|wordless|plain)\s+)?(wall|desk|pocket)?\s*calendar\b(\s+(without numbers|with (empty|blank) squares))?/gi,
+    (m, adj, kind) => `${m.startsWith(" ") ? " " : ""}${kind === "wall" ? "large wall-mounted " : "small tabletop "}sheet of white paper printed only with a grid of empty squares`);
   return text.replace(/\ba (?=unprinted)/gi, "an ");
 }
 
