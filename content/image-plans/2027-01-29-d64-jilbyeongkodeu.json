@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-29-d64-jilbyeongkodeu",
+ "title": "D64 질병코드, 신장병 빈혈 D63과는 어떤 차이일까 (D64.9·D63.8)",
+ "source": "2027-01-29 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "채혈한 팔을 솜으로 누르고 있는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright hospital blood test room with a white armrest. Hands of a Korean woman in her 50s pressing a round cotton pad on the inside of her other arm after a blood test, a mint knit sleeve rolled up. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "D64 질병코드\n빈혈 맞아?"
+   },
+   "anchor": "round cotton pad"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "D64와 D63을 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "빈혈 두 번호",
+    "ask": "원인이 적혀 있어?",
+    "heads": [
+     "D64.9",
+     "D63.8"
+    ],
+    "items": [
+     [
+      "상세불명 빈혈",
+      "만성질환 빈혈"
+     ],
+     [
+      "원인을 찾는 중",
+      "원인 병이 따로"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 빈 검사지를 보는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean woman in her 60s in a beige quilted vest looking at a blank test sheet together with a doctor. Background: a calm clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a calm clinic consultation room",
+   "anchor": "beige quilted vest"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "거실에서 약통을 정리하는 70대 부부",
+   "prompt": "Camera and composition: high-angle shot of a low table. A Korean couple in their 70s sorting pills into a seven-slot pill organizer on a low wooden table. Background: a cozy living room in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a low table",
+   "bg": "a cozy living room in the morning",
+   "anchor": "seven-slot pill organizer"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약 봉투를 받는 40대 남성",
+   "prompt": "Camera and composition: side view at a pharmacy counter. A Korean man in his 40s in a gray hooded jacket taking a blank paper medicine bag from a pharmacist. Background: a tidy neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a pharmacy counter",
+   "bg": "a tidy neighborhood pharmacy",
+   "anchor": "gray hooded jacket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 빈 서류를 봉투에 담는 30대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a dining table. A Korean woman in her 30s sliding a blank sheet of paper into a pale green envelope. Background: a bright dining corner. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a dining table",
+   "bg": "a bright dining corner",
+   "anchor": "pale green envelope"
+  }
+ ]
+}

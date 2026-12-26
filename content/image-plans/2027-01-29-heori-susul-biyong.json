@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-29-heori-susul-biyong",
+ "title": "허리수술비용, 신경만 풀 때와 나사로 고정할 때는 얼마나 차이 날까",
+ "source": "2027-01-29 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 조명 아래 생각에 잠긴 60대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean man in his late 60s in a dark brown cardigan resting his chin on his hand in thought. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "60대 후반 남성",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "허리수술비용\n얼마나 달라?"
+   },
+   "anchor": "dark brown cardigan"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "두 수술을 한 장에 담은 안내 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "허리수술비용",
+    "title": "풀기만 할까\n굳히기도 할까",
+    "ask": "몇 마디예요?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 척추 모형을 보는 부녀",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean father in his 60s and his adult daughter looking at a white spine model held by a doctor. Background: a clean orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a clean orthopedic clinic room",
+   "anchor": "white spine model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "보행기를 잡고 걷는 70대 남성",
+   "prompt": "Camera and composition: side view in a hospital hallway. A Korean man in his 70s in a pale green hospital gown walking slowly with a silver walker. Background: a bright hospital hallway with a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a hospital hallway",
+   "bg": "a bright hospital hallway with a window",
+   "anchor": "silver walker"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "허리 보조기를 살펴보는 60대 부부",
+   "prompt": "Camera and composition: eye-level shot in a living room. A Korean couple in their 60s looking at a black back brace on a sofa together. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in a living room",
+   "bg": "a cozy living room",
+   "anchor": "black back brace"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 빈 서류를 순서대로 놓는 40대 남성",
+   "prompt": "Camera and composition: high-angle shot of a dining table. A Korean man in his 40s in a striped shirt laying three blank sheets in a row. Background: a dining table under a pendant lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a dining table",
+   "bg": "a dining table under a pendant lamp",
+   "anchor": "striped shirt"
+  }
+ ]
+}

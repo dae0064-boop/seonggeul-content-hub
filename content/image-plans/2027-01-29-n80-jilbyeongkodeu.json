@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-29-n80-jilbyeongkodeu",
+ "title": "N80 질병코드, 자궁선근증도 같은 번호를 쓰나요 (N80.0·N80.1)",
+ "source": "2027-01-29 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상 위 자궁 모형과 빈 검사지 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a white desk in a gynecology clinic. A simple smooth anatomical uterus model on a small stand next to a blank test sheet and a tiny vase with a white flower. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "N80 질병코드\n선근증도?"
+   },
+   "anchor": "uterus model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "산부인과에서 설명을 듣는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean woman in her 40s in a dusty pink cardigan listening to a female doctor across a desk. Background: a calm clinic consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a calm clinic consultation room",
+   "anchor": "dusty pink cardigan"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "창가 책상에서 빈 처방전을 보는 30대 여성",
+   "prompt": "Camera and composition: side view at a window desk. A Korean woman in her 30s with round glasses reading a blank sheet of paper by the window. Background: a sunny home desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a window desk",
+   "bg": "a sunny home desk",
+   "anchor": "round glasses"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "카페에서 이야기를 나누는 30대 친구 두 사람",
+   "prompt": "Camera and composition: eye-level shot at a cafe table. Two Korean women in their 30s talking warmly over two green ceramic cups. Background: a cozy cafe. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a cafe table",
+   "bg": "a cozy cafe",
+   "anchor": "green ceramic cups"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "집 책상에서 빈 책자를 넘기는 손",
+   "prompt": "Camera and composition: close over-the-shoulder shot of a desk. Hands of a Korean woman turning a page of a thick booklet with blank pages, a wooden ruler beside it. Background: a home desk with soft lamp light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close over-the-shoulder shot of a desk",
+   "bg": "a home desk with soft lamp light",
+   "anchor": "wooden ruler"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "받아 온 서류를 스스로 확인하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "산부인과 서류",
+    "items": [
+     "뒤 숫자까지",
+     "초음파 급여 칸",
+     "비급여 약 이름"
+    ],
+    "result": "세 가지가 다 있는지 봐요"
+   }
+  }
+ ]
+}

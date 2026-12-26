@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-29-f41-jilbyeongkodeu",
+ "title": "F41 질병코드, 심장은 멀쩡하다는데 실비 청구 되나요 (F41.0·F41.9)",
+ "source": "2027-01-29 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나무 탁자 위 이어폰과 약 봉투, 귤 두 개 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a warm wooden table seen from above. White wireless earphones, a blank paper medicine bag, two tangerines and a folded gray scarf neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "F41 질병코드\n실비 될까?"
+   },
+   "anchor": "White wireless earphones"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "공황장애 번호를 맞혀 보는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "F41 O X",
+    "where": "청구하기 전에",
+    "items": [
+     "급여 진료비는 청구돼요",
+     "비급여 상담도 나와요",
+     "심장 검사비는 따로 내요"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 이야기하는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a cozy consultation room. A Korean man in his 30s in an olive sweatshirt talking calmly with a doctor, his hands clasped. Background: a calm consultation room with a plant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a cozy consultation room",
+   "bg": "a calm consultation room with a plant",
+   "anchor": "olive sweatshirt"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "지하철 의자에 앉아 숨을 고르는 20대 여성",
+   "prompt": "Camera and composition: eye-level shot on a subway platform. A Korean woman in her 20s with a white tote bag sitting on a platform bench with one hand on her chest, breathing slowly. Background: a clean subway platform without signs. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a subway platform",
+   "bg": "a clean subway platform without signs",
+   "anchor": "white tote bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약국에서 약 봉투를 받는 40대 여성",
+   "prompt": "Camera and composition: side view at a pharmacy counter. A Korean woman in her 40s with a sky blue muffler receiving a blank medicine bag. Background: a tidy neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a pharmacy counter",
+   "bg": "a tidy neighborhood pharmacy",
+   "anchor": "sky blue muffler"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "공원에서 천천히 산책하는 50대 여성",
+   "prompt": "Camera and composition: wide shot of a park path. A Korean woman in her 50s in a yellow windbreaker walking slowly and breathing in fresh air. Background: a quiet winter park with pine trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a park path",
+   "bg": "a quiet winter park with pine trees",
+   "anchor": "yellow windbreaker"
+  }
+ ]
+}
