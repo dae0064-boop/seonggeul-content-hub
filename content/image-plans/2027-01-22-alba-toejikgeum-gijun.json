@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-22-alba-toejikgeum-gijun",
+ "title": "알바 퇴직금 기준, 주 15시간을 넘다 말다 했으면 못 받을까요",
+ "source": "2027-01-22 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "가게 앞에서 이야기하는 50대 엄마와 20대 아들 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a small convenience store front in the morning. A Korean mother in her 50s and her son in his 20s, the son wearing a navy work vest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 엄마와 20대 아들",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "알바 퇴직금 기준\n나도 될까?"
+   },
+   "anchor": "navy work vest"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "편의점 진열대를 정리하는 20대 남성",
+   "prompt": "Camera and composition: medium shot in a store aisle. A Korean man in his 20s stacking plain drink bottles from a blue plastic crate. Background: a small convenience store aisle. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a store aisle",
+   "bg": "a small convenience store aisle",
+   "anchor": "blue plastic crate"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "탁상 달력을 거꾸로 넘기는 손",
+   "prompt": "Camera and composition: close shot on a desk. Hands of a Korean person flipping back the pages of a blank desk calendar. Background: a wooden desk with soft light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot on a desk",
+   "bg": "a wooden desk with soft light",
+   "anchor": "blank desk calendar"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "카페에서 일을 배우는 20대 여성",
+   "prompt": "Camera and composition: medium shot behind a cafe counter. A Korean woman in her 20s in a brown apron learning to use an espresso machine from an older Korean owner. Background: a neighborhood cafe. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot behind a cafe counter",
+   "bg": "a neighborhood cafe",
+   "anchor": "espresso machine"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "책상에서 셈을 해 보는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a home desk. A Korean woman in her 50s pressing a small white calculator with a blank display. Background: a home desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a home desk",
+   "bg": "a home desk by a window",
+   "anchor": "small white calculator"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "알바 퇴직금 문장 세 개를 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "알바 퇴직금 O X",
+    "where": "그만두기 전",
+    "items": [
+     "작은 가게도 대상이다",
+     "한 주만 줄어도 끝이다",
+     "수습 기간도 들어간다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  }
+ ]
+}

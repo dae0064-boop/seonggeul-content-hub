@@ -1,0 +1,84 @@
+{
+ "slug": "2027-01-22-4sedae-silbi-jagibudamgeum",
+ "title": "4세대 실비 자기부담금, 통원하면 왜 생각보다 많이 빠질까요 (20%·30%)",
+ "source": "2027-01-22 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "빈 영수증을 가리키는 50대 남성의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a white table in an orthopedic clinic waiting area. Close-up of a Korean man hands with a brown corduroy sleeve pointing at a blank long receipt. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "teal",
+   "thumb_person": "50대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "4세대 실비 자기부담금\n왜 이만큼 뺄까?"
+   },
+   "anchor": "brown corduroy sleeve"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "정형외과에서 어깨를 돌려 보는 50대 남성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean man in his 50s raising his stiff shoulder while a doctor holds his elbow in front of a shoulder joint model. Background: an orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "an orthopedic clinic room",
+   "anchor": "shoulder joint model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁에서 영수증을 나눠 보는 50대 부부",
+   "prompt": "Camera and composition: high angle shot at a dining table. A Korean couple in their 50s placing blank receipts on two separate wooden plates. Background: a bright dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot at a dining table",
+   "bg": "a bright dining room",
+   "anchor": "two separate wooden plates"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "청구 전에 볼 칸을 적은 확인 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "영수증 볼 칸",
+    "items": [
+     "급여 본인부담 금액",
+     "비급여 금액",
+     "병원 크기",
+     "같은 날 약국 영수증"
+    ],
+    "result": "두 금액을 따로 적어 두기"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "물리치료실에서 치료받는 40대 여성",
+   "prompt": "Camera and composition: medium shot in a therapy room. A Korean woman in her 40s having her shoulder stretched by a therapist on an orange therapy mat. Background: a clean physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a therapy room",
+   "bg": "a clean physical therapy room",
+   "anchor": "orange therapy mat"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "창가에서 노트를 보며 쉬는 50대 남성",
+   "prompt": "Camera and composition: medium shot by a window. A Korean man in his 50s sitting in a wicker armchair with a blank notebook on his knees. Background: a veranda with green plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a window",
+   "bg": "a veranda with green plants",
+   "anchor": "wicker armchair"
+  }
+ ]
+}

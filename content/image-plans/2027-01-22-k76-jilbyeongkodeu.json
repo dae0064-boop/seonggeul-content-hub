@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-22-k76-jilbyeongkodeu",
+ "title": "K76 질병코드, 약도 안 준 지방간 검사비도 청구될까요 (K76.0·K70.0)",
+ "source": "2027-01-22 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 책상에 놓인 간 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a white internal medicine clinic desk. A detailed anatomical liver model on a small stand beside a rolled tape measure. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "K76 질병코드\n약이 왜 없을까?"
+   },
+   "anchor": "anatomical liver model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "내과에서 설명을 듣는 40대 남성 직장인",
+   "prompt": "Camera and composition: medium shot across a doctor desk. A Korean man in his 40s in a light blue shirt listening to a Korean doctor who points at a liver model. Background: a calm internal medicine office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a doctor desk",
+   "bg": "a calm internal medicine office",
+   "anchor": "light blue shirt"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "초음파 검사를 받는 40대 남성",
+   "prompt": "Camera and composition: side view in an ultrasound room. A Korean man in his 40s lying on an examination bed while a sonographer holds an ultrasound probe on his abdomen. Background: a dim quiet ultrasound room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an ultrasound room",
+   "bg": "a dim quiet ultrasound room",
+   "anchor": "ultrasound probe"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "K76 뒤 숫자 세 개를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "K76 뒤 숫자",
+    "items": [
+     [
+      "K76.0",
+      "지방간",
+      "검진에서 듣는 지방간"
+     ],
+     [
+      "K76.6",
+      "문맥 혈관",
+      "압력이 높은 상태"
+     ],
+     [
+      "K76.8",
+      "그 밖의 병",
+      "간의 물혹"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "공원에서 빠르게 걷는 40대 부부",
+   "prompt": "Camera and composition: wide shot on a riverside path. A Korean couple in their 40s in windbreaker jackets walking briskly with white sneakers. Background: a riverside park on a clear winter morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a riverside path",
+   "bg": "a riverside park on a clear winter morning",
+   "anchor": "white sneakers"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "책상에서 서류를 나눠 담는 40대 남성",
+   "prompt": "Camera and composition: high angle shot at a desk. A Korean man in his 40s sliding blank papers into a green file folder. Background: a tidy home desk with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot at a desk",
+   "bg": "a tidy home desk with a lamp",
+   "anchor": "green file folder"
+  }
+ ]
+}

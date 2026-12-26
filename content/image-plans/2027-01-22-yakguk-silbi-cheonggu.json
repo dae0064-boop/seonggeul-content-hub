@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-22-yakguk-silbi-cheonggu",
+ "title": "약국 실비청구, 처방받은 약과 그냥 산 약의 차이 (3만 원 이하 서류)",
+ "source": "2027-01-22 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "약국 진열대 앞에 팔짱을 끼고 선 20대 여성 직장인 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright neighborhood pharmacy interior. A Korean woman in her 20s wearing a long beige coat and a red knit scarf. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "20대 여성 직장인",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "약국 실비청구\n둘 다 되는 걸까?"
+   },
+   "anchor": "red knit scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "약사에게 종이를 건네는 손",
+   "prompt": "Camera and composition: close shot over a pharmacy counter. Hands of a Korean customer passing a blank sheet of paper to a pharmacist in a white coat over a glass counter. Background: blurred pharmacy shelves. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot over a pharmacy counter",
+   "bg": "blurred pharmacy shelves",
+   "anchor": "glass counter"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "처방약과 그냥 산 약을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "어느 약이 될까",
+    "ask": "같은 약국인데 왜?",
+    "heads": [
+     "되는 쪽",
+     "어려운 쪽"
+    ],
+    "items": [
+     [
+      "사흘 치 감기약",
+      "종합감기약"
+     ],
+     [
+      "연고",
+      "비타민"
+     ],
+     [
+      "처방전",
+      "마스크, 밴드"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "접수대에서 종이를 받는 30대 남성",
+   "prompt": "Camera and composition: side view at a clinic reception. A Korean man in his 30s in a gray hoodie receiving two blank sheets from a smiling receptionist. Background: a small neighborhood clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a clinic reception",
+   "bg": "a small neighborhood clinic",
+   "anchor": "gray hoodie"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "약봉투를 들고 벤치에 앉은 60대 여성",
+   "prompt": "Camera and composition: medium shot on a street bench. A Korean woman in her 60s holding a plain white paper pharmacy bag on a wooden bench. Background: a quiet street with winter sunlight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a street bench",
+   "bg": "a quiet street with winter sunlight",
+   "anchor": "white paper pharmacy bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "냉장고에 봉투를 붙이는 20대 여성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean woman in her 20s fixing a blank envelope to a refrigerator with a round yellow magnet. Background: a small bright kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a small bright kitchen",
+   "anchor": "round yellow magnet"
+  }
+ ]
+}

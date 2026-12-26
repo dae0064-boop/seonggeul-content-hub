@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-22-s33-jilbyeongkodeu",
+ "title": "S33 질병코드, 삐끗한 허리가 M54와 갈리는 3가지 (S33.5·M54.5)",
+ "source": "2027-01-22 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "택배 상자 옆에서 손을 드는 30대 남성 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a sunny apartment entrance with parcels. A Korean man in his 30s wearing an elastic back brace over a gray sweatshirt beside plain cardboard boxes. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: waving one hand hello with a bright smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "plum",
+   "thumb_person": "30대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "인사",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "S33 질병코드\n디스크는 아니야?"
+   },
+   "anchor": "elastic back brace"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "상자를 들다 허리를 짚은 30대 남성",
+   "prompt": "Camera and composition: side view in a living room. A Korean man in his 30s bending over a large plain cardboard box and holding his lower back. Background: an apartment living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a living room",
+   "bg": "an apartment living room",
+   "anchor": "large plain cardboard box"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "척추 모형을 짚으며 설명하는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot at a clinic desk. A Korean orthopedic doctor in his 50s pointing at a flexible spine model for a male patient. Background: a bright orthopedic office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a clinic desk",
+   "bg": "a bright orthopedic office",
+   "anchor": "flexible spine model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "다친 날부터 할 일을 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "허리 다친 날부터",
+    "sub": "작은 종이가 여러 장 생겨요",
+    "memo": "첫날 메모가 두고두고 쓰여요",
+    "hl": 1,
+    "items": [
+     "다친 날과 상황 적기",
+     "첫 진료 확인서 받기",
+     "영수증 모으기",
+     "나은 뒤 한 번에 내기"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "무릎 밑에 베개를 두고 쉬는 30대 남성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean man in his 30s lying on his back with a round navy pillow under his knees. Background: a calm bedroom in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a calm bedroom in the afternoon",
+   "anchor": "round navy pillow"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "서류를 날짜대로 꽂는 30대 남성",
+   "prompt": "Camera and composition: close medium shot at a desk. A Korean man in his 30s putting blank papers into a clear accordion file. Background: a home desk with a small plant. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot at a desk",
+   "bg": "a home desk with a small plant",
+   "anchor": "clear accordion file"
+  }
+ ]
+}

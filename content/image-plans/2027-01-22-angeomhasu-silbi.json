@@ -1,0 +1,85 @@
+{
+ "slug": "2027-01-22-angeomhasu-silbi",
+ "title": "안검하수 실비, 진료실에서 물어볼 5가지와 눈동자 기준 (2009년 고시)",
+ "source": "2027-01-22 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 거실에서 마음먹은 표정의 60대 여성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a living room sofa. A Korean woman in her 60s with slightly droopy upper eyelids and short permed hair wearing a sage green cardigan. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "60대 여성",
+   "thumb_place": "거실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "안검하수 실비\n눈매 때문일까?"
+   },
+   "anchor": "sage green cardigan"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "안과에서 눈 사진을 찍는 60대 여성",
+   "prompt": "Camera and composition: side view in an eye clinic. A Korean woman in her 60s looking straight ahead while a technician holds a medical camera. Background: an eye clinic photo corner. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in an eye clinic",
+   "bg": "an eye clinic photo corner",
+   "anchor": "medical camera"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 물어볼 것을 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "눈 진료실에서",
+    "ask": "뭘 물어봐야 하지?",
+    "items": [
+     "눈동자를 가리는지",
+     "정면 사진을 찍는지",
+     "급여로 청구하는지",
+     "쌍꺼풀이 함께 생기는지",
+     "비급여가 따로 붙는지"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "손거울로 눈가를 보는 50대 여성",
+   "prompt": "Camera and composition: medium shot at a vanity table. A Korean woman in her 50s looking at her eyelids in a small oval hand mirror. Background: a bedroom vanity by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a vanity table",
+   "bg": "a bedroom vanity by a window",
+   "anchor": "oval hand mirror"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "접수대에서 설명을 듣는 60대 부부",
+   "prompt": "Camera and composition: over-the-shoulder shot at a clinic reception. A Korean couple in their 60s listening to a receptionist beside a tall glass vase. Background: a modern eye clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a clinic reception",
+   "bg": "a modern eye clinic lobby",
+   "anchor": "tall glass vase"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "손주와 그림책을 보는 할머니",
+   "prompt": "Camera and composition: medium shot on a living room floor. A Korean grandmother in her 70s and a little child reading a wordless picture book together. Background: a sunny living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room floor",
+   "bg": "a sunny living room",
+   "anchor": "wordless picture book"
+  }
+ ]
+}

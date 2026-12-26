@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-22-n10-jilbyeongkodeu",
+ "title": "N10 질병코드, 방광염 N30과 신우신염의 차이는 열일까요 (7~14일 치료)",
+ "source": "2027-01-22 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나무 탁자 위 신장 모형과 체온계를 위에서 본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a pale wooden table seen from directly above. A plastic kidney model, a digital thermometer with a blank display and a glass of water neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "N10 질병코드\n방광염 아니야?"
+   },
+   "anchor": "plastic kidney model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 등을 살피는 의사",
+   "prompt": "Camera and composition: side view in a clinic. A Korean doctor gently tapping the lower back of a Korean woman in her 30s who sits on a round stool. Background: a bright clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a clinic",
+   "bg": "a bright clinic room",
+   "anchor": "round stool"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "이불을 덮고 오한을 느끼는 30대 여성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean woman in her 30s shivering under a thick checkered blanket with a hand on her side. Background: a dim bedroom at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a dim bedroom at night",
+   "anchor": "checkered blanket"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "청구 전에 볼 세 가지를 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "청구 전에 볼 것",
+    "ask": "서류 어디를 보지?",
+    "items": [
+     "입원인지 통원인지",
+     "병명이 적혔는지",
+     "급여와 비급여"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병실에서 물을 마시는 30대 여성",
+   "prompt": "Camera and composition: medium shot by a hospital bed. A Korean woman in her 30s in a hospital gown drinking from a clear glass of water. Background: a hospital room with morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a hospital bed",
+   "bg": "a hospital room with morning light",
+   "anchor": "clear glass of water"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "죽 그릇을 내밀며 이마를 짚는 남편",
+   "prompt": "Camera and composition: medium shot on a living room sofa. A Korean husband in his 30s feeling his wife forehead beside a bowl of rice porridge. Background: a cozy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room sofa",
+   "bg": "a cozy living room",
+   "anchor": "bowl of rice porridge"
+  }
+ ]
+}
