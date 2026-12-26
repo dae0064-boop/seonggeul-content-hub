@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-30-sangakdong-geosangsul-biyong",
+ "title": "상악동거상술비용, 엄마 견적서에서 임플란트와 줄이 다른 점",
+ "source": "2027-01-30 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 부엌에서 안심한 표정으로 마주 앉은 70대 엄마와 40대 딸 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a home kitchen counter. A Korean mother in her 70s with short permed gray hair wearing a lilac cardigan and her daughter in her 40s sitting close together. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "70대 엄마와 40대 딸",
+   "thumb_place": "부엌",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "상악동거상술\n꼭 필요한 줄?"
+   },
+   "anchor": "lilac cardigan"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "치과에서 설명을 듣는 70대 엄마와 딸",
+   "prompt": "Camera and composition: medium shot in a dental consultation room. A Korean mother in her 70s and her daughter listening to a dentist beside a potted fern. Background: a calm dental consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a dental consultation room",
+   "bg": "a calm dental consultation room",
+   "anchor": "potted fern"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "위턱 모형을 가리키는 치과의사의 손",
+   "prompt": "Camera and composition: close shot on a desk. Hands of a Korean dentist pointing a thin pen at an upper jaw dental model. Background: a clean white desk. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot on a desk",
+   "bg": "a clean white desk",
+   "anchor": "upper jaw dental model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "건강보험이 되는지 묻는 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "견적서 O X",
+    "where": "엄마 치과에서",
+    "items": [
+     "65세부터 두 개까지",
+     "상악동도 30%만",
+     "같이 해도 보험 된다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "목도리를 여며 주는 딸과 70대 엄마",
+   "prompt": "Camera and composition: medium shot on a park bench. A Korean daughter in her 40s adjusting a cherry red scarf around the neck of her mother in her 70s. Background: a quiet winter park at sunset. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a park bench",
+   "bg": "a quiet winter park at sunset",
+   "anchor": "cherry red scarf"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 거실에서 서류를 정리하는 40대 딸",
+   "prompt": "Camera and composition: high angle shot on a sofa. A Korean woman in her 40s placing blank papers into a clear plastic file box. Background: a cozy living room with a floor lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot on a sofa",
+   "bg": "a cozy living room with a floor lamp",
+   "anchor": "clear plastic file box"
+  }
+ ]
+}

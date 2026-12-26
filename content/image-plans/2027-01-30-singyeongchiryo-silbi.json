@@ -1,0 +1,85 @@
+{
+ "slug": "2027-01-30-singyeongchiryo-silbi",
+ "title": "신경치료 실비, 3번 나눠 다닌 치과비는 날마다 따로 빼요 (1만 원)",
+ "source": "2027-01-30 16:20 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "아침 치과 대기실에서 마음먹은 표정의 40대 남성 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a dental clinic waiting room in the morning. A Korean man in his 40s with short hair wearing a dark brown corduroy jacket. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: determined, nodding, sleeves rolled up. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "forest",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "결심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "신경치료 실비\n합쳐서 안 볼까?"
+   },
+   "anchor": "brown corduroy jacket"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "치과 의자에 앉아 설명을 듣는 40대 남성",
+   "prompt": "Camera and composition: side view in a dental office. A Korean man in his 40s sitting on a sky blue dental chair while a Korean dentist in a mask explains. Background: a clean modern dental office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a dental office",
+   "bg": "a clean modern dental office",
+   "anchor": "sky blue dental chair"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "치아 모형을 들고 설명하는 치과의사",
+   "prompt": "Camera and composition: close shot at a desk. A Korean female dentist in her 30s holding a large white tooth model with visible root shapes. Background: a softly blurred dental consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a desk",
+   "bg": "a softly blurred dental consultation room",
+   "anchor": "large white tooth model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "치과 영수증에서 볼 것을 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "치과 영수증 볼 것",
+    "ask": "뭐부터 볼까?",
+    "items": [
+     "간 날짜가 모두 있는지",
+     "급여 칸에 금액이 있는지",
+     "비급여 칸이 따로 있는지",
+     "약국 영수증도 있는지",
+     "어느 이인지 적혔는지"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "거울 앞에서 어금니를 살피는 40대 남성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a bathroom mirror. A Korean man in his 40s in a gray T-shirt checking his back teeth in a round bathroom mirror. Background: a bright tiled bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a bathroom mirror",
+   "bg": "a bright tiled bathroom",
+   "anchor": "round bathroom mirror"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "달력에 동그라미를 치는 30대 여성",
+   "prompt": "Camera and composition: medium shot by a kitchen wall. A Korean woman in her 30s drawing a circle on a blank wall calendar with a red marker. Background: a small tidy kitchen. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a kitchen wall",
+   "bg": "a small tidy kitchen",
+   "anchor": "red marker"
+  }
+ ]
+}

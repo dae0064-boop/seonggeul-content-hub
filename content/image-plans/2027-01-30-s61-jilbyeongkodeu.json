@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-30-s61-jilbyeongkodeu",
+ "title": "S61 질병코드, 손톱까지 다친 날은 어떤 차이일까 (S61.0·S61.1)",
+ "source": "2027-01-30 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "도마 옆에 놓인 붕대와 거즈를 위에서 본 모습 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden kitchen counter. A rolled white bandage, square gauze pads and small safety scissors next to a sliced radish on a cutting board. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "olive",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "olive",
+    "font": "jua",
+    "title": "S61 질병코드\n손톱도 다쳤다면?"
+   },
+   "anchor": "rolled white bandage"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "손에 붕대를 감아 주는 간호사와 40대 여성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean nurse in mint scrubs wrapping a bandage around the hand of a Korean woman in her 40s. Background: a clean emergency treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean emergency treatment room",
+   "anchor": "mint scrubs"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "병원에 갈 상처를 확인하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "병원에 갈 상처",
+    "ask": "그냥 둬도 될까?",
+    "items": [
+     "눌러도 피가 나는 상처",
+     "틈이 벌어진 상처",
+     "이물질이 박힌 상처"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "처치실에서 도구를 준비하는 의사",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean male doctor in his 40s putting on blue medical gloves beside a covered steel tray. Background: a bright small clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a bright small clinic treatment room",
+   "anchor": "blue medical gloves"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "예방접종을 받는 50대 남성",
+   "prompt": "Camera and composition: side view in a clinic. A Korean man in his 50s with a rolled up plaid shirt sleeve receiving a shot in the upper arm from a nurse. Background: a neighborhood clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a clinic",
+   "bg": "a neighborhood clinic room",
+   "anchor": "plaid shirt sleeve"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "붕대 감은 손으로 서류를 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot on a living room floor. A Korean woman in her 40s with one bandaged finger looking at blank papers on a low wooden tea table. Background: a cozy Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a living room floor",
+   "bg": "a cozy Korean living room",
+   "anchor": "low wooden tea table"
+  }
+ ]
+}

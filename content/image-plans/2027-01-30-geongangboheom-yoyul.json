@@ -1,0 +1,88 @@
+{
+ "slug": "2027-01-30-geongangboheom-yoyul",
+ "title": "건강보험요율, 2027년에 그대로라는데 왜 월급은 줄어들까요",
+ "source": "2027-01-30 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "사무실에서 종이를 보며 설명하는 40대 선배와 20대 후배 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: an office desk with a laptop. A Korean woman in her 40s in a white blouse and a Korean man in his 20s wearing a light gray vest looking at a blank sheet together. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft early-morning sunlight. Expression: explaining with one hand open toward the viewer. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "navy",
+   "thumb_person": "40대 선배와 20대 후배 직장인",
+   "thumb_place": "사무실",
+   "thumb_light": "아침 햇살",
+   "thumb_mood": "설명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "건강보험요율\n월급은 왜 줄까?"
+   },
+   "anchor": "light gray vest"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "책상에서 서류를 들여다보는 20대 직장인",
+   "prompt": "Camera and composition: close shot at an office desk. A Korean man in his 20s with round glasses reading a blank sheet of paper next to a small green cactus. Background: a tidy office desk by a window. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at an office desk",
+   "bg": "a tidy office desk by a window",
+   "anchor": "small green cactus"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "동결과 인상을 O·X로 묻는 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "내년 요율 O X",
+    "where": "명세서 앞에서",
+    "items": [
+     "건강보험은 그대로",
+     "장기요양도 그대로",
+     "월급 오르면 더 낸다"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "회의실에서 이야기를 나누는 직장인 세 사람",
+   "prompt": "Camera and composition: wide shot in a meeting room. Three Korean office workers in their 30s and 40s talking around a round wooden table. Background: a bright meeting room with plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot in a meeting room",
+   "bg": "a bright meeting room with plants",
+   "anchor": "round wooden table"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "작은 꽃 가게에서 장부를 넘기는 50대 여성",
+   "prompt": "Camera and composition: medium shot behind a shop counter. A Korean woman in her 50s in a denim apron turning pages of a blank notebook. Background: a small neighborhood flower shop. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot behind a shop counter",
+   "bg": "a small neighborhood flower shop",
+   "anchor": "denim apron"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "지하철에서 휴대폰을 확인하는 30대 여성",
+   "prompt": "Camera and composition: side view inside a subway train. A Korean woman in her 30s in a camel coat checking her phone while holding a subway handle. Background: a clean subway car in the morning. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view inside a subway train",
+   "bg": "a clean subway car in the morning",
+   "anchor": "camel coat"
+  }
+ ]
+}

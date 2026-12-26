@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-30-jewangjeolgae-silbi-cheonggu",
+ "title": "제왕절개 실비청구, 5세대와 그 전 가입자의 다른 점 (280일)",
+ "source": "2027-01-30 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "산부인과 로비에 팔짱을 끼고 선 30대 예비 아빠 (대표사진)",
+   "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Setting: a bright maternity clinic lobby with large windows. A Korean man in his 30s wearing a cream knit sweater and dark jeans. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: arms loosely crossed with a confident warm smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "wide",
+   "thumb_theme": "cobalt",
+   "thumb_person": "30대 예비 아빠",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "팔짱",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "cobalt",
+    "font": "ptd",
+    "title": "제왕절개 실비\n세대마다 달라?"
+   },
+   "anchor": "cream knit sweater"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "산부인과 진료실에서 이야기를 듣는 30대 부부",
+   "prompt": "Camera and composition: medium shot across a doctor desk. A pregnant Korean woman in her 30s in a sage green dress and her husband listening to a female doctor. Background: a warm maternity consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a doctor desk",
+   "bg": "a warm maternity consultation room",
+   "anchor": "sage green dress"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "되는 쪽과 어려운 쪽을 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "5세대라면",
+    "ask": "무엇이 될까?",
+    "heads": [
+     "되는 쪽",
+     "어려운 쪽"
+    ],
+    "items": [
+     [
+      "급여 칸",
+      "1인실 병실료"
+     ],
+     [
+      "급여 식사",
+      "영양 주사"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "병실에서 서류를 챙기는 30대 남성",
+   "prompt": "Camera and composition: side view in a hospital room. A Korean man in his 30s putting blank papers into a navy canvas tote bag next to a hospital bed. Background: a sunny hospital room with a white curtain. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a hospital room",
+   "bg": "a sunny hospital room with a white curtain",
+   "anchor": "navy canvas tote bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "소파에서 휴대폰을 함께 보는 30대 부부",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean couple in their 30s looking at a phone together with a small knitted baby blanket on their lap. Background: a bright living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a bright living room",
+   "anchor": "knitted baby blanket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "유모차를 밀며 공원을 걷는 30대 엄마",
+   "prompt": "Camera and composition: wide shot on a park path. A Korean woman in her 30s in a long padded coat pushing a light gray stroller. Background: a sunny park path in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on a park path",
+   "bg": "a sunny park path in winter",
+   "anchor": "light gray stroller"
+  }
+ ]
+}

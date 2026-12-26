@@ -1,0 +1,78 @@
+{
+ "slug": "2027-01-30-samang-boheomgeum",
+ "title": "사망보험금, 빚 때문에 상속포기를 해도 받을 수 있나요 (3개월)",
+ "source": "2027-01-30 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "책상 위에 놓인 서류철과 안경 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a quiet wooden study desk by a window. A closed dark leather document folder with a pair of folded reading glasses on top and a small white flower in a vase. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "사망보험금\n빚이 있어도 될까?"
+   },
+   "anchor": "dark leather document folder"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실 탁자에서 서류를 함께 보는 40대 남매",
+   "prompt": "Camera and composition: medium shot at a living room table. A Korean brother and sister in their 40s in dark sweaters reading blank papers beside a wooden keepsake box. Background: a quiet Korean living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a living room table",
+   "bg": "a quiet Korean living room",
+   "anchor": "wooden keepsake box"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "수익자 칸부터 보라고 적은 큰 글씨 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "사망보험금",
+    "title": "수익자 칸부터\n보세요",
+    "ask": "누구 재산일까?"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "돌계단을 내려오는 50대 여성",
+   "prompt": "Camera and composition: wide shot on stone stairs. A Korean woman in her 50s in a long black coat walking down wide stone stairs with a document envelope. Background: a public office building exterior on a cloudy day. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot on stone stairs",
+   "bg": "a public office building exterior on a cloudy day",
+   "anchor": "long black coat"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "창구에서 설명을 듣는 50대 남성",
+   "prompt": "Camera and composition: side view at a public office counter. A Korean man in his 50s in a dark green jumper listening to a clerk across a glass partition. Background: a clean public tax office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a public office counter",
+   "bg": "a clean public tax office",
+   "anchor": "dark green jumper"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "서류 발급기 앞에 선 40대 여성",
+   "prompt": "Camera and composition: medium shot in a community center. A Korean woman in her 40s in a beige trench coat standing in front of a document kiosk with a blank screen. Background: a bright community center lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a community center",
+   "bg": "a bright community center lobby",
+   "anchor": "beige trench coat"
+  }
+ ]
+}

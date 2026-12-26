@@ -1,0 +1,93 @@
+{
+ "slug": "2027-01-30-m19-jilbyeongkodeu",
+ "title": "M19 질병코드, 무릎도 고관절도 아닌데 어느 관절일까요 (M19.0·M19.1)",
+ "source": "2027-01-30 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "정형외과 책상에 놓인 발목뼈 모형 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean white orthopedic clinic desk. A detailed anatomical ankle joint model on a small stand beside a rolled elastic bandage. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "M19 질병코드\n어느 관절일까?"
+   },
+   "anchor": "anatomical ankle joint model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "발목을 살피는 의사와 50대 여성",
+   "prompt": "Camera and composition: medium shot in an examination room. A Korean doctor gently holding the ankle of a Korean woman in her 50s who wears a mustard cardigan and sits on an examination bed. Background: a bright orthopedic examination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an examination room",
+   "bg": "a bright orthopedic examination room",
+   "anchor": "mustard cardigan"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "M19 뒤 숫자 세 개를 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "M19 뒤 숫자",
+    "items": [
+     [
+      "M19.0",
+      "뚜렷한 원인 없이",
+      "원인 없이 닳은 경우"
+     ],
+     [
+      "M19.1",
+      "다친 뒤",
+      "다친 뒤에 닳은 경우"
+     ],
+     [
+      "M19.9",
+      "처음 간 날",
+      "종류를 못 정한 경우"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "공원 벤치에서 운동화 끈을 묶는 60대 남성",
+   "prompt": "Camera and composition: low angle shot in a park. A Korean man in his 60s bending on a wooden bench to tie the laces of his gray running shoes. Background: a quiet winter park with bare trees. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low angle shot in a park",
+   "bg": "a quiet winter park with bare trees",
+   "anchor": "gray running shoes"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "고무 밴드로 발목 운동을 하는 50대 여성",
+   "prompt": "Camera and composition: side view in a therapy room. A Korean woman in her 50s stretching her foot with a green elastic exercise band on a floor mat. Background: a bright physical therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a therapy room",
+   "bg": "a bright physical therapy room",
+   "anchor": "green elastic exercise band"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 서류를 정리하는 엄마와 딸",
+   "prompt": "Camera and composition: high angle shot at a dining table. A Korean mother in her 80s and her daughter in her 50s sorting blank papers around a woven basket. Background: a cozy apartment dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high angle shot at a dining table",
+   "bg": "a cozy apartment dining room",
+   "anchor": "woven basket"
+  }
+ ]
+}
