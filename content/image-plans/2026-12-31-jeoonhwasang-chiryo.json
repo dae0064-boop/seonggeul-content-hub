@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-31-jeoonhwasang-chiryo",
+ "title": "저온화상 치료, 물집은 작은데 왜 한 달씩 걸릴까요 (찬물 20분)",
+ "source": "2026-12-31 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "흐린 창가에 놓인 천 파우치와 털장갑 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a window sill on a cloudy winter day. A small beige fabric hand warmer pouch next to a pair of knitted gloves. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: soft overcast daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "charcoal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흐린 날",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "ptd",
+    "title": "저온화상 치료\n작아도 병원에?"
+   },
+   "anchor": "fabric hand warmer pouch"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "거실에서 배에 대고 있던 핫팩을 떼는 40대 남성",
+   "prompt": "Camera and composition: medium shot on a sofa. A Korean man in his 40s in a sweater looking at a plain white heat pack in his hand. Background: a living room on a winter evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot on a sofa",
+   "bg": "a living room on a winter evening",
+   "anchor": "plain white heat pack"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "화상 깊이를 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "저온화상",
+    "title": "작은 물집\n왜 오래가",
+    "ask": "병원까지 가야 하나?"
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "세면대에서 흐르는 물에 손목을 식히는 30대 여성",
+   "prompt": "Camera and composition: close medium shot at a sink. A Korean woman in her 30s holding her wrist under cool running water. Background: a clean white bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close medium shot at a sink",
+   "bg": "a clean white bathroom",
+   "anchor": "cool running water"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "처치실에서 팔에 붕대를 감아 주는 간호사",
+   "prompt": "Camera and composition: close shot of hands in a treatment room. A Korean nurse gently wrapping a clean gauze bandage around the forearm of a Korean man in his 60s. Background: a clinic treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot of hands in a treatment room",
+   "bg": "a clinic treatment room",
+   "anchor": "clean gauze bandage"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "식탁에서 영수증을 날짜순으로 모으는 50대 여성",
+   "prompt": "Camera and composition: high-angle shot at a table. A Korean woman in her 50s placing blank receipts into an accordion folder. Background: a wooden dining table with a cup of tea. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot at a table",
+   "bg": "a wooden dining table with a cup of tea",
+   "anchor": "accordion folder"
+  }
+ ]
+}

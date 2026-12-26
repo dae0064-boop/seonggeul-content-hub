@@ -1,0 +1,95 @@
+{
+ "slug": "2026-12-31-hajijeongmaekryu-susul-biyong",
+ "title": "하지정맥류수술비용, 같은 다리인데 급여와 비급여가 다른 점",
+ "source": "2026-12-31 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "소파에 나란히 앉아 안도하는 50대 자매 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a warm living room with a fabric sofa. Two Korean sisters in their 50s sitting close together on a sofa sharing a knee blanket. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "brick",
+   "thumb_person": "50대 자매",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "하지정맥류수술\n왜 값이 다를까?"
+   },
+   "anchor": "knee blanket"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "식탁에서 서류 두 장을 견주는 50대 자매",
+   "prompt": "Camera and composition: eye-level shot across a table. Two Korean women in their 50s comparing two long blank receipts over cups of barley tea. Background: a homely kitchen table. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot across a table",
+   "bg": "a homely kitchen table",
+   "anchor": "two long blank receipts"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 다리 모형을 보며 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean doctor pointing at a lower leg anatomical model in front of a Korean woman in her 50s. Background: a vascular clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "a vascular clinic room",
+   "anchor": "lower leg anatomical model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료실에서 말할 증상을 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "내 다리 증상은",
+    "items": [
+     "저녁이면 다리가 무겁고",
+     "자다가 쥐가 나서 깨는지",
+     "색이 변했는지"
+    ],
+    "result": "있는 그대로 말하기"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "침실에서 긴 양말을 신는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean woman in her 50s sitting on the edge of a bed pulling up a beige compression stocking to her knee. Background: a bedroom in morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a bedroom in morning light",
+   "anchor": "beige compression stocking"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "급여와 비급여를 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "정맥류 수술 O X",
+    "where": "견적 받기 전",
+    "items": [
+     "레이저는 비급여",
+     "비급여 값은 다 같다",
+     "한쪽 값인지 묻기"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  }
+ ]
+}

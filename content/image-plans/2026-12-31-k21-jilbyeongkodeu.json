@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-31-k21-jilbyeongkodeu",
+ "title": "K21 질병코드 K21.0·K21.9, 속쓰림은 같은데 왜 다를까요 (4~8주)",
+ "source": "2026-12-31 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "하얀 탁자 위에 놓인 위 모형과 물 한 잔 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a plain white clinic side table. An anatomical stomach model on a small stand next to a clear glass of water. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "burgundy",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "burgundy",
+    "font": "jua",
+    "title": "K21 질병코드\n그냥 속쓰림?"
+   },
+   "anchor": "anatomical stomach model"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진료실에서 위 모형을 보며 설명을 듣는 40대 남성",
+   "prompt": "Camera and composition: medium shot across a doctor desk. A Korean man in his 40s listening while a Korean doctor points at a plastic stomach and esophagus model. Background: a bright internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a doctor desk",
+   "bg": "a bright internal medicine clinic",
+   "anchor": "stomach and esophagus model"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내시경실 앞 의자에서 차례를 기다리는 50대 남성",
+   "prompt": "Camera and composition: wide shot of a waiting area. A Korean man in his 50s in a hospital gown sitting on a waiting bench with his hands folded, looking relaxed. Background: a quiet endoscopy center corridor. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a waiting area",
+   "bg": "a quiet endoscopy center corridor",
+   "anchor": "waiting bench"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "새벽 부엌에서 따뜻한 물을 마시는 50대 여성",
+   "prompt": "Camera and composition: side view by a kitchen window. A Korean woman in her 50s in pajamas and a cardigan drinking warm water from a ceramic mug. Background: a dim apartment kitchen before sunrise. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view by a kitchen window",
+   "bg": "a dim apartment kitchen before sunrise",
+   "anchor": "ceramic mug"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "치료 기간과 먹는 때를 숫자로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "약 먹는 기간",
+    "items": [
+     [
+      "4주",
+      "식도염 없을 때",
+      "4주 이상이 기준"
+     ],
+     [
+      "8주",
+      "염증 보일 때",
+      "먼저 끊지 않기"
+     ],
+     [
+      "30분",
+      "아침 식사 전",
+      "약마다 달라요"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "저녁 산책길을 나란히 걷는 50대 부부",
+   "prompt": "Camera and composition: full shot from the front. A Korean couple in their 50s in padded jackets taking an evening walk side by side. Background: a riverside path with street lamps in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "full shot from the front",
+   "bg": "a riverside path with street lamps in winter",
+   "anchor": "evening walk"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "2026-12-31-daesangpojin-yebangjeopjong-biyong",
+ "title": "대상포진 예방접종 비용, 생백신과 사백신은 왜 다를까요 (1회·2회)",
+ "source": "2026-12-31 15:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "탁상 달력을 함께 가리키는 어머니와 딸의 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a clean white table in a clinic. Hands of a Korean mother in her 60s and her daughter in her 30s pointing at a small desk calendar with empty squares. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Expression: pointing at the key object with one finger and a friendly smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "teal",
+   "thumb_person": "60대 어머니와 30대 딸",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "thumb_mood": "가리킴",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "ptd",
+    "title": "대상포진 예방접종\n왜 값이 다를까?"
+   },
+   "anchor": "desk calendar with empty squares"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "접종실에서 소매를 걷고 기다리는 60대 여성",
+   "prompt": "Camera and composition: medium shot in a vaccination room. A Korean woman in her 60s with a rolled-up sleeve sitting calmly while a nurse prepares a cotton swab. Background: a bright vaccination room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a vaccination room",
+   "bg": "a bright vaccination room",
+   "anchor": "rolled-up sleeve"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "두 백신의 횟수와 나이를 숫자로 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "횟수부터 달라요",
+    "items": [
+     [
+      "1회",
+      "생백신",
+      "한 번이면 끝"
+     ],
+     [
+      "2회",
+      "사백신",
+      "두 달에서 여섯 달"
+     ],
+     [
+      "50세",
+      "두 백신 모두",
+      "이상부터 기준"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "지원 대상인지 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "보건소에 물을까",
+    "items": [
+     "만 65세가 넘었다",
+     "1년 넘게 살았다",
+     "맞은 적이 없다",
+     "수급자나 차상위"
+    ],
+    "result": "두 개면 전화부터 먼저"
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "접종 뒤 의자에 앉아 쉬는 60대 남성과 딸",
+   "prompt": "Camera and composition: eye-level shot of a waiting area. A Korean man in his 60s and his daughter in her 30s resting on a clinic sofa, his winter coat over his knees. Background: a clinic waiting area with plants. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot of a waiting area",
+   "bg": "a clinic waiting area with plants",
+   "anchor": "winter coat"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "부엌에서 전화로 물어보는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a kitchen. A Korean woman in her 50s on a phone call holding a pen over a small blank notepad. Background: a bright kitchen counter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a kitchen",
+   "bg": "a bright kitchen counter",
+   "anchor": "small blank notepad"
+  }
+ ]
+}
