@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-11-l02-jilbyeongkodeu",
+ "title": "L02 질병코드, 종기 짜고 온 날도 실비 될까요 (L02.0~L02.9)",
+ "source": "2027-01-11 13:40 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료대 위에 놓인 거즈와 소독 용기 (대표사진)",
+   "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Setting: a clean dermatology treatment tray. A stainless steel tray with folded white gauze, tweezers and a small plain antiseptic bottle. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "object",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "object",
+   "thumb_theme": "teal",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "teal",
+    "font": "jua",
+    "title": "L02 질병코드\n종기도 될까?"
+   },
+   "anchor": "folded white gauze"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "사무실 의자에서 불편하게 자세를 고치는 직장인",
+   "prompt": "Camera and composition: medium shot in an office. A Korean man in his 30s shifting uncomfortably on an office chair with a round donut cushion. Background: a modern office with daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in an office",
+   "bg": "a modern office with daylight",
+   "anchor": "round donut cushion"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "접수대에서 아픈 자리를 설명하는 30대 남성",
+   "prompt": "Camera and composition: side view at a reception desk. A Korean man in his 30s talking to a nurse who holds a clipboard at a clinic reception desk. Background: a small surgery clinic lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a reception desk",
+   "bg": "a small surgery clinic lobby",
+   "anchor": "clipboard"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "부은 종아리를 살피는 의사와 40대 여성",
+   "prompt": "Camera and composition: medium shot in a treatment room. A Korean doctor in gloves checking the calf of a Korean woman in her 40s sitting on an examination bed. Background: a clean treatment room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a treatment room",
+   "bg": "a clean treatment room",
+   "anchor": "examination bed"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "따뜻한 수건을 준비하는 50대 여성",
+   "prompt": "Camera and composition: close shot at a sink. A Korean woman in her 50s wringing a steaming towel over a ceramic bowl. Background: a bright home bathroom. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a sink",
+   "bg": "a bright home bathroom",
+   "anchor": "steaming towel"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "종기 짠 날 서류를 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "종기 짠 날",
+    "items": [
+     "날짜별 영수증",
+     "병명 적힌 서류",
+     "약국 영수증"
+    ],
+    "result": "통원은 간 날마다 따로"
+   }
+  }
+ ]
+}

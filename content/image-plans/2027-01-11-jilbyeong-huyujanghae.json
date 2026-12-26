@@ -1,0 +1,102 @@
+{
+ "slug": "2027-01-11-jilbyeong-huyujanghae",
+ "title": "질병후유장해, 진단서 떼기 전에 볼 5가지 (180일)",
+ "source": "2027-01-11 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "거실 소파에서 서류철을 함께 보는 어머니와 아들 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean mother in her 70s with a knee brace and her son in his 40s looking at a blank document folder. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "70대 어머니와 40대 아들",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "ptd",
+    "title": "질병후유장해\n사고 아니어도?"
+   },
+   "anchor": "knee brace"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "장해분류표 숫자 세 가지를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "장해 지급률",
+    "items": [
+     [
+      "20%",
+      "인공관절",
+      "한쪽 다리"
+     ],
+     [
+      "30%",
+      "심장박동기",
+      "영구히 단 경우"
+     ],
+     [
+      "75%",
+      "투석",
+      "평생 받을 때"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "재활실에서 계단 오르기를 연습하는 70대 여성",
+   "prompt": "Camera and composition: side view in a rehabilitation room. A Korean woman in her 70s holding a handrail on small wooden training steps while a therapist watches. Background: a bright rehabilitation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a rehabilitation room",
+   "bg": "a bright rehabilitation room",
+   "anchor": "wooden training steps"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "벽 달력 앞에서 날짜를 짚는 40대 남성",
+   "prompt": "Camera and composition: medium shot by a wall. A Korean man in his 40s pointing at a wall calendar with empty squares. Background: a home hallway with warm light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a wall",
+   "bg": "a home hallway with warm light",
+   "anchor": "wall calendar with empty squares"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "진단서를 떼기 전에 스스로 세어 보는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "떼기 전 확인",
+    "items": [
+     "특약 이름",
+     "몇 % 이상",
+     "180일",
+     "내 부위"
+    ],
+    "result": "다 채우고 장해진단서"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "진료실에서 무릎을 살피며 묻는 정형외과 의사",
+   "prompt": "Camera and composition: medium shot in a clinic. A Korean orthopedic doctor measuring the knee angle of a Korean man in his 60s with a plastic goniometer. Background: an orthopedic clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a clinic",
+   "bg": "an orthopedic clinic room",
+   "anchor": "plastic goniometer"
+  }
+ ]
+}

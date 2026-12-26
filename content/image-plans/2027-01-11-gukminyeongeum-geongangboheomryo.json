@@ -1,0 +1,101 @@
+{
+ "slug": "2027-01-11-gukminyeongeum-geongangboheomryo",
+ "title": "국민연금 건강보험료 계산, 절반에 7.19%를 곱하면 돼요",
+ "source": "2027-01-11 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "은행 창구에서 통장을 들고 생각하는 60대 남성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a bank counter with a clerk in soft focus. A Korean man in his 60s in a navy cardigan holding a closed blank bankbook near his chest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "60대 남성",
+   "thumb_place": "은행 창구",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "ptd",
+    "title": "국민연금\n건강보험 얼마?"
+   },
+   "anchor": "blank bankbook"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "연금에 붙는 숫자 세 가지를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "연금 셈 숫자",
+    "items": [
+     [
+      "50%",
+      "넣는 비율",
+      "연금의 절반"
+     ],
+     [
+      "7.19%",
+      "건강보험 요율",
+      "그대로 유지"
+     ],
+     [
+      "28만",
+      "하한 기준",
+      "이하면 바닥"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "식탁에서 계산기를 두드리는 60대 부부",
+   "prompt": "Camera and composition: medium shot at a dining table. A Korean couple in their 60s using a calculator with a blank display next to an opened envelope. Background: a cozy dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a dining table",
+   "bg": "a cozy dining room",
+   "anchor": "calculator"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "내 자격을 순서대로 묻는 채팅 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "내 자격 찾기",
+    "ask": "나는 어느 쪽일까?",
+    "items": [
+     "자녀 직장에 올라 있는지",
+     "연금이 한 해 얼마인지",
+     "다른 소득이 있는지"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "아파트 관리실에서 일하는 60대 남성",
+   "prompt": "Camera and composition: medium shot at a small office. A Korean man in his 60s in a neat uniform jacket sorting parcels at an apartment management office. Background: a tidy apartment management office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a small office",
+   "bg": "a tidy apartment management office",
+   "anchor": "parcels"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "우편함에서 고지서를 꺼내는 60대 여성",
+   "prompt": "Camera and composition: side view at a mailbox wall. A Korean woman in her 60s in a warm coat taking a blank envelope out of an apartment mailbox. Background: an apartment entrance hall in winter. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a mailbox wall",
+   "bg": "an apartment entrance hall in winter",
+   "anchor": "apartment mailbox"
+  }
+ ]
+}

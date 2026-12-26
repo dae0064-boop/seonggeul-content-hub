@@ -1,0 +1,79 @@
+{
+ "slug": "2027-01-11-bangsaseon-chiryo-biyong",
+ "title": "방사선치료비용, 건강보험 되는 치료와 중입자의 차이",
+ "source": "2027-01-11 19:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 병원 복도 창가에서 생각에 잠긴 40대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a quiet hospital corridor in the evening. A Korean woman in her 40s in a gray coat standing by a corridor window with a paper coffee cup. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: thoughtful, finger on chin. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "charcoal",
+   "thumb_person": "40대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "생각",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "charcoal",
+    "font": "jua",
+    "title": "방사선치료비용\n매일이면 얼마?"
+   },
+   "anchor": "paper coffee cup"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "방사선 치료 값의 갈림길을 묻는 첫머리 카드",
+   "kind": "card",
+   "card": {
+    "type": "lead",
+    "keyword": "방사선치료비용",
+    "title": "서른 번의\n병원 길",
+    "ask": "얼마를 비워 둘까?"
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "방사선 치료기에 누운 환자와 방사선사",
+   "prompt": "Camera and composition: wide shot of a treatment room. A Korean radiation therapist adjusting a large linear accelerator above a patient lying calmly on a table. Background: a softly lit radiation therapy room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a treatment room",
+   "bg": "a softly lit radiation therapy room",
+   "anchor": "large linear accelerator"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "상담실에서 의사 설명을 듣는 아버지와 딸",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean oncologist explaining something to a father in his 70s and his daughter beside a blank monitor. Background: a calm consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a calm consultation room",
+   "anchor": "blank monitor"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병원 주차장에서 휴대폰을 보는 40대 남성",
+   "prompt": "Camera and composition: medium shot beside a car. A Korean man in his 40s leaning on a silver sedan and reading his phone in a parking garage. Background: a hospital parking garage. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a car",
+   "bg": "a hospital parking garage",
+   "anchor": "silver sedan"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "봉투에 치료 영수증을 모으는 가족",
+   "prompt": "Camera and composition: high-angle shot of a table. A Korean mother in her 60s and her adult son putting blank receipts into a large blue envelope. Background: a warm living room at night. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a table",
+   "bg": "a warm living room at night",
+   "anchor": "large blue envelope"
+  }
+ ]
+}

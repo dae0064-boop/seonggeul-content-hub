@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-11-g47-jilbyeongkodeu",
+ "title": "G47 질병코드, 코골이와 불면증도 실비 될까요 (G47.0·G47.3)",
+ "source": "2027-01-11 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "침대 옆 탁자에 놓인 수면 안대와 빈 처방전 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a cozy bedside table seen from above. A soft sleep mask, a blank prescription sheet, a small alarm clock without numbers and a glass of water. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "ptd",
+    "title": "G47 질병코드\n코골이도 될까?"
+   },
+   "anchor": "soft sleep mask"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "새벽에 놀라 깬 부부",
+   "prompt": "Camera and composition: medium shot in a bedroom. A Korean woman in her 50s sitting up in bed and gently shaking her sleeping husband by the shoulder, a bedside lamp on. Background: a dim bedroom at dawn. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a bedroom",
+   "bg": "a dim bedroom at dawn",
+   "anchor": "bedside lamp"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "수면장애 코드를 묻는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "수면 코드 O X",
+    "where": "처방전 볼 때",
+    "items": [
+     "G47.0은 불면증",
+     "코골이면 다 된다",
+     "G47.4는 기면증"
+    ],
+    "answers": [
+     "O",
+     "X",
+     "O"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "진료실에서 잠 문제를 이야기하는 30대 남성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean man in his 30s with tired eyes talking to a doctor who holds a fountain pen. Background: a quiet clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a quiet clinic room",
+   "anchor": "fountain pen"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "수면검사실 침대에서 센서를 붙이는 검사자",
+   "prompt": "Camera and composition: wide shot of a sleep lab. A Korean technician attaching soft sensor wires to the forehead of a man in his 50s on a sleep lab bed. Background: a hotel-like sleep laboratory room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "wide shot of a sleep lab",
+   "bg": "a hotel-like sleep laboratory room",
+   "anchor": "soft sensor wires"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "약국 앞에서 약 봉투를 확인하는 60대 여성",
+   "prompt": "Camera and composition: eye-level shot by a pharmacy door. A Korean woman in her 60s looking into a paper medicine bag outside a pharmacy. Background: a street in the late afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot by a pharmacy door",
+   "bg": "a street in the late afternoon",
+   "anchor": "paper medicine bag"
+  }
+ ]
+}

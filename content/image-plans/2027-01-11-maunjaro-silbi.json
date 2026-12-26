@@ -1,0 +1,86 @@
+{
+ "slug": "2027-01-11-maunjaro-silbi",
+ "title": "마운자로 실비, 당뇨로 처방받으면 청구될까요 (E11·E66)",
+ "source": "2027-01-11 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "흰 책상 위에 놓인 주사 펜과 빈 처방전, 혈당계 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a clean white desk seen from above. A plain unlabeled injection pen, a blank prescription sheet, a glucose meter with a blank screen and a pen neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "ptd",
+    "title": "마운자로 실비\n당뇨면 될까?"
+   },
+   "anchor": "injection pen"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "약국에서 냉장 보관 약 봉투를 받는 40대 남성",
+   "prompt": "Camera and composition: medium shot across a counter. A Korean man in his 40s receiving a small insulated medicine pouch from a pharmacist. Background: a bright neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot across a counter",
+   "bg": "a bright neighborhood pharmacy",
+   "anchor": "insulated medicine pouch"
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "내과에서 혈압을 재며 이야기하는 50대 여성",
+   "prompt": "Camera and composition: medium shot over a desk. A Korean woman in her 50s with a blood pressure cuff on her arm talking with an internal medicine doctor. Background: a calm internal medicine clinic. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot over a desk",
+   "bg": "a calm internal medicine clinic",
+   "anchor": "blood pressure cuff"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "손끝 혈당을 재는 60대 남성",
+   "prompt": "Camera and composition: close shot at a dining table. A Korean man in his 60s testing his fingertip with a small glucose meter at a dining table. Background: a tidy apartment dining room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "close shot at a dining table",
+   "bg": "a tidy apartment dining room",
+   "anchor": "small glucose meter"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "서랍에서 증권을 찾아 날짜를 보는 40대 여성",
+   "prompt": "Camera and composition: medium shot by a drawer. A Korean woman in her 40s taking a blank insurance document from an open wooden drawer. Background: a bedroom with morning light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot by a drawer",
+   "bg": "a bedroom with morning light",
+   "anchor": "open wooden drawer"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "주사 처방 뒤 청구 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "주사 영수증 순서",
+    "sub": "코드부터 봐요",
+    "memo": "첫 줄에서 답이 갈려요",
+    "hl": 1,
+    "items": [
+     "질병코드 확인하기",
+     "가입한 날짜 찾기",
+     "처방전 모으기",
+     "서류 물어보기"
+    ]
+   }
+  }
+ ]
+}

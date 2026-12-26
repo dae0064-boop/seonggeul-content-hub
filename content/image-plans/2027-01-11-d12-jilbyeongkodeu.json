@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-11-d12-jilbyeongkodeu",
+ "title": "D12 질병코드, 용종 코드 K63.5와 차이는 뭘까요 (D12.6·K63.5)",
+ "source": "2027-01-11 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 창가에서 대장 그림 책자와 빈 결과지를 펴는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright gastroenterology clinic counter. Hands of a Korean woman in her 50s opening a small booklet with a colon illustration next to a blank result sheet. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "50대 여성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "jua",
+    "title": "D12 질병코드\n암은 아닐까?"
+   },
+   "anchor": "booklet with a colon illustration"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "선종과 그 밖의 폴립 코드를 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "용종 두 코드",
+    "ask": "왜 나만 D일까?",
+    "heads": [
+     "D12",
+     "K63.5"
+    ],
+    "items": [
+     [
+      "대장 선종",
+      "결장의 폴립"
+     ],
+     [
+      "양성 신생물",
+      "선종은 빼고"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "대장 모형을 짚으며 위치를 설명하는 의사",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean doctor pointing at a tabletop colon model while a Korean man in his 50s listens. Background: a clean gastroenterology clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a clean gastroenterology clinic room",
+   "anchor": "tabletop colon model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "검사실에서 유리 슬라이드를 살피는 병리사",
+   "prompt": "Camera and composition: side view at a laboratory bench. A Korean pathologist in a white coat looking into a microscope with glass slides beside it. Background: a bright pathology laboratory. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a laboratory bench",
+   "bg": "a bright pathology laboratory",
+   "anchor": "microscope with glass slides"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "검진센터 창구에서 영수증을 나눠 받는 부부",
+   "prompt": "Camera and composition: medium shot at a payment window. A Korean couple in their 50s receiving two separate blank receipts from a clerk at a checkup center. Background: a modern checkup center lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a payment window",
+   "bg": "a modern checkup center lobby",
+   "anchor": "two separate blank receipts"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실에서 보험 증권을 넘겨 보는 50대 남성",
+   "prompt": "Camera and composition: eye-level shot on a sofa. A Korean man in his 50s wearing reading glasses turning pages of a blank policy binder. Background: a warm living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot on a sofa",
+   "bg": "a warm living room in the afternoon",
+   "anchor": "policy binder"
+  }
+ ]
+}
