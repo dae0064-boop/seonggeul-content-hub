@@ -1,0 +1,85 @@
+{
+ "slug": "2027-01-21-1insil-ibwonbi-silbi",
+ "title": "1인실 입원비 실비, 사흘 있으면 하루 얼마로 계산하나요 (하루 10만 원)",
+ "source": "2027-01-21 10:00 흔한실비 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "병실 침대 옆 탁자 위 빈 영수증과 물컵 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a white bedside table in a quiet single hospital room seen from above. A blank receipt, a clear glass of water, a small calculator with a blank display and a folded white towel neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: cool clean white indoor light. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "forest",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "흰 조명",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "forest",
+    "font": "jua",
+    "title": "1인실 입원비 실비\n절반 맞을까?"
+   },
+   "anchor": "clear glass of water"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "병실료 계산 순서를 적은 메모 카드",
+   "kind": "card",
+   "card": {
+    "type": "steps",
+    "style": "memo",
+    "title": "병실료 계산",
+    "sub": "이 순서로 셈해요",
+    "memo": "방값만 따로 셈해요",
+    "hl": 2,
+    "items": [
+     "병실료를 모두 더해요",
+     "절반으로 나눠요",
+     "둘 중 작은 쪽을 골라요"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "원무과 창구에서 병실 안내를 듣는 40대 남성",
+   "prompt": "Camera and composition: medium shot at an admission counter. A Korean man in his 40s with a black duffel bag on his shoulder listening to a hospital admission clerk. Background: a bright hospital admission office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at an admission counter",
+   "bg": "a bright hospital admission office",
+   "anchor": "black duffel bag"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "침대에 앉아 계산기를 두드리는 30대 여성",
+   "prompt": "Camera and composition: medium shot beside a hospital bed. A Korean woman in her 30s in a pale striped hospital gown sitting on a bed pressing a small calculator. Background: a sunny single hospital room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a hospital bed",
+   "bg": "a sunny single hospital room",
+   "anchor": "pale striped hospital gown"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "병실 창가에 놓인 작은 가방과 슬리퍼",
+   "prompt": "Camera and composition: low still shot near a window. A small canvas travel bag and a pair of gray slippers placed neatly on the floor by a hospital window. Background: a quiet hospital room in winter daylight. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "low still shot near a window",
+   "bg": "a quiet hospital room in winter daylight",
+   "anchor": "canvas travel bag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "책상에서 빈 증권 파일을 넘기는 50대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot at a desk. A Korean woman in her 50s turning pages of an orange ring binder filled with blank papers. Background: a home desk with a lamp. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot at a desk",
+   "bg": "a home desk with a lamp",
+   "anchor": "orange ring binder"
+  }
+ ]
+}

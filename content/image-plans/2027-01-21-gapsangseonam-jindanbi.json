@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-21-gapsangseonam-jindanbi",
+ "title": "갑상선암진단비, 림프절 전이로 C77도 적혔다면 볼 약관 3줄 (C73·C77)",
+ "source": "2027-01-21 17:40 주변 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "저녁 거실에서 어깨를 맞대고 서류를 보는 50대 부부 (대표사진)",
+   "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Setting: a living room sofa. A Korean couple in their 50s sitting shoulder to shoulder reading blank papers, the wife wearing a soft ivory neck scarf. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: warm evening lamp light. Expression: nodding with a reassuring smile, hands relaxed. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "duo",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "duo",
+   "thumb_theme": "rose",
+   "thumb_person": "50대 부부",
+   "thumb_place": "거실",
+   "thumb_light": "저녁 조명",
+   "thumb_mood": "끄덕",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "rose",
+    "font": "jua",
+    "title": "갑상선암진단비\n전이면 다를까?"
+   },
+   "anchor": "ivory neck scarf"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "진단서 두 번호의 뜻을 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "진단서 두 번호",
+    "items": [
+     [
+      "C73",
+      "갑상선에 생긴 암",
+      "처음 생긴 자리"
+     ],
+     [
+      "C77",
+      "림프절 전이",
+      "옮겨 간 자리"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 목 모형을 보며 설명을 듣는 40대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean woman in her 40s listening to a doctor who holds an anatomical neck model. Background: a calm hospital consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a calm hospital consultation room",
+   "anchor": "anatomical neck model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "도서관 책상에서 두꺼운 책과 서류를 보는 50대 남성",
+   "prompt": "Camera and composition: eye-level shot at a library desk. A Korean man in his 50s with round glasses comparing blank papers with a thick hardcover book. Background: a quiet library reading room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot at a library desk",
+   "bg": "a quiet library reading room",
+   "anchor": "thick hardcover book"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "갑상선암 서류를 스스로 확인하는 카드",
+   "kind": "card",
+   "card": {
+    "type": "selfcheck",
+    "title": "약관에서 볼 줄",
+    "items": [
+     "암의 뜻",
+     "갑상선암 지급 비율",
+     "원발부위 문장"
+    ],
+    "result": "진단서 번호와 맞춰 보기"
+   }
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "병원 로비 의자에서 서류 봉투를 안은 40대 딸",
+   "prompt": "Camera and composition: medium shot in a hospital lobby. A Korean woman in her 40s sitting on a lobby chair hugging a large kraft paper envelope next to her mother. Background: a spacious hospital lobby. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a hospital lobby",
+   "bg": "a spacious hospital lobby",
+   "anchor": "kraft paper envelope"
+  }
+ ]
+}

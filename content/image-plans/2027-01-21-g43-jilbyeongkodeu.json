@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-21-g43-jilbyeongkodeu",
+ "title": "G43 질병코드, 눈앞이 번쩍이는 편두통은 번호가 따로 있나요 (G43.1)",
+ "source": "2027-01-21 21:00 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "나무 탁자 위 선글라스와 약통, 물 한 잔 (대표사진)",
+   "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Setting: a wooden table by a window seen from above. A pair of black sunglasses, a small white pill bottle with a blank label, a glass of water and a folded cloth neatly arranged. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "overhead",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "overhead",
+   "thumb_theme": "brick",
+   "thumb_person": "없음",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "brick",
+    "font": "jua",
+    "title": "G43 질병코드\n번쩍이면 달라?"
+   },
+   "anchor": "black sunglasses"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "편두통 번호를 맞혀 보는 O X 퀴즈 카드",
+   "kind": "card",
+   "card": {
+    "type": "quiz",
+    "title": "편두통 O X",
+    "where": "처방전 보기 전",
+    "items": [
+     "번쩍임은 눈병이다",
+     "조짐도 편두통 신호",
+     "예방약은 며칠이면 끝"
+    ],
+    "answers": [
+     "X",
+     "O",
+     "X"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "신경과 진료실에서 증상을 손짓으로 설명하는 30대 여성",
+   "prompt": "Camera and composition: over-the-shoulder shot of a consultation. A Korean woman in her 30s in a sky blue blouse gesturing beside her temple while talking to a doctor. Background: a neurology consultation room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "over-the-shoulder shot of a consultation",
+   "bg": "a neurology consultation room",
+   "anchor": "sky blue blouse"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국 창구에서 약 봉투 두 개를 받는 40대 남성",
+   "prompt": "Camera and composition: side view at a pharmacy counter. A Korean man in his 40s with a black messenger bag receiving two blank medicine bags from a pharmacist. Background: a neighborhood pharmacy in the evening. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a pharmacy counter",
+   "bg": "a neighborhood pharmacy in the evening",
+   "anchor": "black messenger bag"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "주사실 앞 의자에서 차례를 기다리는 50대 여성",
+   "prompt": "Camera and composition: side view in a clinic hallway. A Korean woman in her 50s sitting on a hallway chair with a teal handbag on her lap. Background: a clean clinic hallway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view in a clinic hallway",
+   "bg": "a clean clinic hallway",
+   "anchor": "teal handbag"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "어두운 침실에서 이마에 손을 얹고 쉬는 40대 여성",
+   "prompt": "Camera and composition: medium shot beside a bed. A Korean woman in her 40s lying on a bed with one hand on her forehead under a dark blue blanket. Background: a dim bedroom with closed curtains. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot beside a bed",
+   "bg": "a dim bedroom with closed curtains",
+   "anchor": "dark blue blanket"
+  }
+ ]
+}

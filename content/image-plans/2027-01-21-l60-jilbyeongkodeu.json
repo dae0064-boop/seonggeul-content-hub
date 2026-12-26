@@ -1,0 +1,92 @@
+{
+ "slug": "2027-01-21-l60-jilbyeongkodeu",
+ "title": "L60 질병코드, 파고든 발톱과 곪은 발톱의 다른 점 (L60.0·L03.0)",
+ "source": "2027-01-21 08:20 코드기준 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "진료실 의자 앞에서 양말을 벗고 발을 살피는 손 (대표사진)",
+   "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Setting: a bright clinic examination room with a padded chair. Hands of a Korean man in his 40s pulling off a gray wool sock and resting his clean foot on a padded clinic footrest. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: relieved gentle smile. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "hands",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "hands",
+   "thumb_theme": "navy",
+   "thumb_person": "40대 남성",
+   "thumb_place": "주제",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "안심",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "navy",
+    "font": "ptd",
+    "title": "L60 질병코드\n곪으면 달라?"
+   },
+   "anchor": "gray wool sock"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "L60 과 L03 두 번호를 나란히 견준 카드",
+   "kind": "card",
+   "card": {
+    "type": "compare",
+    "title": "발톱 두 번호",
+    "ask": "어디가 문제야?",
+    "heads": [
+     "L60.0",
+     "L03.0"
+    ],
+    "items": [
+     [
+      "내성발톱",
+      "발톱 주위염"
+     ],
+     [
+      "파고든 발톱",
+      "곪은 상태"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "진료실에서 발 모형을 보며 설명을 듣는 50대 여성",
+   "prompt": "Camera and composition: medium shot in a consultation room. A Korean woman in her 50s listening to a doctor who points at a white plastic foot model on the desk. Background: a clean clinic room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot in a consultation room",
+   "bg": "a clean clinic room",
+   "anchor": "plastic foot model"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "약국에서 연고와 약 봉투를 받는 30대 남성",
+   "prompt": "Camera and composition: side view at a pharmacy counter. A Korean man in his 30s receiving a small ointment tube and a blank white medicine bag from a pharmacist. Background: a tidy neighborhood pharmacy. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view at a pharmacy counter",
+   "bg": "a tidy neighborhood pharmacy",
+   "anchor": "small ointment tube"
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "신발장 앞에서 볼 넓은 운동화를 고르는 40대 부부",
+   "prompt": "Camera and composition: eye-level shot in an entryway. A Korean couple in their 40s choosing a pair of wide beige sneakers in front of an open shoe cabinet. Background: a bright apartment entryway. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "eye-level shot in an entryway",
+   "bg": "a bright apartment entryway",
+   "anchor": "wide beige sneakers"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "거실 탁자에서 빈 처방전을 봉투에 넣는 60대 남성",
+   "prompt": "Camera and composition: high-angle shot of a living room table. A Korean man in his 60s sliding a blank prescription sheet into a light blue envelope. Background: a cozy living room in the afternoon. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a living room table",
+   "bg": "a cozy living room in the afternoon",
+   "anchor": "light blue envelope"
+  }
+ ]
+}

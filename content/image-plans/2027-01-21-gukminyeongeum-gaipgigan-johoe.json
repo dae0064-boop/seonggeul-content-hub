@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-21-gukminyeongeum-gaipgigan-johoe",
+ "title": "국민연금 가입기간 조회, 120개월에서 모자란 달 찾는 순서",
+ "source": "2027-01-21 12:20 금융 — 생활보장, 실사풍",
+ "note": "6장 = 대표사진 1 + 장면 + 정보 카드. 정보 카드는 로컬 합성(비용 0)",
+ "images": [
+  {
+   "n": 1,
+   "file": "01.png",
+   "title": "부엌 식탁에서 휴대폰을 보며 갸웃하는 50대 여성 얼굴 (대표사진)",
+   "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Setting: a home kitchen counter. A Korean woman in her 50s in a lavender cardigan tilting her head while holding a smartphone near her chin. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Lighting: bright clear daylight, high key. Expression: curious, head slightly tilted. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "face",
+   "bg": "natural colors of the real place",
+   "note": "대표",
+   "thumb_shot": "face",
+   "thumb_theme": "plum",
+   "thumb_person": "50대 여성",
+   "thumb_place": "부엌",
+   "thumb_light": "밝은 낮",
+   "thumb_mood": "궁금",
+   "overlay": {
+    "kind": "thumb",
+    "look": "band",
+    "theme": "plum",
+    "font": "jua",
+    "title": "국민연금 가입기간 조회\n몇 달 비었지?"
+   },
+   "anchor": "lavender cardigan"
+  },
+  {
+   "n": 2,
+   "file": "02.png",
+   "title": "가입기간 기준 숫자를 크게 적은 카드",
+   "kind": "card",
+   "card": {
+    "type": "number",
+    "title": "가입기간 숫자",
+    "items": [
+     [
+      "120",
+      "채울 개월 수",
+      "최소 기준이에요"
+     ],
+     [
+      "119",
+      "추납 개월 수",
+      "최대로 메울 때"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "file": "03.png",
+   "title": "거실 탁자에서 노트북과 공책을 펴고 적는 40대 남성",
+   "prompt": "Camera and composition: high-angle shot of a low table. A Korean man in his 40s writing in a red spiral notebook next to a laptop with a blank screen. Background: a tidy living room. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "high-angle shot of a low table",
+   "bg": "a tidy living room",
+   "anchor": "red spiral notebook"
+  },
+  {
+   "n": 4,
+   "file": "04.png",
+   "title": "가입내역을 열기 전에 챙길 것을 정리한 카드",
+   "kind": "card",
+   "card": {
+    "type": "check",
+    "title": "빈 달 확인",
+    "ask": "뭘 보면 돼?",
+    "items": [
+     "가입 개월 수",
+     "미납으로 남은 달",
+     "납부예외였던 달"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "file": "05.png",
+   "title": "연금공단 창구에서 빈 서류를 받는 60대 초반 남성",
+   "prompt": "Camera and composition: medium shot at a service counter. A Korean man in his early 60s in a dark green jacket receiving a blank form from a clerk. Background: a bright public service office. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "medium shot at a service counter",
+   "bg": "a bright public service office",
+   "anchor": "dark green jacket"
+  },
+  {
+   "n": 6,
+   "file": "06.png",
+   "title": "햇살 드는 창가에서 공책을 보는 50대 부부",
+   "prompt": "Camera and composition: side view by a window. A Korean couple in their 50s looking at an open notebook together beside a small potted plant. Background: a sunny window corner at home. Natural realistic photograph look, soft daylight, shallow depth of field, real Korean people in real Korean places that match the topic, calm and trustworthy mood, natural colors of the real scene, clean composition. Korean everyday settings. The topic object named first must be clearly visible and recognizable. Everyone shown looks calm; nobody is in pain or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, labels, screens, forms and receipts stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+   "shot": "side view by a window",
+   "bg": "a sunny window corner at home",
+   "anchor": "small potted plant"
+  }
+ ]
+}
