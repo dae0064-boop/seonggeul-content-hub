@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-29-seoul-samusil-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "위에서 내려다본 바닥재를 걷어 낸 사무실 바닥 (대표사진)",
+      "scene": "high-angle view of an office floor where carpet tiles have been lifted, showing bare concrete and glue marks.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of an office floor where carpet tiles have been lifted, showing bare concrete and glue marks. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사무실 원상복구\n어디까지?",
+        "look": "band",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "칸막이만과 전체 원상복구 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "칸막이만 vs 전체",
+        "items": [
+          [
+            "칸막이만",
+            "전체 원상복구"
+          ],
+          [
+            "칸막이 철거",
+            "칸막이·바닥·천장"
+          ],
+          [
+            "작업이 짧음",
+            "날짜가 더 필요"
+          ],
+          [
+            "고정 자국 확인",
+            "배선 정리 포함"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "떼어 낸 유리 칸막이 틀이 기대어 선 벽",
+      "scene": "removed glass partition frames leaning against an office wall.",
+      "prompt": "Camera and composition: removed glass partition frames leaning against an office wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "반쯤 걷어 낸 사무실 카펫 타일",
+      "scene": "an office floor with carpet tiles half removed, stacked tiles on one side.",
+      "prompt": "Camera and composition: an office floor with carpet tiles half removed, stacked tiles on one side. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "텍스 몇 장을 떼어 낸 사무실 천장",
+      "scene": "an office ceiling grid with a few ceiling tiles removed, showing cables above.",
+      "prompt": "Camera and composition: an office ceiling grid with a few ceiling tiles removed, showing cables above. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "사무실 원상복구 준비 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "원상복구 준비",
+        "items": [
+          "계약서 원상복구 문구",
+          "입주 때 사진",
+          "빌딩 작업 시간",
+          "화물 승강기 확인"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "정리가 끝난 빈 사무실과 창가",
+      "scene": "an empty, cleaned office space with large windows and a bare floor.",
+      "prompt": "Camera and composition: an empty, cleaned office space with large windows and a bare floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "사무실 유리문 앞에서 천장을 보는 작업자",
+      "scene": "a worker in a safety helmet seen from behind near an office glass door, looking up at the ceiling.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind near an office glass door, looking up at the ceiling. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "2027-01-03-seoul-samusil-wonsangbokgu-biyong",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "칸막이를 걷어 낸 빈 사무실 (대표사진)",
+      "scene": "an empty Korean office floor after the glass partitions were removed, bare carpet tile floor and open ceiling grid, wide view from the doorway.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty Korean office floor after the glass partitions were removed, bare carpet tile floor and open ceiling grid, wide view from the doorway. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사무실 원상복구\n지정 업체만?",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "계약서와 관리 규정을 펼쳐 둔 사무실 책상",
+      "scene": "a desk in an empty office with a lease contract and building rules papers spread out, pen beside them, papers blank.",
+      "prompt": "Camera and composition: a desk in an empty office with a lease contract and building rules papers spread out, pen beside them, papers blank. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "원상복구 범위를 정리한 작업지시서 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "원상복구 범위 확인",
+        "items": [
+          "유리 칸막이",
+          "바닥 카펫 타일",
+          "천장 텍스·조명",
+          "전기·통신 배선"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "엘리베이터 앞 복도에 보양재를 깐 오피스 빌딩",
+      "scene": "an office building corridor in front of a freight elevator with protective boards laid on the floor and taped on the walls.",
+      "prompt": "Camera and composition: an office building corridor in front of a freight elevator with protective boards laid on the floor and taped on the walls. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "사무실 천장 텍스와 조명을 올려다본 모습",
+      "scene": "looking up at an office ceiling with grid tiles and flat panel lights, some tiles removed showing the space above.",
+      "prompt": "Camera and composition: looking up at an office ceiling with grid tiles and flat panel lights, some tiles removed showing the space above. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "깨끗이 비운 사무실 바닥을 쓸어 낸 모습",
+      "scene": "a cleared office floor freshly swept, a broom leaning on the wall, daylight from tall windows.",
+      "prompt": "Camera and composition: a cleared office floor freshly swept, a broom leaning on the wall, daylight from tall windows. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "복도 끝에 묶어 둔 폐기물 마대",
+      "scene": "tied debris sacks lined up neatly at the end of an office corridor.",
+      "prompt": "Camera and composition: tied debris sacks lined up neatly at the end of an office corridor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "빈 사무실 창가에서 바닥을 살피는 작업자",
+      "scene": "a worker in a safety helmet seen from behind near the window of an empty office, looking down at the floor.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind near the window of an empty office, looking down at the floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

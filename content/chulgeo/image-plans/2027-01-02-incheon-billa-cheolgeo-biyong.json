@@ -1,0 +1,79 @@
+{
+  "slug": "2027-01-02-incheon-billa-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "빌라 계단참에 묶어 둔 폐기물 마대 (대표사진)",
+      "scene": "tied debris sacks stacked on the landing of a narrow staircase in an old Korean low-rise villa.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks stacked on the landing of a narrow staircase in an old Korean low-rise villa. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "빌라 철거 비용\n계단이 바꿔요",
+        "look": "frame",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "좁은 빌라 계단과 꺾이는 계단참",
+      "scene": "looking down a narrow turning staircase of an old villa building with a metal handrail.",
+      "prompt": "Camera and composition: looking down a narrow turning staircase of an old villa building with a metal handrail. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "빌라 앞 좁은 골목에 세운 작은 트럭",
+      "scene": "a small truck parked in a narrow alley in front of an old four-story villa building.",
+      "prompt": "Camera and composition: a small truck parked in a narrow alley in front of an old four-story villa building. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "욕실 타일이 반쯤 걷힌 빌라 욕실",
+      "scene": "a small villa bathroom with wall tiles half removed, exposing cement underneath.",
+      "prompt": "Camera and composition: a small villa bathroom with wall tiles half removed, exposing cement underneath. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "빌라 공용 현관과 우편함이 있는 입구",
+      "scene": "the shared entrance of an old villa building with mailboxes and a glass door.",
+      "prompt": "Camera and composition: the shared entrance of an old villa building with mailboxes and a glass door. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "빌라 철거 견적 전에 보낼 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "견적 전에 보낼 것",
+        "items": [
+          "층수·엘리베이터",
+          "방마다 사진",
+          "욕실·주방 사진",
+          "계단·집 앞 길"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "계단 손잡이를 감싼 보양재",
+      "scene": "a staircase handrail wrapped with protective padding and the steps covered with protective sheets.",
+      "prompt": "Camera and composition: a staircase handrail wrapped with protective padding and the steps covered with protective sheets. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비워진 빌라 거실 바닥",
+      "scene": "an empty villa living room with bare cement floor after demolition, window light.",
+      "prompt": "Camera and composition: an empty villa living room with bare cement floor after demolition, window light. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

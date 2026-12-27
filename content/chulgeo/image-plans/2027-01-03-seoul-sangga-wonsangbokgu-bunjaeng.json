@@ -1,0 +1,79 @@
+{
+  "slug": "2027-01-03-seoul-sangga-wonsangbokgu-bunjaeng",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "천장 속 배관과 전선이 드러난 상가 내부 (대표사진)",
+      "scene": "close-up of exposed pipes, ducts and electrical wiring in the open ceiling of an emptied shop.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of exposed pipes, ducts and electrical wiring in the open ceiling of an emptied shop. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "원상복구 분쟁\n기록 4가지",
+        "look": "band",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "원상복구 범위를 두고 살펴보는 빈 매장",
+      "scene": "an empty retail unit with some fixtures still on the walls, viewed from the entrance.",
+      "prompt": "Camera and composition: an empty retail unit with some fixtures still on the walls, viewed from the entrance. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 전에 남겨 둘 기록 4가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "남겨 둘 기록 4가지",
+        "items": [
+          "입주 때 사진",
+          "계약서·특약 문구",
+          "건물주와 문자",
+          "철거 전후 사진"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "휴대폰으로 매장 모서리를 찍는 손",
+      "scene": "a hand holding a phone to photograph a corner of a shop where wall meets floor, phone screen blank.",
+      "prompt": "Camera and composition: a hand holding a phone to photograph a corner of a shop where wall meets floor, phone screen blank. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "서류와 사진을 정리해 둔 상가 카운터",
+      "scene": "a shop counter with neatly stacked blank papers and printed photos, a folder beside them.",
+      "prompt": "Camera and composition: a shop counter with neatly stacked blank papers and printed photos, a folder beside them. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "철거 후 같은 자리에서 다시 찍은 빈 매장",
+      "scene": "the same empty shop after removal work, bare walls and floor, photographed from the entrance.",
+      "prompt": "Camera and composition: the same empty shop after removal work, bare walls and floor, photographed from the entrance. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거 전 매장 바닥과 벽의 모서리",
+      "scene": "close-up of a corner of a shop floor and wall before demolition, baseboard and outlet visible.",
+      "prompt": "Camera and composition: close-up of a corner of a shop floor and wall before demolition, baseboard and outlet visible. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리된 빈 상가 앞에서 서류를 확인하는 사람의 뒷모습",
+      "scene": "a person seen from behind in front of an emptied shop, holding a blank folder.",
+      "prompt": "Camera and composition: a person seen from behind in front of an emptied shop, holding a blank folder. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

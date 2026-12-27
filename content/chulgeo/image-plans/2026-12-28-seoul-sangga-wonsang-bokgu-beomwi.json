@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-28-seoul-sangga-wonsang-bokgu-beomwi",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "모든 시설을 걷어 내 비워진 상가 내부 (대표사진)",
+      "scene": "a completely emptied Korean street shop unit with bare concrete floor and exposed ceiling, glass storefront.",
+      "shot": "empty",
+      "prompt": "Camera and composition: a completely emptied Korean street shop unit with bare concrete floor and exposed ceiling, glass storefront. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "원상복구 범위\n어디까지?",
+        "look": "band",
+        "style": "pop",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "원상복구 범위를 정할 때 볼 문서 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "범위 정할 때 볼 것",
+        "items": [
+          "임대차계약서",
+          "원상복구 특약",
+          "입점 당시 사진",
+          "건물주 합의 기록"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "전에 쓰던 카페 바 테이블이 남은 상가",
+      "scene": "an empty former cafe with a wooden bar counter still standing, chairs removed.",
+      "prompt": "Camera and composition: an empty former cafe with a wooden bar counter still standing, chairs removed. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "계약서와 입점 당시 사진을 펼쳐 놓은 탁자",
+      "scene": "blank contract papers and printed photos spread on a small table inside an empty shop, no readable text.",
+      "prompt": "Camera and composition: blank contract papers and printed photos spread on a small table inside an empty shop, no readable text. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "비어 가는 상가 벽 앞에 쌓인 집기",
+      "scene": "shop furniture and fixtures stacked against a wall in a shop being emptied.",
+      "prompt": "Camera and composition: shop furniture and fixtures stacked against a wall in a shop being emptied. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "천장재를 걷어 내 배관이 드러난 상가 천장",
+      "scene": "shop ceiling with the ceiling panels removed, pipes and ducts exposed above.",
+      "prompt": "Camera and composition: shop ceiling with the ceiling panels removed, pipes and ducts exposed above. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨끗하게 쓸어 낸 상가 콘크리트 바닥",
+      "scene": "bare concrete shop floor swept clean, a broom leaning on the wall.",
+      "prompt": "Camera and composition: bare concrete shop floor swept clean, a broom leaning on the wall. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "빈 상가 유리문 너머로 보이는 거리",
+      "scene": "view through the glass door of an empty shop out to a quiet street outside.",
+      "prompt": "Camera and composition: view through the glass door of an empty shop out to a quiet street outside. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

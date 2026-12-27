@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-29-seoul-sikdang-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "후드와 덕트가 드러난 식당 주방 천장 (대표사진)",
+      "scene": "close-up of a restaurant kitchen ceiling with a stainless range hood and exposed metal exhaust ducts.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of a restaurant kitchen ceiling with a stainless range hood and exposed metal exhaust ducts. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "식당 철거 비용\n주방이 갈라요",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "식당 주방 견적에 들어가는 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "식당 견적을 바꾸는 것",
+        "items": [
+          "후드·덕트 길이",
+          "가스·수도 배관",
+          "주방 바닥 배수",
+          "골목 차량 동선"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "천장에서 떼어 내린 긴 금속 덕트",
+      "scene": "a long section of greasy metal duct lowered onto a protective sheet on a kitchen floor.",
+      "prompt": "Camera and composition: a long section of greasy metal duct lowered onto a protective sheet on a kitchen floor. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "잠긴 가스 밸브와 수도 배관",
+      "scene": "a closed yellow gas valve and capped water pipes on a tiled kitchen wall, close view.",
+      "prompt": "Camera and composition: a closed yellow gas valve and capped water pipes on a tiled kitchen wall, close view. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "좁은 골목에 세운 작은 트럭과 폐기물 마대",
+      "scene": "a narrow city alley with a small cargo truck parked beside tied debris sacks, viewed from the street.",
+      "prompt": "Camera and composition: a narrow city alley with a small cargo truck parked beside tied debris sacks, viewed from the street. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "주방 철거 전에 찍을 곳 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "주방 사진 네 군데",
+        "items": [
+          "화구 쪽 벽",
+          "후드와 천장",
+          "바닥 배수구",
+          "출입문과 통로"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "타일을 걷어 내 맨 바닥이 드러난 주방",
+      "scene": "a restaurant kitchen floor after tile removal, bare cement with a floor drain, wide view.",
+      "prompt": "Camera and composition: a restaurant kitchen floor after tile removal, bare cement with a floor drain, wide view. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "깨끗이 비운 식당 홀과 유리문",
+      "scene": "an empty restaurant dining hall with bare floor and a glass front door, wide angle from the back.",
+      "prompt": "Camera and composition: an empty restaurant dining hall with bare floor and a glass front door, wide angle from the back. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-30-siheung-gabyeok-mun-seolchi",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "가벽 틀 옆에서 문 자리를 재는 작업자 (대표사진)",
+      "scene": "one worker in a safety helmet seen from the side measuring a door opening in a new wooden stud partition wall, morning sunlight.",
+      "shot": "worker",
+      "prompt": "Camera and composition: one worker in a safety helmet seen from the side measuring a door opening in a new wooden stud partition wall, morning sunlight. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "가벽 문 설치\n어느 쪽?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "방 안쪽으로 열린 여닫이문과 바닥 공간",
+      "scene": "a hinged room door opened inward, showing the empty floor area it sweeps through.",
+      "prompt": "Camera and composition: a hinged room door opened inward, showing the empty floor area it sweeps through. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "벽을 따라 옆으로 밀어 연 슬라이딩 도어",
+      "scene": "a sliding door pushed open along a wall on an overhead track, wall space beside it.",
+      "prompt": "Camera and composition: a sliding door pushed open along a wall on an overhead track, wall space beside it. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "여닫이와 슬라이딩 견주기 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "여닫이 vs 슬라이딩",
+        "heads": [
+          "여닫이문",
+          "슬라이딩"
+        ],
+        "items": [
+          [
+            "문 앞 공간 필요",
+            "옆 벽 필요"
+          ],
+          [
+            "틈이 적은 편",
+            "틈이 생기기 쉬움"
+          ],
+          [
+            "문틀에 경첩",
+            "레일 자리 필요"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "줄자로 바닥 폭을 재는 장갑 낀 손",
+      "scene": "close-up of gloved hands holding a tape measure across a floor where a partition will stand.",
+      "prompt": "Camera and composition: close-up of gloved hands holding a tape measure across a floor where a partition will stand. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "각재 틀만 세워진 방 가운데 가벽",
+      "scene": "a wooden stud partition frame standing in the middle of an empty room, no boards yet.",
+      "prompt": "Camera and composition: a wooden stud partition frame standing in the middle of an empty room, no boards yet. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "문틀이 세워진 가벽과 비닐 덮인 바닥",
+      "scene": "a finished door frame set in a partition wall, floor covered with protective plastic.",
+      "prompt": "Camera and composition: a finished door frame set in a partition wall, floor covered with protective plastic. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "아침 햇빛이 드는 나뉜 방의 가벽",
+      "scene": "a room divided by a new partition wall with soft morning light from the window.",
+      "prompt": "Camera and composition: a room divided by a new partition wall with soft morning light from the window. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

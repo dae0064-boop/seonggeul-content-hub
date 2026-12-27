@@ -1,0 +1,80 @@
+{
+  "slug": "2027-01-01-anyang-butbagijang-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "장갑 낀 손으로 붙박이장 문짝을 떼는 모습 (대표사진)",
+      "scene": "close-up of two hands in work gloves unscrewing the hinge of a built-in wardrobe door in a bedroom, a screwdriver in hand.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of two hands in work gloves unscrewing the hinge of a built-in wardrobe door in a bedroom, a screwdriver in hand. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "붙박이장 철거\n뒤 벽지는?",
+        "look": "frame",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "붙박이장 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "붙박이장 철거 순서",
+        "items": [
+          "장 안 짐 빼기",
+          "문짝·서랍·선반",
+          "몸통과 몰딩",
+          "바닥 받침 걷기",
+          "먼지 정리"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "붙박이장을 뗀 뒤 드러난 벽면",
+      "scene": "a bedroom wall revealed after a built-in wardrobe was removed, bare plasterboard with screw holes, differing from the wallpapered walls around it.",
+      "prompt": "Camera and composition: a bedroom wall revealed after a built-in wardrobe was removed, bare plasterboard with screw holes, differing from the wallpapered walls around it. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "붙박이장 받침이 있던 바닥 자국",
+      "scene": "close-up of the floor where a wardrobe base stood, a clear boundary line between faded and unfaded flooring.",
+      "prompt": "Camera and composition: close-up of the floor where a wardrobe base stood, a clear boundary line between faded and unfaded flooring. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "붙박이장 안쪽에 숨은 콘센트와 조명선",
+      "scene": "inside an opened wardrobe cabinet, a small light fixture and an electrical outlet on the back panel.",
+      "prompt": "Camera and composition: inside an opened wardrobe cabinet, a small light fixture and an electrical outlet on the back panel. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "엘리베이터 앞에 모아 둔 해체한 장 판재",
+      "scene": "dismantled wardrobe panels stacked neatly beside an apartment elevator door on protective board.",
+      "prompt": "Camera and composition: dismantled wardrobe panels stacked neatly beside an apartment elevator door on protective board. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "늦은 오후 빛이 드는 넓어진 방",
+      "scene": "a wider, emptier bedroom after the wardrobe was removed, warm late afternoon light from the window.",
+      "prompt": "Camera and composition: a wider, emptier bedroom after the wardrobe was removed, warm late afternoon light from the window. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리된 방 모서리의 벽과 바닥",
+      "scene": "corner of a tidy room where wall and floor meet, freshly cleared, ready for wallpaper work.",
+      "prompt": "Camera and composition: corner of a tidy room where wall and floor meet, freshly cleared, ready for wallpaper work. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-29-anyang-bang-nanugi-gabyeok",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "벽 속 전선과 스위치 상자가 드러난 가벽 틀 (대표사진)",
+      "scene": "close-up of electrical cables and an empty switch box inside a new stud partition frame.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of electrical cables and an empty switch box inside a new stud partition frame. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "방 나누기 가벽\n창문·난방 먼저"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "가벽 세우기 전에 볼 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "가벽 전에 볼 것",
+        "items": [
+          "창문 위치",
+          "바닥 난방 배관",
+          "콘센트·조명",
+          "문 자리"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "창문 하나를 가운데 두고 선 그어 둔 방",
+      "scene": "an empty large bedroom with one window, a chalk line drawn on the floor across the middle.",
+      "prompt": "Camera and composition: an empty large bedroom with one window, a chalk line drawn on the floor across the middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "바닥 위에 올려 고정한 가벽 하부 틀",
+      "scene": "a metal bottom track of a partition frame placed on a wooden floor, close view.",
+      "prompt": "Camera and composition: a metal bottom track of a partition frame placed on a wooden floor, close view. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "가벽 틀 사이로 지나가는 전선과 콘센트 상자",
+      "scene": "cables running between partition studs to an outlet box, side view.",
+      "prompt": "Camera and composition: cables running between partition studs to an outlet box, side view. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가벽 설치 전에 찍을 곳 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "찍어 보낼 곳",
+        "items": [
+          "방 두 방향",
+          "창문",
+          "온도조절기",
+          "벽 세울 선"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "석고보드를 붙이기 전 각재 틀만 선 방",
+      "scene": "a room with only the wooden stud frame of a partition standing, before boards are attached.",
+      "prompt": "Camera and composition: a room with only the wooden stud frame of a partition standing, before boards are attached. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "아침 햇빛이 드는 나눠진 두 방의 문",
+      "scene": "two newly divided rooms with doors side by side in morning sunlight, hallway view.",
+      "prompt": "Camera and composition: two newly divided rooms with doors side by side in morning sunlight, hallway view. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

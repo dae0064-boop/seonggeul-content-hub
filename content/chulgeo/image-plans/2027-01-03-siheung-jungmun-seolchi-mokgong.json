@@ -1,0 +1,79 @@
+{
+  "slug": "2027-01-03-siheung-jungmun-seolchi-mokgong",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "현관 바닥에 놓인 목공 공구와 각재 (대표사진)",
+      "scene": "woodworking tools, a saw, a level and wooden studs resting on the entryway floor of a Korean apartment.",
+      "shot": "tools",
+      "prompt": "Camera and composition: woodworking tools, a saw, a level and wooden studs resting on the entryway floor of a Korean apartment. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "중문 설치\n벽부터 세울까",
+        "look": "band",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "한쪽 벽만 있는 아파트 현관 복도",
+      "scene": "a Korean apartment entryway with a wall on only one side and a shoe cabinet on the other.",
+      "prompt": "Camera and composition: a Korean apartment entryway with a wall on only one side and a shoe cabinet on the other. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "현관 가벽 틀을 세운 모습",
+      "scene": "a wooden stud frame for a partition wall standing in an apartment entryway.",
+      "prompt": "Camera and composition: a wooden stud frame for a partition wall standing in an apartment entryway. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "중문 설치 전에 잴 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "중문 전에 잴 것",
+        "items": [
+          "현관 폭",
+          "천장까지 높이",
+          "현관 깊이",
+          "신발장 문 방향"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "낡은 신발장을 떼어 낸 현관 벽면",
+      "scene": "an entryway wall after an old shoe cabinet was removed, marks left on the wall.",
+      "prompt": "Camera and composition: an entryway wall after an old shoe cabinet was removed, marks left on the wall. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "현관 폭을 줄자로 재는 손",
+      "scene": "a hand pulling a tape measure across the width of an apartment entryway.",
+      "prompt": "Camera and composition: a hand pulling a tape measure across the width of an apartment entryway. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "석고보드를 붙이기 전 각재 틀의 가까운 모습",
+      "scene": "close-up of a wooden stud frame before boards are attached.",
+      "prompt": "Camera and composition: close-up of a wooden stud frame before boards are attached. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "늦은 오후 햇빛이 드는 정리된 현관",
+      "scene": "a tidy apartment entryway in late-afternoon light.",
+      "prompt": "Camera and composition: a tidy apartment entryway in late-afternoon light. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

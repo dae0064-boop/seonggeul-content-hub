@@ -1,0 +1,85 @@
+{
+  "slug": "2027-01-02-ansan-singkeudae-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "상부장이 떼어진 주방 벽과 드러난 배관 (대표사진)",
+      "scene": "a kitchen wall where the upper cabinets have been removed, exposed water pipes and drain pipe sticking out of the wall.",
+      "shot": "detail",
+      "prompt": "Camera and composition: a kitchen wall where the upper cabinets have been removed, exposed water pipes and drain pipe sticking out of the wall. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "싱크대 철거\n어디까지 맡길까"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "떼기·나르기·버리기 단계 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "싱크대 없애는 순서",
+        "items": [
+          "떼기",
+          "나르기",
+          "처리하기"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "거실 한쪽에 쌓인 떼어 낸 수납장",
+      "scene": "removed kitchen cabinet boxes and doors stacked in a corner of an apartment living room.",
+      "prompt": "Camera and composition: removed kitchen cabinet boxes and doors stacked in a corner of an apartment living room. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "마대와 묶은 목재를 실은 작은 트럭 짐칸",
+      "scene": "the cargo bed of a small truck loaded with debris sacks and bundled wooden boards.",
+      "prompt": "Camera and composition: the cargo bed of a small truck loaded with debris sacks and bundled wooden boards. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "인조대리석 상판 가장자리를 가까이 본 모습",
+      "scene": "close-up of the edge of an engineered stone kitchen countertop.",
+      "prompt": "Camera and composition: close-up of the edge of an engineered stone kitchen countertop. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "사진 보낼 때 찍을 곳 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "찍어 보낼 곳",
+        "items": [
+          "주방 전체",
+          "상판 가까이",
+          "싱크대 아래 배관",
+          "상판 길이"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "수납장이 빠진 자리에 드러난 바닥 장판",
+      "scene": "the floor vinyl exposed where kitchen base cabinets used to stand.",
+      "prompt": "Camera and composition: the floor vinyl exposed where kitchen base cabinets used to stand. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "벽 타일만 남은 비어 있는 주방",
+      "scene": "an empty apartment kitchen with only the wall tiles left, no cabinets.",
+      "prompt": "Camera and composition: an empty apartment kitchen with only the wall tiles left, no cabinets. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

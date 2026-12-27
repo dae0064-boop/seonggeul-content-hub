@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-31-seoul-cheolgeo-eopche",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "현관 앞 복도에 정리해 둔 폐기물 마대 (대표사진)",
+      "scene": "neatly tied debris sacks stacked in an apartment corridor outside a front door, ready to be carried out.",
+      "shot": "debris",
+      "prompt": "Camera and composition: neatly tied debris sacks stacked in an apartment corridor outside a front door, ready to be carried out. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사진 상담 때\n보낼 5가지"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "사진 상담 때 보낼 5가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진 상담 5가지",
+        "items": [
+          "공간 전체 넓게",
+          "뜯을 곳 가까이",
+          "입구·승강기",
+          "남길 것 표시",
+          "날짜·다음 공사"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "방 모서리에 서서 찍은 넓은 실내",
+      "scene": "wide view of a Korean apartment room photographed from one corner toward the opposite corner, before demolition.",
+      "prompt": "Camera and composition: wide view of a Korean apartment room photographed from one corner toward the opposite corner, before demolition. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아파트 공동 현관과 엘리베이터 앞",
+      "scene": "the shared entrance lobby of a Korean apartment building with elevator doors, plain and empty.",
+      "prompt": "Camera and composition: the shared entrance lobby of a Korean apartment building with elevator doors, plain and empty. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "붙박이장 위에 붙여 둔 표시 테이프",
+      "scene": "a built-in wardrobe with blank strips of masking tape stuck on its doors as markers, inside an apartment under renovation.",
+      "prompt": "Camera and composition: a built-in wardrobe with blank strips of masking tape stuck on its doors as markers, inside an apartment under renovation. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "서울 철거 업체에 물어볼 질문 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "업체에 물어볼 것",
+        "items": [
+          "폐기물 처리 포함",
+          "부가세 포함",
+          "작업 시간·쉬는 날",
+          "현장 확인 필요한 곳"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거를 마치고 비워 둔 아파트 거실",
+      "scene": "an emptied apartment living room after demolition, bare floor swept, walls stripped, work lamp in the corner.",
+      "prompt": "Camera and composition: an emptied apartment living room after demolition, bare floor swept, walls stripped, work lamp in the corner. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 작업등 아래 바닥에 놓인 공구 가방",
+      "scene": "a tool bag resting on the bare floor under a bright work lamp at night in an empty room.",
+      "prompt": "Camera and composition: a tool bag resting on the bare floor under a bright work lamp at night in an empty room. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
