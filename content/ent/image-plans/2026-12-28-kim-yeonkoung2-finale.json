@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-28-kim-yeonkoung2-finale",
+  "brand": "연예",
+  "mood": "studio",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 신인감독 김연경2 최종회",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "신인감독 김연경2 12회 원더독스 수퍼스",
+            "must": [
+              "신인감독"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ],
+            "prefer": [
+              "김연경"
+            ]
+          },
+          "owner": "MBC",
+          "program": "신인감독 김연경2"
+        }
+      },
+      "scene": "an empty indoor volleyball arena with bright lights over the court",
+      "prompt": "Scene: an empty indoor volleyball arena with bright lights over the court Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "신인감독 김연경2 최종회 경기 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "신인감독 김연경2 최종회 5세트",
+            "must": [
+              "신인감독"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ],
+            "prefer": [
+              "원더독스"
+            ]
+          },
+          "owner": "MBC",
+          "program": "신인감독 김연경2"
+        }
+      },
+      "scene": "a volleyball net stretched across a polished court seen from the baseline",
+      "prompt": "Scene: a volleyball net stretched across a polished court seen from the baseline Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 신인감독 김연경2 최종회 정리",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "신인감독 김연경2 최종회",
+        "items": [
+          "1·2세트 내줌",
+          "3·4세트 따냄",
+          "5세트 5대 15 패",
+          "시즌2 5승 2패",
+          "창단 확정 못 함"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "텅 빈 배구 코트 위에 놓인 배구공",
+      "scene": "a single volleyball resting on an empty court floor after a game",
+      "prompt": "Scene: a single volleyball resting on an empty court floor after a game Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "신인감독 김연경2 황연주",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "신인감독 김연경2 황연주",
+            "must": [
+              "신인감독"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "오분순삭"
+            ],
+            "prefer": [
+              "황연주"
+            ]
+          },
+          "owner": "MBC",
+          "program": "신인감독 김연경2"
+        }
+      },
+      "scene": "volleyball shoes and a towel on a bench beside the court",
+      "prompt": "Scene: volleyball shoes and a towel on a bench beside the court Realistic editorial photograph taken with a full-frame camera, clean bright TV studio lighting, soft and even, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정보 카드 — 신인감독 김연경2 시즌3 조건",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "시즌3, 지금까지 알려진 것",
+        "items": [
+          "조건은 프로팀 창단",
+          "기업 스폰서 협의 불발",
+          "제작진 끝까지 논의",
+          "김연경 기다려 보겠다",
+          "11회 2054 2.8%"
+        ]
+      }
+    }
+  ]
+}

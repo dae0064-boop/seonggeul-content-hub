@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-28-minami-mbc-awards-mc",
+  "brand": "연예",
+  "mood": "daylight",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 리센느 미나미 MBC 방송연예대상 MC",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "리센느 미나미 MBC 예능",
+            "must": [
+              "MBC"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC",
+              "MBC every1"
+            ],
+            "prefer": [
+              "미나미",
+              "리센느"
+            ]
+          },
+          "owner": "MBC",
+          "program": "MBC 방송연예대상"
+        }
+      },
+      "scene": "an empty awards show host podium with a microphone under bright stage lights",
+      "prompt": "Scene: an empty awards show host podium with a microphone under bright stage lights Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "MBC 방송연예대상 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "MBC 방송연예대상 시상식",
+            "must": [
+              "연예대상"
+            ],
+            "channels": [
+              "MBCentertainment",
+              "MBC"
+            ],
+            "prefer": [
+              "전현무"
+            ]
+          },
+          "owner": "MBC",
+          "program": "MBC 방송연예대상"
+        }
+      },
+      "scene": "a grand award ceremony hall with golden lights and empty seats",
+      "prompt": "Scene: a grand award ceremony hall with golden lights and empty seats Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 리센느 미나미 정리",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "리센느 미나미 정리",
+        "items": [
+          "일본 출신",
+          "2024년 3월 리센느 데뷔",
+          "러브 어택 역주행",
+          "유행어 거제 야호",
+          "연예대상 첫 외국인 MC"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "빈 무대 위 마이크와 차트 순위판",
+      "scene": "a microphone on a stand in front of a blank glowing screen on an empty stage",
+      "prompt": "Scene: a microphone on a stand in front of a blank glowing screen on an empty stage Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — MBC 연예대상 베스트커플 후보",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "베스트커플 후보 8팀",
+        "items": [
+          "기안84·권화운",
+          "유재석·허경환",
+          "이소라·홍진경",
+          "원이·이선민·유영우",
+          "이석훈·이준·딘딘"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "리센느 미나미 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "리센느 러브 어택 쇼챔피언",
+            "must": [
+              "쇼챔피언"
+            ],
+            "channels": [
+              "ALLTHEK",
+              "MBC every1"
+            ],
+            "prefer": [
+              "리센느",
+              "RESCENE"
+            ]
+          },
+          "owner": "MBC M",
+          "program": "쇼챔피언"
+        }
+      },
+      "scene": "pastel stage lights over an empty music show stage with a glossy floor",
+      "prompt": "Scene: pastel stage lights over an empty music show stage with a glossy floor Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
