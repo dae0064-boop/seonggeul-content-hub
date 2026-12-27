@@ -101,6 +101,14 @@ if (Test-Path $stq) { try {
   . (Join-Path $PSScriptRoot 'lib-detach.ps1')
   Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'blog-stats.ps1')`""
 } catch { } }
+# 2026-12-27 사용자 "철거 블로그 조회수가 너무 안 나온다": chulgeo-insight-request.txt → 철거 블로그 통계·키워드 검색량을 지금 읽어 Drive chulgeo-insight 로 (읽기만)
+$ciq = Join-Path $ws 'chulgeo-insight-request.txt'
+if (Test-Path $ciq) { try {
+  Remove-Item $ciq -Force
+  git -C $repo pull -q --ff-only 2>$null
+  . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+  Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chulgeo-insight.ps1')`""
+} catch { } }
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다
 $rsq = Join-Path $ws 'reserve-request.txt'
 if (Test-Path $rsq) {

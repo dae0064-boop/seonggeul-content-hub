@@ -41,6 +41,15 @@ const VISIT_OK = ['서울', '인천', '시흥'];
 // 2026-11-24 원고부터 제목·키워드 섞기 (2026-11-22 사용자 "철거는 메인이 너무 똑같은 느낌" → 추천안 "제목·키워드 둘 다 섞기")
 const TITLE2_FROM = '2026-11-24';
 const TITLE_TYPES = ['질문', '상황', '숫자', '비교'];
+// 🎯 2026-12-28 원고부터 "문의할 사람이 검색하는 말" (2026-12-27 사용자 "누가 이 제목을 검색할까 … 억지 글감을 채우지 말고 10편")
+//   메인 키워드는 keywords.tsv 에 있는 말만, 제목 맨 앞에. 같은 말은 14일 지나면 다시 쓴다(한 번만 쓰기 규칙이 억지 글감을 만들었다).
+export const INTENT_FROM = '2026-12-28';
+const REUSE_DAYS = 14, MIN_VOLUME = 20;
+const LANES = { 비용: 3, 상가: 2, 주거: 2, 목공: 2, 업체: 1 };
+const KEYWORDS = path.join(ROOT, 'content', 'chulgeo', 'keywords.tsv');
+const OFFICIAL = /^https:\/\/([\w-]+\.)*(go\.kr|or\.kr|semas\.or\.kr|sbiz24\.kr)(\/|$)/;
+const keywordRows = () => new Map((fs.existsSync(KEYWORDS) ? fs.readFileSync(KEYWORDS, 'utf8') : '').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const [k, lane, vol] = l.split('\t'); return [k.replace(/\s/g, ''), { lane, vol: vol && vol.trim() !== '' ? Number(vol) : null }]; }));
+const dayGap = (a, b) => Math.abs(Date.parse(a) - Date.parse(b)) / 86400000;
 /** 글의 지역: 메인 키워드 → 없으면(검색형) sub_keywords 에서 */
 const regionOf = (post) => REGIONS.find((g) => post.mainKeyword.includes(g)) || REGIONS.find((g) => post.subKeywords.some((k) => k.includes(g)));
 
@@ -94,7 +103,18 @@ export function lintOne(file, others = []) {
   if (post.subKeywords.length < 2 || post.subKeywords.length > 3) errors.push(`sub_keywords 2~3개 (지금 ${post.subKeywords.length})`);
   const title2 = date && date >= TITLE2_FROM;
   const tt = meta.title_type || '';
-  if (!title2) {
+  const intent = date && date >= INTENT_FROM;
+  const lane = intent ? keywordRows().get(noSpace(post.mainKeyword || '')) : null;
+  if (intent && post.mainKeyword) {
+    if (!lane) errors.push(`메인 키워드 "${post.mainKeyword}" 가 content/chulgeo/keywords.tsv 에 없음 — 문의할 사람이 치는 말만 쓴다 (README 🎯)`);
+    else if (lane.vol != null && lane.vol < MIN_VOLUME) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${lane.vol} — ${MIN_VOLUME} 이상인 말로`);
+    if (!regionOf(post)) errors.push(`지역이 없음 — sub_keywords 하나에 ${REGIONS.join('·')}`);
+    // 제목 앞에는 지역이나 짧은 종류 말(상가·인테리어 등)까지만 올 수 있다
+    const at = noSpace(post.title).indexOf(noSpace(post.mainKeyword));
+    if (at < 0 || at > 5) errors.push('제목 맨 앞에 메인 키워드 (앞에는 지역·종류 말 5자까지만)');
+    if (!TITLE_TYPES.includes(tt)) errors.push(`title_type: ${TITLE_TYPES.join('|')} 를 프런트매터에`);
+    if (tt === '숫자' && !/[0-9]/.test(post.title)) errors.push('숫자형 제목에 숫자를');
+  } else if (!title2) {
     if (post.mainKeyword && !REGIONS.some((r) => post.mainKeyword.includes(r))) errors.push(`main_keyword 에 지역이 없음 (${REGIONS.join('·')})`);
     if (post.mainKeyword && !post.title.startsWith(post.mainKeyword)) errors.push('제목은 메인 키워드로 시작');
   } else if (post.mainKeyword) {
@@ -158,9 +178,12 @@ export function lintOne(file, others = []) {
   else if (i1 < 0 || !(after1?.type === 'p' && after1.lines[0].t === PHOTO_NOTE)) errors.push(`[이미지 1] 바로 다음 줄: ${PHOTO_NOTE}`);
 
   // 금지어·금액·사실
+  // 정부 지원금처럼 공식 발표에 있는 금액만 예외 — 프런트매터 official_source: 에 확인한 원문 주소
+  const official = intent && OFFICIAL.test(meta.official_source || '') && /지원금|일당/.test(post.mainKeyword);
+  if (meta.official_source && !OFFICIAL.test(meta.official_source)) errors.push('official_source 는 정부·공공기관(go.kr·or.kr) 원문 주소만');
   for (const t of texts) {
     for (const [re, name] of BANNED) if (!(real && /실제 현장 사진/.test(name)) && re.test(t)) errors.push(`쓰면 안 되는 말 — ${name}: "${t}"`);
-    if (MONEY.test(t)) errors.push(`금액은 쓰지 않는다 (받은 금액 없음): "${t}"`);
+    if (MONEY.test(t) && !official) errors.push(`금액은 쓰지 않는다 (받은 금액 없음 — 정부 지원금 같은 공식 금액만 official_source: 주소를 적고): "${t}"`);
     for (const m of t.matchAll(/([\d,]+)\s*건/g)) if (m[1].replace(/,/g, '') !== '1400') errors.push(`건수는 1,400건 그대로: "${t}"`);
     for (const m of t.matchAll(/(\d+)\s*년\s*(차|경력|동안|째|넘게|간)/g)) if (m[1] !== '7') errors.push(`경력은 7년 그대로: "${t}"`);
     if (/대행/.test(t) && !/(않|안 |없|못)/.test(t)) errors.push(`관리사무소 신고·동의서는 대행하지 않는다: "${t}"`);
@@ -261,13 +284,14 @@ export function lintOne(file, others = []) {
   // 다른 철거 글과 겹침
   if (post.mainKeyword) for (const o of others) {
     if (o.slug === slug) continue;
-    if (noSpace(o.post.mainKeyword) === noSpace(post.mainKeyword)) errors.push(`메인 키워드가 ${o.slug} 와 같음`);
+    if (noSpace(o.post.mainKeyword) === noSpace(post.mainKeyword) && !(intent && dayGap(date, o.slug.slice(0, 10)) >= REUSE_DAYS)) errors.push(`메인 키워드가 ${o.slug} 와 같음`);
   }
   // 발행이 끝나 지운 글 (content/chulgeo/published.tsv: 날짜 슬러그 메인키워드 제목)
   const pub = path.join(ROOT, 'content', 'chulgeo', 'published.tsv');
   if (post.mainKeyword && fs.existsSync(pub)) for (const row of fs.readFileSync(pub, 'utf8').split(/\r?\n/)) {
-    const [, s2, k2] = row.split('\t');
-    if (k2 && s2 !== slug && noSpace(k2) === noSpace(post.mainKeyword)) errors.push(`메인 키워드가 발행한 글 ${s2} 와 같음`);
+    const [d2, s2, k2, t2] = row.split('\t');
+    if (intent && t2 && s2 !== slug && noSpace(t2) === noSpace(post.title)) errors.push(`제목이 발행한 글 ${s2} 와 같음 — 같은 키워드라도 다른 질문으로`);
+    if (k2 && s2 !== slug && noSpace(k2) === noSpace(post.mainKeyword) && !(intent && dayGap(date, d2) >= REUSE_DAYS)) errors.push(`메인 키워드가 발행한 글 ${s2} 와 같음`);
   }
   const mine = shingles(bodyText(post));
   let worst = { r: 0, slug: '' };
@@ -280,7 +304,7 @@ export function lintOne(file, others = []) {
   }
   if (worst.r > 0.2) errors.push(`본문이 ${worst.slug} 와 ${(worst.r * 100).toFixed(0)}% 겹침 (20% 이하 — 유사문서)`);
 
-  return { file, slug, date, post, titleType: meta.title_type || '', errors, warns, vary: vary ? v : null, stats: { chars: chars.length, mk, red, blue, yellow, quotes: quotes.length, qa, overlap: Math.round(worst.r * 100) } };
+  return { file, slug, date, post, lane: lane?.lane || '', titleType: meta.title_type || '', errors, warns, vary: vary ? v : null, stats: { chars: chars.length, mk, red, blue, yellow, quotes: quotes.length, qa, overlap: Math.round(worst.r * 100) } };
 }
 
 /** 같은 날 원고 섞기 (README 3) */
@@ -295,7 +319,7 @@ function lintDay(results) {
     if (rs.length < all.length) continue; // 하루치를 다 넘겼을 때만 섞기를 본다
     const times = rs.map((r) => r.post.publishAt.slice(11));
     const mok = rs.filter((r) => isMokgong(r.post.mainKeyword)).length;
-    if (d >= TEN_FROM && mok > 1) errors.push(`${d}: 목공 글(메인 키워드에 목공·목수)은 하루 1편까지 — 철거 위주, 목공은 간혹 (지금 ${mok})`);
+    if (d >= TEN_FROM && d < INTENT_FROM && mok > 1) errors.push(`${d}: 목공 글(메인 키워드에 목공·목수)은 하루 1편까지 — 철거 위주, 목공은 간혹 (지금 ${mok})`);
     if (new Set(times).size !== times.length) errors.push(`${d}: 예약 시각이 겹침 (${times.join(', ')})`);
     if (d >= VARY_FROM) { // 글 모양 돌려 쓰기 — 같은 날 같은 것이 몰리지 않게 (vary.mjs)
       const vs = rs.map((r) => r.vary).filter(Boolean);
@@ -307,7 +331,10 @@ function lintDay(results) {
         if (top('look').length < 3) errors.push(`${d}: 대표사진 글씨 모양 3가지 이상 (지금 ${top('look').length})`);
       }
     }
-    if (d >= TITLE2_FROM && rs.length >= 10) { // 제목·키워드 섞기 (2026-11-22 사용자)
+    if (d >= INTENT_FROM && rs.length >= 10) {
+      const n = {}; for (const r of rs) n[r.lane] = (n[r.lane] || 0) + 1;
+      for (const [l, want] of Object.entries(LANES)) if ((n[l] || 0) !== want) errors.push(`${d}: ${l} 글 ${want}편 (지금 ${n[l] || 0}) — 하루 비용 3 · 상가 2 · 주거 2 · 목공 2 · 업체 1`);
+    } else if (d >= TITLE2_FROM && rs.length >= 10) { // 제목·키워드 섞기 (2026-11-22 사용자)
       const c = {}; for (const r of rs) { const t = r.titleType || '?'; c[t] = (c[t] || 0) + 1; }
       for (const [t, n] of Object.entries(c)) if (n > 3) errors.push(`${d}: 같은 제목 모양(${t}) ${n}편 — 3편까지`);
       const plain = rs.filter((r) => !REGIONS.some((g) => r.post.mainKeyword.includes(g))).length;

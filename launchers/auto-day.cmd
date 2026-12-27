@@ -32,6 +32,8 @@ REM 내 블로그 댓글을 읽기만 하고 Drive 로 올린다 — 아침 확�
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\blog-comments.ps1"
 REM 다와이철거 홍보 블로그 (breakandbuild): 2026-11-09 사용자 지시로 다시 켬 — 블로그 2 전용 크롬(9223, blog2-chrome)으로 예약발행
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\chulgeo-day.ps1"
+REM 2026-12-27 user: read demolition blog stats and keyword volumes (read only), upload to Drive
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\chulgeo-insight.ps1"
 REM 연예 이슈 블로그 (skwon_): 2026-12-01 사용자 "하루 5편, 예약까지 자동" — 블로그 3 전용 크롬(9224, blog3-chrome)으로 예약발행
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\ent-day.ps1"
 REM 2026-11-11 user: no GOMS in the morning at all. GOMS login/register/approval reads only when the user asks (goms-request.ps1).
