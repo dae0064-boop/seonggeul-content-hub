@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-28-incheon-sangga-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "반쯤 뜯긴 상가 내부와 바닥에 놓인 공구 (대표사진)",
+      "scene": "a small Korean street shop interior halfway through demolition, partition half removed, pry bar and gloves on the floor.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a small Korean street shop interior halfway through demolition, partition half removed, pry bar and gloves on the floor. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "상가 철거 비용\n왜 다를까?",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "견적이 달라지는 5가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "견적이 달라지는 5가지",
+        "items": [
+          "뜯을 범위",
+          "업종 설비",
+          "폐기물 양",
+          "나르는 길",
+          "작업 시간"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "칸막이만 남은 빈 상가 내부",
+      "scene": "wide view of an empty shop unit with only a lightweight partition wall still standing, large front window.",
+      "prompt": "Camera and composition: wide view of an empty shop unit with only a lightweight partition wall still standing, large front window. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장에 덕트가 드러난 식당 주방",
+      "scene": "a closed restaurant kitchen with wall tiles and a large metal exhaust duct running along the open ceiling.",
+      "prompt": "Camera and composition: a closed restaurant kitchen with wall tiles and a large metal exhaust duct running along the open ceiling. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "상가 뒷문 앞에 쌓아 둔 폐기물 마대",
+      "scene": "tied debris sacks and bundled wood stacked beside the back door of a shop building, a small truck behind.",
+      "prompt": "Camera and composition: tied debris sacks and bundled wood stacked beside the back door of a shop building, a small truck behind. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "견적 전에 확인할 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "견적 전에 준비",
+        "items": [
+          "계약서 문구 확인",
+          "남길 것 정하기",
+          "입구·안쪽 사진",
+          "층수·주차 확인"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨끗하게 비워진 상가 바닥",
+      "scene": "a completely cleared shop floor of bare concrete, swept clean, glass storefront in the distance.",
+      "prompt": "Camera and composition: a completely cleared shop floor of bare concrete, swept clean, glass storefront in the distance. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "상가 유리문 앞에서 천장을 살피는 작업자",
+      "scene": "a worker in a safety helmet seen from behind near a glass shop door, looking up at the open ceiling.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind near a glass shop door, looking up at the open ceiling. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
