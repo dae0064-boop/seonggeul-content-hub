@@ -1,0 +1,650 @@
+{
+  "slug": "2027-01-03-ija-gyesan-chongjeongri",
+  "title": "이자 계산 총정리, 단리 복리부터 이자소득세까지 순서대로 보면 (15.4%)",
+  "category": "생활정보",
+  "tags": [
+    "이자계산총정리",
+    "단리복리",
+    "이자소득세",
+    "법정이율",
+    "이자구하는공식",
+    "단리계산",
+    "복리계산",
+    "적금이자계산",
+    "원리금균등상환",
+    "지연이자",
+    "비영업대금",
+    "차용증이자",
+    "세후이자",
+    "생활정보",
+    "재테크기초"
+  ],
+  "publishAt": "2027-01-03 15:00",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자 구하는 공식은 단리와 복리,"
+        },
+        {
+          "t": "딱 두 가지에서 모두 갈라져 나와요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "새해에 적금을 새로 들거나 대출을 알아보면"
+        },
+        {
+          "t": "\"이 이자는 어떻게 나온 숫자지?\" 하고"
+        },
+        {
+          "t": "다시 찾아보게 되잖아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "적금, 예금, 대출, 늦게 받은 돈, 그리고 세금."
+        },
+        {
+          "t": "이름은 달라도 셈하는 뼈대는 같아요."
+        },
+        {
+          "t": "그래서 순서대로 한 번에 묶어 봤어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자 계산 총정리는 단리 복리 → 적금 → 대출",
+          "s": "yellow"
+        },
+        {
+          "t": "→ 법정이율 → 이자소득세 순서예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "위에서 내려다본 탁자 위의 저금통, 통장, 계산기, 달력, 펜 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "이자 계산 총정리, 순서부터"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "이자 계산 순서를 적은 메모 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "① 단리 복리 공식 익히기"
+        },
+        {
+          "t": "② 적금 이자 셈하기"
+        },
+        {
+          "t": "③ 대출 월 상환액 보기"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "④ 늦은 돈은 법정이율로"
+        },
+        {
+          "t": "⑤ 이자소득세 빼고 세후로"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "처음 두 단계만 알면 나머지는"
+        },
+        {
+          "t": "그 공식을 상황에 맞게 바꾼 거예요."
+        },
+        {
+          "t": "이자 계산 총정리를 숫자로 하나씩 볼게요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "단리 복리, 128만 원 차이"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "단리와 복리를 견준 비교 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "단리는 원금에만 이자가 붙어요."
+        },
+        {
+          "t": "원금 × 이율 × 기간으로 셈해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "1천만 원을 연 5%로 10년 두면",
+          "segs": [
+            {
+              "t": "1천만 원을 연 "
+            },
+            {
+              "t": "5%",
+              "s": "blue"
+            },
+            {
+              "t": "로 10년 두면"
+            }
+          ]
+        },
+        {
+          "t": "이자는 500만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "복리는 붙은 이자에 다시 이자가 붙어요."
+        },
+        {
+          "t": "1천만 원 × 1.05의 10제곱에서 원금을 빼면"
+        },
+        {
+          "t": "약 628만 9천 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "같은 원금과 이율인데 10년 뒤"
+        },
+        {
+          "t": "단리 복리 차이는 약 128만 원이에요."
+        },
+        {
+          "t": "기간이 길수록 벌어져요."
+        },
+        {
+          "t": "20년, 30년이면 차이가 훨씬 커져요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "복리라고 적혀 있어도 이자가 붙는 주기가",
+          "s": "red"
+        },
+        {
+          "t": "다르면 결과가 달라지니 꼭 확인해요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "적금과 대출은 이렇게"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "적금은 매달 넣은 돈마다 맡긴 기간이 달라요."
+        },
+        {
+          "t": "첫 달 돈은 12개월, 마지막 달 돈은 1개월이에요."
+        },
+        {
+          "t": "그래서 1부터 12까지 더한 78을 써요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월 50만 원 × 78 × 4% ÷ 12를 하면"
+        },
+        {
+          "t": "1년 이자는 13만 원이에요.",
+          "segs": [
+            {
+              "t": "1년 이자는 "
+            },
+            {
+              "t": "13만 원",
+              "s": "blue"
+            },
+            {
+              "t": "이에요."
+            }
+          ]
+        },
+        {
+          "t": "연 4% 적금이라도 이자가 24만 원이 아닌 이유예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "대출 원리금균등상환은 매달 같은 금액을 내요."
+        },
+        {
+          "t": "1억 원을 30년 동안 연 4%로 빌리면"
+        },
+        {
+          "t": "한 달 47만 7,415원이에요.",
+          "segs": [
+            {
+              "t": "한 달 "
+            },
+            {
+              "t": "47만 7,415원",
+              "s": "blue"
+            },
+            {
+              "t": "이에요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "처음엔 이 돈의 대부분이 이자예요."
+        },
+        {
+          "t": "첫 달 이자는 1억 원 × 4% ÷ 12로"
+        },
+        {
+          "t": "약 33만 3천 원이고, 원금은 14만 원 남짓이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "시간이 갈수록 남은 원금이 줄어"
+        },
+        {
+          "t": "이자 몫은 작아지고 원금 몫은 커져요."
+        },
+        {
+          "t": "그래서 일찍 갚을수록 이자가 덜 나가요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "적금 이자는 넣은 돈 전체에 1년 이율이",
+          "s": "yellow"
+        },
+        {
+          "t": "붙는 게 아니라 넣은 기간만큼만 붙어요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "늦게 받은 돈은 법정이율"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "해 질 녘 거실 탁자 위에 놓인 노트와 따뜻한 차"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"약속한 이자가 없으면 못 받아요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "받을 수 있어요."
+        },
+        {
+          "t": "민법 제379조가 정한 법정이율은 연 5%예요.",
+          "segs": [
+            {
+              "t": "민법 제379조",
+              "s": "blue"
+            },
+            {
+              "t": "가 정한 법정이율은 연 5%예요."
+            }
+          ]
+        },
+        {
+          "t": "따로 정한 이자가 없으면 이 비율로 셈해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "1천만 원을 90일 늦게 받았다면"
+        },
+        {
+          "t": "1천만 원 × 5% × 90 ÷ 365로"
+        },
+        {
+          "t": "약 12만 3,288원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "가족에게 빌릴 때는 차용증의 이자율도 봐요."
+        },
+        {
+          "t": "세법이 보는 적정 이자율은 4.6%라"
+        },
+        {
+          "t": "너무 낮으면 증여로 볼 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "이자소득세 빼면 세후 이자"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "받은 이자에는 세금이 붙어요."
+        },
+        {
+          "t": "소득세법 제129조의 이자소득세 14%에",
+          "segs": [
+            {
+              "t": "소득세법 제129조",
+              "s": "blue"
+            },
+            {
+              "t": "의 이자소득세 14%에"
+            }
+          ]
+        },
+        {
+          "t": "지방소득세 1.4%를 더해 15.4%를 떼요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "적금 이자 13만 원이라면 이자소득세로"
+        },
+        {
+          "t": "약 2만 원이 빠지고 11만 원쯤 남아요."
+        },
+        {
+          "t": "통장에 찍히는 숫자는 세후 금액이에요."
+        },
+        {
+          "t": "그래서 이자 계산은 세금까지 빼야 끝나요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "개인끼리 빌려준 돈의 이자는 세율이 달라요."
+        },
+        {
+          "t": "비영업대금 이자라서 27.5%를 떼요."
+        },
+        {
+          "t": "300만 원이면 82만 5천 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자를 비교할 땐 세전 이율이 아니라",
+          "s": "red"
+        },
+        {
+          "t": "세금을 뺀 세후 금액으로 견줘야 해요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "법정이율 5%와 이자소득세 15.4%,",
+          "s": "yellow"
+        },
+        {
+          "t": "이 두 숫자만 기억해도 반은 끝나요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 단리인지 복리인지 먼저 확인",
+          "s": "green"
+        },
+        {
+          "t": "✔ 적금은 78로 곱하고 12로 나누기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 세후 이자는 15.4% 빼고 보기",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "이자 계산 총정리 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자 계산 총정리에서 많이 묻는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 예금 이자도 단리로 셈하나요?"
+        },
+        {
+          "t": "A1: 만기에 한 번 주는 예금은 단리로 셈하는"
+        },
+        {
+          "t": "경우가 많아요. 다만 월복리 상품도 있으니"
+        },
+        {
+          "t": "상품 설명서의 이자 지급 방식을 먼저 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 이자 계산 총정리 숫자는 세전이에요?"
+        },
+        {
+          "t": "A2: 네, 위 숫자는 모두 세전이에요."
+        },
+        {
+          "t": "받는 돈은 15.4%를 뺀 세후 금액이에요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "이자 계산 총정리 마무리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자 계산 총정리를 다시 짚으면"
+        },
+        {
+          "t": "단리 복리로 뼈대를 잡고, 적금·대출로 넓히고,"
+        },
+        {
+          "t": "법정이율과 이자소득세로 마무리해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "갈래마다 더 자세한 계산은"
+        },
+        {
+          "t": "아래 함께 보면 좋은 글에 하나씩 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분은 어느 이자가 더 헷갈리세요?"
+        },
+        {
+          "t": "적금, 대출 중 하나로 알려 주세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "소득세법 제129조와 민법 제379조 원문에서"
+        },
+        {
+          "t": "확인한 정보를 바탕으로 예시를 다시 셈했어요."
+        },
+        {
+          "t": "적금·대출 이율은 상품마다 달라요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이자 계산 총정리, 단리 복리 공식부터 시작해요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">이자 구하는 공식은 단리와 복리,<br>딱 두 가지에서 모두 갈라져 나와요.</blockquote>\n<p data-ke-size=\"size16\">새해에 적금을 새로 들거나 대출을 알아보면<br>&quot;이 이자는 어떻게 나온 숫자지?&quot; 하고<br>다시 찾아보게 되잖아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">적금, 예금, 대출, 늦게 받은 돈, 그리고 세금.<br>이름은 달라도 셈하는 뼈대는 같아요.<br>그래서 순서대로 한 번에 묶어 봤어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>이자 계산 총정리는 단리 복리 → 적금 → 대출</b></span><br><span style=\"background-color: #ffe94d;\"><b>→ 법정이율 → 이자소득세 순서예요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 위에서 내려다본 탁자 위의 저금통, 통장, 계산기, 달력, 펜 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>이자 계산 총정리, 순서부터</h2>\n<p data-ke-size=\"size16\">[이미지 2] 이자 계산 순서를 적은 메모 카드</p>\n<p data-ke-size=\"size16\">① 단리 복리 공식 익히기<br>② 적금 이자 셈하기<br>③ 대출 월 상환액 보기</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">④ 늦은 돈은 법정이율로<br>⑤ 이자소득세 빼고 세후로</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">처음 두 단계만 알면 나머지는<br>그 공식을 상황에 맞게 바꾼 거예요.<br>이자 계산 총정리를 숫자로 하나씩 볼게요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>단리 복리, 128만 원 차이</h2>\n<p data-ke-size=\"size16\">[이미지 3] 단리와 복리를 견준 비교 카드</p>\n<p data-ke-size=\"size16\">단리는 원금에만 이자가 붙어요.<br>원금 × 이율 × 기간으로 셈해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">1천만 원을 연 <span style=\"color: #0078cb;\"><b>5%</b></span>로 10년 두면<br>이자는 500만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">복리는 붙은 이자에 다시 이자가 붙어요.<br>1천만 원 × 1.05의 10제곱에서 원금을 빼면<br>약 628만 9천 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">같은 원금과 이율인데 10년 뒤<br>단리 복리 차이는 약 128만 원이에요.<br>기간이 길수록 벌어져요.<br>20년, 30년이면 차이가 훨씬 커져요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>복리라고 적혀 있어도 이자가 붙는 주기가</b></span><br><span style=\"color: #ff0010;\"><b>다르면 결과가 달라지니 꼭 확인해요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>적금과 대출은 이렇게</h2>\n<p data-ke-size=\"size16\">적금은 매달 넣은 돈마다 맡긴 기간이 달라요.<br>첫 달 돈은 12개월, 마지막 달 돈은 1개월이에요.<br>그래서 1부터 12까지 더한 78을 써요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">월 50만 원 × 78 × 4% ÷ 12를 하면<br>1년 이자는 <span style=\"color: #0078cb;\"><b>13만 원</b></span>이에요.<br>연 4% 적금이라도 이자가 24만 원이 아닌 이유예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">대출 원리금균등상환은 매달 같은 금액을 내요.<br>1억 원을 30년 동안 연 4%로 빌리면<br>한 달 <span style=\"color: #0078cb;\"><b>47만 7,415원</b></span>이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">처음엔 이 돈의 대부분이 이자예요.<br>첫 달 이자는 1억 원 × 4% ÷ 12로<br>약 33만 3천 원이고, 원금은 14만 원 남짓이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">시간이 갈수록 남은 원금이 줄어<br>이자 몫은 작아지고 원금 몫은 커져요.<br>그래서 일찍 갚을수록 이자가 덜 나가요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>적금 이자는 넣은 돈 전체에 1년 이율이</b></span><br><span style=\"background-color: #ffe94d;\"><b>붙는 게 아니라 넣은 기간만큼만 붙어요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>늦게 받은 돈은 법정이율</h2>\n<p data-ke-size=\"size16\">[이미지 4] 해 질 녘 거실 탁자 위에 놓인 노트와 따뜻한 차</p>\n<blockquote data-ke-style=\"style3\">&quot;약속한 이자가 없으면 못 받아요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">받을 수 있어요.<br><span style=\"color: #0078cb;\"><b>민법 제379조</b></span>가 정한 법정이율은 연 5%예요.<br>따로 정한 이자가 없으면 이 비율로 셈해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">1천만 원을 90일 늦게 받았다면<br>1천만 원 × 5% × 90 ÷ 365로<br>약 12만 3,288원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">가족에게 빌릴 때는 차용증의 이자율도 봐요.<br>세법이 보는 적정 이자율은 4.6%라<br>너무 낮으면 증여로 볼 수 있어요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>이자소득세 빼면 세후 이자</h2>\n<p data-ke-size=\"size16\">받은 이자에는 세금이 붙어요.<br><span style=\"color: #0078cb;\"><b>소득세법 제129조</b></span>의 이자소득세 14%에<br>지방소득세 1.4%를 더해 15.4%를 떼요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">적금 이자 13만 원이라면 이자소득세로<br>약 2만 원이 빠지고 11만 원쯤 남아요.<br>통장에 찍히는 숫자는 세후 금액이에요.<br>그래서 이자 계산은 세금까지 빼야 끝나요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">개인끼리 빌려준 돈의 이자는 세율이 달라요.<br>비영업대금 이자라서 27.5%를 떼요.<br>300만 원이면 82만 5천 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>이자를 비교할 땐 세전 이율이 아니라</b></span><br><span style=\"color: #ff0010;\"><b>세금을 뺀 세후 금액으로 견줘야 해요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>법정이율 5%와 이자소득세 15.4%,</b></span><br><span style=\"background-color: #ffe94d;\"><b>이 두 숫자만 기억해도 반은 끝나요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 단리인지 복리인지 먼저 확인</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 적금은 78로 곱하고 12로 나누기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 세후 이자는 15.4% 빼고 보기</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>이자 계산 총정리 Q&amp;A</h2>\n<p data-ke-size=\"size16\">이자 계산 총정리에서 많이 묻는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 예금 이자도 단리로 셈하나요?<br>A1: 만기에 한 번 주는 예금은 단리로 셈하는<br>경우가 많아요. 다만 월복리 상품도 있으니<br>상품 설명서의 이자 지급 방식을 먼저 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 이자 계산 총정리 숫자는 세전이에요?<br>A2: 네, 위 숫자는 모두 세전이에요.<br>받는 돈은 15.4%를 뺀 세후 금액이에요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>이자 계산 총정리 마무리</h2>\n<p data-ke-size=\"size16\">이자 계산 총정리를 다시 짚으면<br>단리 복리로 뼈대를 잡고, 적금·대출로 넓히고,<br>법정이율과 이자소득세로 마무리해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">갈래마다 더 자세한 계산은<br>아래 함께 보면 좋은 글에 하나씩 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분은 어느 이자가 더 헷갈리세요?<br>적금, 대출 중 하나로 알려 주세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">소득세법 제129조와 민법 제379조 원문에서<br>확인한 정보를 바탕으로 예시를 다시 셈했어요.<br>적금·대출 이율은 상품마다 달라요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 원문 확인</b><br><a href=\"https://www.law.go.kr/법령/소득세법/제129조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a><br><a href=\"https://www.law.go.kr/법령/민법/제379조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이자 계산 총정리, 단리 복리 공식부터 시작해요.</p>"
+}

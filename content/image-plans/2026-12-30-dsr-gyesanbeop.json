@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-30-dsr-gyesanbeop",
+  "title": "DSR 계산법, 연소득 5천만 원에 연간 원리금은 얼마까지 될까 (40%)",
+  "source": "12/30 티스토리 원고 21:00 (12/27 주간 작업)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "식탁에 마주 앉아 대출 서류를 놓고 이야기 나누는 30대 부부 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A Korean couple in their thirties sitting face to face at a dining table at home, talking about a plan, one explaining with an open hand. Expression: explaining with one hand open toward the viewer. Color theme: warm terracotta and cream tones with a soft gold accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "두 사람이 마주 보고 이야기",
+      "bg": "warm terracotta and cream tones with a soft gold accent",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "burgundy",
+      "thumb_person": "30대 부부",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "burgundy",
+        "font": "jua",
+        "title": "DSR 계산법\n대출 한도 얼마일까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "DSR 계산법 공식과 기준 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "DSR 기준 숫자",
+        "items": [
+          [
+            "40%",
+            "은행",
+            "연소득 대비"
+          ],
+          [
+            "50%",
+            "제2금융권",
+            "연소득 대비"
+          ],
+          [
+            "1억",
+            "총대출",
+            "넘으면 적용"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "DSR 계산 예시 순서를 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "DSR 셈 순서",
+        "sub": "연소득 5,000만 예시",
+        "items": [
+          "30년, 연 4%",
+          "원금의 5분의 1",
+          "이자를 더해요",
+          "연소득으로 나누면"
+        ],
+        "memo": "스트레스 3% 넣어 보기",
+        "hl": 4
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "저녁 식탁 위에 놓인 노트와 펜, 찻잔 두 개",
+      "prompt": "Camera and composition: a notebook, a pen and two teacups on a dining table in the evening. A notebook, a pen and two teacups on a dining table in the evening, no people, no text. Background color: warm burgundy and cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a notebook, a pen and two teacups on a dining table in the evening",
+      "bg": "warm burgundy and cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "notebook pen two teacups evening table",
+        "scene_en": "a notebook, a pen and two teacups on a dining table in the evening"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

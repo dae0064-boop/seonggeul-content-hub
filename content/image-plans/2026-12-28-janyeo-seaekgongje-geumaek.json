@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-28-janyeo-seaekgongje-geumaek",
+  "title": "자녀세액공제 금액, 공제대상자녀 2명이면 올해 얼마일까 (55만 원)",
+  "source": "12/28 티스토리 원고 21:00 (12/27 주간 작업)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "위에서 내려다본 식탁 위 아이 책가방, 크레파스, 계산기와 탁상 달력 (대표사진)",
+      "prompt": "Camera and composition: top-down flat lay view of a table with three to five related objects neatly arranged, no people. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Top-down view of a dining table with a child's school backpack, a box of crayons, a calculator and a small desk calendar neatly arranged. Color theme: cocoa brown and peach tones with a cream accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "위에서 내려다본 탁자 (사람 없음)",
+      "bg": "cocoa brown and peach tones with a cream accent",
+      "note": "대표",
+      "thumb_shot": "overhead",
+      "thumb_theme": "plum",
+      "thumb_person": "사람 없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "plum",
+        "font": "jua",
+        "title": "자녀세액공제 금액\n몇 명이면 얼마?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "자녀세액공제 금액 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "자녀세액공제 금액",
+        "items": [
+          [
+            "25만",
+            "1명",
+            "연"
+          ],
+          [
+            "55만",
+            "2명",
+            "연"
+          ],
+          [
+            "95만",
+            "3명",
+            "연"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "출산입양 공제 확인 순서를 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "출산입양 공제 금액",
+        "sub": "그해 낳거나 입양 신고한 자녀",
+        "items": [
+          "첫째 30만",
+          "둘째 50만",
+          "셋째 이상이면 70만"
+        ],
+        "memo": "자녀 수 공제와 따로 더해요",
+        "hl": 3
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아이 방 책상 위에 놓인 책가방과 색연필",
+      "prompt": "Camera and composition: a child's school backpack and colored pencils on a desk in a kid's room. A child's school backpack and colored pencils on a desk in a kid's room, no people, no text. Background color: plum and soft peach. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a child's school backpack and colored pencils on a desk in a kid's room",
+      "bg": "plum and soft peach",
+      "kind": "photo",
+      "photo": {
+        "query_en": "child desk backpack colored pencils",
+        "scene_en": "a child's school backpack and colored pencils on a desk in a kid's room"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}
