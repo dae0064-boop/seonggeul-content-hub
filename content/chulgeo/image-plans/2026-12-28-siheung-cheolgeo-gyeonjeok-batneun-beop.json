@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-28-siheung-cheolgeo-gyeonjeok-batneun-beop",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "현관 앞에 묶어 둔 철거 폐기물 마대 (대표사진)",
+      "scene": "neatly tied demolition debris sacks stacked by the entrance of a Korean apartment.",
+      "shot": "debris",
+      "prompt": "Camera and composition: neatly tied demolition debris sacks stacked by the entrance of a Korean apartment. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "철거 견적\n사진으로",
+        "look": "band",
+        "theme": "charcoal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "철거 견적 받기 전 준비 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "견적 받기 순서",
+        "items": [
+          "뜯을 범위 정하기",
+          "공간마다 사진 2장",
+          "층수·날짜 적기",
+          "견적서 항목 묻기"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "방 구석에서 입구 쪽을 넓게 담은 장면",
+      "scene": "wide view of a room taken from the corner toward the entrance door.",
+      "prompt": "Camera and composition: wide view of a room taken from the corner toward the entrance door. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아파트 계단과 엘리베이터 앞 복도",
+      "scene": "an apartment stair hall next to the elevator doors.",
+      "prompt": "Camera and composition: an apartment stair hall next to the elevator doors. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "탁자 위에 놓인 견적서와 볼펜",
+      "scene": "a blank estimate sheet and a pen on a table, no readable text.",
+      "prompt": "Camera and composition: a blank estimate sheet and a pen on a table, no readable text. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "벽을 두드려 재료를 확인하는 장갑 낀 손",
+      "scene": "gloved hands knocking on a wall to check what it is made of.",
+      "prompt": "Camera and composition: gloved hands knocking on a wall to check what it is made of. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "비워지고 깨끗해진 시흥 아파트 거실",
+      "scene": "an emptied and clean apartment living room after demolition.",
+      "prompt": "Camera and composition: an emptied and clean apartment living room after demolition. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "작업을 마치고 현장을 나서는 작업자 뒷모습",
+      "scene": "a worker in a safety helmet seen from behind leaving a finished work site.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind leaving a finished work site. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

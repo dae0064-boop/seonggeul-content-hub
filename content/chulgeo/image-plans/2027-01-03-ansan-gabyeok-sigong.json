@@ -1,0 +1,92 @@
+{
+  "slug": "2027-01-03-ansan-gabyeok-sigong",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "각재 틀을 세우는 작업자의 옆모습 (대표사진)",
+      "scene": "a worker in a safety helmet seen from the side fixing a wooden stud frame for a partition wall in an empty room.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from the side fixing a wooden stud frame for a partition wall in an empty room. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "가벽 시공\n각재 vs 스틸",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "석고보드를 붙이기 전 드러난 가벽 틀",
+      "scene": "a partition wall frame exposed before gypsum boards are attached, studs fixed to floor and ceiling.",
+      "prompt": "Camera and composition: a partition wall frame exposed before gypsum boards are attached, studs fixed to floor and ceiling. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "각재 틀과 스틸 틀 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "각재 틀과 스틸 틀",
+        "items": [
+          [
+            "각재 틀",
+            "스틸 틀"
+          ],
+          [
+            "나무 막대로 짜요",
+            "금속 부재로 세워요"
+          ],
+          [
+            "깎아 맞추기 쉬워요",
+            "길이가 고르게 나와요"
+          ],
+          [
+            "작은 공간에 많이",
+            "긴 벽에 많이"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "매장 안에 세운 금속 스터드 틀",
+      "scene": "a metal stud frame standing inside an empty shop space.",
+      "prompt": "Camera and composition: a metal stud frame standing inside an empty shop space. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "방을 나눌 자리에 테이프로 선을 그은 바닥",
+      "scene": "a room floor with a line of masking tape marking where a partition wall will go.",
+      "prompt": "Camera and composition: a room floor with a line of masking tape marking where a partition wall will go. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가벽이 들어설 빈 방의 넓은 모습",
+      "scene": "a wide view of an empty room where a partition wall will be built.",
+      "prompt": "Camera and composition: a wide view of an empty room where a partition wall will be built. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거한 가벽에서 나온 각재와 석고보드 묶음",
+      "scene": "bundles of removed wooden studs and gypsum boards stacked by a door.",
+      "prompt": "Camera and composition: bundles of removed wooden studs and gypsum boards stacked by a door. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "흐린 날 창가 빛 아래 완성된 가벽 앞 빈 공간",
+      "scene": "an empty space next to a finished plain partition wall, soft window light.",
+      "prompt": "Camera and composition: an empty space next to a finished plain partition wall, soft window light. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

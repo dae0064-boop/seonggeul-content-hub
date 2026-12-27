@@ -1,0 +1,100 @@
+{
+  "slug": "2027-01-02-siheung-hagwon-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "교실 칸막이가 늘어선 빈 학원 복도 (대표사진)",
+      "scene": "an empty academy corridor lined with partitioned small classrooms, all furniture gone, floor swept.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty academy corridor lined with partitioned small classrooms, all furniture gone, floor swept. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "학원 원상복구\n남겨도 될까",
+        "look": "band",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "남겨도 되는 경우와 아닌 경우 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "남겨도 되는 것과 아닌 것",
+        "items": [
+          [
+            "남겨도 될 수 있는 것",
+            "걷어야 할 것"
+          ],
+          [
+            "처음 있던 칸막이",
+            "학원이 세운 칸막이"
+          ],
+          [
+            "깨끗한 바닥",
+            "들뜬 바닥"
+          ],
+          [
+            "합의한 시설",
+            "천장 거치대"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "유리 칸막이로 나뉜 작은 상담실",
+      "scene": "a small consultation room divided by glass partitions in an empty office space.",
+      "prompt": "Camera and composition: a small consultation room divided by glass partitions in an empty office space. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "데코타일이 깔린 교실 바닥 가까이",
+      "scene": "close-up of vinyl deco tile flooring in a classroom with chair wheel marks.",
+      "prompt": "Camera and composition: close-up of vinyl deco tile flooring in a classroom with chair wheel marks. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장에 달린 빔 프로젝터 거치대와 배선",
+      "scene": "a projector ceiling mount and loose cables hanging from a classroom ceiling.",
+      "prompt": "Camera and composition: a projector ceiling mount and loose cables hanging from a classroom ceiling. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "견적 전에 찍을 곳 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "견적 전에 찍을 곳",
+        "items": [
+          "교실 수·층수",
+          "복도 끝 사진",
+          "교실 안 사진",
+          "남길 칸막이 표시"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "책상과 의자를 한쪽에 모아 둔 교실",
+      "scene": "school desks and chairs gathered on one side of an empty classroom.",
+      "prompt": "Camera and composition: school desks and chairs gathered on one side of an empty classroom. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "칸막이를 걷어 넓게 트인 빈 상가",
+      "scene": "a wide open empty commercial space after partitions were removed.",
+      "prompt": "Camera and composition: a wide open empty commercial space after partitions were removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

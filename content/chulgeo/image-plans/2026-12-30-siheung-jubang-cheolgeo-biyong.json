@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-30-siheung-jubang-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "싱크대를 떼어 낸 자리의 배관과 벽 (대표사진)",
+      "scene": "close-up of exposed water supply pipes and a capped drain pipe on a kitchen wall where the sink cabinet was removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up of exposed water supply pipes and a capped drain pipe on a kitchen wall where the sink cabinet was removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "주방 철거 비용\n어디까지?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "상부장이 떼어진 주방 벽면",
+      "scene": "an apartment kitchen wall with upper cabinets removed, screw holes and pale outlines left on the tiles.",
+      "prompt": "Camera and composition: an apartment kitchen wall with upper cabinets removed, screw holes and pale outlines left on the tiles. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "벽 타일이 걷혀 시멘트가 드러난 주방",
+      "scene": "a kitchen wall with tiles knocked off showing grey cement, broken tile pieces gathered in a corner.",
+      "prompt": "Camera and composition: a kitchen wall with tiles knocked off showing grey cement, broken tile pieces gathered in a corner. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "싱크대만 뗄 때와 전체 철거 견주기 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "싱크대만 vs 전체 철거",
+        "heads": [
+          "싱크대만",
+          "전체 철거"
+        ],
+        "items": [
+          [
+            "장·상판·개수대",
+            "타일·바닥·천장"
+          ],
+          [
+            "벽은 그대로",
+            "벽까지 걷음"
+          ],
+          [
+            "목재·상판 위주",
+            "타일 조각 섞임"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "주방 바닥에 놓인 줄자와 장갑",
+      "scene": "a tape measure and work gloves lying on a kitchen floor next to the base of a removed counter.",
+      "prompt": "Camera and composition: a tape measure and work gloves lying on a kitchen floor next to the base of a removed counter. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "폐기물 마대를 실은 작은 트럭 짐칸",
+      "scene": "the bed of a small truck loaded with tied debris sacks parked outside a low apartment building.",
+      "prompt": "Camera and composition: the bed of a small truck loaded with tied debris sacks parked outside a low apartment building. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "깨끗하게 비워진 주방 바닥과 창문",
+      "scene": "a cleared kitchen floor with bare base, window light falling across it, wide view.",
+      "prompt": "Camera and composition: a cleared kitchen floor with bare base, window light falling across it, wide view. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "공구 가방을 든 작업자의 뒷모습과 빈 주방",
+      "scene": "a worker seen from behind carrying a tool bag through an emptied kitchen.",
+      "prompt": "Camera and composition: a worker seen from behind carrying a tool bag through an emptied kitchen. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

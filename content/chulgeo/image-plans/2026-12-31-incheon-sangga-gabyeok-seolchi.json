@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-31-incheon-sangga-gabyeok-seolchi",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 작업등 아래 상가 천장을 살피는 작업자 (대표사진)",
+      "scene": "one worker in a safety helmet seen from the side looking up at the ceiling of an empty Korean shop unit under a bright work lamp.",
+      "shot": "worker",
+      "prompt": "Camera and composition: one worker in a safety helmet seen from the side looking up at the ceiling of an empty Korean shop unit under a bright work lamp. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "상가 가벽 설치\n소방부터",
+        "look": "band",
+        "theme": "charcoal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "가벽 세우기 전에 확인할 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "가벽 전에 확인할 것",
+        "items": [
+          "감지기·스프링클러",
+          "비상구·피난 통로",
+          "건물주 허락",
+          "계약서 공사 조건",
+          "전기·냉난방"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "천장의 스프링클러 헤드와 감지기",
+      "scene": "close-up of a ceiling with a fire sprinkler head and a round smoke detector, plain white ceiling panels.",
+      "prompt": "Camera and composition: close-up of a ceiling with a fire sprinkler head and a round smoke detector, plain white ceiling panels. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "반쯤 세운 목재 가벽 틀",
+      "scene": "a half-built wooden stud frame for a partition wall standing inside an empty shop, lumber on the floor.",
+      "prompt": "Camera and composition: a half-built wooden stud frame for a partition wall standing inside an empty shop, lumber on the floor. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "가벽 위치를 표시한 상가 바닥",
+      "scene": "the concrete floor of an empty shop with a chalk line marking where a new partition wall will go.",
+      "prompt": "Camera and composition: the concrete floor of an empty shop with a chalk line marking where a new partition wall will go. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "상가 천장 사진 찍는 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "상가 천장 사진 순서",
+        "items": [
+          "입구에서 전체",
+          "가벽 세울 자리",
+          "그 위 천장",
+          "평면도 함께"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "철거 뒤 비워진 상가 바닥과 기둥",
+      "scene": "a cleared shop floor with a square concrete column in the middle, swept clean after removing old partitions.",
+      "prompt": "Camera and composition: a cleared shop floor with a square concrete column in the middle, swept clean after removing old partitions. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 불빛이 남은 빈 상가 유리문",
+      "scene": "a glass storefront of an empty shop at dusk, warm work lamp light glowing inside, nobody visible.",
+      "prompt": "Camera and composition: a glass storefront of an empty shop at dusk, warm work lamp light glowing inside, nobody visible. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

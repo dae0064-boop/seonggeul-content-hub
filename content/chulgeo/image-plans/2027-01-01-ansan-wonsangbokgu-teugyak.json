@@ -1,0 +1,88 @@
+{
+  "slug": "2027-01-01-ansan-wonsangbokgu-teugyak",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "천장 안 배관과 전선이 드러난 상가 (대표사진)",
+      "scene": "close-up detail of an opened shop ceiling showing exposed pipes, a metal duct and bundled electrical wires after the ceiling panels were removed.",
+      "shot": "detail",
+      "prompt": "Camera and composition: close-up detail of an opened shop ceiling showing exposed pipes, a metal duct and bundled electrical wires after the ceiling panels were removed. Shot type: close-up detail of exposed pipes, ducts or wiring left after removal. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "원상복구 특약\n볼 문장 4가지",
+        "look": "band",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "계약서에서 볼 문장 4가지 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "계약서에서 볼 4가지",
+        "items": [
+          "돌려놓을 상태",
+          "앞 세입자 시설",
+          "남겨도 되는 시설",
+          "마감 날짜와 확인"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "입주 당시를 떠올리게 하는 빈 상가 벽면",
+      "scene": "a plain empty shop wall painted white with a bare floor, simple and clean like the day it was first rented.",
+      "prompt": "Camera and composition: a plain empty shop wall painted white with a bare floor, simple and clean like the day it was first rented. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "오래된 칸막이와 새 칸막이가 섞인 공간",
+      "scene": "inside a shop, an old grey partition standing next to a newer white partition, showing different ages of interior work.",
+      "prompt": "Camera and composition: inside a shop, an old grey partition standing next to a newer white partition, showing different ages of interior work. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장에 남아 있는 덕트와 조명 자리",
+      "scene": "a shop ceiling with an air conditioning unit and a duct still in place while the rest of the ceiling is open.",
+      "prompt": "Camera and composition: a shop ceiling with an air conditioning unit and a duct still in place while the rest of the ceiling is open. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "비운 상가를 둘러보는 작업자 뒷모습",
+      "scene": "a worker in a safety helmet seen from behind walking through an emptied shop, checking the walls.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind walking through an emptied shop, checking the walls. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "견적 상담 전 준비할 것 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "상담 전에 준비할 것",
+        "items": [
+          "계약서 특약 사진",
+          "입주 때 사진",
+          "남길 시설 목록",
+          "마감 날짜"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "정리된 상가 바닥을 위에서 본 모습",
+      "scene": "high-angle view of a cleared shop floor of bare concrete, neatly swept, a dustpan at the edge.",
+      "prompt": "Camera and composition: high-angle view of a cleared shop floor of bare concrete, neatly swept, a dustpan at the edge. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

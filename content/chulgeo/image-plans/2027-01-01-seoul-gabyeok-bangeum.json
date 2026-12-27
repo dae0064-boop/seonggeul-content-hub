@@ -1,0 +1,79 @@
+{
+  "slug": "2027-01-01-seoul-gabyeok-bangeum",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "가벽 틀 앞에서 석고보드를 세우는 작업자 (대표사진)",
+      "scene": "one worker in a safety helmet seen from the side, standing a gypsum board against a new partition frame in an office space.",
+      "shot": "worker",
+      "prompt": "Camera and composition: one worker in a safety helmet seen from the side, standing a gypsum board against a new partition frame in an office space. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "가벽 방음\n두 겹이면 될까",
+        "look": "band",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "소리가 새는 곳 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "소리가 새는 곳",
+        "items": [
+          "벽과 천장 사이",
+          "벽과 바닥 사이",
+          "문 둘레와 아래",
+          "콘센트 구멍"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "석고보드 두 장을 겹쳐 붙인 벽 단면",
+      "scene": "cut edge of a partition wall showing two layers of gypsum board fixed to a metal stud.",
+      "prompt": "Camera and composition: cut edge of a partition wall showing two layers of gypsum board fixed to a metal stud. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "가벽 틀 사이에 채운 흡음재",
+      "scene": "inside an open partition frame of metal studs, mineral wool insulation filling the gaps between studs.",
+      "prompt": "Camera and composition: inside an open partition frame of metal studs, mineral wool insulation filling the gaps between studs. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "천장 텍스 위 빈 공간이 보이는 모습",
+      "scene": "looking up at an office ceiling with some panels removed, an empty space above with ducts, a partition stopping at the ceiling line.",
+      "prompt": "Camera and composition: looking up at an office ceiling with some panels removed, an empty space above with ducts, a partition stopping at the ceiling line. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가벽에 달린 문과 아래쪽 틈",
+      "scene": "a plain door installed in a new partition wall, a visible gap under the door near the floor.",
+      "prompt": "Camera and composition: a plain door installed in a new partition wall, a visible gap under the door near the floor. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "기존 가벽을 걷어 낸 사무실 바닥",
+      "scene": "an office floor after an old partition was removed, marks on the concrete where the wall used to stand.",
+      "prompt": "Camera and composition: an office floor after an old partition was removed, marks on the concrete where the wall used to stand. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 가벽으로 나뉜 밝은 사무실",
+      "scene": "a bright open office divided by a newly finished blank partition wall with a door.",
+      "prompt": "Camera and composition: a bright open office divided by a newly finished blank partition wall with a door. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

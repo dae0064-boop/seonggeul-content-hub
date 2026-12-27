@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-28-siheung-gabyeok-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "벽을 헐고 나온 마대와 석고 조각 (대표사진)",
+      "scene": "tied sacks of broken gypsum board and brick pieces stacked by an apartment doorway after a partition wall was removed.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied sacks of broken gypsum board and brick pieces stacked by an apartment doorway after a partition wall was removed. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "가벽 철거 비용\n벽 재료 차이",
+        "look": "frame",
+        "theme": "forest"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "석고보드 벽과 벽돌 벽 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "석고보드 벽 vs 벽돌 벽",
+        "heads": [
+          "석고보드 벽",
+          "벽돌 벽"
+        ],
+        "items": [
+          [
+            "판 떼고 틀 해체",
+            "하나씩 깨기"
+          ],
+          [
+            "소음 비교적 적음",
+            "소음·먼지 큼"
+          ],
+          [
+            "부피가 큼",
+            "무게가 큼"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "석고보드를 떼어 내 틀이 드러난 벽",
+      "scene": "a partition wall with gypsum boards removed, revealing the inner wooden stud frame.",
+      "prompt": "Camera and composition: a partition wall with gypsum boards removed, revealing the inner wooden stud frame. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽돌 벽을 깨는 작업자 옆모습",
+      "scene": "a worker in a safety helmet seen from the side breaking a brick partition wall with a hammer, dust in the air.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from the side breaking a brick partition wall with a hammer, dust in the air. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "줄자로 벽 길이를 재는 장갑 낀 손",
+      "scene": "gloved hands holding a tape measure against a partition wall to measure its length.",
+      "prompt": "Camera and composition: gloved hands holding a tape measure against a partition wall to measure its length. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "벽을 걷어 낸 자리의 바닥과 천장 자국",
+      "scene": "floor and ceiling marks left in a straight line where a partition wall used to stand.",
+      "prompt": "Camera and composition: floor and ceiling marks left in a straight line where a partition wall used to stand. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "벽을 걷어 내 넓어진 빈 거실",
+      "scene": "a wide empty living room that became larger after a partition wall was removed, swept clean.",
+      "prompt": "Camera and composition: a wide empty living room that became larger after a partition wall was removed, swept clean. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "흐린 날 창가 옆 벽을 살피는 작업자 뒷모습",
+      "scene": "a worker in a safety helmet seen from behind next to a window on a cloudy day, inspecting a wall.",
+      "prompt": "Camera and composition: a worker in a safety helmet seen from behind next to a window on a cloudy day, inspecting a wall. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
