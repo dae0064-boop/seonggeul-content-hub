@@ -1,0 +1,647 @@
+{
+  "slug": "2026-12-31-goyongboheomryo-gyesanbeop",
+  "title": "고용보험료 계산법, 실업급여 보험료율 절반이면 내 월급에선 얼마 (25,200원)",
+  "category": "생활보장",
+  "tags": [
+    "고용보험료계산법",
+    "실업급여보험료율",
+    "보수총액",
+    "비과세",
+    "급여명세서고용보험공제",
+    "고용보험료",
+    "고용보험요율",
+    "근로자부담",
+    "식대비과세",
+    "4대보험",
+    "보험료징수법",
+    "월급300만원",
+    "사업주부담",
+    "생활보장",
+    "직장인"
+  ],
+  "publishAt": "2026-12-31 10:20",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "급여명세서 고용보험 공제는 월급 전체가"
+        },
+        {
+          "t": "아니라 비과세를 뺀 금액에 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연말에 1년 치 명세서를 정리하다 보면"
+        },
+        {
+          "t": "\"고용보험은 왜 꼭 이 금액이지?\" 하고"
+        },
+        {
+          "t": "멈칫하는 분이 많아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "고용보험료 계산법은 생각보다 짧아요."
+        },
+        {
+          "t": "과세되는 월급에 0.9%를 곱하면 끝이거든요."
+        },
+        {
+          "t": "헷갈리는 건 어디까지가 과세냐는 거죠."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "고용보험료 계산법은 보수 × 0.9%,",
+          "s": "yellow"
+        },
+        {
+          "t": "보수는 월급에서 비과세를 뺀 금액이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "급여명세서 화면을 보며 고개를 갸웃하는 30대 남성 직장인의 얼굴 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "고용보험료 계산법, 0.9%인 이유"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "고용보험료 계산법 숫자를 정리한 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "보험료징수법 제13조가 기준이에요.",
+          "segs": [
+            {
+              "t": "보험료징수법 제13조",
+              "s": "blue"
+            },
+            {
+              "t": "가 기준이에요."
+            }
+          ]
+        },
+        {
+          "t": "근로자는 자기 보수총액에 실업급여"
+        },
+        {
+          "t": "보험료율의 절반을 곱한 금액을 내요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "시행령 제12조의 실업급여 보험료율은"
+        },
+        {
+          "t": "1천분의 18, 곧 1.8%로 정해져 있어요.",
+          "segs": [
+            {
+              "t": "1천분의 18",
+              "s": "blue"
+            },
+            {
+              "t": ", 곧 1.8%로 정해져 있어요."
+            }
+          ]
+        },
+        {
+          "t": "절반인 0.9%가 근로자 몫이에요.",
+          "segs": [
+            {
+              "t": "절반인 "
+            },
+            {
+              "t": "0.9%",
+              "s": "blue"
+            },
+            {
+              "t": "가 근로자 몫이에요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "나머지 절반은 회사가 내요."
+        },
+        {
+          "t": "회사는 여기에 고용안정·직업능력개발"
+        },
+        {
+          "t": "보험료를 사업주만 따로 더 내요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "근로자 몫은 회사 규모와 상관없이",
+          "s": "red"
+        },
+        {
+          "t": "실업급여 보험료율의 절반, 0.9%예요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "보수총액에서 비과세는 빠져요"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "보수는 소득세법상 근로소득에서"
+        },
+        {
+          "t": "비과세 금품을 뺀 금액이에요."
+        },
+        {
+          "t": "그래서 월급 전체에 곱하면 틀려요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "대표적인 비과세가 식대예요."
+        },
+        {
+          "t": "식사를 따로 안 받는 직원이 받는"
+        },
+        {
+          "t": "월 20만 원 이하 식대는 비과세예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "네, 이게 은근 커요."
+        },
+        {
+          "t": "식대 비과세 20만 원만 빠져도"
+        },
+        {
+          "t": "한 달 보험료가 1,800원 줄어들어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "반대로 기본급뿐 아니라 상여금과"
+        },
+        {
+          "t": "여러 수당도 근로소득이라 보수에 들어가요."
+        },
+        {
+          "t": "보수총액은 1년 동안 받은 보수를"
+        },
+        {
+          "t": "모두 더한 금액이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "매달 떼는 보험료는 이 보수를 바탕으로"
+        },
+        {
+          "t": "월평균보수에 요율을 곱해서 정해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월급 300만 원이면 얼마"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "고용보험료 계산 순서를 적은 메모 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 월급 300만 원 안에"
+        },
+        {
+          "t": "식대 비과세 20만 원이 들어 있다면요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "① 월급 확인: 300만 원"
+        },
+        {
+          "t": "② 비과세 빼기: 280만 원"
+        },
+        {
+          "t": "③ 보수에 0.9% 곱하기: 25,200원"
+        },
+        {
+          "t": "④ 명세서와 견주기"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급 300만 원, 식대 20만 원이면",
+          "s": "yellow"
+        },
+        {
+          "t": "내 고용보험료는 한 달 25,200원이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "식대 없이 300만 원이 모두 과세라면"
+        },
+        {
+          "t": "300만 원 × 0.9% = 27,000원이 나와요."
+        },
+        {
+          "t": "같은 월급이어도 비과세 하나로 달라지죠."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "회사는 얼마를 더 낼까"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "회사 몫은 실업급여 0.9%에 더해"
+        },
+        {
+          "t": "상시근로자 수에 따라 요율이 달라요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "150명 미만은 0.25%예요.",
+          "segs": [
+            {
+              "t": "150명 미만은 "
+            },
+            {
+              "t": "0.25%",
+              "s": "blue"
+            },
+            {
+              "t": "예요."
+            }
+          ]
+        },
+        {
+          "t": "150명 이상 우선지원대상기업은 0.45%,"
+        },
+        {
+          "t": "1천 명 미만 그 밖의 기업은 0.65%,"
+        },
+        {
+          "t": "1천 명 이상은 0.85%예요.",
+          "segs": [
+            {
+              "t": "1천 명 이상은 "
+            },
+            {
+              "t": "0.85%",
+              "s": "blue"
+            },
+            {
+              "t": "예요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그래서 150명 미만 회사는 사업주만 1.15%,"
+        },
+        {
+          "t": "같은 280만 원에 32,200원을 더 내요."
+        },
+        {
+          "t": "고용안정 몫은 근로자가 내지 않는 돈이에요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "65세 넘어 입사하면 달라요"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "아침 햇살이 드는 사무실 책상 위의 서류철과 계산기"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"아버지 월급엔 고용보험이 안 보여요\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "65세 이후 새로 고용됐다면"
+        },
+        {
+          "t": "실업급여 보험료를 아예 걷지 않아요."
+        },
+        {
+          "t": "그래서 근로자 몫이 0원일 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "다만 65세 전부터 가입을 이어 오며"
+        },
+        {
+          "t": "같은 곳에서 계속 일하는 분은 그대로 내요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "입사한 첫 달 명세서에 고용보험이 없다면"
+        },
+        {
+          "t": "월 중간에 들어온 경우일 수 있어요."
+        },
+        {
+          "t": "1일이 아닌 날 입사하면 다음 달부터 매겨요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "정부는 9월에 2027년부터 실업급여",
+          "s": "red"
+        },
+        {
+          "t": "보험료율을 2.0%로 올리는 안을 냈어요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "시행령이 바뀌면 근로자 몫도 0.1%p"
+        },
+        {
+          "t": "오르니 1월 명세서를 한 번 견줘 봐요."
+        },
+        {
+          "t": "보수 280만 원이면 한 달 2,800원 늘어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "보험료율이 바뀌어도 계산 순서는 같아요.",
+          "s": "yellow"
+        },
+        {
+          "t": "비과세를 빼고, 바뀐 요율을 곱하면 돼요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 명세서에서 비과세 항목 찾기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 과세 월급에 0.9% 곱하기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 금액이 다르면 회사 담당자에게 묻기",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "고용보험료 계산법 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "고용보험료 계산법에서 자주 묻는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 식대를 25만 원 받으면 어떻게 돼요?"
+        },
+        {
+          "t": "A1: 비과세는 월 20만 원까지예요."
+        },
+        {
+          "t": "넘는 5만 원은 보수에 들어가요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그만큼 보험료도 같이 붙어요."
+        },
+        {
+          "t": "5만 원 × 0.9%라 한 달 450원이 늘어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 연봉이 오르면 바로 바뀌나요?"
+        },
+        {
+          "t": "A2: 오른 보수가 월평균보수에 반영되면"
+        },
+        {
+          "t": "그때부터 보험료도 같이 올라가요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "고용보험료 계산법 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "고용보험료 계산법은 비과세를 뺀 보수에"
+        },
+        {
+          "t": "실업급여 보험료율의 절반을 곱하는 거예요."
+        },
+        {
+          "t": "보수총액이 늘면 보험료도 같이 늘어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 명세서에도 식대 비과세가 있으세요?"
+        },
+        {
+          "t": "몇 만 원인지 숫자로 알려 주시면 좋아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "보험료징수법 제13조와 시행령 제12조에서"
+        },
+        {
+          "t": "확인한 정보를 바탕으로 월급 예시를"
+        },
+        {
+          "t": "직접 셈해 봤어요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "고용보험료 계산법, 명세서 비과세부터 짚어요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">급여명세서 고용보험 공제는 월급 전체가<br>아니라 비과세를 뺀 금액에 붙어요.</blockquote>\n<p data-ke-size=\"size16\">연말에 1년 치 명세서를 정리하다 보면<br>&quot;고용보험은 왜 꼭 이 금액이지?&quot; 하고<br>멈칫하는 분이 많아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">고용보험료 계산법은 생각보다 짧아요.<br>과세되는 월급에 0.9%를 곱하면 끝이거든요.<br>헷갈리는 건 어디까지가 과세냐는 거죠.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>고용보험료 계산법은 보수 × 0.9%,</b></span><br><span style=\"background-color: #ffe94d;\"><b>보수는 월급에서 비과세를 뺀 금액이에요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 급여명세서 화면을 보며 고개를 갸웃하는 30대 남성 직장인의 얼굴 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>고용보험료 계산법, 0.9%인 이유</h2>\n<p data-ke-size=\"size16\">[이미지 2] 고용보험료 계산법 숫자를 정리한 카드</p>\n<p data-ke-size=\"size16\"><span style=\"color: #0078cb;\"><b>보험료징수법 제13조</b></span>가 기준이에요.<br>근로자는 자기 보수총액에 실업급여<br>보험료율의 절반을 곱한 금액을 내요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">시행령 제12조의 실업급여 보험료율은<br><span style=\"color: #0078cb;\"><b>1천분의 18</b></span>, 곧 1.8%로 정해져 있어요.<br>절반인 <span style=\"color: #0078cb;\"><b>0.9%</b></span>가 근로자 몫이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">나머지 절반은 회사가 내요.<br>회사는 여기에 고용안정·직업능력개발<br>보험료를 사업주만 따로 더 내요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>근로자 몫은 회사 규모와 상관없이</b></span><br><span style=\"color: #ff0010;\"><b>실업급여 보험료율의 절반, 0.9%예요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>보수총액에서 비과세는 빠져요</h2>\n<p data-ke-size=\"size16\">보수는 소득세법상 근로소득에서<br>비과세 금품을 뺀 금액이에요.<br>그래서 월급 전체에 곱하면 틀려요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">대표적인 비과세가 식대예요.<br>식사를 따로 안 받는 직원이 받는<br>월 20만 원 이하 식대는 비과세예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">네, 이게 은근 커요.<br>식대 비과세 20만 원만 빠져도<br>한 달 보험료가 1,800원 줄어들어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">반대로 기본급뿐 아니라 상여금과<br>여러 수당도 근로소득이라 보수에 들어가요.<br>보수총액은 1년 동안 받은 보수를<br>모두 더한 금액이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">매달 떼는 보험료는 이 보수를 바탕으로<br>월평균보수에 요율을 곱해서 정해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월급 300만 원이면 얼마</h2>\n<p data-ke-size=\"size16\">[이미지 3] 고용보험료 계산 순서를 적은 메모 카드</p>\n<p data-ke-size=\"size16\">예를 들어 월급 300만 원 안에<br>식대 비과세 20만 원이 들어 있다면요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">① 월급 확인: 300만 원<br>② 비과세 빼기: 280만 원<br>③ 보수에 0.9% 곱하기: 25,200원<br>④ 명세서와 견주기</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>월급 300만 원, 식대 20만 원이면</b></span><br><span style=\"background-color: #ffe94d;\"><b>내 고용보험료는 한 달 25,200원이에요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">식대 없이 300만 원이 모두 과세라면<br>300만 원 × 0.9% = 27,000원이 나와요.<br>같은 월급이어도 비과세 하나로 달라지죠.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>회사는 얼마를 더 낼까</h2>\n<p data-ke-size=\"size16\">회사 몫은 실업급여 0.9%에 더해<br>상시근로자 수에 따라 요율이 달라요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">150명 미만은 <span style=\"color: #0078cb;\"><b>0.25%</b></span>예요.<br>150명 이상 우선지원대상기업은 0.45%,<br>1천 명 미만 그 밖의 기업은 0.65%,<br>1천 명 이상은 <span style=\"color: #0078cb;\"><b>0.85%</b></span>예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그래서 150명 미만 회사는 사업주만 1.15%,<br>같은 280만 원에 32,200원을 더 내요.<br>고용안정 몫은 근로자가 내지 않는 돈이에요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>65세 넘어 입사하면 달라요</h2>\n<p data-ke-size=\"size16\">[이미지 4] 아침 햇살이 드는 사무실 책상 위의 서류철과 계산기</p>\n<blockquote data-ke-style=\"style3\">&quot;아버지 월급엔 고용보험이 안 보여요&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">65세 이후 새로 고용됐다면<br>실업급여 보험료를 아예 걷지 않아요.<br>그래서 근로자 몫이 0원일 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">다만 65세 전부터 가입을 이어 오며<br>같은 곳에서 계속 일하는 분은 그대로 내요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">입사한 첫 달 명세서에 고용보험이 없다면<br>월 중간에 들어온 경우일 수 있어요.<br>1일이 아닌 날 입사하면 다음 달부터 매겨요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>정부는 9월에 2027년부터 실업급여</b></span><br><span style=\"color: #ff0010;\"><b>보험료율을 2.0%로 올리는 안을 냈어요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">시행령이 바뀌면 근로자 몫도 0.1%p<br>오르니 1월 명세서를 한 번 견줘 봐요.<br>보수 280만 원이면 한 달 2,800원 늘어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>보험료율이 바뀌어도 계산 순서는 같아요.</b></span><br><span style=\"background-color: #ffe94d;\"><b>비과세를 빼고, 바뀐 요율을 곱하면 돼요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 명세서에서 비과세 항목 찾기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 과세 월급에 0.9% 곱하기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 금액이 다르면 회사 담당자에게 묻기</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>고용보험료 계산법 Q&amp;A</h2>\n<p data-ke-size=\"size16\">고용보험료 계산법에서 자주 묻는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 식대를 25만 원 받으면 어떻게 돼요?<br>A1: 비과세는 월 20만 원까지예요.<br>넘는 5만 원은 보수에 들어가요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그만큼 보험료도 같이 붙어요.<br>5만 원 × 0.9%라 한 달 450원이 늘어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 연봉이 오르면 바로 바뀌나요?<br>A2: 오른 보수가 월평균보수에 반영되면<br>그때부터 보험료도 같이 올라가요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>고용보험료 계산법 정리</h2>\n<p data-ke-size=\"size16\">고용보험료 계산법은 비과세를 뺀 보수에<br>실업급여 보험료율의 절반을 곱하는 거예요.<br>보수총액이 늘면 보험료도 같이 늘어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 명세서에도 식대 비과세가 있으세요?<br>몇 만 원인지 숫자로 알려 주시면 좋아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">보험료징수법 제13조와 시행령 제12조에서<br>확인한 정보를 바탕으로 월급 예시를<br>직접 셈해 봤어요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 원문 확인</b><br><a href=\"https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률/제13조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a><br><a href=\"https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령/제12조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">고용보험료 계산법, 명세서 비과세부터 짚어요.</p>"
+}

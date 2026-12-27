@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-28-wolgeup-ilhal-gyesan",
+  "title": "월급 일할계산, 중도 입사한 달은 역일수로 얼마 받을까 (22일분)",
+  "source": "12/28 티스토리 원고 10:20 (12/27 주간 작업)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "새 사무실 책상에서 급여명세서를 들여다보는 30대 남성의 얼굴 (대표사진)",
+      "prompt": "Camera and composition: close-up, eye level, one person's face and shoulders fill most of the frame; the related scene stays softly blurred in the background. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A Korean man in his thirties at a desk in a new office, looking closely at a blank pay slip paper in his hand. Expression: curious, head slightly tilted. Color theme: warm ivory and walnut brown tones with a butter-yellow accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "한 사람 얼굴 가까이",
+      "bg": "warm ivory and walnut brown tones with a butter-yellow accent",
+      "note": "대표",
+      "thumb_shot": "face",
+      "thumb_theme": "navy",
+      "thumb_person": "30대 남성",
+      "thumb_mood": "궁금",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "navy",
+        "font": "jua",
+        "title": "월급 일할계산\n첫 월급 얼마일까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "월급 일할계산 두 방식을 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "월급 일할계산",
+        "ask": "우리 회사는 어느 쪽?",
+        "heads": [
+          "역일수",
+          "근무일수"
+        ],
+        "items": [
+          [
+            "달력 날짜로 나눔",
+            "일하기로 한 날로 나눔"
+          ],
+          [
+            "주말도 날짜에 넣음",
+            "달력 날짜 아님"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "근무일수 방식 계산 순서를 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "근무일수 방식 셈 순서",
+        "sub": "2026년 12월 주 5일 회사",
+        "items": [
+          "평일이 23일",
+          "11일을 일했다면",
+          "월급의 23분의 11"
+        ],
+        "memo": "공휴일 빼는지 규정 확인",
+        "hl": 3
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "창가 책상 위에 놓인 달력과 계산기",
+      "prompt": "Camera and composition: a desk calendar and a calculator on a desk by a bright window. A desk calendar and a calculator on a desk by a bright window, no people, no text. Background color: navy blue and warm ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a desk calendar and a calculator on a desk by a bright window",
+      "bg": "navy blue and warm ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "desk calendar calculator window",
+        "scene_en": "a desk calendar and a calculator on a desk by a bright window"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

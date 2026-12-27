@@ -1,0 +1,658 @@
+{
+  "slug": "2026-12-28-wolgeup-ilhal-gyesan",
+  "title": "월급 일할계산, 중도 입사한 달은 역일수로 얼마 받을까 (22일분)",
+  "category": "생활정보",
+  "tags": [
+    "월급일할계산",
+    "역일수",
+    "근무일수",
+    "중도입사",
+    "입사한달첫월급",
+    "일할계산공식",
+    "중도퇴사월급",
+    "월급계산",
+    "입사월급여",
+    "퇴사월급여",
+    "일할급여",
+    "급여계산법",
+    "취업규칙",
+    "생활정보",
+    "직장인"
+  ],
+  "publishAt": "2026-12-28 10:20",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "입사한 달 첫 월급은 대부분"
+        },
+        {
+          "t": "날짜만큼 나눠 계산해서 들어와요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "12월 중간에 새 회사로 옮긴 분이라면"
+        },
+        {
+          "t": "\"첫 월급이 왜 이것밖에 안 되지?\" 하고"
+        },
+        {
+          "t": "명세서를 다시 보게 되죠."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "솔직히 헷갈려요."
+        },
+        {
+          "t": "나누는 날짜가 30일인지 31일인지,"
+        },
+        {
+          "t": "주말을 빼는지부터 회사마다 다르거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급 일할계산은 월급 ÷ 그 달 날짜 수",
+          "s": "yellow"
+        },
+        {
+          "t": "× 일한 날짜 수가 가장 흔한 방식이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "새 사무실 책상에서 급여명세서를 들여다보는 30대 남성의 얼굴 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월급 일할계산, 두 가지 방식"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "월급 일할계산 두 방식을 견준 비교 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "법에 정해진 단 하나의 공식은 없어요."
+        },
+        {
+          "t": "근로계약서나 취업규칙에 적힌 방식을"
+        },
+        {
+          "t": "따르는 게 먼저예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "규정에 없다면 실무에서는"
+        },
+        {
+          "t": "아래 두 가지 중 하나를 많이 써요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "⭕ 역일수: 달력 날짜로 나눔"
+        },
+        {
+          "t": "⭕ 역일수: 주말도 날짜에 넣음"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "❌ 근무일수: 달력 날짜 아님"
+        },
+        {
+          "t": "❌ 근무일수: 일하기로 한 날로 나눔"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "역일수 방식은 그 달 날짜 수로 나눠요."
+        },
+        {
+          "t": "12월이면 31, 2월이면 28로 나누고,"
+        },
+        {
+          "t": "재직한 날은 주말까지 모두 세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "근무일수 방식은 그 달에 일하기로 정한"
+        },
+        {
+          "t": "날(소정근로일)로 나눠요. 주 5일 회사면"
+        },
+        {
+          "t": "평일 수가 나누는 숫자가 돼요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "두 방식 모두 결과가 크게 틀리지는 않아요."
+        },
+        {
+          "t": "다만 한 회사 안에서는 같은 방식을"
+        },
+        {
+          "t": "모든 직원에게 똑같이 쓰는 게 맞아요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "12월 10일 중도 입사라면"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 월급 300만 원인 분이",
+          "segs": [
+            {
+              "t": "예를 들어 월급 "
+            },
+            {
+              "t": "300만 원",
+              "s": "blue"
+            },
+            {
+              "t": "인 분이"
+            }
+          ]
+        },
+        {
+          "t": "12월 10일에 중도 입사했다면요.",
+          "segs": [
+            {
+              "t": "12월 10일",
+              "s": "blue"
+            },
+            {
+              "t": "에 중도 입사했다면요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "역일수로 셈하면 12월은 31일이고,",
+          "segs": [
+            {
+              "t": "역일수로 셈하면 12월은 "
+            },
+            {
+              "t": "31일",
+              "s": "blue"
+            },
+            {
+              "t": "이고,"
+            }
+          ]
+        },
+        {
+          "t": "10일부터 31일까지 재직 날짜는 22일이에요."
+        },
+        {
+          "t": "입사한 날도 날짜에 넣어 세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "300만 원 ÷ 31 × 22를 하면"
+        },
+        {
+          "t": "2,129,032원이 나와요."
+        },
+        {
+          "t": "원 단위 끝자리는 회사마다 조금 달라요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "12월 10일 입사, 월급 300만 원이면",
+          "s": "yellow"
+        },
+        {
+          "t": "역일수 방식으로 약 212만 9천 원이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "입사일이 주말이면 날짜를 어디서"
+        },
+        {
+          "t": "세야 할지 헷갈려요. 근로계약서에 적힌"
+        },
+        {
+          "t": "입사일부터 세는 게 기준이에요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "같은 14일인데 달마다 달라요"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "역일수 방식은 나누는 숫자가 달마다 바뀌어요."
+        },
+        {
+          "t": "그래서 똑같이 14일을 일해도"
+        },
+        {
+          "t": "들어오는 돈이 달라져요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "2월: 300만 원 ÷ 28 × 14"
+        },
+        {
+          "t": "= 150만 원"
+        },
+        {
+          "t": "31일 달: 300만 원 ÷ 31 × 14"
+        },
+        {
+          "t": "= 1,354,838원"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이게 은근 커요."
+        },
+        {
+          "t": "같은 14일인데 14만 원 넘게"
+        },
+        {
+          "t": "차이가 날 수 있거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "반대로 근무일수 방식은 그 달 평일 수로"
+        },
+        {
+          "t": "나눠서, 2월이라고 크게 늘지는 않아요."
+        },
+        {
+          "t": "평일 수는 달마다 20~23일 안팎이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그래서 퇴사일을 고를 때 그 달이 며칠인지도",
+          "s": "red"
+        },
+        {
+          "t": "월급 일할계산 금액에 영향을 줘요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "근무일수 방식은 이렇게 셈해요"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "근무일수 방식 계산 순서를 적은 메모 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "2026년 12월은 평일이 23일이에요.",
+          "segs": [
+            {
+              "t": "2026년 12월은 평일이 "
+            },
+            {
+              "t": "23일",
+              "s": "blue"
+            },
+            {
+              "t": "이에요."
+            }
+          ]
+        },
+        {
+          "t": "주 5일 회사에서 이 중 11일을 일했다면"
+        },
+        {
+          "t": "월급의 23분의 11을 받아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "300만 원 × 11 ÷ 23을 하면"
+        },
+        {
+          "t": "1,434,782원이에요."
+        },
+        {
+          "t": "공휴일을 빼는지는 회사 규정마다 달라요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "중도 입사보다 결근을 셈할 때"
+        },
+        {
+          "t": "이 방식을 쓰는 회사도 많아요."
+        },
+        {
+          "t": "하루 빠지면 그 달 평일 수로 나눈 만큼 빠져요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "어느 방식이든 시간으로 나눴을 때",
+          "s": "red"
+        },
+        {
+          "t": "최저임금보다 낮아지면 안 돼요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "명세서가 이상할 때 확인할 것"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "창가 책상 위에 놓인 달력과 계산기"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"첫 월급이 생각보다 적은데 맞는 걸까요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "먼저 근로계약서와 취업규칙에서"
+        },
+        {
+          "t": "일할계산 방식을 찾아봐요."
+        },
+        {
+          "t": "그다음 나누는 숫자와 재직 날짜를 넣어 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 근로계약서·취업규칙의 계산 방식",
+          "s": "green"
+        },
+        {
+          "t": "✔ 나누는 숫자가 달력 날짜인지 평일 수인지",
+          "s": "green"
+        },
+        {
+          "t": "✔ 입사일·퇴사일을 날짜에 넣었는지",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "식대처럼 비과세 수당도 같이 나누는지는"
+        },
+        {
+          "t": "규정마다 달라요. 숫자가 맞지 않으면"
+        },
+        {
+          "t": "인사 담당자에게 계산식을 물어봐요."
+        },
+        {
+          "t": "차액은 다음 달 월급에서 맞춰 주기도 해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월급 일할계산 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급 일할계산에서 자주 나오는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 퇴사하는 달도 같은 방식이에요?"
+        },
+        {
+          "t": "A1: 네, 대부분 같은 방식을 써요."
+        },
+        {
+          "t": "1일부터 퇴사일까지를 재직 날짜로 세요."
+        },
+        {
+          "t": "퇴사일 다음 날부터는 세지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 급여 기간이 21일부터 20일까지면요?"
+        },
+        {
+          "t": "A2: 달력 달 대신 그 급여 기간의"
+        },
+        {
+          "t": "날짜 수로 나누는 회사가 많아요."
+        },
+        {
+          "t": "중도 입사라면 입사일부터 20일까지 세요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "월급 일할계산 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급 일할계산은 역일수 방식이면",
+          "s": "yellow"
+        },
+        {
+          "t": "월급 ÷ 그 달 날짜 수 × 재직 날짜 수예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "12월 10일 중도 입사, 월급 300만 원이면"
+        },
+        {
+          "t": "약 212만 9천 원이에요. 근무일수 방식이면"
+        },
+        {
+          "t": "그 달 평일 중 일한 날의 비율로 받아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 회사는 역일수예요, 근무일수예요?"
+        },
+        {
+          "t": "명세서를 보고 알려 주세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "일할계산 방식은 회사 규정에 따라 달라요."
+        },
+        {
+          "t": "오늘 숫자는 계산 순서를 보여 주는 예시라"
+        },
+        {
+          "t": "내 명세서로 한 번 더 넣어 보세요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급 일할계산, 이번 달 달력 날짜 수부터 세어 봐요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">입사한 달 첫 월급은 대부분<br>날짜만큼 나눠 계산해서 들어와요.</blockquote>\n<p data-ke-size=\"size16\">12월 중간에 새 회사로 옮긴 분이라면<br>&quot;첫 월급이 왜 이것밖에 안 되지?&quot; 하고<br>명세서를 다시 보게 되죠.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">솔직히 헷갈려요.<br>나누는 날짜가 30일인지 31일인지,<br>주말을 빼는지부터 회사마다 다르거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>월급 일할계산은 월급 ÷ 그 달 날짜 수</b></span><br><span style=\"background-color: #ffe94d;\"><b>× 일한 날짜 수가 가장 흔한 방식이에요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 새 사무실 책상에서 급여명세서를 들여다보는 30대 남성의 얼굴 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월급 일할계산, 두 가지 방식</h2>\n<p data-ke-size=\"size16\">[이미지 2] 월급 일할계산 두 방식을 견준 비교 카드</p>\n<p data-ke-size=\"size16\">법에 정해진 단 하나의 공식은 없어요.<br>근로계약서나 취업규칙에 적힌 방식을<br>따르는 게 먼저예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">규정에 없다면 실무에서는<br>아래 두 가지 중 하나를 많이 써요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">⭕ 역일수: 달력 날짜로 나눔<br>⭕ 역일수: 주말도 날짜에 넣음</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">❌ 근무일수: 달력 날짜 아님<br>❌ 근무일수: 일하기로 한 날로 나눔</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">역일수 방식은 그 달 날짜 수로 나눠요.<br>12월이면 31, 2월이면 28로 나누고,<br>재직한 날은 주말까지 모두 세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">근무일수 방식은 그 달에 일하기로 정한<br>날(소정근로일)로 나눠요. 주 5일 회사면<br>평일 수가 나누는 숫자가 돼요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">두 방식 모두 결과가 크게 틀리지는 않아요.<br>다만 한 회사 안에서는 같은 방식을<br>모든 직원에게 똑같이 쓰는 게 맞아요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>12월 10일 중도 입사라면</h2>\n<p data-ke-size=\"size16\">예를 들어 월급 <span style=\"color: #0078cb;\"><b>300만 원</b></span>인 분이<br><span style=\"color: #0078cb;\"><b>12월 10일</b></span>에 중도 입사했다면요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">역일수로 셈하면 12월은 <span style=\"color: #0078cb;\"><b>31일</b></span>이고,<br>10일부터 31일까지 재직 날짜는 22일이에요.<br>입사한 날도 날짜에 넣어 세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">300만 원 ÷ 31 × 22를 하면<br>2,129,032원이 나와요.<br>원 단위 끝자리는 회사마다 조금 달라요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>12월 10일 입사, 월급 300만 원이면</b></span><br><span style=\"background-color: #ffe94d;\"><b>역일수 방식으로 약 212만 9천 원이에요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">입사일이 주말이면 날짜를 어디서<br>세야 할지 헷갈려요. 근로계약서에 적힌<br>입사일부터 세는 게 기준이에요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>같은 14일인데 달마다 달라요</h2>\n<p data-ke-size=\"size16\">역일수 방식은 나누는 숫자가 달마다 바뀌어요.<br>그래서 똑같이 14일을 일해도<br>들어오는 돈이 달라져요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">2월: 300만 원 ÷ 28 × 14<br>= 150만 원<br>31일 달: 300만 원 ÷ 31 × 14<br>= 1,354,838원</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이게 은근 커요.<br>같은 14일인데 14만 원 넘게<br>차이가 날 수 있거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">반대로 근무일수 방식은 그 달 평일 수로<br>나눠서, 2월이라고 크게 늘지는 않아요.<br>평일 수는 달마다 20~23일 안팎이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>그래서 퇴사일을 고를 때 그 달이 며칠인지도</b></span><br><span style=\"color: #ff0010;\"><b>월급 일할계산 금액에 영향을 줘요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>근무일수 방식은 이렇게 셈해요</h2>\n<p data-ke-size=\"size16\">[이미지 3] 근무일수 방식 계산 순서를 적은 메모 카드</p>\n<p data-ke-size=\"size16\">2026년 12월은 평일이 <span style=\"color: #0078cb;\"><b>23일</b></span>이에요.<br>주 5일 회사에서 이 중 11일을 일했다면<br>월급의 23분의 11을 받아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">300만 원 × 11 ÷ 23을 하면<br>1,434,782원이에요.<br>공휴일을 빼는지는 회사 규정마다 달라요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">중도 입사보다 결근을 셈할 때<br>이 방식을 쓰는 회사도 많아요.<br>하루 빠지면 그 달 평일 수로 나눈 만큼 빠져요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>어느 방식이든 시간으로 나눴을 때</b></span><br><span style=\"color: #ff0010;\"><b>최저임금보다 낮아지면 안 돼요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>명세서가 이상할 때 확인할 것</h2>\n<p data-ke-size=\"size16\">[이미지 4] 창가 책상 위에 놓인 달력과 계산기</p>\n<blockquote data-ke-style=\"style3\">&quot;첫 월급이 생각보다 적은데 맞는 걸까요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">먼저 근로계약서와 취업규칙에서<br>일할계산 방식을 찾아봐요.<br>그다음 나누는 숫자와 재직 날짜를 넣어 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 근로계약서·취업규칙의 계산 방식</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 나누는 숫자가 달력 날짜인지 평일 수인지</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 입사일·퇴사일을 날짜에 넣었는지</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">식대처럼 비과세 수당도 같이 나누는지는<br>규정마다 달라요. 숫자가 맞지 않으면<br>인사 담당자에게 계산식을 물어봐요.<br>차액은 다음 달 월급에서 맞춰 주기도 해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월급 일할계산 Q&amp;A</h2>\n<p data-ke-size=\"size16\">월급 일할계산에서 자주 나오는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 퇴사하는 달도 같은 방식이에요?<br>A1: 네, 대부분 같은 방식을 써요.<br>1일부터 퇴사일까지를 재직 날짜로 세요.<br>퇴사일 다음 날부터는 세지 않아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 급여 기간이 21일부터 20일까지면요?<br>A2: 달력 달 대신 그 급여 기간의<br>날짜 수로 나누는 회사가 많아요.<br>중도 입사라면 입사일부터 20일까지 세요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>월급 일할계산 정리</h2>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>월급 일할계산은 역일수 방식이면</b></span><br><span style=\"background-color: #ffe94d;\"><b>월급 ÷ 그 달 날짜 수 × 재직 날짜 수예요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">12월 10일 중도 입사, 월급 300만 원이면<br>약 212만 9천 원이에요. 근무일수 방식이면<br>그 달 평일 중 일한 날의 비율로 받아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 회사는 역일수예요, 근무일수예요?<br>명세서를 보고 알려 주세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">일할계산 방식은 회사 규정에 따라 달라요.<br>오늘 숫자는 계산 순서를 보여 주는 예시라<br>내 명세서로 한 번 더 넣어 보세요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">월급 일할계산, 이번 달 달력 날짜 수부터 세어 봐요.</p>"
+}

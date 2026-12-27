@@ -1,0 +1,652 @@
+{
+  "slug": "2027-01-02-ribolbing-ija-gyesan",
+  "title": "리볼빙 이자 계산, 약정결제비율 30%면 이월잔액은 얼마일까 (119만 원)",
+  "category": "생활정보",
+  "tags": [
+    "리볼빙이자계산",
+    "약정결제비율",
+    "이월잔액",
+    "최소결제비율",
+    "결제성리볼빙",
+    "리볼빙수수료",
+    "리볼빙수수료율",
+    "카드값이월",
+    "리볼빙해지",
+    "신용평점",
+    "카드대금",
+    "일부결제금액이월약정",
+    "생활정보",
+    "직장인",
+    "가계부"
+  ],
+  "publishAt": "2027-01-02 15:00",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "결제성 리볼빙은 카드값 일부만 내고"
+        },
+        {
+          "t": "나머지를 다음 달로 넘기는 대출이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 연말 카드값이 몰린 1월이라면,"
+        },
+        {
+          "t": "청구서를 보고"
+        },
+        {
+          "t": "\"일단 이번 달만 조금 내자\" 하는 분이 많아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그런데 넘긴 돈이 어떻게 불어나는지는"
+        },
+        {
+          "t": "셈해 보지 않은 경우가 대부분이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산은 이월잔액 ×",
+          "s": "yellow"
+        },
+        {
+          "t": "연 수수료율에서 시작해요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "저녁 식탁에서 휴대폰 카드 청구 화면을 보며 고개를 갸웃하는 30대 남성 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산, 구조부터"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "리볼빙으로 카드값이 넘어가는 순서를 적은 메모 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙은 할부가 아니에요."
+        },
+        {
+          "t": "청구액 가운데 내가 정한 비율만 내고"
+        },
+        {
+          "t": "나머지는 이월잔액으로 남겨요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이때 내가 정한 비율이 약정결제비율이에요."
+        },
+        {
+          "t": "30%로 정했다면 청구액의 30%만 빠져나가고"
+        },
+        {
+          "t": "70%는 다음 달 청구액에 더해져요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "① 약정결제비율만큼 내요"
+        },
+        {
+          "t": "② 남은 돈은 이월잔액"
+        },
+        {
+          "t": "③ 이월잔액에 수수료"
+        },
+        {
+          "t": "④ 새 카드값과 합쳐 청구"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "새로 쓴 카드값도 같은 비율로",
+          "s": "red"
+        },
+        {
+          "t": "다시 넘어가서 이월잔액이 계속 커져요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "100만 원 쓰고 30%만 내면"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "매달 카드로 100만 원을 쓰고",
+          "segs": [
+            {
+              "t": "매달 카드로 "
+            },
+            {
+              "t": "100만 원",
+              "s": "blue"
+            },
+            {
+              "t": "을 쓰고"
+            }
+          ]
+        },
+        {
+          "t": "약정결제비율을 30%로 정했다고 해 볼게요.",
+          "segs": [
+            {
+              "t": "약정결제비율을 "
+            },
+            {
+              "t": "30%",
+              "s": "blue"
+            },
+            {
+              "t": "로 정했다고 해 볼게요."
+            }
+          ]
+        },
+        {
+          "t": "아래 숫자는 수수료를 뺀 원금만 셈한 거예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "첫 달에는 100만 원 중 30만 원을 내고"
+        },
+        {
+          "t": "70만 원이 이월잔액으로 넘어가요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "둘째 달 청구액은 70만 원에 새로 쓴"
+        },
+        {
+          "t": "100만 원이 더해져 170만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그중 30%인 51만 원만 내고"
+        },
+        {
+          "t": "119만 원이 다음 달로 넘어가요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "셋째 달은 119만 원에 100만 원이 더해져"
+        },
+        {
+          "t": "219만 원이고, 30%를 내면"
+        },
+        {
+          "t": "153만 3천 원이 남아요."
+        },
+        {
+          "t": "석 달 만에 이월잔액이 두 배를 넘어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "내는 돈은 늘어도 이월잔액은",
+          "s": "yellow"
+        },
+        {
+          "t": "더 빨리 커지는 게 리볼빙 구조예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "수수료는 이렇게 셈해요"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "창가 책상 위에 놓인 카드 명세서 봉투와 계산기"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "금융위원회 2022년 8월 개선방안을 보면",
+          "segs": [
+            {
+              "t": "금융위원회",
+              "s": "blue"
+            },
+            {
+              "t": " 2022년 8월 개선방안을 보면"
+            }
+          ]
+        },
+        {
+          "t": "2022년 2분기 평균 수수료율이"
+        },
+        {
+          "t": "14.1~18.4%였어요.",
+          "segs": [
+            {
+              "t": "14.1~18.4%",
+              "s": "blue"
+            },
+            {
+              "t": "였어요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연 16%라고 보고 리볼빙 이자 계산을 하면"
+        },
+        {
+          "t": "이월잔액 119만 원 × 16% ÷ 12로"
+        },
+        {
+          "t": "한 달 수수료는 약 1만 5,867원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "실제 금액은 결제 날짜 사이의 날 수와"
+        },
+        {
+          "t": "내 신용에 따른 수수료율로 달라져요."
+        },
+        {
+          "t": "카드사가 주는 수수료율 산정내역서로 확인해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "최소결제비율 10%의 함정"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"10%만 내도 연체는 아니잖아요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "맞아요, 연체는 아니에요."
+        },
+        {
+          "t": "같은 개선방안에서 소비자 약 90%가"
+        },
+        {
+          "t": "최소결제비율 10%를 적용받고 있었어요.",
+          "segs": [
+            {
+              "t": "최소결제비율 "
+            },
+            {
+              "t": "10%",
+              "s": "blue"
+            },
+            {
+              "t": "를 적용받고 있었어요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "다만 10%만 내면 90%가 이월잔액이 돼요."
+        },
+        {
+          "t": "여기에 수수료까지 붙으니"
+        },
+        {
+          "t": "원금이 줄어드는 속도가 아주 느려요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "청구액이 100만 원이고 최소결제비율이"
+        },
+        {
+          "t": "10%라면 10만 원만 내고 90만 원이 넘어가요."
+        },
+        {
+          "t": "연 16%로 보면 그 90만 원에만"
+        },
+        {
+          "t": "한 달 약 1만 2천 원의 수수료가 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "같은 개선방안은 최소결제비율을"
+        },
+        {
+          "t": "신용도에 따라 올리고 나누는 방향도 밝혔어요."
+        },
+        {
+          "t": "그래서 사람마다 최소결제비율이 다를 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙을 오래 쓰면 신용평점이",
+          "s": "red"
+        },
+        {
+          "t": "떨어질 수 있다고 금융위원회도 알렸어요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "넘긴 돈은 여유가 생기는 달에",
+          "s": "yellow"
+        },
+        {
+          "t": "먼저 갚고, 약정결제비율을 올려 둬요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "리볼빙 줄이는 순서"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "넘긴 돈을 줄이는 길은 생각보다 단순해요."
+        },
+        {
+          "t": "새로 쓰는 돈을 줄이고, 내는 비율을 올리는 거예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "약정결제비율을 30%에서 전액 결제로 바꾸면"
+        },
+        {
+          "t": "그달부터는 새로 쓴 카드값이 넘어가지 않아요."
+        },
+        {
+          "t": "남은 이월잔액만 따로 갚아 나가면 돼요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "네, 이게 핵심이에요."
+        },
+        {
+          "t": "이월잔액이 0원이 된 뒤에 해지하면"
+        },
+        {
+          "t": "다시 불어날 일이 없어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 카드 앱에서 리볼빙 약정 여부 확인",
+          "s": "green"
+        },
+        {
+          "t": "✔ 약정결제비율과 수수료율 확인",
+          "s": "green"
+        },
+        {
+          "t": "✔ 이월잔액이 남았다면 먼저 갚기",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "리볼빙에 대해 많이 잘못 아는 것을 묻는 O·X 퀴즈 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산에서 많이 묻는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 리볼빙은 할부랑 같은 거죠?"
+        },
+        {
+          "t": "A1: 아니에요. 할부는 갚을 횟수가 정해져 있지만"
+        },
+        {
+          "t": "리볼빙은 이월잔액이 남는 동안 계속 수수료가 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 신청한 적 없는데 리볼빙이 걸려 있어요."
+        },
+        {
+          "t": "A2: 카드 가입 때 함께 약정했을 수 있어요."
+        },
+        {
+          "t": "카드 앱이나 고객센터에서 해지할 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산은 이월잔액 × 연 수수료율이에요."
+        },
+        {
+          "t": "100만 원을 쓰고 30%만 내면 둘째 달 청구액은"
+        },
+        {
+          "t": "170만 원이 돼요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "셋째 달 이월잔액은 153만 3천 원까지 커져요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "최소결제비율 10%는 연체를 막아 줄 뿐,"
+        },
+        {
+          "t": "이월잔액을 줄여 주지는 않아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 카드에 리볼빙이 걸려 있나요?"
+        },
+        {
+          "t": "있다, 없다로만 알려 주세요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "금융위원회 2022년 8월 결제성 리볼빙 개선방안에서"
+        },
+        {
+          "t": "확인한 정보를 바탕으로 예시 숫자를 셈했어요."
+        },
+        {
+          "t": "수수료율은 사람마다 달라요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "리볼빙 이자 계산, 오늘 청구서의 이월잔액부터 봐요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">결제성 리볼빙은 카드값 일부만 내고<br>나머지를 다음 달로 넘기는 대출이에요.</blockquote>\n<p data-ke-size=\"size16\">예를 들어 연말 카드값이 몰린 1월이라면,<br>청구서를 보고<br>&quot;일단 이번 달만 조금 내자&quot; 하는 분이 많아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그런데 넘긴 돈이 어떻게 불어나는지는<br>셈해 보지 않은 경우가 대부분이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>리볼빙 이자 계산은 이월잔액 ×</b></span><br><span style=\"background-color: #ffe94d;\"><b>연 수수료율에서 시작해요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 저녁 식탁에서 휴대폰 카드 청구 화면을 보며 고개를 갸웃하는 30대 남성 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>리볼빙 이자 계산, 구조부터</h2>\n<p data-ke-size=\"size16\">[이미지 2] 리볼빙으로 카드값이 넘어가는 순서를 적은 메모 카드</p>\n<p data-ke-size=\"size16\">리볼빙은 할부가 아니에요.<br>청구액 가운데 내가 정한 비율만 내고<br>나머지는 이월잔액으로 남겨요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이때 내가 정한 비율이 약정결제비율이에요.<br>30%로 정했다면 청구액의 30%만 빠져나가고<br>70%는 다음 달 청구액에 더해져요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">① 약정결제비율만큼 내요<br>② 남은 돈은 이월잔액<br>③ 이월잔액에 수수료<br>④ 새 카드값과 합쳐 청구</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>새로 쓴 카드값도 같은 비율로</b></span><br><span style=\"color: #ff0010;\"><b>다시 넘어가서 이월잔액이 계속 커져요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>100만 원 쓰고 30%만 내면</h2>\n<p data-ke-size=\"size16\">매달 카드로 <span style=\"color: #0078cb;\"><b>100만 원</b></span>을 쓰고<br>약정결제비율을 <span style=\"color: #0078cb;\"><b>30%</b></span>로 정했다고 해 볼게요.<br>아래 숫자는 수수료를 뺀 원금만 셈한 거예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">첫 달에는 100만 원 중 30만 원을 내고<br>70만 원이 이월잔액으로 넘어가요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">둘째 달 청구액은 70만 원에 새로 쓴<br>100만 원이 더해져 170만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그중 30%인 51만 원만 내고<br>119만 원이 다음 달로 넘어가요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">셋째 달은 119만 원에 100만 원이 더해져<br>219만 원이고, 30%를 내면<br>153만 3천 원이 남아요.<br>석 달 만에 이월잔액이 두 배를 넘어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>내는 돈은 늘어도 이월잔액은</b></span><br><span style=\"background-color: #ffe94d;\"><b>더 빨리 커지는 게 리볼빙 구조예요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>수수료는 이렇게 셈해요</h2>\n<p data-ke-size=\"size16\">[이미지 3] 창가 책상 위에 놓인 카드 명세서 봉투와 계산기</p>\n<p data-ke-size=\"size16\"><span style=\"color: #0078cb;\"><b>금융위원회</b></span> 2022년 8월 개선방안을 보면<br>2022년 2분기 평균 수수료율이<br><span style=\"color: #0078cb;\"><b>14.1~18.4%</b></span>였어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">연 16%라고 보고 리볼빙 이자 계산을 하면<br>이월잔액 119만 원 × 16% ÷ 12로<br>한 달 수수료는 약 1만 5,867원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">실제 금액은 결제 날짜 사이의 날 수와<br>내 신용에 따른 수수료율로 달라져요.<br>카드사가 주는 수수료율 산정내역서로 확인해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>최소결제비율 10%의 함정</h2>\n<blockquote data-ke-style=\"style3\">&quot;10%만 내도 연체는 아니잖아요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">맞아요, 연체는 아니에요.<br>같은 개선방안에서 소비자 약 90%가<br>최소결제비율 <span style=\"color: #0078cb;\"><b>10%</b></span>를 적용받고 있었어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">다만 10%만 내면 90%가 이월잔액이 돼요.<br>여기에 수수료까지 붙으니<br>원금이 줄어드는 속도가 아주 느려요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">청구액이 100만 원이고 최소결제비율이<br>10%라면 10만 원만 내고 90만 원이 넘어가요.<br>연 16%로 보면 그 90만 원에만<br>한 달 약 1만 2천 원의 수수료가 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">같은 개선방안은 최소결제비율을<br>신용도에 따라 올리고 나누는 방향도 밝혔어요.<br>그래서 사람마다 최소결제비율이 다를 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>리볼빙을 오래 쓰면 신용평점이</b></span><br><span style=\"color: #ff0010;\"><b>떨어질 수 있다고 금융위원회도 알렸어요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>넘긴 돈은 여유가 생기는 달에</b></span><br><span style=\"background-color: #ffe94d;\"><b>먼저 갚고, 약정결제비율을 올려 둬요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>리볼빙 줄이는 순서</h2>\n<p data-ke-size=\"size16\">넘긴 돈을 줄이는 길은 생각보다 단순해요.<br>새로 쓰는 돈을 줄이고, 내는 비율을 올리는 거예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">약정결제비율을 30%에서 전액 결제로 바꾸면<br>그달부터는 새로 쓴 카드값이 넘어가지 않아요.<br>남은 이월잔액만 따로 갚아 나가면 돼요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">네, 이게 핵심이에요.<br>이월잔액이 0원이 된 뒤에 해지하면<br>다시 불어날 일이 없어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 카드 앱에서 리볼빙 약정 여부 확인</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 약정결제비율과 수수료율 확인</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 이월잔액이 남았다면 먼저 갚기</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>리볼빙 이자 계산 Q&amp;A</h2>\n<p data-ke-size=\"size16\">[이미지 4] 리볼빙에 대해 많이 잘못 아는 것을 묻는 O·X 퀴즈 카드</p>\n<p data-ke-size=\"size16\">리볼빙 이자 계산에서 많이 묻는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 리볼빙은 할부랑 같은 거죠?<br>A1: 아니에요. 할부는 갚을 횟수가 정해져 있지만<br>리볼빙은 이월잔액이 남는 동안 계속 수수료가 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 신청한 적 없는데 리볼빙이 걸려 있어요.<br>A2: 카드 가입 때 함께 약정했을 수 있어요.<br>카드 앱이나 고객센터에서 해지할 수 있어요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>리볼빙 이자 계산 정리</h2>\n<p data-ke-size=\"size16\">리볼빙 이자 계산은 이월잔액 × 연 수수료율이에요.<br>100만 원을 쓰고 30%만 내면 둘째 달 청구액은<br>170만 원이 돼요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">셋째 달 이월잔액은 153만 3천 원까지 커져요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">최소결제비율 10%는 연체를 막아 줄 뿐,<br>이월잔액을 줄여 주지는 않아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 카드에 리볼빙이 걸려 있나요?<br>있다, 없다로만 알려 주세요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">금융위원회 2022년 8월 결제성 리볼빙 개선방안에서<br>확인한 정보를 바탕으로 예시 숫자를 셈했어요.<br>수수료율은 사람마다 달라요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 원문 확인</b><br><a href=\"https://www.fsc.go.kr/no010101/78357\" target=\"_blank\" rel=\"noopener\">fsc.go.kr</a></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">리볼빙 이자 계산, 오늘 청구서의 이월잔액부터 봐요.</p>"
+}

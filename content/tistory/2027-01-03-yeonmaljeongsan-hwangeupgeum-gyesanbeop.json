@@ -1,0 +1,621 @@
+{
+  "slug": "2027-01-03-yeonmaljeongsan-hwangeupgeum-gyesanbeop",
+  "title": "연말정산 환급금 계산법, 결정세액 245만 원이면 얼마 돌려받을까 (55만 원)",
+  "category": "생활정보",
+  "tags": [
+    "연말정산환급금계산법",
+    "결정세액",
+    "기납부세액",
+    "과세표준",
+    "13월의월급",
+    "연말정산환급금",
+    "연말정산계산",
+    "근로소득공제",
+    "근로소득세액공제",
+    "표준세액공제",
+    "산출세액",
+    "원천징수영수증",
+    "지방소득세환급",
+    "생활정보",
+    "직장인"
+  ],
+  "publishAt": "2027-01-03 21:00",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "13월의 월급은 미리 낸 세금이"
+        },
+        {
+          "t": "실제 낼 세금보다 많을 때만 생겨요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "1월이 되면 사무실마다"
+        },
+        {
+          "t": "\"올해는 얼마나 돌려받을까?\" 하는"
+        },
+        {
+          "t": "이야기가 꼭 한 번씩 나오잖아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그런데 환급금이 어떻게 나오는지"
+        },
+        {
+          "t": "셈해 본 분은 생각보다 적어요."
+        },
+        {
+          "t": "연말정산 환급금 계산법은 뺄셈 하나로 끝나요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법은",
+          "s": "yellow"
+        },
+        {
+          "t": "기납부세액 − 결정세액이에요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "퇴근 뒤 불 켜진 작은 거실 전체가 보이는 장면, 탁자에서 영수증을 정리하며 생각에 잠긴 40대 남성 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법, 뺄셈 하나"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "연말정산 환급금에 대해 많이 잘못 아는 것을 묻는 O·X 퀴즈 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "기납부세액은 1년 동안 월급에서"
+        },
+        {
+          "t": "미리 떼 간 소득세예요."
+        },
+        {
+          "t": "원천징수영수증에 적혀 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "결정세액은 연말정산으로 다시 셈한"
+        },
+        {
+          "t": "내가 실제로 내야 할 소득세예요."
+        },
+        {
+          "t": "산출세액에서 세액공제를 뺀 금액이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "원천징수영수증에는 두 숫자가 나란히 있어요."
+        },
+        {
+          "t": "결정세액 칸과 기납부세액 칸을 견주면"
+        },
+        {
+          "t": "돌려받을지 더 낼지 바로 보여요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "기납부세액이 결정세액보다 많으면"
+        },
+        {
+          "t": "그 차이를 돌려받아요."
+        },
+        {
+          "t": "반대로 적으면 그만큼 더 내요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급에서 뗀 세금보다 결정세액이 크면",
+          "s": "red"
+        },
+        {
+          "t": "환급금이 아니라 추가 납부가 나와요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "과세표준까지 순서"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 총급여가 5,000만 원인 직장인이라면요.",
+          "segs": [
+            {
+              "t": "예를 들어 총급여가 "
+            },
+            {
+              "t": "5,000만 원",
+              "s": "blue"
+            },
+            {
+              "t": "인 직장인이라면요."
+            }
+          ]
+        },
+        {
+          "t": "먼저 근로소득공제를 빼요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "소득세법 제47조로 셈하면",
+          "segs": [
+            {
+              "t": "소득세법 제47조",
+              "s": "blue"
+            },
+            {
+              "t": "로 셈하면"
+            }
+          ]
+        },
+        {
+          "t": "1,200만 원에 4,500만 원 넘는 부분의"
+        },
+        {
+          "t": "5%를 더해 1,225만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "5,000만 원에서 1,225만 원을 빼면"
+        },
+        {
+          "t": "근로소득금액은 3,775만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여기서 본인 기본공제, 국민연금 보험료 같은"
+        },
+        {
+          "t": "소득공제가 775만 원이라고 해 볼게요."
+        },
+        {
+          "t": "그러면 과세표준은 3,000만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "과세표준은 세율을 곱하는 바탕이에요."
+        },
+        {
+          "t": "소득공제가 늘면 과세표준이 줄고"
+        },
+        {
+          "t": "그만큼 산출세액도 작아져요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "산출세액과 결정세액"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "과세표준 3,000만 원에 세율을 곱해요."
+        },
+        {
+          "t": "1,400만 원까지는 6%, 넘는 부분은 15%예요."
+        },
+        {
+          "t": "소득세법 제55조의 세율이에요.",
+          "segs": [
+            {
+              "t": "소득세법 제55조",
+              "s": "blue"
+            },
+            {
+              "t": "의 세율이에요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "1,400만 원까지 6%면 84만 원,"
+        },
+        {
+          "t": "남은 1,600만 원에 15%면 240만 원이에요."
+        },
+        {
+          "t": "둘을 더한 324만 원이 산출세액이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여기서 근로소득세액공제를 빼요."
+        },
+        {
+          "t": "계산상으로는 129만 7천 원이 나오지만"
+        },
+        {
+          "t": "총급여 5,000만 원은 한도가 66만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "근로소득세액공제는 계산값보다",
+          "s": "yellow"
+        },
+        {
+          "t": "총급여별 한도가 먼저 걸릴 수 있어요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "특별세액공제를 따로 받지 않았다면"
+        },
+        {
+          "t": "표준세액공제 13만 원을 더 빼요."
+        },
+        {
+          "t": "324만 원에서 66만 원과 13만 원을 빼면"
+        },
+        {
+          "t": "결정세액은 245만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "기납부세액 300만 원이면"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "아침 햇살이 드는 식탁 위의 영수증 묶음과 머그잔"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "1년 동안 월급에서 뗀 기납부세액이"
+        },
+        {
+          "t": "300만 원이었다면 이제 뺄셈만 남았어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "300만 원 − 245만 원 = 55만 원이에요.",
+          "segs": [
+            {
+              "t": "300만 원 − 245만 원 = "
+            },
+            {
+              "t": "55만 원",
+              "s": "blue"
+            },
+            {
+              "t": "이에요."
+            }
+          ]
+        },
+        {
+          "t": "이게 연말정산 환급금 계산법의 답이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "같은 결정세액에 기납부세액이 230만 원이었다면"
+        },
+        {
+          "t": "245만 원에서 230만 원을 뺀 15만 원을"
+        },
+        {
+          "t": "돌려받는 게 아니라 더 내야 해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "소득세의 10%인 지방소득세도 같이",
+          "s": "yellow"
+        },
+        {
+          "t": "셈해서 5만 5천 원을 더 돌려받아요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"작년엔 70만 원이었는데 왜 줄었죠?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이건 정말 자주 나오는 질문이에요."
+        },
+        {
+          "t": "환급금은 공제가 늘어서가 아니라"
+        },
+        {
+          "t": "기납부세액과의 차이로 정해지거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "월급이 오르면서 기납부세액은 늘었는데"
+        },
+        {
+          "t": "공제 자료가 그대로라면 차이는 줄 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "공제 자료를 빠뜨리면 결정세액이 커져",
+          "s": "red"
+        },
+        {
+          "t": "환급금이 그만큼 줄어들어요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "부양가족 공제, 의료비, 교육비처럼"
+        },
+        {
+          "t": "회사에 따로 내야 하는 자료가 있어요."
+        },
+        {
+          "t": "간소화 자료에 없는 것은 직접 챙겨야 해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "내 환급금을 미리 셈해 보는 자가 체크 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법에서 많이 묻는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 공제를 많이 받으면 꼭 돌려받아요?"
+        },
+        {
+          "t": "A1: 아니에요. 결정세액이 작아질 뿐이에요."
+        },
+        {
+          "t": "기납부세액이 그보다 적으면 더 낼 수도 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 지방소득세도 따로 돌려받아요?"
+        },
+        {
+          "t": "A2: 네, 결정된 소득세의 10%로 다시 셈해요."
+        },
+        {
+          "t": "소득세 환급금과 함께 들어오는 경우가 많아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 기납부세액 보기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 과세표준 셈하기",
+          "s": "green"
+        },
+        {
+          "t": "✔ 결정세액 빼 보기",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법은 기납부세액 − 결정세액이에요."
+        },
+        {
+          "t": "총급여 5,000만 원, 과세표준 3,000만 원이면"
+        },
+        {
+          "t": "결정세액 245만 원, 환급금은 55만 원이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분은 작년에 돌려받으셨어요, 더 내셨어요?"
+        },
+        {
+          "t": "환급, 추가 납부 중 한 단어면 충분해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "소득세법 제47조·제55조·제59조 원문에서"
+        },
+        {
+          "t": "확인한 정보를 바탕으로 예시를 셈했어요."
+        },
+        {
+          "t": "공제 항목은 사람마다 달라요."
+        },
+        {
+          "t": "(2026년 12월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "연말정산 환급금 계산법, 원천징수영수증부터 꺼내요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">13월의 월급은 미리 낸 세금이<br>실제 낼 세금보다 많을 때만 생겨요.</blockquote>\n<p data-ke-size=\"size16\">1월이 되면 사무실마다<br>&quot;올해는 얼마나 돌려받을까?&quot; 하는<br>이야기가 꼭 한 번씩 나오잖아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그런데 환급금이 어떻게 나오는지<br>셈해 본 분은 생각보다 적어요.<br>연말정산 환급금 계산법은 뺄셈 하나로 끝나요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>연말정산 환급금 계산법은</b></span><br><span style=\"background-color: #ffe94d;\"><b>기납부세액 − 결정세액이에요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 퇴근 뒤 불 켜진 작은 거실 전체가 보이는 장면, 탁자에서 영수증을 정리하며 생각에 잠긴 40대 남성 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>연말정산 환급금 계산법, 뺄셈 하나</h2>\n<p data-ke-size=\"size16\">[이미지 2] 연말정산 환급금에 대해 많이 잘못 아는 것을 묻는 O·X 퀴즈 카드</p>\n<p data-ke-size=\"size16\">기납부세액은 1년 동안 월급에서<br>미리 떼 간 소득세예요.<br>원천징수영수증에 적혀 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">결정세액은 연말정산으로 다시 셈한<br>내가 실제로 내야 할 소득세예요.<br>산출세액에서 세액공제를 뺀 금액이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">원천징수영수증에는 두 숫자가 나란히 있어요.<br>결정세액 칸과 기납부세액 칸을 견주면<br>돌려받을지 더 낼지 바로 보여요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">기납부세액이 결정세액보다 많으면<br>그 차이를 돌려받아요.<br>반대로 적으면 그만큼 더 내요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>월급에서 뗀 세금보다 결정세액이 크면</b></span><br><span style=\"color: #ff0010;\"><b>환급금이 아니라 추가 납부가 나와요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>과세표준까지 순서</h2>\n<p data-ke-size=\"size16\">예를 들어 총급여가 <span style=\"color: #0078cb;\"><b>5,000만 원</b></span>인 직장인이라면요.<br>먼저 근로소득공제를 빼요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #0078cb;\"><b>소득세법 제47조</b></span>로 셈하면<br>1,200만 원에 4,500만 원 넘는 부분의<br>5%를 더해 1,225만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">5,000만 원에서 1,225만 원을 빼면<br>근로소득금액은 3,775만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여기서 본인 기본공제, 국민연금 보험료 같은<br>소득공제가 775만 원이라고 해 볼게요.<br>그러면 과세표준은 3,000만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">과세표준은 세율을 곱하는 바탕이에요.<br>소득공제가 늘면 과세표준이 줄고<br>그만큼 산출세액도 작아져요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>산출세액과 결정세액</h2>\n<p data-ke-size=\"size16\">과세표준 3,000만 원에 세율을 곱해요.<br>1,400만 원까지는 6%, 넘는 부분은 15%예요.<br><span style=\"color: #0078cb;\"><b>소득세법 제55조</b></span>의 세율이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">1,400만 원까지 6%면 84만 원,<br>남은 1,600만 원에 15%면 240만 원이에요.<br>둘을 더한 324만 원이 산출세액이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여기서 근로소득세액공제를 빼요.<br>계산상으로는 129만 7천 원이 나오지만<br>총급여 5,000만 원은 한도가 66만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>근로소득세액공제는 계산값보다</b></span><br><span style=\"background-color: #ffe94d;\"><b>총급여별 한도가 먼저 걸릴 수 있어요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">특별세액공제를 따로 받지 않았다면<br>표준세액공제 13만 원을 더 빼요.<br>324만 원에서 66만 원과 13만 원을 빼면<br>결정세액은 245만 원이에요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>기납부세액 300만 원이면</h2>\n<p data-ke-size=\"size16\">[이미지 3] 아침 햇살이 드는 식탁 위의 영수증 묶음과 머그잔</p>\n<p data-ke-size=\"size16\">1년 동안 월급에서 뗀 기납부세액이<br>300만 원이었다면 이제 뺄셈만 남았어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">300만 원 − 245만 원 = <span style=\"color: #0078cb;\"><b>55만 원</b></span>이에요.<br>이게 연말정산 환급금 계산법의 답이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">같은 결정세액에 기납부세액이 230만 원이었다면<br>245만 원에서 230만 원을 뺀 15만 원을<br>돌려받는 게 아니라 더 내야 해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>소득세의 10%인 지방소득세도 같이</b></span><br><span style=\"background-color: #ffe94d;\"><b>셈해서 5만 5천 원을 더 돌려받아요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<blockquote data-ke-style=\"style3\">&quot;작년엔 70만 원이었는데 왜 줄었죠?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이건 정말 자주 나오는 질문이에요.<br>환급금은 공제가 늘어서가 아니라<br>기납부세액과의 차이로 정해지거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">월급이 오르면서 기납부세액은 늘었는데<br>공제 자료가 그대로라면 차이는 줄 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>공제 자료를 빠뜨리면 결정세액이 커져</b></span><br><span style=\"color: #ff0010;\"><b>환급금이 그만큼 줄어들어요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">부양가족 공제, 의료비, 교육비처럼<br>회사에 따로 내야 하는 자료가 있어요.<br>간소화 자료에 없는 것은 직접 챙겨야 해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>연말정산 환급금 계산법 Q&amp;A</h2>\n<p data-ke-size=\"size16\">[이미지 4] 내 환급금을 미리 셈해 보는 자가 체크 카드</p>\n<p data-ke-size=\"size16\">연말정산 환급금 계산법에서 많이 묻는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 공제를 많이 받으면 꼭 돌려받아요?<br>A1: 아니에요. 결정세액이 작아질 뿐이에요.<br>기납부세액이 그보다 적으면 더 낼 수도 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 지방소득세도 따로 돌려받아요?<br>A2: 네, 결정된 소득세의 10%로 다시 셈해요.<br>소득세 환급금과 함께 들어오는 경우가 많아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 기납부세액 보기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 과세표준 셈하기</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 결정세액 빼 보기</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>연말정산 환급금 계산법 정리</h2>\n<p data-ke-size=\"size16\">연말정산 환급금 계산법은 기납부세액 − 결정세액이에요.<br>총급여 5,000만 원, 과세표준 3,000만 원이면<br>결정세액 245만 원, 환급금은 55만 원이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분은 작년에 돌려받으셨어요, 더 내셨어요?<br>환급, 추가 납부 중 한 단어면 충분해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">소득세법 제47조·제55조·제59조 원문에서<br>확인한 정보를 바탕으로 예시를 셈했어요.<br>공제 항목은 사람마다 달라요.<br>(2026년 12월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><b>▶ 원문 확인</b><br><a href=\"https://www.law.go.kr/법령/소득세법/제55조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a><br><a href=\"https://www.law.go.kr/법령/소득세법/제59조\" target=\"_blank\" rel=\"noopener\">law.go.kr</a></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">연말정산 환급금 계산법, 원천징수영수증부터 꺼내요.</p>"
+}

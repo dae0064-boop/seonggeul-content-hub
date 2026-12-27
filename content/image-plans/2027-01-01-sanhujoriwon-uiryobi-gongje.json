@@ -1,0 +1,84 @@
+{
+  "slug": "2027-01-01-sanhujoriwon-uiryobi-gongje",
+  "title": "산후조리원 의료비 공제, 300만 원 냈으면 의료비 세액공제 얼마 (200만 원)",
+  "source": "1/1 티스토리 원고 21:00 (12/27 일요일 주간 작업)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "창가에 놓인 아기 신발과 개어 둔 속싸개, 작은 곰 인형 (대표사진)",
+      "prompt": "Camera and composition: hero shot of the one key object of the topic, large in the frame and slightly from above, on a simple surface, no people. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A pair of tiny baby shoes, a neatly folded swaddle blanket and a small teddy bear on a soft surface by a bright window. Color theme: cocoa brown and peach tones with a cream accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "핵심 사물 하나 크게 (사람 없음)",
+      "bg": "cocoa brown and peach tones with a cream accent",
+      "note": "대표",
+      "thumb_shot": "object",
+      "thumb_theme": "plum",
+      "thumb_person": "없음",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "plum",
+        "font": "jua",
+        "title": "산후조리원 의료비\n공제 얼마 될까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "산후조리원 의료비 공제 숫자를 정리한 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "조리원비 공제 숫자",
+        "items": [
+          [
+            "200만",
+            "산후조리원",
+            "출산 1회당"
+          ],
+          [
+            "15%",
+            "의료비 세액공제",
+            "넘는 몫"
+          ],
+          [
+            "3%",
+            "총급여",
+            "넘는 부분부터"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "산후조리원 의료비 공제 대상인지 스스로 확인하는 카드",
+      "kind": "card",
+      "card": {
+        "type": "selfcheck",
+        "title": "조리원비 공제 확인",
+        "items": [
+          "조리원 영수증 챙기기",
+          "같은 해 병원비 더하기",
+          "부부 중 공제가 큰 쪽"
+        ],
+        "result": "아래 '누가 받을까'를 꼭 보세요 👇"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아침 햇살이 드는 거실 탁자 위의 아기 젖병과 머그잔",
+      "prompt": "Camera and composition: a baby bottle and a mug on a living room table in the morning sunlight. A baby bottle and a mug on a living room table in the morning sunlight, no people, no text. Background color: plum and warm cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a baby bottle and a mug on a living room table in the morning sunlight",
+      "bg": "plum and warm cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "baby bottle mug table morning",
+        "scene_en": "a baby bottle and a mug on a living room table in the morning sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}
