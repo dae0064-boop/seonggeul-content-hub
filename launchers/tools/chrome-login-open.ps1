@@ -8,7 +8,8 @@ $ErrorActionPreference = 'Continue'
 $profiles = @{ 9222 = 'seonggeul-chrome'; 9223 = 'blog2-chrome'; 9224 = 'blog3-chrome' }
 if (-not $profiles.ContainsKey($Port)) { $Port = 9223 }
 $prof = Join-Path $env:LOCALAPPDATA $profiles[$Port]
-$drive = @('G:\내 드라이브', 'G:\My Drive', "$env:USERPROFILE\Google Drive") | Where-Object { Test-Path (Join-Path $_ 'ClaudeWorkspace') } | Select-Object -First 1
+. (Join-Path $PSScriptRoot 'lib-drive.ps1')
+$drive = Find-MyDrive
 $logFile = if ($drive) { Join-Path $drive "ClaudeWorkspace\run-logs\chrome-login-$(Get-Date -Format 'yyyy-MM-dd').txt" } else { $null }
 function Say($m) { $l = "$(Get-Date -Format 'HH:mm:ss') [$Port] $m"; Write-Host $l; if ($logFile) { Add-Content -Encoding UTF8 $logFile $l } }
 $chrome = @('C:\Program Files\Google\Chrome\Application\chrome.exe', 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe', "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
