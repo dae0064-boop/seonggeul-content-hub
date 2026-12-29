@@ -29,6 +29,8 @@ try {
     $keep = @([regex]::Matches("$(Get-Content $keepFile -Raw)", '\b922[234]\b') | ForEach-Object { [int]$_.Value })
     if (-not $keep.Count) { if ($DryRun) { 'keep-chrome.txt 에 포트가 없어 셋 다 끄지 않음' }; exit 0 }
   }
+  # 로그인 상태 유지 없이 로그인한 크롬은 끄면 로그인이 풀린다 — chrome-login-open.ps1 이 남긴 표시가 있으면 두기 (2026-12-29)
+  foreach ($kp in 9222, 9223, 9224) { if (Test-Path (Join-Path $dumps "keep-login-$kp.txt")) { $keep += $kp } }
   Add-Type @'
 using System; using System.Runtime.InteropServices;
 public static class SgFront {
