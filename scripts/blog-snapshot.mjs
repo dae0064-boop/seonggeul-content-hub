@@ -14,6 +14,7 @@
  *   NN-<글번호>.jpg 각 글 첫 화면 (작게)
  *   summary.md     사람이 읽기 쉬운 요약
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -106,7 +107,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   try {
     for (const id of ids) {
       const dir = path.join(OUT, id);

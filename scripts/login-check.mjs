@@ -16,6 +16,7 @@
  *
  * 종료 코드: 0 = 모두 로그인됨, 3 = 로그인이 필요한 곳이 있음, 2 = 화면을 열지 못해 확인 못 함, 1 = 크롬에 붙지 못함
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -45,7 +46,7 @@ let failed = false;
 
 // 네이버 — 로그인 쿠키 (--shots 면 블로그 글쓰기 화면까지 실제로 열어 본다)
 if (shots) {
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   try {
     await page.goto('https://blog.naver.com/GoBlogWrite.naver', { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForTimeout(5000);
@@ -62,7 +63,7 @@ if (shots) {
 
 // 티스토리 — 관리 화면이 열리는지
 {
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   try {
     await page.goto(`https://${blog}.tistory.com/manage`, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForTimeout(2000);
@@ -81,7 +82,7 @@ if (shots) {
 
 if (need.length && openLogin) {
   for (const k of need) {
-    const p = await ctx.newPage();
+    const p = await quietPage(ctx);
     await p.goto(LOGIN[k], { waitUntil: 'domcontentloaded' }).catch(() => {});
   }
   console.log('\n로그인 화면이 열린 탭에서만 로그인해 주세요. "로그인 상태 유지"에 체크하고,');

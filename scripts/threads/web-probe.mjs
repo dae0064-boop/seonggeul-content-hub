@@ -11,6 +11,7 @@
  * 지키는 것: '게시'·'올리기'·'Post'·'공유'·'예약하기 확정' 같은 버튼은 절대 누르지 않는다(POST_DENY). 로그인 화면이면 찍고 종료 코드 3.
  * 남기는 것: <out>/NN-*.jpg·txt (화면·글자), NN-*-el.json (보이는 버튼·메뉴·입력칸의 글자·aria-label·role), result.json
  */
+import { quietPage } from '../lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -82,7 +83,7 @@ let browser, page;
 try {
   browser = await chromium.connectOverCDP(CDP);
   const ctx = browser.contexts()[0];
-  page = await ctx.newPage();
+  page = await quietPage(ctx);
   await page.setViewportSize({ width: 1280, height: 900 }).catch(() => {});
   await page.goto('https://www.threads.com/', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(6000);

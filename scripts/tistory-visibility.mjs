@@ -11,6 +11,7 @@
  *
  * 결과는 content/tistory-prune/<목록 이름>-done.tsv (글 번호·제목·바꾸기 전·바꾼 뒤). 브라우저는 닫지 않고 새 탭만 닫는다.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
@@ -34,7 +35,7 @@ function aTitles(file) {
 }
 
 const browser = await chromium.connectOverCDP(CDP);
-const page = await browser.contexts()[0].newPage();
+const page = await quietPage(browser.contexts()[0]);
 try {
   await page.goto(`https://${BLOG}.tistory.com/manage/posts`, { waitUntil: 'networkidle', timeout: 60000 });
   if (/auth\/login|accounts\.kakao/.test(page.url())) throw new Error(`티스토리 로그인이 풀렸습니다 — ${page.url()}`);

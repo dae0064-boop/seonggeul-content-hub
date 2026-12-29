@@ -8,6 +8,7 @@
  *
  * 남기는 것: 후보 화면마다 글자(앞 8000자)·글 링크(logNo + 글자)·'예약' 이 들어간 줄·화면 캡처, 관리 화면 메뉴 링크 전부.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -146,7 +147,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   try {
     if (LIST) {
       const want = targets();

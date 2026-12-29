@@ -9,6 +9,7 @@
  * 남기는 것: <out>/<날짜>.json — { date, refererTotal, refererSearch, rankCv }. 이미 있는 날은 다시 읽지 않는다.
  * 어제까지만 읽는다 (오늘은 덜 끝난 값). scripts/weekly-report.mjs 가 읽는다.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,7 +29,7 @@ const PARTS = [['user/referer/total', 'refererTotal'], ['user/referer/search', '
 let browser;
 try { browser = await chromium.connectOverCDP(opt('--cdp', 'http://localhost:9222'), { timeout: 30000 }); }
 catch (e) { console.error(`자동화용 크롬에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
-const page = await (browser.contexts()[0] || await browser.newContext()).newPage();
+const page = await quietPage(browser.contexts()[0] || await browser.newContext());
 let ok = 0, code = 0;
 try {
   await page.goto(`https://admin.blog.naver.com/${id}/stat/referer`, { waitUntil: 'domcontentloaded', timeout: 30000 });

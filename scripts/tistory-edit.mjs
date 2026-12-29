@@ -12,6 +12,7 @@
  * 하나라도 맞지 않으면 저장하지 않고 창을 닫는다(바뀌지 않음). 결과는 content/tistory-prune/edit-log.tsv.
  * 브라우저는 닫지 않고 새로 연 탭만 닫는다.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
@@ -29,7 +30,7 @@ const browser = await chromium.connectOverCDP(CDP);
 const ctx = browser.contexts()[0];
 
 async function listPosts() {
-  const p = await ctx.newPage();
+  const p = await quietPage(ctx);
   try {
     await p.goto(`https://${BLOG}.tistory.com/manage/posts`, { waitUntil: 'networkidle', timeout: 60000 });
     if (/auth\/login|accounts\.kakao/.test(p.url())) throw new Error('티스토리 로그인이 풀렸습니다');
@@ -66,7 +67,7 @@ function unlink(html, privSlogans, privIds) {
 }
 
 async function save(id, newHtml, note) {
-  const p = await ctx.newPage();
+  const p = await quietPage(ctx);
   p.on('dialog', (d) => d.dismiss().catch(() => {}));
   try {
     await p.goto(`https://${BLOG}.tistory.com/manage/newpost/${id}?type=post&returnURL=ENTRY`, { waitUntil: 'networkidle', timeout: 60000 });
@@ -116,7 +117,7 @@ if (has('--unlink')) {
   // 본문 내려받기 (보강 전 확인용) — --dump 296,251 --out <폴더>
   const out = opt('--out', 'dumps/tistory-edit'); fs.mkdirSync(out, { recursive: true });
   for (const id of opt('--dump').split(',')) {
-    const p = await ctx.newPage();
+    const p = await quietPage(ctx);
     try {
       await p.goto(`https://${BLOG}.tistory.com/manage/newpost/${id}?type=post&returnURL=ENTRY`, { waitUntil: 'networkidle', timeout: 60000 });
       await p.waitForFunction(() => window.tinymce?.activeEditor?.getContent()?.length > 100, null, { timeout: 30000 });

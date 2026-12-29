@@ -9,6 +9,7 @@
  * 찾는 순서: ① 블로그 관리 '조회수 순위' 화면의 글 링크 ② 블로그 안 검색(제목). 찾은 글은 글 화면을 열어
  * 카테고리 이름·공개 상태 글자를 남긴다. 아무것도 누르거나 바꾸지 않는다. 브라우저는 닫지 않는다.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -46,7 +47,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   const found = new Map();
   const key = (t) => norm(t).replace(/[^가-힣A-Za-z0-9]/g, '').slice(0, 18);
   const match = (text) => want.find((w) => key(text) && key(w.title).startsWith(key(text).slice(0, 12)));

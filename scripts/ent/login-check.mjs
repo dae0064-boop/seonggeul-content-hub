@@ -4,11 +4,12 @@
  *   node scripts/ent/login-check.mjs        (크롬이 꺼져 있으면 먼저 ent-day.ps1 처럼 9224 로 띄운다)
  * 종료 코드 0 = 로그인됨, 3 = 로그인 필요, 1 = 크롬에 못 붙음
  */
+import { quietPage } from '../lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 let b;
 try { b = await chromium.connectOverCDP('http://localhost:9224', { timeout: 15000 }); }
 catch { console.log('❌ 연예 블로그 크롬(9224)에 붙지 못함 — 크롬이 꺼져 있어요'); process.exit(1); }
-const page = await b.contexts()[0].newPage();
+const page = await quietPage(b.contexts()[0]);
 let code = 3;
 try {
   await page.goto('https://blog.naver.com/MyBlog.naver', { waitUntil: 'domcontentloaded', timeout: 30000 });

@@ -18,6 +18,8 @@ function Start-Detached {
     $a = @{ CommandLine = $line }
     if ($WorkingDirectory) { $a.CurrentDirectory = $WorkingDirectory }
     if ($hide) { $a.ProcessStartupInformation = New-CimInstance -CimClass (Get-CimClass -ClassName Win32_ProcessStartup) -Property @{ ShowWindow = [uint16]0 } -ClientOnly }
+    # 2026-12-29 사용자 "다른 작업하다가 중간에 끊기잖아": 최소화로 켜는 크롬은 포커스도 뺏지 않게 (7 = 최소화, 활성화 안 함)
+    elseif ($ArgumentList -contains '--start-minimized') { $a.ProcessStartupInformation = New-CimInstance -CimClass (Get-CimClass -ClassName Win32_ProcessStartup) -Property @{ ShowWindow = [uint16]7 } -ClientOnly }
     $r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments $a -ErrorAction Stop
     if ($r.ReturnValue -eq 0) { return }
     throw "Win32_Process.Create 코드 $($r.ReturnValue)"

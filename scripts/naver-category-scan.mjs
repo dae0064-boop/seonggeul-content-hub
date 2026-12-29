@@ -16,6 +16,7 @@
  *   admin-*.txt/jpg  블로그 관리의 글 관리 화면 (옮기기 단계를 만들 때 본다)
  *   raw-*.json       블로그가 돌려준 원래 데이터 (처음 몇 쪽만)
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -138,7 +139,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   let res = { cats: [], posts: [], how: '' };
   const notes = [];
   try {

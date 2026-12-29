@@ -11,6 +11,7 @@
  *
  *   node scripts/sc-request-index.mjs --state <requested.tsv> --out <폴더> [--max 10]
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -231,7 +232,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   const report = { at: new Date().toISOString(), requested: [], indexed: [], failed: [], stop: null };
   const save = () => fs.writeFileSync(path.join(OUT, 'sc-request.json'), JSON.stringify(report, null, 1));
   const shot = async (name) => {
