@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-30-kbs-drama-awards-time",
+  "brand": "연예",
+  "mood": "warm",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — KBS 연기대상 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "KBS 연기대상 송중기",
+            "must": [
+              "연기대상"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS",
+              "KBS 드라마"
+            ],
+            "prefer": [
+              "송중기",
+              "대상"
+            ]
+          },
+          "owner": "KBS",
+          "program": "KBS 연기대상"
+        }
+      },
+      "scene": "a red carpet leading to an empty awards stage",
+      "prompt": "Scene: a red carpet leading to an empty awards stage Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — KBS 연기대상 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "KBS 연기대상 한눈에",
+        "items": [
+          "12월 31일(목)",
+          "오후 7시 15분",
+          "KBS 2TV 생방송",
+          "MC 3명 진행"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "KBS 연기대상 MC 무대",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "KBS 연기대상 MC 장성규 문상민",
+            "must": [
+              "연기대상"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS",
+              "KBS 드라마"
+            ],
+            "prefer": [
+              "장성규",
+              "문상민",
+              "MC"
+            ]
+          },
+          "owner": "KBS",
+          "program": "KBS 연기대상"
+        }
+      },
+      "scene": "an empty host podium with two microphones on a stage",
+      "prompt": "Scene: an empty host podium with two microphones on a stage Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "태양의 후예 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "태양의 후예 송중기 송혜교",
+            "must": [
+              "태양의 후예"
+            ],
+            "channels": [
+              "KBS Drama",
+              "KBS",
+              "KBS 드라마"
+            ],
+            "prefer": [
+              "송중기"
+            ]
+          },
+          "owner": "KBS",
+          "program": "태양의 후예"
+        }
+      },
+      "scene": "a quiet seaside cliff at golden hour",
+      "prompt": "Scene: a quiet seaside cliff at golden hour Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "정보 카드 — KBS 연기대상 MC 3명",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "KBS 연기대상 MC 3명",
+        "items": [
+          "장성규 4년 연속",
+          "문상민 3년 연속",
+          "최수영 첫 합류",
+          "시상자 송중기·박지현"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "새해 전날 밤 거실의 TV 불빛",
+      "scene": "a living room TV glowing on new year's eve with a blanket on the sofa",
+      "prompt": "Scene: a living room TV glowing on new year's eve with a blanket on the sofa Realistic editorial photograph taken with a full-frame camera, warm golden indoor light, cozy tones, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ]
+}
