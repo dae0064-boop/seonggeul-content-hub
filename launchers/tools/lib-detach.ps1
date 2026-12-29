@@ -70,6 +70,24 @@ function Start-AutoChromeIfDown {
   try { Invoke-RestMethod http://localhost:9222/json/version -TimeoutSec 3 | Out-Null } catch { Start-AutoChrome }
 }
 
+# 크롬이 정말 대답할 때까지 켠다 (2026-12-29 고장 — 철거용 크롬이 한 번 안 켜지자 다시 해 보지 않고 1/2 글 10편을 통째로 넘겼다).
+#   같은 프로필의 크롬이 디버깅 포트 없이 떠 있으면 새로 켜도 그 창으로 넘어가 포트가 열리지 않는다 → 그 자동화용 프로필 크롬만 끄고 다시 켠다. 사용자가 평소 쓰는 크롬은 건드리지 않는다.
+function Confirm-AutoChrome {
+  param([int]$Port, [string]$UserDataDir, [int]$Tries = 4)
+  $up = { try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $true } catch { $false } }
+  for ($t = 1; $t -le $Tries; $t++) {
+    if (& $up) { Start-Sleep 3; if (& $up) { return $true } }
+    if ($t -gt 1) {
+      $leaf = [regex]::Escape((Split-Path $UserDataDir -Leaf))
+      Get-CimInstance Win32_Process -Filter "Name = 'chrome.exe'" -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -match "user-data-dir=\S*$leaf" } | ForEach-Object { try { Stop-Process -Id $_.ProcessId -Force -ErrorAction Stop } catch {} }
+      Start-Sleep 5
+    }
+    Start-AutoChrome -Port $Port -UserDataDir $UserDataDir
+    Start-Sleep 5
+  }
+  return [bool](& $up)
+}
+
 function Repair-HungChrome {
   param([string]$Repo = (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent))
   $probe = Join-Path $Repo 'scripts\cdp-probe.mjs'
