@@ -62,7 +62,10 @@ while ((Get-Date) -lt $end) {
     $ok = $tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count
     if (-not $ok -and $Site -ne 'tistory') { $n = NidState; if ($n -eq '없음') { $nid0 = $n }; $ok = $n -match '^[0-9a-f]{10}$' -and $n -ne $nid0 }
     if ($ok) { Say '로그인됨'
+      # 로그인에 성공했으면 3시간 제한을 푼다 — 다시 풀렸을 때 창이 바로 뜨게 (2026-12-29 19:13 로그인 → 20:55 다시 풀렸는데 제한에 걸려 창이 안 떴다)
+      Remove-Item (Join-Path $PSScriptRoot "..\..\dumps\login-open-$Port-$Site.txt") -Force -ErrorAction SilentlyContinue
       Start-Sleep 5
+      if ($Site -ne 'tistory') { Say "확인: $(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)" }
       Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')
       if ($Auto -and $drive -and $Port -ne 9224) {
         $rq = Join-Path $drive 'ClaudeWorkspace\reserve-request.txt'
