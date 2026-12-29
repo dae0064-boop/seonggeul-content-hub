@@ -42,7 +42,7 @@ if ($Site -ne 'tistory') {
 }
 if ($up) {
   # 이미 켜져 있으면 같은 프로필로 새 창을 연다 (크롬이 그 창으로 넘겨줌)
-  Start-Detached $chrome -ArgumentList "--user-data-dir=$prof", '--new-window', $login
+  Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--restore-last-session', '--new-window', $login
   Say '크롬이 켜져 있어 로그인 창을 새로 엶'
 } else {
   Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--no-first-run', '--restore-last-session', '--new-window', $login

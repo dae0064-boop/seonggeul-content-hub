@@ -72,7 +72,8 @@ if (-not (CdpUp)) {
   . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChrome $chrome -Port $Port -UserDataDir $ChromeProfile
   for ($i = 0; $i -lt 20 -and -not (CdpUp); $i++) { Start-Sleep -Seconds 1 }
 }
-if (-not (CdpUp)) {
+. (Join-Path $PSScriptRoot 'lib-detach.ps1')
+if (-not (Confirm-AutoChrome -Port $Port -UserDataDir $ChromeProfile)) {
   Say '연예 블로그: 연예 블로그용 크롬을 켜지 못했어요.' 'Red'
   & (Join-Path $PSScriptRoot 'alert.ps1') -Title '연예 블로그 - 예약 안 됨' -Message "연예 블로그용 크롬(9224)을 켜지 못했어요.`n Claude 에게 '연예 블로그 로그인 창 켜줘'라고 말해 주세요."
   Release; exit 1
@@ -117,7 +118,7 @@ foreach ($p in $posts) {
     if (-not $slot) { $slot = PickSlot $want }
     if (-not $slot) { Say '  오늘 남은 예약 자리가 없어 내일로 넘깁니다' 'Yellow'; $result += [pscustomobject]@{ 글 = $slug; 결과 = '내일로' }; continue }
     $when = $slot.ToString('yyyy-MM-dd HH:mm')
-    if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChrome -Port $Port -UserDataDir $ChromeProfile; Start-Sleep 5 }
+    if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; [void](Confirm-AutoChrome -Port $Port -UserDataDir $ChromeProfile) }
     $code = Run ($base + @('--reserve', '--at', $when))
     $msg = if ($code -eq 0) { "예약발행 $when" } elseif ($code -eq 2) { '임시저장만 (예약 확인 실패)' } else { '실패 — 저장 안 함' }
     if ($code -eq 0) { [void]$taken.Add($slot) }

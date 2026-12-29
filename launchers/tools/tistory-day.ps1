@@ -187,7 +187,7 @@ foreach ($m in $mds) {
   $pubArgs = @('scripts/publish-tistory.mjs', '--post', ($m.FullName -replace '\.md$', '.json'), $postMode, '--dump') + $atArgs
   if (Test-Path "content\images\$slug") { $pubArgs += @('--images', "content\images\$slug") }
   # 그림을 만드는 동안 크롬이 꺼졌으면 다시 켠다 (2026-12-29 — 1/1·1/2 글이 'ECONNREFUSED 9222' 로 실패)
-  if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; Start-AutoChrome; for ($w = 0; $w -lt 25 -and -not (CdpUp); $w++) { Start-Sleep 1 }; Start-Sleep 5 }
+  if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; [void](Confirm-AutoChrome -Port 9222 -UserDataDir (Join-Path $env:LOCALAPPDATA 'seonggeul-chrome')) }
   $code = Run $pubArgs
   $msg = if ($code -eq 0 -and $postMode -eq '--reserve') { "예약발행 $when" } elseif ($code -eq 0) { if ($DryRun) { '임시저장 + 발행 패널 기록' } else { '임시저장 완료' } } elseif ($code -eq 2) { '임시저장만 (예약 확인 실패)' } else { '실패 — 저장 안 함' }
   $result += [pscustomobject]@{ 글 = $slug; 결과 = $msg }
