@@ -1,12 +1,12 @@
 ﻿# 로그인용 크롬 창 열어 두기 (2026-12-29 사용자 "철거블로그 다시 로그인해줄게" → "다시 켜줘 크롬").
 #   클라우드가 Drive ClaudeWorkspace\chrome-login-request.txt (첫 줄 = 포트 9222·9223·9224) 를 남기면 2분 지킴이(goms-request.ps1)가 띄운다.
-#   그 포트의 자동화용 크롬을 화면에 크게 켜고(꺼져 있으면 켬) 네이버 로그인 화면을 연다. 20분 동안 이 작업이 떠 있어
+#   그 포트의 자동화용 크롬을 화면에 크게 켜고(꺼져 있으면 켬) 네이버 로그인 화면을 연다. 60분 동안 이 작업이 떠 있어
 #   close-idle-chrome.ps1 이 크롬을 끄지 않는다(작업 이름 'chrome-login' 이 '작업 중'으로 잡힘). 로그인되면 일찍 끝낸다.
 #   비밀번호는 넣지 않는다 — 사람이 그 창에서 로그인한다. 기록은 Drive run-logs\chrome-login-<날짜>.txt.
 #   -Auto (2026-12-29 사용자 "예약 안 되는 거 로그인할 수 있도록 켜 달라고"): 예약이 로그인 때문에 실패하면 draft-day·tistory-day·chulgeo-day·ent-day 가 부른다.
 #     같은 창은 3시간에 한 번만. 로그인되면 내일부터 6일치 예약 요청(reserve-request.txt)을 남겨 저절로 이어서 예약한다.
 #   -Site tistory 면 네이버 대신 티스토리(카카오) 로그인 화면을 연다.
-param([int]$Port = 9223, [int]$Minutes = 20, [switch]$Auto, [string]$Site = 'naver')
+param([int]$Port = 9223, [int]$Minutes = 60, [switch]$Auto, [string]$Site = 'naver')
 $ErrorActionPreference = 'Continue'
 $profiles = @{ 9222 = 'seonggeul-chrome'; 9223 = 'blog2-chrome'; 9224 = 'blog3-chrome' }
 if (-not $profiles.ContainsKey($Port)) { $Port = 9223 }
@@ -38,11 +38,17 @@ if ($up) {
 # 로그인되면(로그인 화면이 아닌 탭만 남으면 + 쿠키 화면 확인) 일찍 끝낸다. 아니면 $Minutes 분 기다린다
 # --restore-last-session 없이 켜면 크롬이 지난 로그인(세션 쿠키)을 지운다 — 다른 사이트 로그인까지 풀렸다 (2026-12-29 고장)
 $end = (Get-Date).AddMinutes($Minutes)
+# 네이버는 로그인 쿠키가 새로 생겼는지로 본다 (처음 것과 다르면 로그인한 것)
+function NidState { "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-state.mjs') $Port 2>&1 | Select-Object -Last 1)" }
+Start-Sleep 6
+$nid0 = if ($Site -ne 'tistory') { NidState } else { '' }
 while ((Get-Date) -lt $end) {
   Start-Sleep 20
   try {
     $tabs = @(Invoke-RestMethod "http://localhost:$Port/json/list" -TimeoutSec 5 | Where-Object { $_.type -eq 'page' })
-    if ($tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count) { Say "로그인 화면을 벗어남 — 로그인된 것으로 봄 ($($tabs[0].url))"
+    $ok = $tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count
+    if (-not $ok -and $Site -ne 'tistory') { $n = NidState; $ok = $n -match '^[0-9a-f]{10}$' -and $n -ne $nid0 }
+    if ($ok) { Say '로그인됨'
       Start-Sleep 5
       Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')
       if ($Auto -and $drive -and $Port -ne 9224) {
