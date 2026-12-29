@@ -15,6 +15,12 @@ $prof = Join-Path $env:LOCALAPPDATA $profiles[$Port]
 . (Join-Path $PSScriptRoot 'lib-drive.ps1')
 $drive = Find-MyDrive
 $logFile = if ($drive) { Join-Path $drive "ClaudeWorkspace\run-logs\chrome-login-$(Get-Date -Format 'yyyy-MM-dd').txt" } else { $null }
+# '로그인 상태 유지' 가 꺼진 채 로그인했으면 크롬이 꺼질 때 로그인이 풀린다 → close-idle-chrome.ps1 이 그 크롬을 끄지 않게 표시를 남긴다 (2026-12-29)
+function Mark-Keep([string]$chkText) {
+  $kf = Join-Path $PSScriptRoot "..\..\dumps\keep-login-$Port.txt"
+  if ($chkText -match '로그인돼 있음.*유지 꺼짐') { Get-Date -Format s | Set-Content $kf; Say '로그인 상태 유지가 꺼져 있어 이 크롬은 저절로 끄지 않음' }
+  elseif ($chkText -match '유지 켜짐|로그인 필요') { Remove-Item $kf -Force -ErrorAction SilentlyContinue }
+}
 function Say($m) { $l = "$(Get-Date -Format 'HH:mm:ss') [$Port] $m"; Write-Host $l; if ($logFile) { Add-Content -Encoding UTF8 $logFile $l } }
 $chrome = @('C:\Program Files\Google\Chrome\Application\chrome.exe', 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe', "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 $login = if ($Site -eq 'tistory') { 'https://www.tistory.com/auth/login' } else { 'https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fblog.naver.com%2F' }
@@ -33,6 +39,7 @@ if ($Site -ne 'tistory') {
   if (-not $up) { Start-AutoChrome $chrome -Port $Port -UserDataDir $prof }
   $chk = "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)"; $cc = $LASTEXITCODE
   Say "조용히 확인: $chk"
+  Mark-Keep $chk
   # 최근 철거 예약이 왜 안 됐는지도 같이 남긴다 (철거 기록은 끝날 때까지 Drive 에 안 올라온다)
   if ($Port -eq 9223) { Get-ChildItem (Join-Path $PSScriptRoot '..\..\dumps\day-*-chulgeo.log') -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 2 | ForEach-Object { $nm = $_.Name; Get-Content $_.FullName -Encoding UTF8 | Where-Object { "$_".Trim() } | Select-Object -Last 14 | ForEach-Object { Say "  [$nm] $_" } } }
   if ($cc -eq 0) { exit 0 }
@@ -65,7 +72,7 @@ while ((Get-Date) -lt $end) {
       # 로그인에 성공했으면 3시간 제한을 푼다 — 다시 풀렸을 때 창이 바로 뜨게 (2026-12-29 19:13 로그인 → 20:55 다시 풀렸는데 제한에 걸려 창이 안 떴다)
       Remove-Item (Join-Path $PSScriptRoot "..\..\dumps\login-open-$Port-$Site.txt") -Force -ErrorAction SilentlyContinue
       Start-Sleep 5
-      if ($Site -ne 'tistory') { Say "확인: $(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)" }
+      if ($Site -ne 'tistory') { $c2 = "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)"; Say "확인: $c2"; Mark-Keep $c2 }
       Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')
       if ($Auto -and $drive -and $Port -ne 9224) {
         $rq = Join-Path $drive 'ClaudeWorkspace\reserve-request.txt'
