@@ -21,6 +21,7 @@
  *
  *   --index-only          색인 진단만 한다 (launchers/index-check.cmd, 2026-10-26)
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -174,7 +175,7 @@ async function indexCheck(page, ctx) {
       log(`  서치 콘솔 ${p}: ${login ? '구글 로그인 화면 (자동화 크롬이 구글에 로그인 안 됨)' : `${t.length}자`}`);
       if (login) {
         // 사람이 로그인할 수 있게 서치 콘솔 탭 하나를 열어 두고 끝낸다 (index-check.cmd 를 다시 누르면 읽힌다)
-        if (INDEX_ONLY) await (await ctx.newPage()).goto('https://search.google.com/search-console?hl=ko').catch(() => {});
+        if (INDEX_ONLY) await (await quietPage(ctx)).goto('https://search.google.com/search-console?hl=ko').catch(() => {});
         break;
       }
       if (res.searchConsole.at(-1).hasReasons) res.searchConsole.at(-1).drill = await drillReasons(page, url, i + 1);
@@ -197,7 +198,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   const index = { blog, at: new Date().toISOString(), pages: [], apis: [] };
   let apiN = 0;
   page.on('response', async (res) => {

@@ -29,6 +29,7 @@
  * attach 한 브라우저는 사용자 것이다. 종료하지 않는다.
  */
 
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import { tistoryRelogin } from './lib/tistory-login.mjs';
 import { enterTags as enterTagsLib } from './lib/tistory-tags.mjs';
@@ -332,7 +333,7 @@ async function clickHard(scope, selectors, opts = {}) {
 // 사용자에게 여러 번 안내했지만 저장되지 않았다). 새 탭에서 하고 닫는다. 지금 쓰는 글의 목록에는 바로 안 보이므로 다음 글부터 골라진다.
 // 화면을 실제로 본 적이 없는 단계라 글자 기반 후보로 찾고, 단계마다 덤프를 남긴다. 실패해도 발행은 멈추지 않는다.
 async function ensureCategory(context, blog, name) {
-  const page = await context.newPage();
+  const page = await quietPage(context);
   try {
     await page.goto(`https://${blog}.tistory.com/manage/category`, { waitUntil: 'domcontentloaded' });
     await sleep(2500);
@@ -625,7 +626,7 @@ async function main() {
   const context = browser.contexts()[0];
   if (!context) throw new Error('브라우저 컨텍스트가 없습니다. 크롬에 탭이 하나 이상 있어야 합니다.');
 
-  const page = await context.newPage();
+  const page = await quietPage(context);
   page.setDefaultTimeout(20000);
   // 확인창 처리: 모드 전환은 수락, "작성 중인 글을 이어서?" 같은 나머지는 거절(새 글로 시작)
   page.on('dialog', async (d) => {

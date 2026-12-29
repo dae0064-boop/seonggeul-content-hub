@@ -16,6 +16,7 @@
  *   api-*.json      통계 화면이 받은 데이터 (주소에 stat 이 들어간 응답만)
  *   index.json      어느 화면을 열었고 무엇이 남았는지
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -43,7 +44,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   const index = { id, at: new Date().toISOString(), pages: [], apis: [] };
   let apiN = 0;
   page.on('response', async (res) => {

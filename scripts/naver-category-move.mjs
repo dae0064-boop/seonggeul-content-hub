@@ -19,6 +19,7 @@
  *            위 카테고리 '강팀장·일상'의 하위 칸(맛집·카페·여행·나들이 등)에 있는 글을 전부 '강팀장·일상' 으로 옮긴다.
  *            다른 위 카테고리 이름은 --daily-name <이름>.
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import { careTopFor, CARE_TOPS, SUBCATEGORIES } from './lib/naver-subcategory.mjs';
 import fs from 'node:fs';
@@ -266,7 +267,7 @@ async function main() {
   try { browser = await chromium.connectOverCDP(CDP); }
   catch (e) { console.error(`자동화용 크롬(${CDP})에 연결하지 못했어요: ${e.message.split('\n')[0]}`); process.exit(1); }
   const ctx = browser.contexts()[0] || await browser.newContext();
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   // 확인창: 이동·카테고리 이야기면 '확인', 그 밖은 모두 '취소'
   page.on('dialog', async (d) => {
     const m = d.message();

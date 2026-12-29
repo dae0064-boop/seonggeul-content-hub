@@ -5,6 +5,7 @@
  *   node scripts/lib/sc-exposure.mjs --selftest
  *   node scripts/lib/sc-exposure.mjs --out <폴더>     (자동화용 크롬 9222 로 지금 한 번 읽기)
  */
+import { quietPage } from './quiet-page.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -78,7 +79,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   else {
     const i = process.argv.indexOf('--out'); const out = i >= 0 ? process.argv[i + 1] : 'dumps/sc-exposure';
     const { chromium } = await import('playwright');
-    const page = await (await chromium.connectOverCDP('http://localhost:9222', { timeout: 15000 })).contexts()[0].newPage();
+    const page = await quietPage((await chromium.connectOverCDP('http://localhost:9222', { timeout: 15000 })).contexts()[0]);
     try { const r = await readExposure(page, ['https://seongdaeeyo.com/', 'https://seongdaeeyo.tistory.com/']); fs.mkdirSync(out, { recursive: true }); fs.writeFileSync(path.join(out, 'exposure.json'), JSON.stringify(r, null, 1)); }
     finally { await page.close().catch(() => {}); }
     process.exit(0);

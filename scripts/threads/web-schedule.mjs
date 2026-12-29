@@ -13,6 +13,7 @@
  *   --check 는 크롬 없이 새로 걸 글이 있는지만 본다: 코드 0 = 있음, 3 = 없음 (threads-blog.ps1 이 크롬을 켜기 전에 부른다, 2026-12-17)
  *   --dry 는 '완료'까지 하고 화면을 찍은 뒤 버린다. 시각이 지금부터 30분 안쪽인 글은 걸지 않는다.
  */
+import { quietPage } from '../lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -142,7 +143,7 @@ async function scheduleOne(ctx, it) {
   const head = it.text.match(/^(시각|주제|태그|마음|갈래|원고|제목)\s*[:：]/m);
   if (head) return { ok: false, why: `본문에 '${head[0]}' 줄이 섞였어요` };
   if (tooLate(it)) return { ok: true, skip: true, why: '시각이 30분 안쪽이거나 지나 건너뜀' };
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   try {
     await page.setViewportSize({ width: 1280, height: 900 }).catch(() => {});
     await page.goto('https://www.threads.com/', { waitUntil: 'domcontentloaded', timeout: 60000 });

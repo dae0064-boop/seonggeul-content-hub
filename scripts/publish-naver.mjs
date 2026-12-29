@@ -22,6 +22,7 @@
  * 실제 발행은 --publish-now 를 사람이 직접 붙였을 때만 한다. 기본은 아무것도 발행하지 않는다.
  */
 
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -1940,7 +1941,7 @@ async function main() {
   if (!context) throw new Error('브라우저 컨텍스트가 없습니다. 크롬에 탭이 하나 이상 있어야 합니다.');
   log(`연결됨 — 열린 탭 ${context.pages().length}개`);
 
-  const page = await context.newPage();
+  const page = await quietPage(context);
   page.setDefaultTimeout(20000);
   const manual = [];
   const report = { color: { ok: 0, fail: 0 }, image: { ok: 0, fail: 0 }, quote: { ok: 0, fail: 0 } };

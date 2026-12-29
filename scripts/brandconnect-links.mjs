@@ -15,6 +15,7 @@
  * 남기는 것: dumps/brandconnect-links.local.tsv (이 PC 의 발행이 바로 쓴다 — lib/brandconnect.mjs loadLinks)
  *            <out>/result.json, NN-*.txt/jpg, api-*.json  (Drive ClaudeWorkspace/brandconnect/<날짜>/ 로 올라간다 → 아침 확인이 저장소 목록에 옮긴다)
  */
+import { quietPage } from './lib/quiet-page.mjs';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -144,7 +145,7 @@ async function readClipboard(page) {
 
 async function makeOne(ctx, kw) {
   const r = { keyword: kw, ok: false, steps: [] };
-  const page = await ctx.newPage();
+  const page = await quietPage(ctx);
   const bodies = [];
   let apiN = 0;
   page.on('response', async (res) => {
