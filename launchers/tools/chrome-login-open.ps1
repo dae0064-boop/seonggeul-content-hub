@@ -3,7 +3,10 @@
 #   그 포트의 자동화용 크롬을 화면에 크게 켜고(꺼져 있으면 켬) 네이버 로그인 화면을 연다. 20분 동안 이 작업이 떠 있어
 #   close-idle-chrome.ps1 이 크롬을 끄지 않는다(작업 이름 'chrome-login' 이 '작업 중'으로 잡힘). 로그인되면 일찍 끝낸다.
 #   비밀번호는 넣지 않는다 — 사람이 그 창에서 로그인한다. 기록은 Drive run-logs\chrome-login-<날짜>.txt.
-param([int]$Port = 9223, [int]$Minutes = 20)
+#   -Auto (2026-12-29 사용자 "예약 안 되는 거 로그인할 수 있도록 켜 달라고"): 예약이 로그인 때문에 실패하면 draft-day·tistory-day·chulgeo-day·ent-day 가 부른다.
+#     같은 창은 3시간에 한 번만. 로그인되면 내일부터 6일치 예약 요청(reserve-request.txt)을 남겨 저절로 이어서 예약한다.
+#   -Site tistory 면 네이버 대신 티스토리(카카오) 로그인 화면을 연다.
+param([int]$Port = 9223, [int]$Minutes = 20, [switch]$Auto, [string]$Site = 'naver')
 $ErrorActionPreference = 'Continue'
 $profiles = @{ 9222 = 'seonggeul-chrome'; 9223 = 'blog2-chrome'; 9224 = 'blog3-chrome' }
 if (-not $profiles.ContainsKey($Port)) { $Port = 9223 }
@@ -13,7 +16,15 @@ $drive = Find-MyDrive
 $logFile = if ($drive) { Join-Path $drive "ClaudeWorkspace\run-logs\chrome-login-$(Get-Date -Format 'yyyy-MM-dd').txt" } else { $null }
 function Say($m) { $l = "$(Get-Date -Format 'HH:mm:ss') [$Port] $m"; Write-Host $l; if ($logFile) { Add-Content -Encoding UTF8 $logFile $l } }
 $chrome = @('C:\Program Files\Google\Chrome\Application\chrome.exe', 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe', "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
-$login = 'https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fblog.naver.com%2F'
+$login = if ($Site -eq 'tistory') { 'https://www.tistory.com/auth/login' } else { 'https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fblog.naver.com%2F' }
+$loginUrl = if ($Site -eq 'tistory') { 'accounts\.kakao\.com|tistory\.com/auth' } else { 'nid\.naver\.com' }
+$homeUrl = if ($Site -eq 'tistory') { 'tistory\.com' } else { 'naver\.com' }
+if ($Auto) {
+  $dumps = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) 'dumps'
+  $mark = Join-Path $dumps "login-open-$Port-$Site.txt"
+  if ((Test-Path $mark) -and ((Get-Date) - (Get-Item $mark).LastWriteTime).TotalHours -lt 3) { exit 0 }
+  Get-Date -Format s | Set-Content $mark
+}
 $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
 . (Join-Path $PSScriptRoot 'lib-detach.ps1')
 if ($up) {
@@ -22,7 +33,7 @@ if ($up) {
   Say '크롬이 켜져 있어 로그인 창을 새로 엶'
 } else {
   Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--no-first-run', '--new-window', $login
-  Say '크롬을 켜고 네이버 로그인 화면을 엶'
+  Say "크롬을 켜고 로그인 화면을 엶 ($Site)"
 }
 # 로그인되면(로그인 화면이 아닌 탭만 남으면 + 쿠키 화면 확인) 일찍 끝낸다. 아니면 $Minutes 분 기다린다
 $end = (Get-Date).AddMinutes($Minutes)
@@ -30,7 +41,12 @@ while ((Get-Date) -lt $end) {
   Start-Sleep 20
   try {
     $tabs = @(Invoke-RestMethod "http://localhost:$Port/json/list" -TimeoutSec 5 | Where-Object { $_.type -eq 'page' })
-    if ($tabs.Count -and -not @($tabs | Where-Object { $_.url -match 'nid\.naver\.com' }).Count -and @($tabs | Where-Object { $_.url -match 'naver\.com' }).Count) { Say "로그인 화면을 벗어남 — 로그인된 것으로 봄 ($($tabs[0].url))"; break }
+    if ($tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count) { Say "로그인 화면을 벗어남 — 로그인된 것으로 봄 ($($tabs[0].url))"
+      if ($Auto -and $drive -and $Port -ne 9224) {
+        $rq = Join-Path $drive 'ClaudeWorkspace\reserve-request.txt'
+        if (-not (Test-Path $rq)) { @(((1..6 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','), "로그인 뒤 저절로 ($Port $Site)") | Set-Content -Encoding UTF8 $rq; Say '남은 예약을 이어서 하도록 요청을 남김' }
+      }
+      break }
   } catch {}
 }
 if ((Get-Date) -ge $end) { Say "$Minutes 분이 지나 기다리기를 끝냄 (창은 그대로, 3분 쉬면 저절로 꺼짐)" }

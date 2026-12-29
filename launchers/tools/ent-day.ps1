@@ -117,6 +117,7 @@ foreach ($p in $posts) {
     if (-not $slot) { $slot = PickSlot $want }
     if (-not $slot) { Say '  오늘 남은 예약 자리가 없어 내일로 넘깁니다' 'Yellow'; $result += [pscustomobject]@{ 글 = $slug; 결과 = '내일로' }; continue }
     $when = $slot.ToString('yyyy-MM-dd HH:mm')
+    if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-AutoChrome -Port $Port -UserDataDir $ChromeProfile; Start-Sleep 5 }
     $code = Run ($base + @('--reserve', '--at', $when))
     $msg = if ($code -eq 0) { "예약발행 $when" } elseif ($code -eq 2) { '임시저장만 (예약 확인 실패)' } else { '실패 — 저장 안 함' }
     if ($code -eq 0) { [void]$taken.Add($slot) }
@@ -132,7 +133,10 @@ Say "`n==================== 연예 블로그 결과 ====================" 'Cyan'
 $result | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 $bad = @($result | Where-Object { $_.결과 -notlike '예약발행*' })
 if ($bad.Count -and -not $DraftOnly) {
-  $why = if (Select-String -Path $log -Pattern '로그인 페이지로 이동' -Quiet) { "연예 블로그(skwon_) 네이버 로그인이 풀렸어요.`n Claude 에게 '연예 블로그 로그인 창 켜줘'라고 말해 주세요." } else { '다음 실행(13·16·19·22시 다시 예약)이 남은 글을 다시 올려요.' }
+  $needLogin = [bool](Get-Content $log -Tail 80 -Encoding UTF8 | Select-String -Pattern '로그인 페이지로 이동' -Quiet)
+  # 로그인이 풀린 것이면 로그인 창을 저절로 띄운다 (3시간에 한 번, 로그인하면 예약도 이어서 — 2026-12-29 사용자)
+  if ($needLogin) { . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', '9224', '-Site', 'naver', '-Auto' }
+  $why = if ($needLogin) { "연예 블로그(skwon_) 네이버 로그인이 풀렸어요.`n 지금 뜨는 크롬 창에서 로그인만 해 주세요." } else { '다음 실행(13·16·19·22시 다시 예약)이 남은 글을 다시 올려요.' }
   & (Join-Path $PSScriptRoot 'alert.ps1') -Title '연예 블로그 - 예약 안 된 글 있음' -Message "연예 블로그 글 $($bad.Count)편이 예약되지 않았어요.`n`n$why"
 }
 if (-not $NoShare) { & (Join-Path $PSScriptRoot 'share-run.ps1') -Date $Date -Since $started }

@@ -186,6 +186,8 @@ foreach ($m in $mds) {
   }
   $pubArgs = @('scripts/publish-tistory.mjs', '--post', ($m.FullName -replace '\.md$', '.json'), $postMode, '--dump') + $atArgs
   if (Test-Path "content\images\$slug") { $pubArgs += @('--images', "content\images\$slug") }
+  # 그림을 만드는 동안 크롬이 꺼졌으면 다시 켠다 (2026-12-29 — 1/1·1/2 글이 'ECONNREFUSED 9222' 로 실패)
+  if (-not (CdpUp)) { Say '  자동화용 크롬이 꺼져 있어 다시 켭니다' 'Yellow'; Start-AutoChrome; for ($w = 0; $w -lt 25 -and -not (CdpUp); $w++) { Start-Sleep 1 }; Start-Sleep 5 }
   $code = Run $pubArgs
   $msg = if ($code -eq 0 -and $postMode -eq '--reserve') { "예약발행 $when" } elseif ($code -eq 0) { if ($DryRun) { '임시저장 + 발행 패널 기록' } else { '임시저장 완료' } } elseif ($code -eq 2) { '임시저장만 (예약 확인 실패)' } else { '실패 — 저장 안 함' }
   $result += [pscustomobject]@{ 글 = $slug; 결과 = $msg }
@@ -207,7 +209,10 @@ if ($lockDir -and $lockDir -like '*dumps\run-locks*') { [void](Sync-LocalLocks $
 if ($Reserve -and -not $DryRun) {
   $bad = @($result | Where-Object { $_.결과 -notlike '예약발행*' })
   if ($bad.Count) {
-    $why = if (Select-String -Path $log -Pattern '로그인 화면으로 갔습니다|카카오 비밀번호' -Quiet) { "카카오 로그인이 풀렸어요.`n launchers 폴더의 chrome-login.cmd 를 더블클릭해 로그인한 뒤`n auto-day.cmd 를 다시 더블클릭해 주세요." } else { '다음 다시 시도 시각에 한 번 더 해 봐요. 그래도 안 되면 아침 확인이 고칩니다.' }
+    $needLogin = [bool](Get-Content $log -Tail 80 -Encoding UTF8 | Select-String -Pattern '로그인 화면으로 갔습니다|카카오 비밀번호' -Quiet)
+    # 로그인이 풀린 것이면 로그인 창을 저절로 띄운다 (3시간에 한 번, 로그인하면 예약도 이어서 — 2026-12-29 사용자)
+    if ($needLogin) { . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', '9222', '-Site', 'tistory', '-Auto' }
+    $why = if ($needLogin) { "티스토리(카카오) 로그인이 풀렸어요.`n 지금 뜨는 크롬 창에서 로그인만 해 주세요." } else { '다음 다시 시도 시각에 한 번 더 해 봐요. 그래도 안 되면 아침 확인이 고칩니다.' }
     & (Join-Path $PSScriptRoot 'alert.ps1') -Title '성글벙글 - 티스토리 예약 안 됨' -Message "오늘 티스토리 글 $(@($mds).Count)편 중 $($bad.Count)편이 예약되지 않았어요.`n`n$why"
   }
 }
