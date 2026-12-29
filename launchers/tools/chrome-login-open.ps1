@@ -32,16 +32,19 @@ if ($up) {
   Start-Detached $chrome -ArgumentList "--user-data-dir=$prof", '--new-window', $login
   Say '크롬이 켜져 있어 로그인 창을 새로 엶'
 } else {
-  Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--no-first-run', '--new-window', $login
+  Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--no-first-run', '--restore-last-session', '--new-window', $login
   Say "크롬을 켜고 로그인 화면을 엶 ($Site)"
 }
 # 로그인되면(로그인 화면이 아닌 탭만 남으면 + 쿠키 화면 확인) 일찍 끝낸다. 아니면 $Minutes 분 기다린다
+# --restore-last-session 없이 켜면 크롬이 지난 로그인(세션 쿠키)을 지운다 — 다른 사이트 로그인까지 풀렸다 (2026-12-29 고장)
 $end = (Get-Date).AddMinutes($Minutes)
 while ((Get-Date) -lt $end) {
   Start-Sleep 20
   try {
     $tabs = @(Invoke-RestMethod "http://localhost:$Port/json/list" -TimeoutSec 5 | Where-Object { $_.type -eq 'page' })
     if ($tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count) { Say "로그인 화면을 벗어남 — 로그인된 것으로 봄 ($($tabs[0].url))"
+      Start-Sleep 5
+      Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')
       if ($Auto -and $drive -and $Port -ne 9224) {
         $rq = Join-Path $drive 'ClaudeWorkspace\reserve-request.txt'
         if (-not (Test-Path $rq)) { @(((1..6 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','), "로그인 뒤 저절로 ($Port $Site)") | Set-Content -Encoding UTF8 $rq; Say '남은 예약을 이어서 하도록 요청을 남김' }

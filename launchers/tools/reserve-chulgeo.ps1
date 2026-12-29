@@ -20,5 +20,8 @@ Say "시작 — $($list -join ', ')"
 foreach ($d in $list) {
   Say "$d 철거"
   & (Join-Path $PSScriptRoot 'chulgeo-day.ps1') -Date $d -NoShare 2>&1 | Select-Object -Last 5 | ForEach-Object { Say "  $_" }
+  # 결과를 기록에 남긴다 (철거는 실패해도 기록에 아무 말이 없어 로그인 풀린 걸 몰랐다 — 2026-12-29)
+  $dl = Join-Path $repo "dumps\day-$d-chulgeo.log"
+  if (Test-Path $dl) { Get-Content $dl -Tail 60 -Encoding UTF8 | Where-Object { $_ -match '^2\d{3}-.*(예약발행|실패|임시저장|내일로)|❌|이미 .*예약돼|오늘 올릴 원고가 없' } | Select-Object -Last 14 | ForEach-Object { Say "  $_" } }
 }
 Say '철거 끝'
