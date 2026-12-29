@@ -8,6 +8,7 @@
 #   -Site tistory 면 네이버 대신 티스토리(카카오) 로그인 화면을 연다.
 param([int]$Port = 9223, [int]$Minutes = 60, [switch]$Auto, [string]$Site = 'naver')
 $ErrorActionPreference = 'Continue'
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
 $profiles = @{ 9222 = 'seonggeul-chrome'; 9223 = 'blog2-chrome'; 9224 = 'blog3-chrome' }
 if (-not $profiles.ContainsKey($Port)) { $Port = 9223 }
 $prof = Join-Path $env:LOCALAPPDATA $profiles[$Port]
@@ -27,6 +28,14 @@ if ($Auto) {
 }
 $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
 . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+# 창을 띄우기 전에 뒤에서 조용히 확인한다 — 이미 로그인돼 있으면 아무 창도 띄우지 않는다 (2026-12-29 사용자 "계속 새창 띄우지 마")
+if ($Site -ne 'tistory') {
+  if (-not $up) { Start-AutoChrome $chrome -Port $Port -UserDataDir $prof }
+  $chk = "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)"; $cc = $LASTEXITCODE
+  Say "조용히 확인: $chk"
+  if ($cc -eq 0) { exit 0 }
+  $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
+}
 if ($up) {
   # 이미 켜져 있으면 같은 프로필로 새 창을 연다 (크롬이 그 창으로 넘겨줌)
   Start-Detached $chrome -ArgumentList "--user-data-dir=$prof", '--new-window', $login
