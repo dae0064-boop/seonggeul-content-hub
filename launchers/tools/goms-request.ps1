@@ -1,5 +1,5 @@
 ﻿# 2분 지킴이 — 작업 스케줄러 SeonggeulGomsRequest(이름만 예전 그대로)가 하루 종일 2분마다 부른다. PC 를 깨우지 않는다.
-#   Drive ClaudeWorkspace 의 요청 파일만 본다: reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장) · stats-request(블로그 통계 다시 읽기).
+#   Drive ClaudeWorkspace 의 요청 파일만 본다: reserved-look · reserved-redo · threads-probe · reserve-request(날짜 지정 예약) · matjip-request(맛집 임시저장) · stats-request(블로그 통계 다시 읽기) · chrome-login-request(로그인용 크롬 창 열기).
 #   2026-11-26 사용자: 곰스(GOMS)·심의는 쓰지 않는다 — 예전 goms-request.txt 처리(곰스 로그인·등록·승인 읽기)는 지웠다.
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -109,6 +109,16 @@ if (Test-Path $ciq) { try {
   . (Join-Path $PSScriptRoot 'lib-detach.ps1')
   Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chulgeo-insight.ps1')`""
 } catch { } }
+# 2026-12-29 사용자 "철거블로그 다시 로그인해줄게 · 다시 켜줘 크롬": chrome-login-request.txt (첫 줄 = 포트) → 그 자동화용 크롬을 켜고 네이버 로그인 화면을 20분 열어 둔다
+$clq = Join-Path $ws 'chrome-login-request.txt'
+if (Test-Path $clq) {
+  try {
+    $cport = "$((Get-Content $clq -Encoding UTF8 | Select-Object -First 1) -replace '[^0-9]', '')"; if (-not $cport) { $cport = '9223' }
+    Remove-Item $clq -Force
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', $cport
+  } catch { }
+}
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다
 $rsq = Join-Path $ws 'reserve-request.txt'
 if (Test-Path $rsq) {
