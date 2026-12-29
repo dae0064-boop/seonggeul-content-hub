@@ -16,6 +16,7 @@
  *   public.json           공개 주소 확인 — ads.txt, robots.txt, sitemap.xml, 첫 화면의 애드센스 코드(ca-pub-)·사이트 확인 태그
  *   index-check.json      색인 진단 — seongdaeeyo.com 이 열리는지·넘어가는지, 사이트맵 주소 갈래(글·목록·/m/)와 글 주소 상태(noindex·canonical)
  *   sc-N.txt / .jpg       서치 콘솔 '페이지'(색인 생성) 보고서 — 자동화용 크롬이 구글에 로그인돼 있을 때만 읽힌다
+ *   exposure.json         구글 검색 노출(서치 콘솔 '실적') 최근 28일 — 날짜별·검색어별, 두 주소 (2026-12-29, 11/9 노출 끊김을 7주 몰랐던 뒤)
  *   index.json            무엇을 열었고 무엇이 남았는지
  *
  *   --index-only          색인 진단만 한다 (launchers/index-check.cmd, 2026-10-26)
@@ -24,6 +25,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 import { tistoryRelogin, onLoginPage } from './lib/tistory-login.mjs';
+import { readExposure } from './lib/sc-exposure.mjs';
 
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d; };
@@ -177,6 +179,12 @@ async function indexCheck(page, ctx) {
       }
       if (res.searchConsole.at(-1).hasReasons) res.searchConsole.at(-1).drill = await drillReasons(page, url, i + 1);
     } catch (e) { res.searchConsole.push({ property: p, error: e.message.split('\n')[0] }); }
+  }
+  // ④ 색인만 되고 노출이 0 일 수 있다 — 노출 수를 따로 읽는다
+  if (!res.searchConsole.some((s) => s.login)) {
+    const exposure = await readExposure(page, [`${DOMAIN}/`, `${BASE}/`], log);
+    fs.writeFileSync(path.join(OUT, 'exposure.json'), JSON.stringify(exposure, null, 1));
+    res.exposure = exposure.map(({ dates, queries, ...rest }) => rest);
   }
   fs.writeFileSync(path.join(OUT, 'index-check.json'), JSON.stringify(res, null, 1));
   log(`  색인 진단: seongdaeeyo.com ${res.domain.home.status ?? res.domain.home.error}${res.domain.home.location ? ` → ${res.domain.home.location}` : ''}`);
