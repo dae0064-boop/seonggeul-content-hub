@@ -115,6 +115,7 @@ if (Test-Path $clq) {
   try {
     $cport = "$((Get-Content $clq -Encoding UTF8 | Select-Object -First 1) -replace '[^0-9]', '')"; if (-not $cport) { $cport = '9223' }
     Remove-Item $clq -Force
+    git -C $repo pull -q --ff-only 2>$null
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
     Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', $cport
   } catch { }

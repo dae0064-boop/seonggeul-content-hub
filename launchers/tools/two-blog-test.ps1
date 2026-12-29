@@ -14,7 +14,7 @@ function CdpUp($port) { try { Invoke-RestMethod "http://localhost:$port/json/ver
 foreach ($c in @(@{ Port = 9222; Profile = 'seonggeul-chrome'; Name = '블로그 1' }, @{ Port = 9223; Profile = 'blog2-chrome'; Name = '블로그 2' })) {
   if (CdpUp $c.Port) { continue }
   Write-Host "$($c.Name)용 크롬을 켜는 중..."
-  Start-Detached $chrome -ArgumentList "--remote-debugging-port=$($c.Port)", "--user-data-dir=$env:LOCALAPPDATA\$($c.Profile)", '--no-first-run', 'about:blank'
+  Start-Detached $chrome -ArgumentList "--remote-debugging-port=$($c.Port)", "--user-data-dir=$env:LOCALAPPDATA\$($c.Profile)", '--no-first-run', '--restore-last-session', 'about:blank'
   for ($i = 0; $i -lt 20 -and -not (CdpUp $c.Port); $i++) { Start-Sleep -Seconds 1 }
 }
 $stamp = Get-Date -Format 'yyyy-MM-dd_HHmm'

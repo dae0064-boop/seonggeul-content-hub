@@ -62,6 +62,12 @@ $posts = @(Get-ChildItem 'content\chulgeo\posts\*.json' -ErrorAction SilentlyCon
   Where-Object { ($(if ($Only) { $_.BaseName -eq $Only } elseif ($Ahead) { $_.BaseName.Substring(0, 10) -eq $Date } else { $_.BaseName.Substring(0, 10) -le $Date })) -and -not (Test-Path (Join-Path $lockDir "$($_.BaseName).done")) } |
   Sort-Object @{ Expression = { (Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt } }, Name |
   Select-Object -First 10)
+# 그날 이미 예약된 편수를 빼고 하루 10편까지만 (2026-12-29 — 밀린 12/28·12/29 글이 미리 예약한 날과 겹쳐 하루 20편이 되지 않게. 밀린 글은 빈 날에 나간다)
+$dayDone = @(Get-ChildItem $lockDir -Filter '*.done' -ErrorAction SilentlyContinue | Where-Object { (Get-Content $_.FullName -Raw -Encoding UTF8) -match "예약발행 $Date \d{2}:\d{2}" })
+if (-not $Only) {
+  $room = [math]::Max(0, 10 - $dayDone.Count)
+  if ($posts.Count -gt $room) { Say "다와이철거: $Date 에 이미 $($dayDone.Count)편 예약돼 있어 $room 편만 더 해요 (하루 10편)" 'Yellow'; $posts = @($posts | Select-Object -First $room) }
+}
 if (-not $posts.Count) { Say '다와이철거: 오늘 올릴 원고가 없어요 (모두 처리했거나 원고가 아직 없음).' 'Green'; Release; exit 0 }
 Say "다와이철거 원고 $($posts.Count)편: $(($posts | ForEach-Object { $_.BaseName }) -join ', ')" 'Cyan'
 
@@ -93,7 +99,7 @@ $slots = @('11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00
 $taken = New-Object System.Collections.ArrayList
 # 2026-12-03 — 12/7 원고가 두 번에 나눠 예약되며(12/2 밤 3편, 12/3 낮 7편) 11·12·13시에 두 편씩 겹쳤다.
 # 그날 이미 예약한 글의 처리 표시(.done)에 적힌 시각을 먼저 '쓴 자리'로 넣는다
-Get-ChildItem $lockDir -Filter "$Date-*.done" -ErrorAction SilentlyContinue | ForEach-Object {
+$dayDone | ForEach-Object {
   $m = [regex]::Match((Get-Content $_.FullName -Raw -Encoding UTF8), '예약발행 (\d{4}-\d{2}-\d{2} \d{2}:\d{2})')
   if ($m.Success) { try { [void]$taken.Add([datetime]::ParseExact($m.Groups[1].Value, 'yyyy-MM-dd HH:mm', $null)) } catch {} }
 }
