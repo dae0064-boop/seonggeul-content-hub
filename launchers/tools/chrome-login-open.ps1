@@ -33,7 +33,11 @@ if ($Site -ne 'tistory') {
   if (-not $up) { Start-AutoChrome $chrome -Port $Port -UserDataDir $prof }
   $chk = "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)"; $cc = $LASTEXITCODE
   Say "조용히 확인: $chk"
+  # 최근 철거 예약이 왜 안 됐는지도 같이 남긴다 (철거 기록은 끝날 때까지 Drive 에 안 올라온다)
+  if ($Port -eq 9223) { Get-ChildItem (Join-Path $PSScriptRoot '..\..\dumps\day-*-chulgeo.log') -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 2 | ForEach-Object { $nm = $_.Name; Get-Content $_.FullName -Encoding UTF8 | Where-Object { $_ -match '❌|✅ 예약발행|만듦 \d|기다려|^\d{4}-.*(예약발행|실패|내일로)|돌리지 않|이미 .*예약돼' } | Select-Object -Last 6 | ForEach-Object { Say "  [$nm] $_" } } }
   if ($cc -eq 0) { exit 0 }
+  # 다른 아이디로 들어가 있으면 로그아웃한 다음 로그인 화면으로
+  if ($cc -eq 4) { $login = 'https://nid.naver.com/nidlogin.logout?returl=https%3A%2F%2Fnid.naver.com%2Fnidlogin.login%3Furl%3Dhttps%253A%252F%252Fblog.naver.com%252F' }
   $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
 }
 if ($up) {
@@ -56,7 +60,7 @@ while ((Get-Date) -lt $end) {
   try {
     $tabs = @(Invoke-RestMethod "http://localhost:$Port/json/list" -TimeoutSec 5 | Where-Object { $_.type -eq 'page' })
     $ok = $tabs.Count -and -not @($tabs | Where-Object { $_.url -match $loginUrl }).Count -and @($tabs | Where-Object { $_.url -match $homeUrl }).Count
-    if (-not $ok -and $Site -ne 'tistory') { $n = NidState; $ok = $n -match '^[0-9a-f]{10}$' -and $n -ne $nid0 }
+    if (-not $ok -and $Site -ne 'tistory') { $n = NidState; if ($n -eq '없음') { $nid0 = $n }; $ok = $n -match '^[0-9a-f]{10}$' -and $n -ne $nid0 }
     if ($ok) { Say '로그인됨'
       Start-Sleep 5
       Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')

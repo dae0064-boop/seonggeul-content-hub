@@ -142,7 +142,7 @@ Say "`n==================== 다와이철거 결과 ====================" 'Cyan'
 $result | Format-Table -AutoSize | Out-String | ForEach-Object { Say $_ }
 $bad = @($result | Where-Object { $_.결과 -notlike '예약발행*' })
 if ($bad.Count -and -not $DraftOnly) {
-  $needLogin = [bool](Get-Content $log -Tail 80 -Encoding UTF8 | Select-String -Pattern '로그인 페이지로 이동' -Quiet)
+  $needLogin = [bool](Get-Content $log -Tail 80 -Encoding UTF8 | Select-String -Pattern '로그인 페이지로 이동|다른 블로그 글쓰기 화면' -Quiet)
   # 로그인이 풀린 것이면 로그인 창을 저절로 띄운다 (3시간에 한 번, 로그인하면 예약도 이어서 — 2026-12-29 사용자)
   if ($needLogin) { . (Join-Path $PSScriptRoot 'lib-detach.ps1'); Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', '9223', '-Site', 'naver', '-Auto' }
   $why = if ($needLogin) { "철거 블로그(breakandbuild) 네이버 로그인이 풀렸어요.`n 지금 뜨는 크롬 창에서 로그인만 해 주세요." } else { '내일 아침 실행이 남은 글을 먼저 다시 올려요.' }
