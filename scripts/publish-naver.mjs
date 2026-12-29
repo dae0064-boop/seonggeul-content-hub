@@ -122,7 +122,7 @@ async function dump(page, label) {
   if (!dumpDir) return;
   const base = path.join(dumpDir, `${String(++dumpSeq).padStart(2, '0')}-${label}`);
   try {
-    await page.screenshot({ path: `${base}.png`, fullPage: true });
+    await page.screenshot({ path: `${base}.png`, fullPage: true, timeout: 6000 }).catch((e) => warn(`화면 기록 못 함(${label}): ${String(e.message).split("\n")[0]}`)); // 뒤쪽 탭은 사진이 안 찍힐 때가 있다 — 글자 기록은 남긴다
     fs.writeFileSync(`${base}.html`, await page.content());
     for (const f of page.frames()) {
       if (f === page.mainFrame()) continue;
