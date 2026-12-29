@@ -7,6 +7,8 @@
  * 요청한 주소는 --state 파일(두 PC 가 나눠 쓰게 Drive)에 남겨 다시 요청하지 않는다. 이미 '등록되어 있음'인 글도 남겨 건너뛴다.
  * 누르는 단추는 '색인 생성 요청'과 끝난 뒤 창 닫기('확인'·'닫기')뿐이다. 삭제·유효성 검사·설정은 누르지 않는다.
  *
+ * 다시 요청할 글은 content/research/sc-retry.tsv (주소<탭>날짜) — 마지막 기록이 그 날짜보다 앞이면 새 글 다음 차례로 한 번 더 요청한다 (2026-12-29).
+ *
  *   node scripts/sc-request-index.mjs --state <requested.tsv> --out <폴더> [--max 10]
  */
 import { chromium } from 'playwright';
@@ -20,6 +22,7 @@ const SC = process.env.SC_TEST_BASE || 'https://search.google.com/search-console
 const SITEMAP = process.env.SC_TEST_SITEMAP || `${SITE}sitemap.xml`;
 const STATE = opt('--state', 'dumps/sc-requested.tsv');
 const OUT = opt('--out', `dumps/sc-request/${new Date().toISOString().slice(0, 10)}`);
+const RETRY = opt('--retry', 'content/research/sc-retry.tsv');
 const MAX = Number(opt('--max', '10'));
 const CDP = opt('--cdp', 'http://localhost:9222');
 if (argv.includes('--help')) { console.log('사용법: node scripts/sc-request-index.mjs --state <파일> --out <폴더> [--max 10]'); process.exit(0); }
@@ -46,6 +49,22 @@ export function sitemapPosts(xml) {
     return a.i - b.i;
   });
   return out.map((x) => x.loc);
+}
+// 요청 기록(주소<탭>결과<탭>날짜) → 주소별 마지막 기록. 10/26 첫 판의 'indexed' 는 믿지 않는다(아래 설명).
+export function readDone(text) {
+  const m = new Map();
+  for (const l of text.split(/\r?\n/)) { const [u, r, d] = l.split('\t'); if (u && r && r !== 'indexed') m.set(u, { r, date: (d || '').trim() }); }
+  return m;
+}
+export function readRetry(text) {
+  const m = new Map();
+  for (const l of text.split(/\r?\n/)) { const [u, d] = l.split('\t'); if (/^https:/.test(u) && /^\d{4}-\d\d-\d\d$/.test((d || '').trim())) m.set(u.trim(), d.trim()); }
+  return m;
+}
+// 오늘 볼 글 = 기록이 없는 글 먼저, 그다음 다시 요청할 글(목록 순서). 비공개로 돌려 사이트맵에서 빠진 글은 저절로 빠진다.
+export function pickTodo(posts, done, retry) {
+  const live = new Set(posts);
+  return [...posts.filter((u) => !done.has(u)), ...[...retry].filter(([u, d]) => live.has(u) && done.has(u) && done.get(u).date < d).map(([u]) => u)];
 }
 // 검사 화면 글자에서 이 주소의 판정 줄을 찾는다.
 // 2026-11-04: 서치 콘솔은 /entry/ 주소를 한글로 풀어 보여 주는데(…/entry/본인부담상한액-…) 퍼센트 글자(%EB%B3%B8…)로만 찾아
@@ -85,6 +104,11 @@ if (argv.includes('--selftest')) {
   const got = sitemapPosts(xml);
   const want = ['https://seongdaeeyo.com/3', 'https://seongdaeeyo.com/12', 'https://seongdaeeyo.com/entry/%ED%95%98%EB%82%98', 'https://seongdaeeyo.com/entry/%EB%91%98'];
   const ok = got.length === 4 && got.slice(0, 2).join() === want.slice(0, 2).join() && got.slice(2).join() === want.slice(2).join();
+  // 다시 요청: 새 글 먼저 → 목록 날짜보다 앞선 기록만 → 오늘 다시 한 글·비공개 글은 빠짐
+  const dn = readDone('A\trequested\t2026-11-20\r\nB\trequested\t2026-11-20\nB\trequested\t2026-12-30\nC\tindexed\t2026-10-26\nD\trequested\t2026-11-01\n'.replace(/^([A-D])/gm, 'https://x/$1'));
+  const rt = readRetry('# 설명\t2026-12-29\nhttps://x/B\t2026-12-29\nhttps://x/A\t2026-12-29\r\nhttps://x/D\t2026-12-29\nhttps://x/E\t날짜아님\n');
+  const pick = pickTodo(['https://x/A', 'https://x/B', 'https://x/C', 'https://x/E'], dn, rt).join();
+  if (pick !== 'https://x/C,https://x/E,https://x/A') { console.log(`❌ selftest 실패(다시 요청 고르기): ${pick}`); process.exit(1); }
   console.log(ok ? '✅ selftest 통과' : `❌ selftest 실패: ${JSON.stringify(got)}`);
   process.exit(ok ? 0 : 1);
 }
@@ -119,9 +143,9 @@ const readText = async (page) => {
 
 // state: 주소<TAB>결과<TAB>날짜 — 결과 = requested | indexed2
 // 10/26 첫 판의 'indexed' 는 앞 글 결과를 잘못 읽었을 수 있어(크롤링됨-색인 안 됨 /78~/86 이 '이미 색인'으로 나옴) 믿지 않고 다시 검사한다.
-const done = new Map();
-if (fs.existsSync(STATE)) for (const l of fs.readFileSync(STATE, 'utf8').split(/\r?\n/)) { const [u, r] = l.split('\t'); if (u && r !== 'indexed') done.set(u, r); }
-const note = (u, r) => { done.set(u, r); fs.mkdirSync(path.dirname(STATE), { recursive: true }); fs.appendFileSync(STATE, `${u}\t${r}\t${today}\n`); };
+const done = readDone(fs.existsSync(STATE) ? fs.readFileSync(STATE, 'utf8') : '');
+const retry = readRetry(fs.existsSync(RETRY) ? fs.readFileSync(RETRY, 'utf8') : '');
+const note = (u, r) => { done.set(u, { r, date: today }); fs.mkdirSync(path.dirname(STATE), { recursive: true }); fs.appendFileSync(STATE, `${u}\t${r}\t${today}\n`); };
 
 // 2026-10-26 두 번째 실행도 실패(사용자 "계속 오류 뜨는 거 같아, 다시 구성해봐") → 글마다 검사 주소를 새로 여는 방식을 버리고,
 // 사람이 하는 그대로 서치 콘솔을 한 번 연 뒤 맨 위 'URL 검사' 칸에 주소를 넣고 Enter 한다 (화면이 새로 열리지 않아 이동 충돌이 없다).
@@ -147,10 +171,21 @@ async function closeDialogs(page) {
 // 첫 화면에 '개요' 안내 풍선이 덮는다 → 칸을 못 찾아 멈췄다. 못 찾으면 ① 안내 창을 닫고 ② 화면을 넓히고 ③ 돋보기를 눌러 칸을 편다.
 // 2026-12-01 고장 고침: 요청 뒤 'Google 색인에서 데이터 가져오는 중 … 취소' 창이 오래 남아 화면을 덮으면
 // 다음 글의 검색칸 클릭이 10초 초과로 4편 연달아 실패했다 → 그 창이 사라질 때까지 90초 기다리고, 그래도 남으면 '취소'.
+// 2026-12-29 고장 고침: readText 는 숨은 창 글자까지 읽는데, 검사 화면에는 '색인 생성 요청됨' 글자가 처음부터 숨어 있다
+// → 단추를 누르자마자 성공으로 적고 다음 글로 넘어가, 구글이 아직 '요청 제출 중' 인 요청이 끊기고 다음 글 클릭도 10초 초과로 실패했다
+// (12/29 화면: 한 편에 8초씩 '요청됨', 5번째 글은 '요청 제출 중' 창에 막힘). → 눈에 보이는 글자만 센다.
+const BUSY = /데이터 가져오는 중|색인을 생성할 수 있는지 테스트 중|요청 제출 중|Retrieving data|Testing if live URL|Submitting request/;
+const SENT = /^\s*(색인 생성 요청됨|Indexing requested)\s*$/;
+const TROUBLE = /문제가 발생|색인 생성 요청이 거부됨|went wrong|Indexing request rejected/i;
+async function seen(page, re) {
+  const all = page.getByText(re);
+  let n = 0;
+  for (let k = (await all.count().catch(() => 0)) - 1; k >= 0; k--) if (await all.nth(k).isVisible().catch(() => false)) n++;
+  return n;
+}
 async function waitBusy(page) {
-  const busy = page.getByText(/데이터 가져오는 중|Retrieving data/).first();
   for (let i = 0; i < 45; i++) {
-    if (!(await busy.isVisible().catch(() => false))) return;
+    if (!(await seen(page, BUSY))) return;
     await sleep(2000);
   }
   const cancel = page.getByRole('button', { name: /취소|Cancel/ });
@@ -209,8 +244,9 @@ async function main() {
     // /entry/ 주소는 번호가 없어 사이트맵의 lastmod(없으면 사이트맵 순서)로 오래된 것부터 줄 세운다.
     const xml = await (await page.request.get(SITEMAP, { timeout: 20000 })).text();
     const posts = sitemapPosts(xml);
-    const todo = posts.filter((u) => !done.has(u));
-    say(`사이트맵 글 ${posts.length}편 · 남은 확인 ${todo.length}편 · 오늘 최대 ${MAX}편 요청`);
+    const todo = pickTodo(posts, done, retry);
+    const again = todo.filter((u) => done.has(u)).length;
+    say(`사이트맵 글 ${posts.length}편 · 남은 확인 ${todo.length}편${again ? ` (다시 요청 ${again}편)` : ''} · 오늘 최대 ${MAX}편 요청`);
 
     // 서치 콘솔 첫 화면 한 번만 연다
     await page.goto(`${SC}?resource_id=${encodeURIComponent(SITE)}&hl=ko`, { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {});
@@ -258,12 +294,20 @@ async function main() {
           for (let k = (await all.count()) - 1; k >= 0; k--) { const c = all.nth(k); if (await c.isVisible().catch(() => false)) { btn = c; break; } }
           if (!btn) { report.failed.push({ u, why: 'no-button' }); say(`/${n} 요청 단추를 못 찾음`); await shot(`fail-${n}`); }
           else {
+            const before = await seen(page, SENT);  // 앞 글의 '요청됨' 창이 남아 있으면 그만큼 빼고 본다
             await btn.click({ timeout: 10000 }).catch(async () => { await btn.evaluate((el) => el.click()); });
-            // 실제 URL 테스트 1~2분 → '색인 생성 요청됨' 또는 할당량 문구 (최대 3분)
-            let r = '';
-            for (let i = 0; i < 90; i++) { await sleep(2000); r = await readText(page); if (/색인 생성 요청됨|Indexing requested|용량 초과|용량을 초과|할당량|quota|문제가 발생|went wrong/i.test(r)) break; }
+            // 실제 URL 테스트 1~2분 → 보이는 '색인 생성 요청됨' 이 새로 생기고 진행 창이 사라질 때까지, 또는 할당량·오류 문구 (최대 3분)
+            let r = '', sent = false;
+            for (let i = 0; i < 90; i++) {
+              await sleep(2000);
+              r = await readText(page);
+              if (QUOTA.test(r)) break;
+              if (await seen(page, BUSY)) continue;
+              if (await seen(page, SENT) > before) { sent = true; break; }
+              if (await seen(page, TROUBLE)) break;
+            }
             if (QUOTA.test(r)) { report.stop = 'quota'; say('오늘 구글 용량(할당량)이 끝났어요 — 내일 이어서'); await shot('quota'); break; }
-            if (/색인 생성 요청됨|Indexing requested/i.test(r)) { note(u, 'requested'); report.requested.push(u); say(`/${n} 색인 생성 요청됨`); }
+            if (sent) { note(u, 'requested'); report.requested.push(u); say(`/${n} 색인 생성 요청됨`); }
             else { report.failed.push({ u, why: 'no-confirm' }); say(`/${n} 요청 결과를 확인 못 함`); await shot(`fail-${n}`); }
             await closeDialogs(page);
           }
@@ -277,7 +321,7 @@ async function main() {
       streak = report.failed.at(-1)?.u === u ? streak + 1 : 0;
       if (streak >= 4) { report.stop = 'failing'; say('4편 연달아 실패해 멈춤 — 화면 기록을 Claude 가 본다'); break; }
     }
-    report.left = posts.filter((u) => !done.has(u)).length;
+    report.left = pickTodo(posts, done, retry).length;
   } catch (e) {
     report.stop = `error: ${e.message.split('\n')[0]}`;
     say(`멈춤: ${report.stop}`);
