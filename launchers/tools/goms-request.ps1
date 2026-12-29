@@ -120,6 +120,18 @@ if (Test-Path $clq) {
     Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'chrome-login-open.ps1')`"", '-Port', $cport
   } catch { }
 }
+# 2026-12-29: chulgeo-reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 철거만 바로 예약 (네이버·티스토리 줄을 기다리지 않는다. 먼저 돌던 철거 작업만 기다림)
+$chq = Join-Path $ws 'chulgeo-reserve-request.txt'
+if (Test-Path $chq) {
+  try {
+    $cd = ((Get-Content $chq -Encoding UTF8 | Select-Object -First 1) -replace '[^0-9,\-]', '')
+    Remove-Item $chq -Force
+    git -C $repo pull -q --ff-only 2>$null
+    $cl = Join-Path $ws "run-logs\chulgeo-reserve-$(Get-Date -Format 'yyyy-MM-dd_HHmm').txt"
+    . (Join-Path $PSScriptRoot 'lib-detach.ps1')
+    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserve-chulgeo.ps1')`"", '-Dates', $cd, '-Log', "`"$cl`""
+  } catch { }
+}
 # 2026-11-14 사용자 "20일까지 원고 모두 만들어서 예약발행": reserve-request.txt (첫 줄 = 날짜들, 쉼표) → 네이버·티스토리·철거를 그 날짜로 예약. 오래 걸려 따로 띄운다
 $rsq = Join-Path $ws 'reserve-request.txt'
 if (Test-Path $rsq) {
