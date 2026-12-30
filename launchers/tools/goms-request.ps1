@@ -18,7 +18,9 @@ if (Test-Path $rlq) { try {
   if ($rlt -match '철거') {
     $rld = (([regex]::Matches($rlt, '\d{4}-\d{2}-\d{2}') | ForEach-Object { $_.Value }) -join ',')
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
-    Start-Detached powershell.exe -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserved-look.ps1')`"", '-Chulgeo', '-Dates', $rld
+    $rla = @('-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserved-look.ps1')`"", '-Chulgeo', '-Dates', $rld)
+    if ($rlt -match '겹침정리') { $rla += '-Dedupe' }
+    Start-Detached powershell.exe -ArgumentList $rla
   } else { & (Join-Path $PSScriptRoot 'reserved-look.ps1') | Out-Null }
 } catch { } }
 # 같은 날 사용자 "모두 수정해": reserved-redo-request.txt (첫 줄 = 날짜들, 쉼표) → 예약 글 지우고 새 그림으로 다시 예약. 오래 걸려 따로 띄운다(작업 시간 제한에 같이 꺼지지 않게)
