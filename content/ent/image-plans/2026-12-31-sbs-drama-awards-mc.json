@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-31-sbs-drama-awards-mc",
+  "mood": "night",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — SBS 연기대상 MC",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "2026 SBS 연기대상 MC 신동엽 표지훈 전소영",
+            "must": [
+              "연기대상"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS 공식 채널",
+              "SBS Catch"
+            ],
+            "prefer": [
+              "MC",
+              "표지훈",
+              "신동엽"
+            ]
+          },
+          "owner": "SBS",
+          "program": "SBS 연기대상"
+        }
+      },
+      "scene": "a grand awards stage at night with glowing lights and empty podium",
+      "prompt": "Scene: a grand awards stage at night with glowing lights and empty podium Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "정보 카드 — 2026 SBS 연기대상 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "2026 SBS 연기대상",
+        "items": [
+          "12/31 밤 8시 50분",
+          "MC 신동엽·표지훈·전소영",
+          "대상 후보 4명",
+          "2027년 라인업 소개"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "굿파트너2 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "굿파트너2 표지훈 전은호",
+            "must": [
+              "굿파트너"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS 공식 채널",
+              "SBS Catch"
+            ],
+            "prefer": [
+              "표지훈"
+            ]
+          },
+          "owner": "SBS",
+          "program": "굿파트너2"
+        }
+      },
+      "scene": "a modern law office with stacked case files under evening light",
+      "prompt": "Scene: a modern law office with stacked case files under evening light Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "조명이 켜진 빈 시상식 무대와 객석",
+      "scene": "an empty awards hall with lit stage and rows of seats",
+      "prompt": "Scene: an empty awards hall with lit stage and rows of seats Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "SBS 연기대상 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "SBS 연기대상 대상 후보 티저 임지연 소지섭 김지원 장나라",
+            "must": [
+              "연기대상"
+            ],
+            "channels": [
+              "SBS Drama",
+              "SBS",
+              "SBS 공식 채널",
+              "SBS Catch"
+            ],
+            "prefer": [
+              "티저",
+              "대상 후보"
+            ]
+          },
+          "owner": "SBS",
+          "program": "SBS 연기대상"
+        }
+      },
+      "scene": "golden trophies lined up on a table backstage",
+      "prompt": "Scene: golden trophies lined up on a table backstage Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "무대 옆에 놓인 큐카드와 마이크",
+      "scene": "cue cards and a microphone resting beside a stage curtain",
+      "prompt": "Scene: cue cards and a microphone resting beside a stage curtain Realistic editorial photograph taken with a full-frame camera, night city mood with warm bokeh lights in the background, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
