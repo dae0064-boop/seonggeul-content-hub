@@ -22,10 +22,13 @@ const OUT = opt('--out', 'dumps/reserved-look');
 // --list : 글쓰기 화면의 '예약 발행 N건' 목록을 열어 읽기만 (2026-11-13 20:16 첫 살펴보기에서 위치 확인)
 // --delete --dates 2026-11-16,2026-11-17 : 그 날짜 네이버 원고(content/posts) 제목과 똑같은 예약 글만 지운다.
 //   한 편 먼저 지우고 목록을 다시 읽어 그 글만 사라졌는지 확인 → 맞을 때만 나머지. 지운 원고는 deleted.tsv (날짜·슬러그·제목)
-const LIST = argv.includes('--list') || argv.includes('--delete');
+const LIST = argv.includes('--list') || argv.includes('--delete') || argv.includes('--dedupe');
 const DELETE = argv.includes('--delete');
 // --all-dups (2026-12-03): 같은 제목이 두 번 예약돼 있으면 둘 다 지운다 (12/6·12/7 이 옛 지킴이 때문에 지우지 않고 다시 예약돼 두 번씩 걸림)
 const ALL_DUPS = argv.includes('--all-dups');
+// --dedupe (2026-12-30): 제목이 똑같은 예약 글이 두 번 이상이면 하나만 남기고 지운다 (철거 1/3 글 두 편이 겹쳐 돈 작업 때문에 두 번 예약됨).
+//   목록을 다 읽었을 때('예약 발행 N건' = 읽은 줄 수)만 하고, 한 줄 지울 때마다 다시 읽어 그 글만 하나 줄었는지 본다. 아니면 멈춘다.
+const DEDUPE = argv.includes('--dedupe');
 const DATES = (opt('--dates', '') || '').split(',').filter(Boolean);
 const CDP = opt('--cdp', 'http://localhost:9222');
 if (!id) { console.log('사용법: node scripts/naver-reserved.mjs <블로그 아이디> --look [--out 폴더]'); process.exit(1); }
@@ -105,7 +108,9 @@ async function openReserveList(page, tag) {
     }).catch(() => ({ rows: [], moved: false }));
     if (g.rows.length) { got = g; break; }
     }
-    for (const r of got.rows) rows.set(r.text, r);
+    // 제목·시각까지 똑같은 줄도 따로 센다 (글자만 열쇠로 쓰면 두 번 예약된 글이 한 줄로 합쳐졌다 — 2026-12-30)
+    const nth = {};
+    for (const r of got.rows) { nth[r.text] = (nth[r.text] || 0) + 1; rows.set(`${r.text}#${nth[r.text]}`, r); }
     if (!got.moved) break; await sleep(700);
   }
   const list = [...rows.values()];
@@ -159,6 +164,25 @@ async function main() {
       const cntOf = (rs, t) => rs.filter((r) => normT(r.text).includes(normT(t).slice(0, 22))).length;
       for (const w of want) { const n = cntOf(rows, w.title); log(`  ${n ? '●' : '○'} ${w.date} ${w.title}${n > 1 ? `  ⚠ ${n}번 예약됨` : ''}`); }
       for (const r of rows) log(`    목록: ${r.text}`);
+      if (DEDUPE) {
+        const full = (c, rs) => +((/(\d+)\s*건/.exec(c) || [])[1] || -1) === rs.length;
+        let removed = 0;
+        for (const w of found) {
+          for (let t = 0; t < 3; t++) {
+            let cnt; ({ ed, rows, cnt } = await openReserveList(page, `20-dedupe-${removed}`));
+            const n = cntOf(rows, w.title);
+            if (n < 2) break;
+            if (!full(cnt, rows)) { log(`✖ 목록을 다 읽지 못함(${cnt} / 줄 ${rows.length}) → 지우지 않고 멈춤`); return; }
+            const before = rows.length;
+            if (!(await deleteOne(page, ed, w.title, true))) return;
+            ({ ed, rows, cnt } = await openReserveList(page, `21-check-${removed}`));
+            const left = cntOf(rows, w.title);
+            if (left !== n - 1 || rows.length < before - 1) { log(`✖ 확인 실패 — ${w.title}: ${n}개 → ${left}개, 전체 ${before} → ${rows.length} → 멈춤`); return; }
+            removed++; log(`✅ 겹친 예약 하나 지움 (남은 ${left}개): ${w.title}`);
+          }
+        }
+        log(`겹친 예약 정리 끝: ${removed}개 지움`); return;
+      }
       if (!DELETE || !found.length) { log(DELETE ? '지울 글이 목록에 없어 멈춤' : '읽기만 끝'); return; }
       const deleted = [];
       if (ALL_DUPS) {
