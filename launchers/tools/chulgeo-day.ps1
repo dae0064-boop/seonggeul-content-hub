@@ -51,7 +51,7 @@ $other = Get-ChildItem $lockDir -Filter 'running-*.lock' -ErrorAction SilentlyCo
   Where-Object { $_.Name -ne "running-$me.lock" -and ((Get-Date) - $_.LastWriteTime).TotalHours -lt 2 } | Select-Object -First 1
 # (2026-12-12) 같은 PC 에서 철거 작업이 두 개 겹치면 같은 글을 두 번 예약할 수 있다 — 먼저 돌던 것이 있으면 쉰다
 $meP = Get-CimInstance Win32_Process -Filter "ProcessId=$PID" -ErrorAction SilentlyContinue
-$twin = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $meP -and $_.ProcessId -ne $meP.ParentProcessId -and $_.Name -match '^(powershell|pwsh)' -and $_.CommandLine -match 'chulgeo-day\.ps1' -and $_.CreationDate -lt $meP.CreationDate })
+$twin = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $meP -and $_.ProcessId -ne $meP.ParentProcessId -and $_.Name -match '^(powershell|pwsh)' -and $_.CommandLine -match 'chulgeo-day\.ps1|reserve-chulgeo\.ps1' -and $_.CreationDate -lt $meP.CreationDate })
 if ($twin.Count) { Say "다와이철거: 이 PC 에서 철거 작업이 이미 돌고 있어요. 이번은 쉽니다." 'Yellow'; exit 0 }
 if ($other) { Say "다와이철거: 다른 PC($($other.BaseName -replace '^running-','')) 가 진행 중이에요. 이 PC 는 쉽니다." 'Yellow'; exit 0 }
 "$me $(Get-Date -Format s)" | Out-File $running -Encoding utf8
@@ -131,6 +131,8 @@ $result = @()
 foreach ($p in $posts) {
   $slug = $p.BaseName
   Say "`n[철거 블로그] $slug" 'Cyan'
+  # 올리기 바로 전에 처리 표시를 다시 본다 — 그림 만드는 사이 다른 철거 작업이 같은 글을 예약했을 수 있다 (2026-12-30 1/3 글이 두 번 예약된 정황)
+  if (-not $DraftOnly -and (Test-Path (Join-Path $lockDir "$slug.done"))) { Say '  그 사이 다른 작업이 이미 예약했어요 — 건너뜁니다' 'Yellow'; continue }
   $base = @('scripts/publish-naver.mjs', '--post', $p.FullName, '--images', $(if (Test-Path "content\chulgeo\photos\$slug") { "content\chulgeo\photos\$slug" } else { "content\images\$slug" }), '--color', '--cdp', "http://localhost:$Port", '--no-related', '--no-source-link', '--dump')
   if ($DraftOnly) { $code = Run ($base + @('--save-draft')); $msg = if ($code -eq 0) { '임시저장' } else { '실패' } }
   else {
