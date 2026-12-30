@@ -74,9 +74,18 @@ while ((Get-Date) -lt $end) {
       Start-Sleep 5
       if ($Site -ne 'tistory') { $c2 = "$(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-login-check.mjs') $Port 2>&1 | Select-Object -Last 1)"; Say "확인: $c2"; Mark-Keep $c2 }
       Say (@(& node (Join-Path $PSScriptRoot '..\..\scripts\cdp-minimize.mjs') $Port 2>&1 | ForEach-Object { "$_" }) -join ' ')
-      if ($Auto -and $drive -and $Port -ne 9224) {
-        $rq = Join-Path $drive 'ClaudeWorkspace\reserve-request.txt'
-        if (-not (Test-Path $rq)) { @(((1..6 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') }) -join ','), "로그인 뒤 저절로 ($Port $Site)") | Set-Content -Encoding UTF8 $rq; Say '남은 예약을 이어서 하도록 요청을 남김' }
+      # 로그인되면 남은 예약을 이어서 한다 — 앞으로 10일 중 예약 안 된 원고가 있는 날짜만 (2026-12-30: -Auto 가 아니어도, 6일 → 10일)
+      if ($drive -and $Port -ne 9224) {
+        $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent; $ws = Join-Path $drive 'ClaudeWorkspace'
+        $days = @(1..10 | ForEach-Object { (Get-Date).AddDays($_).ToString('yyyy-MM-dd') })
+        if ($Port -eq 9223) { $rq = Join-Path $ws 'chulgeo-reserve-request.txt'; $left = @($days | Select-Object -First 7) }
+        else {
+          $rq = Join-Path $ws 'reserve-request.txt'
+          $left = @($days | Where-Object { $d = $_; $lk = Join-Path $ws "run-locks\$d"
+            @(Get-ChildItem (Join-Path $repo "content\posts\$d-*.md") -ErrorAction SilentlyContinue | Where-Object { -not (Test-Path (Join-Path $lk "$($_.BaseName).done")) }).Count -or
+            @(Get-ChildItem (Join-Path $repo "content\tistory\$d-*.md") -ErrorAction SilentlyContinue | Where-Object { -not (Test-Path (Join-Path $lk "tistory-$($_.BaseName).done")) }).Count })
+        }
+        if ($left.Count -and -not (Test-Path $rq)) { @(($left -join ','), "로그인 뒤 저절로 ($Port $Site)") | Set-Content -Encoding UTF8 $rq; Say "남은 예약을 이어서 하도록 요청을 남김: $($left -join ', ')" }
       }
       break }
   } catch {}

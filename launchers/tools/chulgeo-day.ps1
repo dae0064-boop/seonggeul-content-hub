@@ -62,6 +62,16 @@ $posts = @(Get-ChildItem 'content\chulgeo\posts\*.json' -ErrorAction SilentlyCon
   Where-Object { ($(if ($Only) { $_.BaseName -eq $Only } elseif ($Ahead) { $_.BaseName.Substring(0, 10) -eq $Date } else { $_.BaseName.Substring(0, 10) -le $Date })) -and -not (Test-Path (Join-Path $lockDir "$($_.BaseName).done")) } |
   Sort-Object @{ Expression = { (Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt } }, Name |
   Select-Object -First 10)
+# 앞날에 그날 원고가 10편이 안 되면 밀린 원고(오늘까지 날짜, .done 없음)로 채운다 — 원고 없는 1/4~1/6 에 밀린 12/28~12/30 글을 미리 예약 (2026-12-30)
+if ($Ahead -and -not $Only) {
+  $own = @(Get-ChildItem "content\chulgeo\posts\$Date-*.json" -ErrorAction SilentlyContinue).Count
+  if ($own -lt 10) {
+    $back = @(Get-ChildItem 'content\chulgeo\posts\*.json' -ErrorAction SilentlyContinue |
+      Where-Object { $_.BaseName.Substring(0, 10) -le $Today -and -not (Test-Path (Join-Path $lockDir "$($_.BaseName).done")) } |
+      Sort-Object @{ Expression = { (Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json).publishAt } }, Name | Select-Object -First (10 - $own))
+    if ($back.Count) { Say "다와이철거: $Date 빈자리에 밀린 원고 $($back.Count)편을 넣어요" 'Cyan'; $posts = @($posts) + $back }
+  }
+}
 # 그날 이미 예약된 편수를 빼고 하루 10편까지만 (2026-12-29 — 밀린 12/28·12/29 글이 미리 예약한 날과 겹쳐 하루 20편이 되지 않게. 밀린 글은 빈 날에 나간다)
 $dayDone = @(Get-ChildItem $lockDir -Filter '*.done' -ErrorAction SilentlyContinue | Where-Object { (Get-Content $_.FullName -Raw -Encoding UTF8) -match "예약발행 $Date \d{2}:\d{2}" })
 if (-not $Only) {
