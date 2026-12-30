@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-31-jisung-daesang-speech",
+  "mood": "stage",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — MBC 연기대상 지성 대상",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "2026 MBC 연기대상 지성 대상 판사 이한영",
+            "must": [
+              "연기대상",
+              "지성"
+            ],
+            "channels": [
+              "MBCdrama",
+              "MBC드라마",
+              "MBC",
+              "MBCentertainment"
+            ],
+            "prefer": [
+              "대상",
+              "소감"
+            ]
+          },
+          "owner": "MBC",
+          "program": "MBC 연기대상"
+        }
+      },
+      "scene": "a golden trophy on an awards stage under warm spotlights",
+      "prompt": "Scene: a golden trophy on an awards stage under warm spotlights Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "판사 이한영 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "판사 이한영 지성 하이라이트",
+            "must": [
+              "판사 이한영"
+            ],
+            "channels": [
+              "MBCdrama",
+              "MBC드라마",
+              "MBC"
+            ],
+            "prefer": [
+              "지성"
+            ]
+          },
+          "owner": "MBC",
+          "program": "판사 이한영"
+        }
+      },
+      "scene": "an empty courtroom with a wooden judge bench and soft daylight",
+      "prompt": "Scene: an empty courtroom with a wooden judge bench and soft daylight Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 지성 대상 소감 정리",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "지성 대상 소감 정리",
+        "items": [
+          "판사 이한영 팀 모두의 상",
+          "단역·보조출연자·막내 스태프",
+          "우린 정말 한팀이었다",
+          "이보영·두 아이에게 감사"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "무대 위에 놓인 꽃다발과 트로피",
+      "scene": "a bouquet of flowers and a trophy resting on a stage floor",
+      "prompt": "Scene: a bouquet of flowers and a trophy resting on a stage floor Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "MBC 연기대상 시상 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "2026 MBC 연기대상 판사 이한영 박희순 백진희 수상",
+            "must": [
+              "연기대상"
+            ],
+            "channels": [
+              "MBCdrama",
+              "MBC드라마",
+              "MBC",
+              "MBCentertainment"
+            ],
+            "prefer": [
+              "판사 이한영",
+              "박희순",
+              "백진희"
+            ]
+          },
+          "owner": "MBC",
+          "program": "MBC 연기대상"
+        }
+      },
+      "scene": "rows of empty award ceremony tables with candles",
+      "prompt": "Scene: rows of empty award ceremony tables with candles Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "조명이 꺼진 빈 촬영장 의자",
+      "scene": "empty director chairs on a quiet drama film set at night",
+      "prompt": "Scene: empty director chairs on a quiet drama film set at night Realistic editorial photograph taken with a full-frame camera, dramatic stage lighting with soft spotlights and gentle haze, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
