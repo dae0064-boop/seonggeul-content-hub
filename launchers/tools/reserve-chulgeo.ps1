@@ -9,7 +9,7 @@ function Say($s) { $l = "$(Get-Date -Format 'HH:mm:ss') [철거] $s"; Write-Host
 Add-Type -Namespace SgResvC -Name Awake -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'
 [SgResvC.Awake]::SetThreadExecutionState([uint32]'0x80000001') | Out-Null
 $me = Get-CimInstance Win32_Process -Filter "ProcessId=$PID" -ErrorAction SilentlyContinue
-for ($k = 0; $k -lt 300; $k++) {
+for ($k = 0; $k -lt 4320; $k++) {
   $older = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $_.Name -match '^(powershell|pwsh)' -and $_.ProcessId -ne $me.ParentProcessId -and $_.CommandLine -match 'reserve-chulgeo\.ps1|chulgeo-day\.ps1' -and $me -and $_.CreationDate -lt $me.CreationDate })
   if (-not $older.Count) { break }
   if ($k % 10 -eq 0) { Say "먼저 돌던 철거 작업이 끝나길 기다려요 ($($older.Count)개)" }
