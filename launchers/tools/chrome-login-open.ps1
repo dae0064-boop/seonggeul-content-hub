@@ -29,7 +29,7 @@ $homeUrl = if ($Site -eq 'tistory') { 'tistory\.com' } else { 'naver\.com' }
 if ($Auto) {
   $dumps = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) 'dumps'
   $mark = Join-Path $dumps "login-open-$Port-$Site.txt"
-  if ((Test-Path $mark) -and ((Get-Date) - (Get-Item $mark).LastWriteTime).TotalHours -lt 3) { exit 0 }
+  if ((Test-Path $mark) -and (Get-Item $mark).LastWriteTime.Date -eq (Get-Date).Date) { exit 0 }   # 2026-12-31 사용자 "새창좀 적당히": 3시간 → 하루 한 번
   Get-Date -Format s | Set-Content $mark
 }
 $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}

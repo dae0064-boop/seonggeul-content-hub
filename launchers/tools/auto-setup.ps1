@@ -56,7 +56,8 @@ Write-Host '  · 끄려면: launchers\auto-setup.cmd -Remove' -ForegroundColor G
 
 # 일어나서 PC 를 켜거나·잠금을 풀거나·절전에서 깨우면 바로 시작 (2026-10-05 사용자: 고정 시각보다 일찍 일어났을 때 바로).
 # tools\on-wake.ps1 이 오늘 남은 글이 있을 때만 auto-day.cmd 를 띄운다. 위 고정 시각 실행은 아무도 PC 를 안 열었을 때의 안전망.
-$wakeAction = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$(Join-Path $PSScriptRoot 'on-wake.ps1')`"" -WorkingDirectory (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent)
+# 2026-12-31 사용자 "새창좀 적당히": powershell 을 바로 부르면 잠금을 풀 때마다 검은 창이 잠깐 보였다 → hidden.vbs 로 창 없이
+$wakeAction = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$(Join-Path $PSScriptRoot 'hidden.vbs')`" `"$(Join-Path $PSScriptRoot 'on-wake.ps1')`"" -WorkingDirectory (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent)
 $wakeTriggers = @(New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME")
 try {
   $cls = Get-CimClass -Namespace 'Root/Microsoft/Windows/TaskScheduler' -ClassName 'MSFT_TaskSessionStateChangeTrigger'
