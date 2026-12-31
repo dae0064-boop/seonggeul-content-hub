@@ -30,6 +30,9 @@ if ($Auto) {
   $dumps = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) 'dumps'
   $mark = Join-Path $dumps "login-open-$Port-$Site.txt"
   if ((Test-Path $mark) -and (Get-Item $mark).LastWriteTime.Date -eq (Get-Date).Date) { exit 0 }   # 2026-12-31 사용자 "새창좀 적당히": 3시간 → 하루 한 번
+  # 알림 창과 합쳐 하루 한 개만 (2026-12-31 사용자 "하루 1번만해 나머지는 하지마")
+  $pop = Join-Path $dumps ('popup-' + (Get-Date -Format 'yyyy-MM-dd') + '.txt')
+  if (Test-Path $pop) { exit 0 }
   Get-Date -Format s | Set-Content $mark
 }
 $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
@@ -47,6 +50,8 @@ if ($Site -ne 'tistory') {
   if ($cc -eq 4) { $login = 'https://nid.naver.com/nidlogin.logout?returl=https%3A%2F%2Fnid.naver.com%2Fnidlogin.login%3Furl%3Dhttps%253A%252F%252Fblog.naver.com%252F' }
   $up = $false; try { Invoke-RestMethod "http://localhost:$Port/json/version" -TimeoutSec 3 | Out-Null; $up = $true } catch {}
 }
+# 실제로 창을 띄울 때만 오늘 한 개 쓴 것으로 센다 (조용히 확인하고 끝난 날은 세지 않음)
+if ($Auto) { Get-Date -Format s | Set-Content (Join-Path (Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) 'dumps') ('popup-' + (Get-Date -Format 'yyyy-MM-dd') + '.txt')) }
 if ($up) {
   # 이미 켜져 있으면 같은 프로필로 새 창을 연다 (크롬이 그 창으로 넘겨줌)
   Start-Detached $chrome -ArgumentList "--remote-debugging-port=$Port", "--user-data-dir=$prof", '--restore-last-session', '--new-window', $login

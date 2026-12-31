@@ -6,8 +6,10 @@ param([Parameter(Mandatory = $true)][string]$Title, [Parameter(Mandatory = $true
 $mk = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) ('dumps\alert-' + ($Title -replace '[^0-9A-Za-z가-힣]', '') + '.txt')
 # 2026-12-31 사용자 "새창좀 적당히 띄워": 같은 제목은 하루 한 번, 모든 알림을 합쳐 하루 3개까지 (나머지는 기록만 — 아침 확인이 보고한다)
 if ((Test-Path $mk) -and (Get-Item $mk).LastWriteTime.Date -eq (Get-Date).Date) { exit 0 }
-$dayCnt = @(Get-ChildItem (Split-Path $mk -Parent) -Filter 'alert-*.txt' -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime.Date -eq (Get-Date).Date }).Count
-if ($dayCnt -ge 3) { exit 0 }
+# 2026-12-31 사용자 "3시간마다 하루 1번만해 나머지는 하지마": 알림 창·로그인 창을 모두 합쳐 하루 한 개만 띄운다 (dumps\popup-<날짜>.txt)
+$pop = Join-Path (Split-Path $mk -Parent) ('popup-' + (Get-Date -Format 'yyyy-MM-dd') + '.txt')
+if (Test-Path $pop) { exit 0 }
+Get-Date -Format s | Set-Content $pop -ErrorAction SilentlyContinue
 Get-Date -Format s | Set-Content $mk -ErrorAction SilentlyContinue
 $t = $Title -replace "'", "''"
 $m = $Message -replace "'", "''"
