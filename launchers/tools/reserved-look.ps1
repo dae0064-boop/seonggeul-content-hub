@@ -6,9 +6,13 @@ $repo = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location $repo
 # -Chulgeo -Dedupe : 두 번 예약된 같은 글을 하나만 남기고 지운다 (2026-12-30, 요청 파일에 '겹침정리')
 # 날짜 지정 예약·철거 예약이 같은 크롬을 쓰는 중이면 끝날 때까지 기다린다 (최대 15시간)
-for ($k = 0; $Chulgeo -and $k -lt 900; $k++) {
+# 지킴이가 날짜 지정 예약과 같은 순간에 띄우면 서로 못 보고 함께 시작했다 (2026-12-31) — 먼저 2분 쉬고, 두 번 이어서 비어 있을 때만 시작
+if ($Chulgeo) { Start-Sleep -Seconds 120 }
+$free = 0
+for ($k = 0; $Chulgeo -and $k -lt 900 -and $free -lt 2; $k++) {
   $busy = @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessId -ne $PID -and $_.CommandLine -match 'reserve-dates\.ps1|reserve-chulgeo\.ps1|chulgeo-day\.ps1|draft-day\.ps1|tistory-day\.ps1' })
-  if (-not $busy.Count) { break }
+  if (-not $busy.Count) { $free++; Start-Sleep -Seconds 20; continue }
+  $free = 0
   Start-Sleep -Seconds 60
 }
 $Port = if ($Chulgeo) { 9223 } else { 9222 }

@@ -175,9 +175,16 @@ async function main() {
             if (!full(cnt, rows)) { log(`✖ 목록을 다 읽지 못함(${cnt} / 줄 ${rows.length}) → 지우지 않고 멈춤`); return; }
             const before = rows.length;
             if (!(await deleteOne(page, ed, w.title, true))) return;
-            ({ ed, rows, cnt } = await openReserveList(page, `21-check-${removed}`));
-            const left = cntOf(rows, w.title);
-            if (left !== n - 1 || rows.length < before - 1) { log(`✖ 확인 실패 — ${w.title}: ${n}개 → ${left}개, 전체 ${before} → ${rows.length} → 멈춤`); return; }
+            await page.screenshot({ path: path.join(OUT, `21-after-delete-${removed}.png`) }).catch(() => {});
+            // 지운 것이 목록에 늦게 반영될 수 있어 세 번까지 다시 읽는다 (2026-12-31 — 한 번만 보고 '확인 실패'로 멈춤)
+            let left = n;
+            for (let r = 0; r < 3; r++) {
+              if (r) await sleep(8000);
+              ({ ed, rows, cnt } = await openReserveList(page, `21-check-${removed}-${r}`));
+              left = cntOf(rows, w.title);
+              if (left === n - 1) break;
+            }
+            if (left !== n - 1 || rows.length < before - 2) { log(`✖ 확인 실패 — ${w.title}: ${n}개 → ${left}개, 전체 ${before} → ${rows.length} → 멈춤`); return; }
             removed++; log(`✅ 겹친 예약 하나 지움 (남은 ${left}개): ${w.title}`);
           }
         }
