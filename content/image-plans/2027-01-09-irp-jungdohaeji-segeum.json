@@ -1,0 +1,94 @@
+{
+  "slug": "2027-01-09-irp-jungdohaeji-segeum",
+  "title": "IRP 중도해지 세금, 퇴직금 옮긴 몫도 기타소득세일까 (3갈래)",
+  "source": "1/9 티스토리 원고 15:00 (12/31 PC 대화 미리 쓰기)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "겨울 거실 탁자 위 노트북 자판에 손을 올린 40대 남성의 손 (대표사진)",
+      "prompt": "Camera and composition: close-up of hands only doing the key action of the topic, no face in the frame, shallow depth of field. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. Close-up of a Korean man's hands in his forties resting on a laptop keyboard on a living room table in winter, a blank document beside it. Expression: determined, nodding, sleeves rolled up. Color theme: terracotta and warm beige tones with a sage green accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "손만 크게 (얼굴 없음)",
+      "bg": "terracotta and warm beige tones with a sage green accent",
+      "note": "대표",
+      "thumb_shot": "hands",
+      "thumb_theme": "brick",
+      "thumb_person": "40대 남성의 손",
+      "thumb_mood": "결심",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "brick",
+        "font": "jua",
+        "title": "IRP 중도해지\n세금 얼마일까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "IRP 안의 돈을 세 갈래로 나눠 세율을 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "IRP 돈마다 세금",
+        "ask": "해지하면 다 16.5%예요?",
+        "heads": [
+          "공제 받은 돈",
+          "공제 안 받은 돈"
+        ],
+        "items": [
+          [
+            "기타소득세",
+            "세금이 붙지 않아요"
+          ],
+          [
+            "16.5%",
+            "그대로"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "900만 원 납입 뒤 해지했을 때 받은 공제와 낼 세금을 적은 숫자 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "900만 넣고 해지하면",
+        "items": [
+          [
+            "13.2%",
+            "받은 공제율",
+            "5,500만 초과"
+          ],
+          [
+            "950만",
+            "해지 금액",
+            "수익 50만 포함"
+          ],
+          [
+            "16.5%",
+            "해지 세율",
+            "기타소득세"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "겨울 햇살이 드는 책상 위의 서류 봉투와 계산기",
+      "prompt": "Camera and composition: a document envelope and a calculator on a desk in winter sunlight. A document envelope and a calculator on a desk in winter sunlight, no people, no text. Background color: warm terracotta and cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a document envelope and a calculator on a desk in winter sunlight",
+      "bg": "warm terracotta and cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "envelope calculator desk sunlight",
+        "scene_en": "a document envelope and a calculator on a desk in winter sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

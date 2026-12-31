@@ -1,0 +1,86 @@
+{
+  "slug": "2027-01-08-angyeong-yeonmaljeongsan",
+  "title": "안경 연말정산, 콘택트렌즈까지 1인당 얼마나 될까 (50만 원)",
+  "source": "1/8 티스토리 원고 10:20 (12/31 PC 대화 미리 쓰기)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "겨울 안경원 거울 앞에서 새 안경을 써 보며 웃는 10대 딸과 40대 엄마 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A Korean teenage daughter trying on new glasses in front of a mirror at an optical shop in winter, her mother in her forties standing beside her and smiling as they talk. Expression: bright happy smile. Color theme: sage green and sand beige tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "두 사람이 마주 보고 이야기",
+      "bg": "sage green and sand beige tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "teal",
+      "thumb_person": "10대 딸과 40대 엄마",
+      "thumb_mood": "반가움",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "안경 연말정산\n렌즈도 될까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "안경 연말정산에 들어가는 것과 빠지는 것을 정리한 확인 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "안경 공제 되는 것",
+        "ask": "렌즈도 의료비 돼요?",
+        "items": [
+          "도수가 있는 시력교정 안경",
+          "시력교정용 콘택트렌즈",
+          "본인과 기본공제 받는 가족 몫",
+          "안경원 영수증이 있는 구입"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "1명당 50만 원 한도와 15% 공제율을 적은 숫자 카드",
+      "kind": "card",
+      "card": {
+        "type": "number",
+        "title": "안경 공제 숫자",
+        "items": [
+          [
+            "50만",
+            "1명당 한도",
+            "안경과 렌즈 합쳐"
+          ],
+          [
+            "3%",
+            "총급여 문턱",
+            "넘어야 시작"
+          ],
+          [
+            "15%",
+            "의료비 공제율",
+            "넘는 몫에"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "겨울 햇살이 드는 거실 탁자 위의 안경과 영수증 봉투",
+      "prompt": "Camera and composition: a pair of glasses and a receipt envelope on a living room table in winter sunlight. A pair of glasses and a receipt envelope on a living room table in winter sunlight, no people, no text. Background color: teal blue and warm ivory. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a pair of glasses and a receipt envelope on a living room table in winter sunlight",
+      "bg": "teal blue and warm ivory",
+      "kind": "photo",
+      "photo": {
+        "query_en": "eyeglasses table winter sunlight",
+        "scene_en": "a pair of glasses and a receipt envelope on a living room table in winter sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}
