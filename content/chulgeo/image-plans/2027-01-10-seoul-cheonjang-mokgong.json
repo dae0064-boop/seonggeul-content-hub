@@ -1,0 +1,98 @@
+{
+  "slug": "2027-01-10-seoul-cheonjang-mokgong",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "작업등 아래 천장 틀을 고정하는 목수의 뒷모습 (대표사진)",
+      "scene": "a carpenter in a safety helmet seen from behind fixing a wooden ceiling frame in an apartment, lit by a work lamp in the evening.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a carpenter in a safety helmet seen from behind fixing a wooden ceiling frame in an apartment, lit by a work lamp in the evening. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "천장 목공\n틀 남길까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "천장판을 뜯어 드러난 나무 틀",
+      "scene": "an apartment ceiling with old ceiling boards removed, exposing the wooden frame above, no people.",
+      "prompt": "Camera and composition: an apartment ceiling with old ceiling boards removed, exposing the wooden frame above, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "틀 남기기와 새로 짜기 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "틀 남기기 vs 새로",
+        "items": [
+          [
+            "기존 틀 남기기",
+            "새로 짜기"
+          ],
+          [
+            "판만 새로",
+            "틀부터 새로"
+          ],
+          [
+            "수평 맞으면 가능",
+            "기울면 새로"
+          ],
+          [
+            "일이 적은 편",
+            "모양 바꾸기 쉬움"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "처지고 옛 못이 박힌 오래된 천장 각재",
+      "scene": "close-up of an old wooden ceiling stud with a slight sag and old nails.",
+      "prompt": "Camera and composition: close-up of an old wooden ceiling stud with a slight sag and old nails. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "아래에서 본 우물천장 틀 작업",
+      "scene": "a recessed ceiling design frame being built, view from below, no people.",
+      "prompt": "Camera and composition: a recessed ceiling design frame being built, view from below, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "현관 옆에 묶어 둔 옛 천장판과 각재",
+      "scene": "old ceiling boards and lumber bundled near the apartment entrance.",
+      "prompt": "Camera and composition: old ceiling boards and lumber bundled near the apartment entrance. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "천장 목공 전 정해 둘 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "정해 둘 것",
+        "items": [
+          "천장 모양",
+          "조명 자리",
+          "틀 상태",
+          "몰딩 여부"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 작업등 아래 판을 붙인 반듯한 천장",
+      "scene": "a finished smooth ceiling frame covered with boards, evening work lamp light.",
+      "prompt": "Camera and composition: a finished smooth ceiling frame covered with boards, evening work lamp light. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

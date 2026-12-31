@@ -1,0 +1,100 @@
+{
+  "slug": "2027-01-09-siheung-gangmaru-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "마루를 걷어 내고 본드가 남은 바닥 (대표사진)",
+      "scene": "high-angle view of an apartment floor where engineered wood flooring has been removed, showing glue marks on the concrete base.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view of an apartment floor where engineered wood flooring has been removed, showing glue marks on the concrete base. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "강마루 철거\n본드가 갈라요",
+        "look": "band",
+        "theme": "olive"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "윤기 나는 마루가 깔린 아파트 거실",
+      "scene": "an apartment living room with glossy engineered wood flooring, furniture moved out.",
+      "prompt": "Camera and composition: an apartment living room with glossy engineered wood flooring, furniture moved out. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "강마루와 강화마루 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "강마루와 강화마루",
+        "items": [
+          [
+            "강마루",
+            "강화마루"
+          ],
+          [
+            "본드로 붙임",
+            "끼워 맞춤"
+          ],
+          [
+            "떼면 본드 남음",
+            "들어 올려 걷음"
+          ],
+          [
+            "긁어내기 필요",
+            "바닥 정리 적음"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "바닥에 굳어 남은 본드 자국",
+      "scene": "close-up of hardened glue ridges left on a concrete floor after flooring removal.",
+      "prompt": "Camera and composition: close-up of hardened glue ridges left on a concrete floor after flooring removal. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥 스크레이퍼를 쥔 장갑 낀 손",
+      "scene": "gloved hands holding a floor scraper against glue on a concrete floor, only hands visible.",
+      "prompt": "Camera and composition: gloved hands holding a floor scraper against glue on a concrete floor, only hands visible. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "묶어 둔 마루판 더미",
+      "scene": "stacked strips of removed wood flooring tied in bundles near the entrance.",
+      "prompt": "Camera and composition: stacked strips of removed wood flooring tied in bundles near the entrance. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "사진과 함께 알릴 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진과 함께 알릴 것",
+        "items": [
+          "마루 종류",
+          "바닥 평수",
+          "다음 바닥재",
+          "층수·엘리베이터"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "흐린 날 창가 빛 아래 정리된 콘크리트 바닥",
+      "scene": "a clean concrete floor after flooring and glue removal, soft overcast light from the window.",
+      "prompt": "Camera and composition: a clean concrete floor after flooring and glue removal, soft overcast light from the window. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

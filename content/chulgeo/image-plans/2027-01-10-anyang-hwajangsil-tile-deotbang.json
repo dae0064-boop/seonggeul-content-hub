@@ -1,0 +1,101 @@
+{
+  "slug": "2027-01-10-anyang-hwajangsil-tile-deotbang",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "타일을 걷어 낸 화장실 바닥을 위에서 본 모습 (대표사진)",
+      "scene": "high-angle view looking down at a bathroom floor where old tiles have been removed, showing the bare base and a drain.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: high-angle view looking down at a bathroom floor where old tiles have been removed, showing the bare base and a drain. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "타일 덧방\n철거가 먼저?",
+        "look": "band",
+        "style": "pop",
+        "theme": "plum"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "일부 금이 간 옛 타일이 있는 화장실",
+      "scene": "a bathroom with old wall and floor tiles, a few tiles cracked, morning light.",
+      "prompt": "Camera and composition: a bathroom with old wall and floor tiles, a few tiles cracked, morning light. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거가 먼저인 경우 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "철거가 먼저인 경우",
+        "items": [
+          "타일이 들뜸",
+          "이미 덧방함",
+          "물이 샘",
+          "배관 바꿈"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "살짝 들린 빈 소리 나는 벽 타일",
+      "scene": "close-up of a hollow-sounding loose tile lifted slightly from a bathroom wall.",
+      "prompt": "Camera and composition: close-up of a hollow-sounding loose tile lifted slightly from a bathroom wall. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "두꺼워진 화장실 문턱 가장자리",
+      "scene": "the edge of a bathroom doorway showing a thick threshold from layered tiles.",
+      "prompt": "Camera and composition: the edge of a bathroom doorway showing a thick threshold from layered tiles. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "타일을 걷어 시멘트와 배관 홈이 보이는 벽",
+      "scene": "a bathroom wall with old tiles removed showing cement and pipe channels.",
+      "prompt": "Camera and composition: a bathroom wall with old tiles removed showing cement and pipe channels. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "덧방과 철거 뒤 새로 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "덧방과 철거 뒤 새로",
+        "items": [
+          [
+            "덧방",
+            "철거 뒤 새로"
+          ],
+          [
+            "기존 타일 위에",
+            "다 걷고 새로"
+          ],
+          [
+            "공사 짧은 편",
+            "방수부터 다시"
+          ],
+          [
+            "두께 늘어남",
+            "두께 원래대로"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 타일을 기다리는 아침 빛 속 화장실",
+      "scene": "a bathroom ready for new tiling after removal, morning light.",
+      "prompt": "Camera and composition: a bathroom ready for new tiling after removal, morning light. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

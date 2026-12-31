@@ -1,0 +1,100 @@
+{
+  "slug": "2027-01-10-siheung-anbang-gabyeok",
+  "brand": "다와이철거",
+  "mood": "morning",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "안방에 틀을 세우는 목수의 옆모습 (대표사진)",
+      "scene": "a carpenter in a safety helmet seen from the side installing a stud frame in a master bedroom, soft morning light.",
+      "shot": "worker",
+      "prompt": "Camera and composition: a carpenter in a safety helmet seen from the side installing a stud frame in a master bedroom, soft morning light. Shot type: one worker wearing a safety helmet, seen from behind or from the side, working in the space. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "안방 가벽\n드레스룸 3가지",
+        "look": "band",
+        "style": "pop",
+        "theme": "teal"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "침대 옆으로 빈 공간이 있는 안방",
+      "scene": "a master bedroom with a bed against one wall and empty space where a dressing room could go, no people.",
+      "prompt": "Camera and composition: a master bedroom with a bed against one wall and empty space where a dressing room could go, no people. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "먼저 정할 3가지 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "먼저 정할 3가지",
+        "items": [
+          "드레스룸 깊이",
+          "문 방식",
+          "조명과 환기"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "안방 바닥에 테이프로 그은 가벽 선",
+      "scene": "a tape line on a bedroom floor marking a future partition, morning light, no people.",
+      "prompt": "Camera and composition: a tape line on a bedroom floor marking a future partition, morning light, no people. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "가벽 입구 위에 단 미닫이 레일",
+      "scene": "a sliding door track fixed at the top of a partition opening, close-up.",
+      "prompt": "Camera and composition: a sliding door track fixed at the top of a partition opening, close-up. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "가벽이 천장에 닿을 자리 옆의 조명",
+      "scene": "a ceiling corner of a bedroom with a light fixture near where a partition will meet the ceiling.",
+      "prompt": "Camera and composition: a ceiling corner of a bedroom with a light fixture near where a partition will meet the ceiling. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "여닫이와 미닫이 문 방식 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "문 방식 비교",
+        "items": [
+          [
+            "여닫이",
+            "미닫이"
+          ],
+          [
+            "문 열 자리 필요",
+            "옆으로 밀어요"
+          ],
+          [
+            "닫으면 잘 막힘",
+            "공간을 덜 차지"
+          ],
+          [
+            "문틀 단순",
+            "레일 자리 필요"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "아침 빛 속 가벽으로 나눈 드레스룸",
+      "scene": "a finished partition creating a dressing area in a bedroom, morning light.",
+      "prompt": "Camera and composition: a finished partition creating a dressing area in a bedroom, morning light. Realistic documentary photograph taken with a full-frame camera, soft warm early-morning sunlight coming through the window, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

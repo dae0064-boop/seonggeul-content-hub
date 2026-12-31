@@ -1,0 +1,98 @@
+{
+  "slug": "2027-01-10-seoul-yokjo-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "욕조 가장자리에 놓인 철거 공구 (대표사진)",
+      "scene": "close-up of a demolition hammer, a chisel and work gloves resting on the edge of an old bathtub in a bathroom, shallow depth of field.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of a demolition hammer, a chisel and work gloves resting on the edge of an old bathtub in a bathroom, shallow depth of field. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "욕조 철거\n샤워로 바꾸면"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "타일 앞판으로 둘러싼 매립 욕조",
+      "scene": "a bathroom with a built-in bathtub enclosed by a tiled front panel, soft window light.",
+      "prompt": "Camera and composition: a bathroom with a built-in bathtub enclosed by a tiled front panel, soft window light. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "욕조만 뗄 때와 샤워 공간으로 바꿀 때 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "욕조만 vs 샤워 공간",
+        "items": [
+          [
+            "욕조만 뗄 때",
+            "샤워 공간으로"
+          ],
+          [
+            "욕조와 앞판",
+            "바닥 타일 더함"
+          ],
+          [
+            "방수 일부",
+            "방수 새로"
+          ],
+          [
+            "배수 그대로",
+            "배수 옮길 수도"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "욕조를 뗀 뒤 드러난 바닥과 옛 배수구",
+      "scene": "the bathroom floor and wall after a bathtub is removed, showing rough cement and an old drain.",
+      "prompt": "Camera and composition: the bathroom floor and wall after a bathtub is removed, showing rough cement and an old drain. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "타일 앞판을 깨어 안쪽 벽돌이 보이는 욕조",
+      "scene": "a tiled front panel of a bathtub being broken open, showing the brick support inside.",
+      "prompt": "Camera and composition: a tiled front panel of a bathtub being broken open, showing the brick support inside. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "현관 옆 마대와 떼어 낸 옛 욕조",
+      "scene": "an old bathtub and broken tiles in sacks near a front door, ready to be carried out.",
+      "prompt": "Camera and composition: an old bathtub and broken tiles in sacks near a front door, ready to be carried out. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "욕조 사진 보낼 곳 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진 보낼 곳",
+        "items": [
+          "욕조 전체",
+          "욕조 앞판",
+          "배수구 자리",
+          "욕실 바닥 전체"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "방수를 기다리는 욕조 뗀 욕실",
+      "scene": "a bathroom after bathtub removal, prepared for waterproofing, soft overcast light.",
+      "prompt": "Camera and composition: a bathroom after bathtub removal, prepared for waterproofing, soft overcast light. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "2027-01-08-seoul-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "먼지 쌓인 바닥 위 철거 공구 (대표사진)",
+      "scene": "close-up of demolition tools, a hammer, a pry bar and work gloves resting on a dusty apartment floor.",
+      "shot": "tools",
+      "prompt": "Camera and composition: close-up of demolition tools, a hammer, a pry bar and work gloves resting on a dusty apartment floor. Shot type: close-up of demolition tools such as a hammer, a pry bar, a cutting machine and work gloves resting on a dusty floor in the space, shallow depth of field. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "철거 비용\n사진 5가지",
+        "look": "band",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "반쯤 뜯긴 아파트 거실과 한쪽에 쌓인 자재",
+      "scene": "a half-demolished apartment living room with stripped materials piled in one corner.",
+      "prompt": "Camera and composition: a half-demolished apartment living room with stripped materials piled in one corner. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "사진으로 보낼 5가지 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진으로 보낼 5가지",
+        "items": [
+          "뜯을 곳",
+          "마감재 종류",
+          "층수·엘리베이터",
+          "반출 동선",
+          "공사 가능 일정"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "엘리베이터 옆 복도에 묶어 둔 폐기물 마대",
+      "scene": "tied debris sacks lined up neatly along an apartment corridor next to the elevator.",
+      "prompt": "Camera and composition: tied debris sacks lined up neatly along an apartment corridor next to the elevator. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "견적 사진 찍는 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "견적 사진 찍는 순서",
+        "items": [
+          "방마다 문 앞에서",
+          "욕실·주방 바닥과 벽",
+          "현관에서 엘리베이터",
+          "보내고 상담 받기"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "철거 뒤 쓸어 정리한 거실 바닥",
+      "scene": "a living room floor swept clean after demolition, a broom leaning on the wall.",
+      "prompt": "Camera and composition: a living room floor swept clean after demolition, a broom leaning on the wall. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "견적 상담용으로 문 앞에서 찍은 욕실 바닥",
+      "scene": "a bathroom floor with old tiles, photographed from the doorway for a quote.",
+      "prompt": "Camera and composition: a bathroom floor with old tiles, photographed from the doorway for a quote. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "다 비운 방에 들어온 낮 햇빛",
+      "scene": "an empty room after demolition with daylight coming in through the window.",
+      "prompt": "Camera and composition: an empty room after demolition with daylight coming in through the window. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
