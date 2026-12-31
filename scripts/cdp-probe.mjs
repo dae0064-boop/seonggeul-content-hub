@@ -42,6 +42,19 @@ try {
   const all = browser.contexts().flatMap((c) => c.pages());
   const pages = all.length;
   clearTimeout(timer);
+  // --minimize (2026-12-31 사용자 "새창좀 적당히 띄워"): --restore-last-session 으로 되살아난 창은 --start-minimized 를 안 따라 화면에 떴다 → 모든 창을 최소화
+  if (process.argv.includes('--minimize')) {
+    try {
+      const cdp = await browser.newBrowserCDPSession();
+      const { targetInfos } = await cdp.send('Target.getTargets');
+      const wins = new Set();
+      for (const t of targetInfos.filter((t) => t.type === 'page')) {
+        const w = await cdp.send('Browser.getWindowForTarget', { targetId: t.targetId }).catch(() => null);
+        if (w && !wins.has(w.windowId)) { wins.add(w.windowId); await cdp.send('Browser.setWindowBounds', { windowId: w.windowId, bounds: { windowState: 'minimized' } }).catch(() => {}); }
+      }
+      await cdp.detach().catch(() => {});
+    } catch {}
+  }
   if (trimOver && pages > trimOver) {
     const idx = pickTabsToClose(all.map((p) => p.url()));
     let closed = 0;

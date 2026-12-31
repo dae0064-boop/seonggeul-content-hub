@@ -4,7 +4,10 @@
 param([Parameter(Mandatory = $true)][string]$Title, [Parameter(Mandatory = $true)][string]$Message)
 # 같은 제목의 알림은 3시간에 한 번만 — 날짜마다 실패하면 창이 줄줄이 떠서 하던 일이 끊겼다 (2026-12-29 사용자)
 $mk = Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) ('dumps\alert-' + ($Title -replace '[^0-9A-Za-z가-힣]', '') + '.txt')
-if ((Test-Path $mk) -and ((Get-Date) - (Get-Item $mk).LastWriteTime).TotalHours -lt 3) { exit 0 }
+# 2026-12-31 사용자 "새창좀 적당히 띄워": 같은 제목은 하루 한 번, 모든 알림을 합쳐 하루 3개까지 (나머지는 기록만 — 아침 확인이 보고한다)
+if ((Test-Path $mk) -and (Get-Item $mk).LastWriteTime.Date -eq (Get-Date).Date) { exit 0 }
+$dayCnt = @(Get-ChildItem (Split-Path $mk -Parent) -Filter 'alert-*.txt' -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime.Date -eq (Get-Date).Date }).Count
+if ($dayCnt -ge 3) { exit 0 }
 Get-Date -Format s | Set-Content $mk -ErrorAction SilentlyContinue
 $t = $Title -replace "'", "''"
 $m = $Message -replace "'", "''"

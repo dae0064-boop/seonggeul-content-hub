@@ -23,7 +23,8 @@ try { & (Join-Path $PSScriptRoot 'ent-watch-setup.ps1') -IfMissing | Out-Null } 
 try { & (Join-Path $PSScriptRoot 'wake-fix-setup.ps1') -IfMissing | Out-Null } catch { }  # 절전에서 깬 뒤 반복 작업 되살리기 (2026-12-02)
 # 2026-10-05: 켜거나 잠금을 풀면 바로 시작하는 작업(SeonggeulMorningStart)이 없으면 다시 등록한다
 $wake = Get-ScheduledTask -TaskName 'SeonggeulMorningStart'
-if (@($t.Triggers).Count -ge 2 -and -not $battery -and $wake) { exit 0 }
+$wakeHidden = $wake -and (@($wake.Actions)[0].Execute -match 'wscript')   # 2026-12-31: 옛 등록(powershell 바로)은 검은 창이 보여 다시 등록
+if (@($t.Triggers).Count -ge 2 -and -not $battery -and $wake -and $wakeHidden) { exit 0 }
 $at = ([datetime]$t.Triggers[0].StartBoundary).ToString('HH:mm')
 & (Join-Path $PSScriptRoot 'auto-setup.ps1') -At $at | Out-Null
 Write-Host "작업 스케줄러를 다시 등록했어요 (첫 실행 $at, 다시 시도 시각·배터리에서도 실행·켜면 바로 시작)."
