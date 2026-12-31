@@ -1,0 +1,87 @@
+{
+  "slug": "2027-01-09-siheung-pyegimul-sugeo",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "현관 옆에 묶어 쌓아 둔 마대와 판재 (대표사진)",
+      "scene": "neatly tied debris sacks and bundled boards stacked by an apartment entrance, ready to be carried out.",
+      "shot": "debris",
+      "prompt": "Camera and composition: neatly tied debris sacks and bundled boards stacked by an apartment entrance, ready to be carried out. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "폐기물 수거\n수거만 맡길 때"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "직접 뜯은 방 한쪽에 모아 둔 자재",
+      "scene": "a room after self renovation with broken tiles, boards and sacks gathered in one corner, no people.",
+      "prompt": "Camera and composition: a room after self renovation with broken tiles, boards and sacks gathered in one corner, no people. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "수거 전에 나눌 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "수거 전에 나눌 것",
+        "items": [
+          "타일·시멘트 조각",
+          "나무·합판",
+          "석고보드",
+          "비닐·포장재",
+          "가구·가전"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "보양한 복도에 줄지어 놓은 마대",
+      "scene": "filled debris sacks lined up neatly on a protected corridor floor.",
+      "prompt": "Camera and composition: filled debris sacks lined up neatly on a protected corridor floor. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "트럭이 설 수 있는 집 앞 좁은 골목",
+      "scene": "a narrow alley in front of a house where a small truck could park, no people.",
+      "prompt": "Camera and composition: a narrow alley in front of a house where a small truck could park, no people. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "끈으로 묶어 둔 판재와 석고보드 조각",
+      "scene": "a pile of wooden boards and gypsum pieces bundled with string.",
+      "prompt": "Camera and composition: a pile of wooden boards and gypsum pieces bundled with string. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "수거 맡기는 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "수거 맡기는 순서",
+        "items": [
+          "양과 종류 찍기",
+          "반출 길 찍기",
+          "날짜 정하기",
+          "실어 가기"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "폐기물을 내보내고 쓸어 둔 복도",
+      "scene": "an empty corridor after waste removal, swept clean in daylight.",
+      "prompt": "Camera and composition: an empty corridor after waste removal, swept clean in daylight. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

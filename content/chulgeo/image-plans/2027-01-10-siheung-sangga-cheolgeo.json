@@ -1,0 +1,90 @@
+{
+  "slug": "2027-01-10-siheung-sangga-cheolgeo",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "저녁 작업등 아래 가게 입구에 쌓인 마대 (대표사진)",
+      "scene": "tied debris sacks and dismantled shop shelves stacked at a shop entrance in the evening, lit by a work lamp, no people.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks and dismantled shop shelves stacked at a shop entrance in the evening, lit by a work lamp, no people. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "상가 철거\n물어볼 5가지",
+        "look": "band",
+        "theme": "brick"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "철거 전 카운터와 선반, 천장판이 있는 가게",
+      "scene": "a small shop interior with counters, shelves and a dropped ceiling before demolition, no people.",
+      "prompt": "Camera and composition: a small shop interior with counters, shelves and a dropped ceiling before demolition, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "건물주에게 물을 5가지 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "건물주에게 물을 5가지",
+        "items": [
+          "원상복구 범위",
+          "작업 가능 시간",
+          "반출 통로",
+          "차 댈 자리",
+          "확인하는 날"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "폐기물을 나르는 건물 뒤쪽 통로",
+      "scene": "a building rear corridor and service door used for carrying out debris, no people.",
+      "prompt": "Camera and composition: a building rear corridor and service door used for carrying out debris, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "저녁 상가 건물 앞 좁은 주차 자리",
+      "scene": "a narrow parking area in front of a shopping building in the evening, no people.",
+      "prompt": "Camera and composition: a narrow parking area in front of a shopping building in the evening, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "천장판을 반쯤 걷어 낸 철거 중 가게",
+      "scene": "a shop under demolition with ceiling panels partly removed, work lamp light.",
+      "prompt": "Camera and composition: a shop under demolition with ceiling panels partly removed, work lamp light. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "상가 철거 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "상가 철거 순서",
+        "items": [
+          "건물주와 범위",
+          "집기 빼기",
+          "철거하기",
+          "쓸고 정리",
+          "함께 확인"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 작업등 아래 철거를 마친 빈 가게",
+      "scene": "an empty shop after demolition lit by a work lamp in the evening.",
+      "prompt": "Camera and composition: an empty shop after demolition lit by a work lamp in the evening. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

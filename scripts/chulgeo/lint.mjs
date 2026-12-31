@@ -45,6 +45,8 @@ const TITLE_TYPES = ['질문', '상황', '숫자', '비교'];
 //   메인 키워드는 keywords.tsv 에 있는 말만, 제목 맨 앞에. 같은 말은 14일 지나면 다시 쓴다(한 번만 쓰기 규칙이 억지 글감을 만들었다).
 export const INTENT_FROM = '2026-12-28';
 const REUSE_DAYS = 14, MIN_VOLUME = 20;
+// 검색량은 2026-12-31 에 처음 keywords.tsv 에 옮겼다 — 그 전에 써 둔(예약된) 12/28~1/3 원고는 검색량 하한으로 막지 않는다
+export const VOLUME_FROM = '2027-01-04';
 const LANES = { 비용: 3, 상가: 2, 주거: 2, 목공: 2, 업체: 1 };
 const KEYWORDS = path.join(ROOT, 'content', 'chulgeo', 'keywords.tsv');
 const OFFICIAL = /^https:\/\/([\w-]+\.)*(go\.kr|or\.kr|semas\.or\.kr|sbiz24\.kr)(\/|$)/;
@@ -107,7 +109,7 @@ export function lintOne(file, others = []) {
   const lane = intent ? keywordRows().get(noSpace(post.mainKeyword || '')) : null;
   if (intent && post.mainKeyword) {
     if (!lane) errors.push(`메인 키워드 "${post.mainKeyword}" 가 content/chulgeo/keywords.tsv 에 없음 — 문의할 사람이 치는 말만 쓴다 (README 🎯)`);
-    else if (lane.vol != null && lane.vol < MIN_VOLUME) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${lane.vol} — ${MIN_VOLUME} 이상인 말로`);
+    else if (date >= VOLUME_FROM && lane.vol != null && lane.vol < MIN_VOLUME) errors.push(`메인 키워드 "${post.mainKeyword}" 월 검색량 ${lane.vol} — ${MIN_VOLUME} 이상인 말로`);
     if (!regionOf(post)) errors.push(`지역이 없음 — sub_keywords 하나에 ${REGIONS.join('·')}`);
     // 제목 앞에는 지역이나 짧은 종류 말(상가·인테리어 등)까지만 올 수 있다
     const at = noSpace(post.title).indexOf(noSpace(post.mainKeyword));
