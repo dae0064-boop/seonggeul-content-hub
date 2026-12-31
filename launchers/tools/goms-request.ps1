@@ -20,6 +20,7 @@ if (Test-Path $rlq) { try {
     . (Join-Path $PSScriptRoot 'lib-detach.ps1')
     $rla = @('-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot 'reserved-look.ps1')`"", '-Chulgeo', '-Dates', $rld)
     if ($rlt -match '겹침정리') { $rla += '-Dedupe' }
+    git -C $repo pull -q --ff-only 2>$null   # 2026-12-31: 고친 지우기 확인을 새로 받아 쓰게
     Start-Detached powershell.exe -ArgumentList $rla
   } else { & (Join-Path $PSScriptRoot 'reserved-look.ps1') | Out-Null }
 } catch { } }
