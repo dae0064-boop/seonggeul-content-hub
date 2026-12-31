@@ -1,0 +1,128 @@
+{
+  "slug": "2027-01-01-dream-collab-premiere",
+  "mood": "daylight",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "대표사진 — 꿈의 콜라보 예고",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "꿈의 콜라보 박정현 소향 차지연 예고",
+            "must": [
+              "꿈의 콜라보"
+            ],
+            "channels": [
+              "tvN",
+              "tvN D ENT",
+              "tvN DRAMA",
+              "tvN SHOW"
+            ],
+            "prefer": [
+              "박정현",
+              "소향",
+              "차지연"
+            ]
+          },
+          "owner": "tvN",
+          "program": "꿈의 콜라보"
+        }
+      },
+      "scene": "a grand cathedral square in Europe at dusk with an outdoor stage and warm lights",
+      "prompt": "Scene: a grand cathedral square in Europe at dusk with an outdoor stage and warm lights Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "꿈의 콜라보 티저 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "꿈의 콜라보 티저 밀라노",
+            "must": [
+              "꿈의 콜라보"
+            ],
+            "channels": [
+              "tvN",
+              "tvN D ENT",
+              "tvN DRAMA",
+              "tvN SHOW"
+            ],
+            "prefer": [
+              "티저",
+              "밀라노"
+            ]
+          },
+          "owner": "tvN",
+          "program": "꿈의 콜라보"
+        }
+      },
+      "scene": "an orchestra stage with empty chairs and music stands under soft light",
+      "prompt": "Scene: an orchestra stage with empty chairs and music stands under soft light Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "정보 카드 — 꿈의 콜라보 한눈에",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "꿈의 콜라보 한눈에",
+        "items": [
+          "1월 5일 밤 10시 10분",
+          "tvN 음악 예능",
+          "박정현·소향·차지연",
+          "첫 무대 밀라노 두오모"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "해 질 녘 유럽 광장의 대성당과 무대 조명",
+      "scene": "a European cathedral square at sunset with stage lights set up in front",
+      "prompt": "Scene: a European cathedral square at sunset with stage lights set up in front Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "꿈의 콜라보 무대 장면",
+      "kind": "photo",
+      "photo": {
+        "still": {
+          "youtube_search": {
+            "query": "꿈의 콜라보 무대 리처드 용재 오닐",
+            "must": [
+              "꿈의 콜라보"
+            ],
+            "channels": [
+              "tvN",
+              "tvN D ENT",
+              "tvN DRAMA",
+              "tvN SHOW"
+            ],
+            "prefer": [
+              "무대",
+              "오케스트라"
+            ]
+          },
+          "owner": "tvN",
+          "program": "꿈의 콜라보"
+        }
+      },
+      "scene": "a viola resting on a chair beside sheet music on a concert stage",
+      "prompt": "Scene: a viola resting on a chair beside sheet music on a concert stage Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "빈 콘서트홀 무대 위 세 개의 마이크",
+      "scene": "three microphones standing on an empty concert hall stage under spotlights",
+      "prompt": "Scene: three microphones standing on an empty concert hall stage under spotlights Realistic editorial photograph taken with a full-frame camera, soft natural daylight, calm and airy, shallow depth of field, rich but natural colors, Korean setting. No people, faces, silhouettes or human figures anywhere in the image; show only objects, places and light. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, screens, posters, papers and labels stay blank. No brand marks, no broadcaster logos."
+    }
+  ],
+  "brand": "연예"
+}
