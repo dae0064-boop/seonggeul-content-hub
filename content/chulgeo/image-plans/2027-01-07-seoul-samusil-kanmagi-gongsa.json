@@ -1,0 +1,94 @@
+{
+  "slug": "2027-01-07-seoul-samusil-kanmagi-gongsa",
+  "brand": "다와이철거",
+  "mood": "overcast",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "회색 카펫과 천장 틀만 남은 빈 사무실 (대표사진)",
+      "scene": "an empty office floor with grey carpet tiles and a ceiling grid, soft overcast window light, no people.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty office floor with grey carpet tiles and a ceiling grid, soft overcast window light, no people. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "사무실 칸막이\n원상복구까지"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "석고 칸막이로 작은 방들을 나눈 사무실",
+      "scene": "an office with gypsum partitions forming small rooms, doors left open, no people.",
+      "prompt": "Camera and composition: an office with gypsum partitions forming small rooms, doors left open, no people. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "칸막이 종류 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "칸막이 종류",
+        "items": [
+          [
+            "석고보드 칸막이",
+            "조립식 칸막이"
+          ],
+          [
+            "벽처럼 단단함",
+            "부품 끼워 세움"
+          ],
+          [
+            "뗄 때 폐기물 많음",
+            "떼기 비교적 쉬움"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "천장 틀과 만나는 칸막이 윗부분",
+      "scene": "the top of a partition meeting a suspended ceiling grid, a few ceiling tiles removed.",
+      "prompt": "Camera and composition: the top of a partition meeting a suspended ceiling grid, a few ceiling tiles removed. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "칸막이를 뗀 자리에 카펫 색이 다르게 남은 바닥",
+      "scene": "an office floor where a partition was removed, leaving a strip of different carpet color.",
+      "prompt": "Camera and composition: an office floor where a partition was removed, leaving a strip of different carpet color. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "칸막이 전 확인할 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "칸막이 전 확인할 것",
+        "items": [
+          "원상복구 특약",
+          "천장 구조",
+          "콘센트 위치",
+          "냉난방 바람길"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "엘리베이터 옆에 묶어 둔 뜯은 칸막이 보드",
+      "scene": "tied bundles of removed partition boards stacked by an office elevator.",
+      "prompt": "Camera and composition: tied bundles of removed partition boards stacked by an office elevator. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 칸막이로 회의실을 나눈 흐린 날 사무실",
+      "scene": "an open office space with a new partition dividing a meeting room, overcast light.",
+      "prompt": "Camera and composition: an open office space with a new partition dividing a meeting room, overcast light. Realistic documentary photograph taken with a full-frame camera, soft cool overcast light from the window, muted calm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

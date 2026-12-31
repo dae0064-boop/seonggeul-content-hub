@@ -1,0 +1,94 @@
+{
+  "slug": "2027-01-06-ansan-geollebatgi-molding-sigong",
+  "brand": "다와이철거",
+  "mood": "golden",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "벽 아래에 새 걸레받이를 눌러 붙이는 손 (대표사진)",
+      "scene": "close-up of gloved hands pressing a new white skirting board against the bottom of a wall above a wooden floor, late afternoon light.",
+      "shot": "hands",
+      "prompt": "Camera and composition: close-up of gloved hands pressing a new white skirting board against the bottom of a wall above a wooden floor, late afternoon light. Shot type: close-up of two hands in work gloves doing the work; only the hands and forearms are visible, no face or body. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "걸레받이 몰딩\n바닥 전? 뒤?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "칠이 벗겨지고 위로 틈이 생긴 낡은 걸레받이",
+      "scene": "an old skirting board with chipped paint and a gap above a worn floor.",
+      "prompt": "Camera and composition: an old skirting board with chipped paint and a gap above a worn floor. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "바닥 전과 뒤 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "바닥 전과 뒤",
+        "items": [
+          [
+            "바닥 공사 뒤",
+            "바닥 공사 전"
+          ],
+          [
+            "바닥과 틈 가림",
+            "틈 생기기 쉬움"
+          ],
+          [
+            "높이 맞추기 쉬움",
+            "다시 떼기도 함"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "새로 깐 마루와 걸레받이를 기다리는 벽",
+      "scene": "a newly laid wooden floor along a bare wall, waiting for the skirting board.",
+      "prompt": "Camera and composition: a newly laid wooden floor along a bare wall, waiting for the skirting board. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "줄자 옆에 길게 늘어놓은 걸레받이",
+      "scene": "several lengths of skirting board laid out on a floor beside a measuring tape.",
+      "prompt": "Camera and composition: several lengths of skirting board laid out on a floor beside a measuring tape. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "정해 둘 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "정해 둘 것",
+        "items": [
+          "몰딩 높이",
+          "색과 재질",
+          "문틀과 맞닿는 곳",
+          "바닥재 종류"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "두 걸레받이가 모서리에서 깔끔하게 만나는 모습",
+      "scene": "a corner where two skirting boards meet neatly at an angle, close-up.",
+      "prompt": "Camera and composition: a corner where two skirting boards meet neatly at an angle, close-up. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 걸레받이로 마감한 따뜻한 빛의 방",
+      "scene": "a finished room with fresh skirting boards and a clean floor in warm light.",
+      "prompt": "Camera and composition: a finished room with fresh skirting boards and a clean floor in warm light. Realistic documentary photograph taken with a full-frame camera, late-afternoon golden light slanting through the window, warm tones, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

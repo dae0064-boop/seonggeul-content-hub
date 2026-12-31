@@ -1,0 +1,88 @@
+{
+  "slug": "2027-01-06-incheon-sikdang-pyeeop-jeongri",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "문 닫은 식당 뒷문에 쌓인 마대와 주방 부품 (대표사진)",
+      "scene": "tied debris sacks and dismantled stainless kitchen parts stacked at the back door of a closed restaurant, evening work lamp.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks and dismantled stainless kitchen parts stacked at the back door of a closed restaurant, evening work lamp. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "식당 폐업 정리\n주방부터",
+        "look": "band",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "큰 후드와 기름 낀 타일 벽이 남은 식당 주방",
+      "scene": "a closed restaurant kitchen with a large range hood and greasy tiled walls, no people.",
+      "prompt": "Camera and composition: a closed restaurant kitchen with a large range hood and greasy tiled walls, no people. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "주방 정리 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "주방 정리 순서",
+        "items": [
+          "가스·전기 확인",
+          "집기 빼기",
+          "후드 덕트 철거",
+          "바닥·벽 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "주방 천장에서 후드와 덕트를 내리는 손",
+      "scene": "a stainless range hood and duct being taken down from a kitchen ceiling, only gloved hands visible.",
+      "prompt": "Camera and composition: a stainless range hood and duct being taken down from a kitchen ceiling, only gloved hands visible. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "집기를 뺀 뒤 배수로와 낡은 타일이 드러난 주방 바닥",
+      "scene": "a restaurant kitchen floor with a drain channel and worn tiles after equipment was removed.",
+      "prompt": "Camera and composition: a restaurant kitchen floor with a drain channel and worn tiles after equipment was removed. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "주방 사진으로 보낼 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "주방 사진으로 보낼 것",
+        "items": [
+          "후드와 덕트",
+          "주방 바닥 배수",
+          "벽 타일",
+          "가스 배관 끝"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "한쪽에 테이블을 모아 둔 문 닫은 식당 홀",
+      "scene": "a dining hall of a closed restaurant with tables gathered in one corner.",
+      "prompt": "Camera and composition: a dining hall of a closed restaurant with tables gathered in one corner. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 작업등 아래 깨끗이 비운 식당",
+      "scene": "an emptied restaurant space swept clean under a work lamp in the evening.",
+      "prompt": "Camera and composition: an emptied restaurant space swept clean under a work lamp in the evening. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

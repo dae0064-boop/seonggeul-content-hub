@@ -1,0 +1,100 @@
+{
+  "slug": "2027-01-04-ansan-ganghwamaru-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "day",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "반쯤 들어 올린 강화마루와 아래 완충재 (대표사진)",
+      "scene": "top-down view of a living room floor where laminate planks are partly lifted, showing the thin foam underlay beneath.",
+      "shot": "topdown",
+      "prompt": "Camera and composition: top-down view of a living room floor where laminate planks are partly lifted, showing the thin foam underlay beneath. Shot type: high-angle view looking down at the floor where the old finish has been removed, showing the bare base. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "강화마루 철거\n강마루와 차이",
+        "look": "frame",
+        "theme": "navy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "걸쇠를 풀어 벽에 기대 둔 강화마루 판",
+      "scene": "a few laminate floor planks unclipped and stacked against a wall in an emptied apartment room.",
+      "prompt": "Camera and composition: a few laminate floor planks unclipped and stacked against a wall in an emptied apartment room. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "강화마루와 강마루 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "강화마루와 강마루",
+        "items": [
+          [
+            "강화마루",
+            "강마루"
+          ],
+          [
+            "끼워 맞춘 클릭식",
+            "본드로 붙인 마루"
+          ],
+          [
+            "아래 완충재 있음",
+            "바닥에 본드 자국"
+          ],
+          [
+            "들어 올려 분리",
+            "긁어 내며 떼기"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "벽 아래 걸레받이를 떼어 내는 손",
+      "scene": "a skirting board being pried off the bottom of a wall with a flat bar, only gloved hands visible.",
+      "prompt": "Camera and composition: a skirting board being pried off the bottom of a wall with a flat bar, only gloved hands visible. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "강화마루를 걷어 낸 뒤 쓸어 둔 시멘트 바닥",
+      "scene": "a bare cement floor in an apartment after the laminate was removed, swept clean.",
+      "prompt": "Camera and composition: a bare cement floor in an apartment after the laminate was removed, swept clean. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "사진으로 보낼 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진으로 보낼 것",
+        "items": [
+          "마루 깔린 방 수",
+          "걸레받이 모양",
+          "가구 남는지 여부",
+          "층수·엘리베이터"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "입구에 묶어 둔 완충재와 마루 판",
+      "scene": "rolled foam underlay and bundled planks tied up near an apartment entrance.",
+      "prompt": "Camera and composition: rolled foam underlay and bundled planks tied up near an apartment entrance. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "새 바닥을 기다리는 깨끗한 빈 방",
+      "scene": "an empty bright room with a clean cement floor ready for new flooring.",
+      "prompt": "Camera and composition: an empty bright room with a clean cement floor ready for new flooring. Realistic documentary photograph taken with a full-frame camera, natural daylight mixed with a work lamp, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
