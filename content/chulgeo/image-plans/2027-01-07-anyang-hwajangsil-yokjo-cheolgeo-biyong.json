@@ -1,0 +1,100 @@
+{
+  "slug": "2027-01-07-anyang-hwajangsil-yokjo-cheolgeo-biyong",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "앞면 타일을 반쯤 뜯어 벽돌이 드러난 매립 욕조 (대표사진)",
+      "scene": "a bathroom where the front tiles of a built-in bathtub have been partly removed, exposing bricks underneath, evening work lamp.",
+      "shot": "midway",
+      "prompt": "Camera and composition: a bathroom where the front tiles of a built-in bathtub have been partly removed, exposing bricks underneath, evening work lamp. Shot type: the space halfway through demolition, some parts removed and some still in place, tools resting nearby. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "욕조 철거\n매립은 왜?",
+        "look": "frame",
+        "theme": "rose"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "앞면과 윗부분을 타일로 덮은 매립 욕조",
+      "scene": "a bathroom with a built-in bathtub surrounded by tiles on the front and top edge.",
+      "prompt": "Camera and composition: a bathroom with a built-in bathtub surrounded by tiles on the front and top edge. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "놓는 욕조와 매립 욕조 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "놓는 욕조와 매립 욕조",
+        "items": [
+          [
+            "놓는 욕조",
+            "매립 욕조"
+          ],
+          [
+            "그대로 들어냄",
+            "앞 벽 먼저 해체"
+          ],
+          [
+            "주변 손상 적음",
+            "타일·벽돌 폐기물"
+          ],
+          [
+            "빨리 끝남",
+            "시간 더 걸림"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "욕조 앞 벽에서 나온 타일·벽돌 조각을 담은 마대",
+      "scene": "broken tile and brick pieces from a bathtub front wall gathered into a sack.",
+      "prompt": "Camera and composition: broken tile and brick pieces from a bathtub front wall gathered into a sack. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "욕조를 들어낸 뒤 드러난 배수구와 막아 둔 배관 끝",
+      "scene": "the floor drain area exposed after a bathtub was taken out, pipe end capped.",
+      "prompt": "Camera and composition: the floor drain area exposed after a bathtub was taken out, pipe end capped. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "사진으로 보낼 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "사진으로 보낼 것",
+        "items": [
+          "욕조 앞면",
+          "욕조 둘레 타일",
+          "배수구 위치",
+          "문 폭과 층수"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "좁은 화장실 문으로 옆으로 눕혀 나르는 욕조",
+      "scene": "an old bathtub carried out on its side through a narrow bathroom door, only gloved hands visible.",
+      "prompt": "Camera and composition: an old bathtub carried out on its side through a narrow bathroom door, only gloved hands visible. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "욕조를 들어내 비운 저녁 작업등 아래 화장실",
+      "scene": "an empty bathroom after the tub was removed, the floor area cleared under work light.",
+      "prompt": "Camera and composition: an empty bathroom after the tub was removed, the floor area cleared under work light. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

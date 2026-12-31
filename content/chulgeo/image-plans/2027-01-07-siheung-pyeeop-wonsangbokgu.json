@@ -1,0 +1,88 @@
+{
+  "slug": "2027-01-07-siheung-pyeeop-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "evening",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "문 닫는 가게 입구에 쌓인 마대와 칸막이 조각 (대표사진)",
+      "scene": "tied debris sacks and broken partition pieces piled at the entrance of a closing shop, evening work lamp.",
+      "shot": "debris",
+      "prompt": "Camera and composition: tied debris sacks and broken partition pieces piled at the entrance of a closing shop, evening work lamp. Shot type: neatly tied debris sacks and bundled waste stacked by the entrance or corridor, ready to be carried out. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "폐업 원상복구\n사진 3가지",
+        "look": "band",
+        "style": "pop",
+        "theme": "burgundy"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "카운터와 선반, 벽 마감이 그대로 남은 가게",
+      "scene": "a shop interior before restoration with a counter, shelves and wall finishes still in place.",
+      "prompt": "Camera and composition: a shop interior before restoration with a counter, shelves and wall finishes still in place. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "철거 전 사진 3가지 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "철거 전 사진 3가지",
+        "items": [
+          "출입문에서 전체",
+          "천장과 조명",
+          "바닥과 벽 끝"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "조명과 환풍구가 달린 가게 천장을 찍는 손",
+      "scene": "a phone photographing a shop ceiling with lights and a vent, only the gloved hand visible.",
+      "prompt": "Camera and composition: a phone photographing a shop ceiling with lights and a vent, only the gloved hand visible. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "바닥 마감과 벽이 만나는 가게 바닥 끝",
+      "scene": "close-up of a shop floor edge where the floor finish meets the wall.",
+      "prompt": "Camera and composition: close-up of a shop floor edge where the floor finish meets the wall. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "폐업 원상복구 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "폐업 원상복구 순서",
+        "items": [
+          "계약서 특약 확인",
+          "철거 전 사진",
+          "철거·반출",
+          "철거 뒤 사진"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "비운 카운터 위에 놓인 계약서와 펜",
+      "scene": "a lease document and a pen on a cleared counter, papers blank.",
+      "prompt": "Camera and composition: a lease document and a pen on a cleared counter, papers blank. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "저녁 작업등 아래 깨끗이 비운 가게",
+      "scene": "an emptied shop swept clean under an evening work lamp.",
+      "prompt": "Camera and composition: an emptied shop swept clean under an evening work lamp. Realistic documentary photograph taken with a full-frame camera, evening scene, the room lit mainly by a bright work lamp, warm pools of light and deep shadows, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

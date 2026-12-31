@@ -1,0 +1,77 @@
+{
+  "slug": "2027-01-04-suwon-cafe-pyeeop-jeongri",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "카운터를 걷어 낸 빈 카페 (대표사진)",
+      "scene": "an empty cafe space after closing, the counter removed and the floor bare under fluorescent lights, no people.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty cafe space after closing, the counter removed and the floor bare under fluorescent lights, no people. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "카페 폐업 정리\n날짜부터"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "기계를 뺀 자리에 전선이 남은 카페 카운터",
+      "scene": "a cafe counter with espresso machine spots left empty and cables hanging, no brand marks.",
+      "prompt": "Camera and composition: a cafe counter with espresso machine spots left empty and cables hanging, no brand marks. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "카페 폐업 정리 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "카페 폐업 정리 순서",
+        "items": [
+          "반납 날짜 확인",
+          "집기 처분 날 정하기",
+          "철거 날짜 잡기",
+          "원상복구 확인"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "한쪽 구석에 쌓아 둔 의자와 작은 테이블",
+      "scene": "stacked chairs and small tables gathered in one corner of an emptied cafe.",
+      "prompt": "Camera and composition: stacked chairs and small tables gathered in one corner of an emptied cafe. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "선반과 틀을 떼어 나사 구멍이 남은 카페 벽",
+      "scene": "a cafe wall with shelves and a menu board frame taken down, leaving screw holes.",
+      "prompt": "Camera and composition: a cafe wall with shelves and a menu board frame taken down, leaving screw holes. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "바 자리 바닥에 막아 둔 수도와 배수 끝",
+      "scene": "a cafe floor with water and drain pipe ends capped where the bar used to be.",
+      "prompt": "Camera and composition: a cafe floor with water and drain pipe ends capped where the bar used to be. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "빈 카페 문 앞에 묶어 둔 폐기물 마대",
+      "scene": "tied debris sacks lined up at the door of an empty cafe.",
+      "prompt": "Camera and composition: tied debris sacks lined up at the door of an empty cafe. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "반납을 기다리는 깨끗한 빈 상가",
+      "scene": "a clean empty shop unit with daylight from the front glass, ready to be returned.",
+      "prompt": "Camera and composition: a clean empty shop unit with daylight from the front glass, ready to be returned. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}

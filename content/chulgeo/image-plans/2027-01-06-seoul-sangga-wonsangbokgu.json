@@ -1,0 +1,88 @@
+{
+  "slug": "2027-01-06-seoul-sangga-wonsangbokgu",
+  "brand": "다와이철거",
+  "mood": "fluorescent",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "형광등 아래 다 비운 상가 (대표사진)",
+      "scene": "an empty commercial unit under fluorescent lights after interior removal, bare concrete floor, no people.",
+      "shot": "empty",
+      "prompt": "Camera and composition: an empty commercial unit under fluorescent lights after interior removal, bare concrete floor, no people. Shot type: the space right after demolition, completely empty and swept clean. No people in the image. Put all subjects in the upper half of the image; keep the lower middle simple, such as a plain floor or wall slightly out of focus, because a title band goes over the lower middle. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks.",
+      "overlay": {
+        "kind": "thumb",
+        "title": "상가 원상복구\n4주 계획",
+        "look": "band",
+        "theme": "cobalt"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "비워 가는 가게 카운터 위 빈 메모장",
+      "scene": "a wall calendar frame and a blank notepad on a counter in a shop being emptied, no readable writing.",
+      "prompt": "Camera and composition: a wall calendar frame and a blank notepad on a counter in a shop being emptied, no readable writing. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "퇴거 전 4주 순서 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "title": "퇴거 전 4주 순서",
+        "items": [
+          "4주 전 범위 확인",
+          "3주 전 견적 받기",
+          "2주 전 날짜 확정",
+          "1주 전 집기 정리"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "칸막이와 단 바닥이 남아 있는 상가 안",
+      "scene": "a shop interior with a partition wall and a raised floor still in place before restoration.",
+      "prompt": "Camera and composition: a shop interior with a partition wall and a raised floor still in place before restoration. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "title": "상가 천장 구석을 찍는 손",
+      "scene": "a phone photographing the corner of a shop ceiling, only the gloved hand visible.",
+      "prompt": "Camera and composition: a phone photographing the corner of a shop ceiling, only the gloved hand visible. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "title": "건물주와 정할 것 점검 카드",
+      "kind": "card",
+      "card": {
+        "type": "check",
+        "title": "건물주와 정할 것",
+        "items": [
+          "뜯을 범위",
+          "남겨도 되는 것",
+          "바닥·천장 마감",
+          "확인하는 날"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "title": "상가 입구에 줄지어 묶어 둔 폐기물 마대",
+      "scene": "tied debris sacks lined up at the shop entrance for removal.",
+      "prompt": "Camera and composition: tied debris sacks lined up at the shop entrance for removal. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "title": "넘겨줄 준비를 마친 깨끗한 빈 상가",
+      "scene": "a clean empty shop with exposed ceiling and swept floor, ready to hand over.",
+      "prompt": "Camera and composition: a clean empty shop with exposed ceiling and swept floor, ready to hand over. Realistic documentary photograph taken with a full-frame camera, cool white fluorescent ceiling lights, clean commercial interior look, true-to-life textures of cement, dust, tile and wood, honest on-site look, Korean apartments and shops. If workers appear, show them only from behind or from the side wearing safety helmets and work gloves, never as recognizable faces; nobody is hurt and the work looks safe and orderly. Do not draw any written words, letters, numbers or logos anywhere in the image; signs, labels, papers and uniforms stay blank. No company names or brand marks."
+    }
+  ]
+}
