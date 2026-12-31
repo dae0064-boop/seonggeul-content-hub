@@ -1,0 +1,667 @@
+{
+  "slug": "2027-01-07-jilbyeongkodeu-byeolpyo",
+  "title": "질병코드 별표 검표, 진단서 코드 옆 *와 †는 뭘까 (코드 2개)",
+  "category": "생활보장",
+  "tags": [
+    "질병코드별표",
+    "검표",
+    "원인질환",
+    "진단비",
+    "진단서코드기호",
+    "질병코드별표뜻",
+    "질병코드검표",
+    "질병코드기호",
+    "진단서코드두개",
+    "질병분류코드",
+    "KCD코드",
+    "진단서보는법",
+    "보험분류표",
+    "생활보장",
+    "질병코드"
+  ],
+  "publishAt": "2027-01-07 21:00",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서 코드 기호 중 *와 †는"
+        },
+        {
+          "t": "한 병에 코드 2개를 짝으로 붙였다는 표시예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서를 보다가 코드 끝에 별표가 붙어 있으면"
+        },
+        {
+          "t": "\"이건 중요한 병이라는 뜻인가?\" 하고"
+        },
+        {
+          "t": "괜히 한 번 더 보게 되죠."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "중요하다는 표시는 아니에요."
+        },
+        {
+          "t": "병의 원인과 그 병이 나타난 자리를"
+        },
+        {
+          "t": "따로 적었다는 표시예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 별표(*)는 병이 나타난 자리,",
+          "s": "yellow"
+        },
+        {
+          "t": "검표(†)는 그 병의 원인 쪽 코드예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "진료실 창가에서 진단서를 들여다보며 고개를 갸웃하는 40대 여성 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 별표와 검표, 짝으로 붙어요"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "질병코드 별표와 검표를 처음 묻는 첫머리 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "통계청의 질병분류 지침에는 특정 병에"
+        },
+        {
+          "t": "두 가지 부호를 쓰는 규칙이 있어요."
+        },
+        {
+          "t": "검표(†)와 별표(*) 체계예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "한 병을 두 쪽에서 본다고 생각하면 돼요."
+        },
+        {
+          "t": "무엇 때문에 생겼는지가 한쪽,"
+        },
+        {
+          "t": "몸 어디에 나타났는지가 다른 쪽이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이 방식은 세계보건기구 국제질병분류에서"
+        },
+        {
+          "t": "온 규칙이에요. 그래서 다른 나라 진단서에도"
+        },
+        {
+          "t": "같은 기호가 쓰여요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "검표(†)가 붙은 코드는 원인 질환 쪽이에요."
+        },
+        {
+          "t": "별표(*)가 붙은 코드는 그 원인이"
+        },
+        {
+          "t": "특정 장기에 나타난 모습 쪽이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 별표가 보이면 근처에 짝이 되는",
+          "s": "yellow"
+        },
+        {
+          "t": "검표 코드가 하나 더 있는지 찾아봐요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "결핵 수막염이라면 이렇게"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 결핵 때문에 생긴 수막염은"
+        },
+        {
+          "t": "결핵 쪽 코드 A17.0에 검표(†),",
+          "segs": [
+            {
+              "t": "결핵 쪽 코드 "
+            },
+            {
+              "t": "A17.0",
+              "s": "blue"
+            },
+            {
+              "t": "에 검표(†),"
+            }
+          ]
+        },
+        {
+          "t": "수막염 쪽 코드 G01에 별표(*)를 붙여요.",
+          "segs": [
+            {
+              "t": "수막염 쪽 코드 "
+            },
+            {
+              "t": "G01",
+              "s": "blue"
+            },
+            {
+              "t": "에 별표(*)를 붙여요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "원인은 결핵이고 나타난 자리는",
+          "segs": [
+            {
+              "t": "원인은 "
+            },
+            {
+              "t": "결핵",
+              "s": "blue"
+            },
+            {
+              "t": "이고 나타난 자리는"
+            }
+          ]
+        },
+        {
+          "t": "뇌를 싼 막이라는 뜻이에요."
+        },
+        {
+          "t": "코드 2개가 한 병을 함께 설명해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "당뇨병 때문에 생긴 눈 병도 같아요."
+        },
+        {
+          "t": "당뇨병 쪽 코드에 검표(†),"
+        },
+        {
+          "t": "눈 쪽 코드 H36.0에 별표(*)가 붙어요.",
+          "segs": [
+            {
+              "t": "눈 쪽 코드 "
+            },
+            {
+              "t": "H36.0",
+              "s": "blue"
+            },
+            {
+              "t": "에 별표(*)가 붙어요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이게 은근 헷갈려요."
+        },
+        {
+          "t": "눈 병인데 앞자리가 당뇨병 쪽이니"
+        },
+        {
+          "t": "\"내 진단이 당뇨였나?\" 싶거든요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "어떤 코드를 앞에 적을까"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "보통 원인 질환 쪽 검표(†) 코드를 앞에,"
+        },
+        {
+          "t": "별표(*) 코드를 뒤에 적어요."
+        },
+        {
+          "t": "원인을 먼저 보여 주는 순서예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "별표(*) 코드는 혼자 쓰기보다"
+        },
+        {
+          "t": "짝이 되는 원인 코드와 함께 쓰는 게"
+        },
+        {
+          "t": "분류 규칙의 기본이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "별표 코드 하나만 보고 병명을 단정하지 말고",
+          "s": "red"
+        },
+        {
+          "t": "짝이 되는 원인 질환 코드까지 같이 읽어요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서에 코드가 두 줄로 나란히 있다면"
+        },
+        {
+          "t": "그 둘이 짝인지, 서로 다른 병인지도"
+        },
+        {
+          "t": "병명 칸을 보면 알 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "짝이라면 병명에 '결핵성', '당뇨병성'처럼"
+        },
+        {
+          "t": "원인이 앞에 붙는 경우가 많아요."
+        },
+        {
+          "t": "그 말이 원인, 뒤가 나타난 자리예요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "진단비는 어느 코드로 볼까"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "질병코드 별표와 검표를 O·X 로 묻는 퀴즈 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비를 받을 병인지는 약관 맨 뒤"
+        },
+        {
+          "t": "질병분류표의 코드 범위로 갈려요."
+        },
+        {
+          "t": "그 표부터 펼쳐 놓고 시작해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "분류표가 원인 질환 코드로 적혀 있을 수도,"
+        },
+        {
+          "t": "나타난 자리 코드로 적혀 있을 수도 있어요."
+        },
+        {
+          "t": "약관마다 달라서 둘 다 맞춰 봐야 해요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 코드 2개 중 하나만 맞춰 보지 말고",
+          "s": "red"
+        },
+        {
+          "t": "둘 다 약관 분류표와 견줘 봐요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "코드가 분류표에 있어도 약관이 정한"
+        },
+        {
+          "t": "진단 기준을 함께 채워야 해요."
+        },
+        {
+          "t": "코드는 출발점일 뿐이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 두 코드와 분류표, 그리고 약관의",
+          "s": "yellow"
+        },
+        {
+          "t": "진단 기준까지 셋을 같이 봐요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 분류표가 당뇨병 코드 범위만"
+        },
+        {
+          "t": "적었다면 눈 쪽 코드만으로는 맞춰지지 않아요."
+        },
+        {
+          "t": "반대로 눈 질환을 따로 적은 약관도 있어요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "별표 코드 읽기 전에 볼 것"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "진료실 책상 위에 놓인 청진기와 빈 서류철"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"별표가 붙으면 더 심한 병인가요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "아니요, 심한 정도와는 상관없어요."
+        },
+        {
+          "t": "병을 두 쪽에서 나눠 적었다는"
+        },
+        {
+          "t": "분류 방식일 뿐이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "같은 병이라도 원인이 따로 없으면"
+        },
+        {
+          "t": "별표 없이 코드 하나로 끝나요."
+        },
+        {
+          "t": "기호는 원인과 나타난 자리를 따로 적을 때 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그래서 별표가 있다는 건 원인 질환을"
+        },
+        {
+          "t": "같이 살펴야 한다는 신호에 가까워요."
+        },
+        {
+          "t": "진단비 서류를 챙길 때도 두 코드를 함께 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 별표(*) 코드 옆에 검표(†) 짝이 있는지",
+          "s": "green"
+        },
+        {
+          "t": "✔ 두 코드의 병명이 무엇인지",
+          "s": "green"
+        },
+        {
+          "t": "✔ 약관 분류표에 어느 쪽 코드가 있는지",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 별표 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 별표를 찾다 보면"
+        },
+        {
+          "t": "같이 나오는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 진단서에 기호 없이 코드만 있어요."
+        },
+        {
+          "t": "A1: 병원 서식에 따라 기호가 안 보일 수"
+        },
+        {
+          "t": "있어요. 그럴 땐 병명 칸으로 원인과"
+        },
+        {
+          "t": "나타난 자리를 나눠 읽어 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 별표 코드도 실비 청구에 쓰여요?"
+        },
+        {
+          "t": "A2: 실비는 영수증에 적힌 진료비로"
+        },
+        {
+          "t": "보상을 셈하는 쪽이라, 기호 하나로"
+        },
+        {
+          "t": "결과가 바뀌는 일은 드물어요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 별표 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 별표(*)는 나타난 자리,"
+        },
+        {
+          "t": "검표(†)는 원인 질환이에요."
+        },
+        {
+          "t": "한 병에 코드 2개가 짝으로 붙어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 두 코드를 모두"
+        },
+        {
+          "t": "약관 분류표와 맞춰 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 진단서에도"
+        },
+        {
+          "t": "별표 붙은 코드가 있었나요?"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 부호 쓰는 방식은 분류 판과"
+        },
+        {
+          "t": "병원 서식에 따라 보이는 모양이 달라요."
+        },
+        {
+          "t": "두 코드를 진단서 원본에서 짝지어 읽어 봐요."
+        },
+        {
+          "t": "(2027년 1월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 별표, 짝이 되는 검표 코드부터 찾아봐요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">진단서 코드 기호 중 *와 †는<br>한 병에 코드 2개를 짝으로 붙였다는 표시예요.</blockquote>\n<p data-ke-size=\"size16\">진단서를 보다가 코드 끝에 별표가 붙어 있으면<br>&quot;이건 중요한 병이라는 뜻인가?&quot; 하고<br>괜히 한 번 더 보게 되죠.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">중요하다는 표시는 아니에요.<br>병의 원인과 그 병이 나타난 자리를<br>따로 적었다는 표시예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>질병코드 별표(*)는 병이 나타난 자리,</b></span><br><span style=\"background-color: #ffe94d;\"><b>검표(†)는 그 병의 원인 쪽 코드예요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 진료실 창가에서 진단서를 들여다보며 고개를 갸웃하는 40대 여성 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 별표와 검표, 짝으로 붙어요</h2>\n<p data-ke-size=\"size16\">[이미지 2] 질병코드 별표와 검표를 처음 묻는 첫머리 카드</p>\n<p data-ke-size=\"size16\">통계청의 질병분류 지침에는 특정 병에<br>두 가지 부호를 쓰는 규칙이 있어요.<br>검표(†)와 별표(*) 체계예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">한 병을 두 쪽에서 본다고 생각하면 돼요.<br>무엇 때문에 생겼는지가 한쪽,<br>몸 어디에 나타났는지가 다른 쪽이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이 방식은 세계보건기구 국제질병분류에서<br>온 규칙이에요. 그래서 다른 나라 진단서에도<br>같은 기호가 쓰여요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">검표(†)가 붙은 코드는 원인 질환 쪽이에요.<br>별표(*)가 붙은 코드는 그 원인이<br>특정 장기에 나타난 모습 쪽이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>질병코드 별표가 보이면 근처에 짝이 되는</b></span><br><span style=\"background-color: #ffe94d;\"><b>검표 코드가 하나 더 있는지 찾아봐요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>결핵 수막염이라면 이렇게</h2>\n<p data-ke-size=\"size16\">예를 들어 결핵 때문에 생긴 수막염은<br>결핵 쪽 코드 <span style=\"color: #0078cb;\"><b>A17.0</b></span>에 검표(†),<br>수막염 쪽 코드 <span style=\"color: #0078cb;\"><b>G01</b></span>에 별표(*)를 붙여요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">원인은 <span style=\"color: #0078cb;\"><b>결핵</b></span>이고 나타난 자리는<br>뇌를 싼 막이라는 뜻이에요.<br>코드 2개가 한 병을 함께 설명해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">당뇨병 때문에 생긴 눈 병도 같아요.<br>당뇨병 쪽 코드에 검표(†),<br>눈 쪽 코드 <span style=\"color: #0078cb;\"><b>H36.0</b></span>에 별표(*)가 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이게 은근 헷갈려요.<br>눈 병인데 앞자리가 당뇨병 쪽이니<br>&quot;내 진단이 당뇨였나?&quot; 싶거든요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>어떤 코드를 앞에 적을까</h2>\n<p data-ke-size=\"size16\">보통 원인 질환 쪽 검표(†) 코드를 앞에,<br>별표(*) 코드를 뒤에 적어요.<br>원인을 먼저 보여 주는 순서예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">별표(*) 코드는 혼자 쓰기보다<br>짝이 되는 원인 코드와 함께 쓰는 게<br>분류 규칙의 기본이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>별표 코드 하나만 보고 병명을 단정하지 말고</b></span><br><span style=\"color: #ff0010;\"><b>짝이 되는 원인 질환 코드까지 같이 읽어요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">진단서에 코드가 두 줄로 나란히 있다면<br>그 둘이 짝인지, 서로 다른 병인지도<br>병명 칸을 보면 알 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">짝이라면 병명에 '결핵성', '당뇨병성'처럼<br>원인이 앞에 붙는 경우가 많아요.<br>그 말이 원인, 뒤가 나타난 자리예요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>진단비는 어느 코드로 볼까</h2>\n<p data-ke-size=\"size16\">[이미지 3] 질병코드 별표와 검표를 O·X 로 묻는 퀴즈 카드</p>\n<p data-ke-size=\"size16\">진단비를 받을 병인지는 약관 맨 뒤<br>질병분류표의 코드 범위로 갈려요.<br>그 표부터 펼쳐 놓고 시작해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">분류표가 원인 질환 코드로 적혀 있을 수도,<br>나타난 자리 코드로 적혀 있을 수도 있어요.<br>약관마다 달라서 둘 다 맞춰 봐야 해요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>진단비는 코드 2개 중 하나만 맞춰 보지 말고</b></span><br><span style=\"color: #ff0010;\"><b>둘 다 약관 분류표와 견줘 봐요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">코드가 분류표에 있어도 약관이 정한<br>진단 기준을 함께 채워야 해요.<br>코드는 출발점일 뿐이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>진단비는 두 코드와 분류표, 그리고 약관의</b></span><br><span style=\"background-color: #ffe94d;\"><b>진단 기준까지 셋을 같이 봐요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">예를 들어 분류표가 당뇨병 코드 범위만<br>적었다면 눈 쪽 코드만으로는 맞춰지지 않아요.<br>반대로 눈 질환을 따로 적은 약관도 있어요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>별표 코드 읽기 전에 볼 것</h2>\n<p data-ke-size=\"size16\">[이미지 4] 진료실 책상 위에 놓인 청진기와 빈 서류철</p>\n<blockquote data-ke-style=\"style3\">&quot;별표가 붙으면 더 심한 병인가요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">아니요, 심한 정도와는 상관없어요.<br>병을 두 쪽에서 나눠 적었다는<br>분류 방식일 뿐이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">같은 병이라도 원인이 따로 없으면<br>별표 없이 코드 하나로 끝나요.<br>기호는 원인과 나타난 자리를 따로 적을 때 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그래서 별표가 있다는 건 원인 질환을<br>같이 살펴야 한다는 신호에 가까워요.<br>진단비 서류를 챙길 때도 두 코드를 함께 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 별표(*) 코드 옆에 검표(†) 짝이 있는지</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 두 코드의 병명이 무엇인지</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 약관 분류표에 어느 쪽 코드가 있는지</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 별표 Q&amp;A</h2>\n<p data-ke-size=\"size16\">질병코드 별표를 찾다 보면<br>같이 나오는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 진단서에 기호 없이 코드만 있어요.<br>A1: 병원 서식에 따라 기호가 안 보일 수<br>있어요. 그럴 땐 병명 칸으로 원인과<br>나타난 자리를 나눠 읽어 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 별표 코드도 실비 청구에 쓰여요?<br>A2: 실비는 영수증에 적힌 진료비로<br>보상을 셈하는 쪽이라, 기호 하나로<br>결과가 바뀌는 일은 드물어요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 별표 정리</h2>\n<p data-ke-size=\"size16\">질병코드 별표(*)는 나타난 자리,<br>검표(†)는 원인 질환이에요.<br>한 병에 코드 2개가 짝으로 붙어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">진단비는 두 코드를 모두<br>약관 분류표와 맞춰 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 진단서에도<br>별표 붙은 코드가 있었나요?</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">질병코드 부호 쓰는 방식은 분류 판과<br>병원 서식에 따라 보이는 모양이 달라요.<br>두 코드를 진단서 원본에서 짝지어 읽어 봐요.<br>(2027년 1월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">질병코드 별표, 짝이 되는 검표 코드부터 찾아봐요.</p>"
+}

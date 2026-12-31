@@ -1,0 +1,74 @@
+{
+  "slug": "2027-01-06-jogi-jaechwieop-sudang",
+  "title": "조기재취업수당 조건, 소정급여일수 얼마 남겨야 받을까 (2분의 1)",
+  "source": "1/6 티스토리 원고 10:20 (12/31 PC 대화 미리 쓰기)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "새 회사 입구에서 동료와 반갑게 인사하는 30대 여성과 50대 남성 (대표사진)",
+      "prompt": "Camera and composition: medium shot from the waist up, two people of different ages facing each other and talking about the topic, both faces visible. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. At the bright entrance of a new office, a Korean woman in her thirties holding a small box of personal items greets a Korean man in his fifties who welcomes her. Expression: bright happy smile. Color theme: sage green and sand beige tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "두 사람이 마주 보고 이야기",
+      "bg": "sage green and sand beige tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "duo",
+      "thumb_theme": "teal",
+      "thumb_person": "30대 여성과 50대 남성",
+      "thumb_mood": "반가움",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "teal",
+        "font": "jua",
+        "title": "조기재취업수당\n남은 날 받을까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "조기재취업수당 조건을 순서대로 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "조기재취업수당 순서",
+        "sub": "네 가지를 차례로",
+        "items": [
+          "14일이 지나 재취업",
+          "남은 소정급여일수 절반 이상",
+          "12개월 이상 근무",
+          "12개월 뒤 고용센터에 청구"
+        ],
+        "memo": "두 번째가 가장 먼저 갈려요",
+        "hl": 2
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "조기재취업수당 조건을 처음 묻는 첫머리 카드",
+      "kind": "card",
+      "card": {
+        "type": "lead",
+        "keyword": "조기재취업수당",
+        "title": "남은 날\n절반 받기",
+        "ask": "합격했는데 남은 건요?"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "아침 햇살이 드는 책상 위 새 사원증 목걸이와 다이어리",
+      "prompt": "Camera and composition: a blank employee ID card lanyard and a planner on a desk in morning sunlight. a blank employee ID card lanyard and a planner on a desk in morning sunlight, no people, no text. Background color: calm teal and light gray. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a blank employee ID card lanyard and a planner on a desk in morning sunlight",
+      "bg": "calm teal and light gray",
+      "kind": "photo",
+      "photo": {
+        "query_en": "id card lanyard desk",
+        "scene_en": "a blank employee ID card lanyard and a planner on a desk in morning sunlight"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

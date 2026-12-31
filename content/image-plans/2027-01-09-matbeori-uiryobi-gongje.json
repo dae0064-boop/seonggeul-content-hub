@@ -1,0 +1,90 @@
+{
+  "slug": "2027-01-09-matbeori-uiryobi-gongje",
+  "title": "맞벌이 의료비 공제, 총급여 3% 문턱 낮은 쪽 유리할까 (13만 5천 원)",
+  "source": "1/9 티스토리 원고 10:20 (12/31 PC 대화 미리 쓰기)",
+  "note": "4장(대표 1 + 카드 2 + 장면 사진 1) — 카드 2장은 서로 다른 모양",
+  "images": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "title": "겨울 저녁 식탁에서 병원 영수증을 펼쳐 놓고 이야기하는 30대 부부 (대표사진)",
+      "prompt": "Camera and composition: wide shot of a whole room or place like a miniature diorama, one or two small people doing the key action of the topic. Keep the main subject in the upper half of the image (faces with eyes about one third from the top); keep the lower middle simple and slightly blurred, such as plain clothing, a table or background, because a title band goes over the lower middle. A wide view of a cozy Korean apartment dining room on a winter evening, a small married couple in their thirties sitting at the table with blank receipts spread out, talking. Expression: explaining with one hand open toward the viewer. Color theme: olive green and warm cream tones with a coral accent. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "방·장소 전체, 사람은 작게",
+      "bg": "olive green and warm cream tones with a coral accent",
+      "note": "대표",
+      "thumb_shot": "wide",
+      "thumb_theme": "olive",
+      "thumb_person": "30대 부부",
+      "thumb_mood": "설명",
+      "overlay": {
+        "kind": "thumb",
+        "look": "band",
+        "theme": "olive",
+        "font": "ptd",
+        "title": "맞벌이 의료비\n누가 받을까?"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "title": "남편과 아내 쪽으로 넣었을 때 공제액을 견준 비교 카드",
+      "kind": "card",
+      "card": {
+        "type": "compare",
+        "title": "병원비 300만 예시",
+        "ask": "병원비 누구 앞으로 넣어요?",
+        "heads": [
+          "아내 쪽",
+          "남편 쪽"
+        ],
+        "items": [
+          [
+            "120만",
+            "210만"
+          ],
+          [
+            "180만",
+            "90만"
+          ],
+          [
+            "27만",
+            "13만 5천"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "title": "의료비를 누구 앞으로 넣을지 고르는 순서를 적은 메모 카드",
+      "kind": "card",
+      "card": {
+        "type": "steps",
+        "style": "memo",
+        "title": "의료비 고르는 순서",
+        "sub": "문턱·낸 사람·결정세액",
+        "items": [
+          "총급여 3% 문턱 셈하기",
+          "실제로 낸 사람 확인",
+          "결정세액이 충분한지 보기"
+        ],
+        "memo": "1월부터 낮은 쪽 카드로",
+        "hl": 3
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "title": "겨울 오후 약국 앞 벤치에 놓인 약 봉투와 장갑",
+      "prompt": "Camera and composition: a pharmacy paper bag and a pair of gloves on a bench in front of a pharmacy on a winter afternoon. A pharmacy paper bag and a pair of gloves on a bench in front of a pharmacy on a winter afternoon, no people, no text. Background color: olive green and warm cream. Soft matte clay 3D render, rounded chunky shapes, handmade plasticine texture, gentle studio lighting, miniature diorama feel, richer and more saturated colors than pastel, clear contrast, cozy and warm mood. Base colors cream, apricot, mint, sky blue and warm brown, a little deeper than pastel. Add one bright accent color (coral-red, mustard yellow or cobalt blue) on the main person's clothing or the key object. Korean people and Korean everyday settings. Show only what the image's own scene describes; do not repeat the post's main object in every image. Topic-specific details (medical, tools, places) are welcome where the scene calls for them. Everyone looks calm and relaxed — smiling, or thoughtful and curious; nobody is in pain, sad or scared. Do not draw any written words, letters or numbers anywhere in the image; signs, posters, screens and papers stay blank or use simple icons only. No money, banknotes, coins or currency symbols anywhere.",
+      "shot": "a pharmacy paper bag and a pair of gloves on a bench in front of a pharmacy on a winter afternoon",
+      "bg": "olive green and warm cream",
+      "kind": "photo",
+      "photo": {
+        "query_en": "pharmacy bag bench winter",
+        "scene_en": "a pharmacy paper bag and a pair of gloves on a bench in front of a pharmacy on a winter afternoon"
+      },
+      "note": "2026-11-04 사용자 \"티스토리도 고화질\" — 무료 고화질 사진(1200px+) 먼저, 없으면 아래 그림"
+    }
+  ]
+}

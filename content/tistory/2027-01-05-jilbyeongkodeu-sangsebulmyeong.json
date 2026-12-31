@@ -1,0 +1,676 @@
+{
+  "slug": "2027-01-05-jilbyeongkodeu-sangsebulmyeong",
+  "title": "질병코드 상세불명, 점 뒤 숫자 9면 진단비 못 받을까 (.9)",
+  "category": "생활보장",
+  "tags": [
+    "질병코드상세불명",
+    "점뒤숫자",
+    "진단비",
+    "분류표",
+    "진단서코드소수점",
+    "질병코드9",
+    "상세불명뜻",
+    "질병분류코드",
+    "KCD코드",
+    "진단서코드",
+    "질병코드보는법",
+    "진단비청구",
+    "보험분류표",
+    "생활보장",
+    "질병코드"
+  ],
+  "publishAt": "2027-01-05 21:00",
+  "blocks": [
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서 코드 소수점 뒤 숫자는"
+        },
+        {
+          "t": "그 병을 한 번 더 잘게 나눈 자리예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서를 받아 들고 병명 끝에"
+        },
+        {
+          "t": "'상세불명'이라는 말이 붙어 있으면"
+        },
+        {
+          "t": "괜히 불안해지는 분이 많아요."
+        },
+        {
+          "t": "\"확실하지 않다는 뜻인가?\" 싶거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "이건 병이 애매하다는 말이 아니에요."
+        },
+        {
+          "t": "앞 세 자리로 병의 묶음은 이미 정해졌고,"
+        },
+        {
+          "t": "그 안에서 더 나누지 않았다는 뜻이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명은 병이 없다는 뜻이 아니라",
+          "s": "yellow"
+        },
+        {
+          "t": "더 잘게 나누지 않았다는 표시예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 1,
+      "lines": [
+        {
+          "t": "병원 대기실 의자에 앉아 빈 진단서를 들고 놀란 표정을 짓는 40대 남성 (대표사진)"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드, 앞 세 자리와 점 뒤 숫자"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 2,
+      "lines": [
+        {
+          "t": "질병코드 상세불명이 뜻하는 것과 아닌 것을 견준 비교 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드는 알파벳 하나와 숫자 두 개,"
+        },
+        {
+          "t": "그리고 점 뒤 숫자로 이뤄져요."
+        },
+        {
+          "t": "예를 들어 I63.9 같은 모양이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "앞 세 자리 I63은 뇌경색증이라는",
+          "segs": [
+            {
+              "t": "앞 세 자리 "
+            },
+            {
+              "t": "I63",
+              "s": "blue"
+            },
+            {
+              "t": "은 뇌경색증이라는"
+            }
+          ]
+        },
+        {
+          "t": "병의 묶음이에요. 점 뒤 숫자는"
+        },
+        {
+          "t": "그 묶음 안을 다시 나눈 자리예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "⭕ 병의 묶음은 앞 세 자리로 정해짐"
+        },
+        {
+          "t": "⭕ 점 뒤 숫자는 그 안을 다시 나눈 자리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "❌ 상세불명이 병이 없다는 뜻은 아님"
+        },
+        {
+          "t": "❌ 상세불명이 검사를 안 했다는 뜻도 아님"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "우리나라 질병코드는 세계보건기구의"
+        },
+        {
+          "t": "국제질병분류를 바탕으로 만들어요."
+        },
+        {
+          "t": "그래서 점 뒤 숫자 쓰는 방식도 비슷해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "9는 대개 상세불명, 8은 기타"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "점 뒤 숫자가 9이면 대개",
+          "segs": [
+            {
+              "t": "점 뒤 숫자가 "
+            },
+            {
+              "t": "9",
+              "s": "blue"
+            },
+            {
+              "t": "이면 대개"
+            }
+          ]
+        },
+        {
+          "t": "'상세불명'이라는 이름이 붙어요."
+        },
+        {
+          "t": "I63.9는 상세불명의 뇌경색증이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "폐렴도 같아요. J18.9는",
+          "segs": [
+            {
+              "t": "폐렴도 같아요. "
+            },
+            {
+              "t": "J18.9",
+              "s": "blue"
+            },
+            {
+              "t": "는"
+            }
+          ]
+        },
+        {
+          "t": "상세불명의 폐렴이라는 코드예요."
+        },
+        {
+          "t": "폐렴이라는 진단은 그대로 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "점 뒤 숫자가 8이면 대개",
+          "segs": [
+            {
+              "t": "점 뒤 숫자가 "
+            },
+            {
+              "t": "8",
+              "s": "blue"
+            },
+            {
+              "t": "이면 대개"
+            }
+          ]
+        },
+        {
+          "t": "'기타'가 붙어요. 이름 붙은 세분류에는"
+        },
+        {
+          "t": "없지만 무엇인지는 적힌 경우예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "9는 대개 상세불명, 8은 대개 기타 —",
+          "s": "yellow"
+        },
+        {
+          "t": "둘 다 앞 세 자리 묶음 안의 자리예요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "늘 9에만 상세불명이 붙는 건 아니에요."
+        },
+        {
+          "t": "위염은 K29.7이 상세불명의 위염이에요.",
+          "segs": [
+            {
+              "t": "위염은 "
+            },
+            {
+              "t": "K29.7",
+              "s": "blue"
+            },
+            {
+              "t": "이 상세불명의 위염이에요."
+            }
+          ]
+        },
+        {
+          "t": "그 묶음은 9 자리를 다른 데 썼거든요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "그래서 점 뒤 숫자만 보고"
+        },
+        {
+          "t": "\"9니까 상세불명\"이라고 단정하지 말고"
+        },
+        {
+          "t": "코드 옆에 적힌 병명을 같이 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "솔직히 헷갈려요."
+        },
+        {
+          "t": "그래도 병명 끝의 말을 읽으면"
+        },
+        {
+          "t": "어느 쪽인지 바로 보여요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "점 뒤 숫자만 보지 말고 코드 옆 병명까지",
+          "s": "red"
+        },
+        {
+          "t": "함께 읽어야 질병코드 상세불명인지 알 수 있어요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "진단비, 상세불명이어도 받을까"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 3,
+      "lines": [
+        {
+          "t": "진단비 청구 전에 스스로 세어 보는 자가 체크 카드"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 보험 약관 뒤쪽 분류표에"
+        },
+        {
+          "t": "적힌 코드로 대상을 정해요."
+        },
+        {
+          "t": "분류표가 어떤 모양인지가 먼저예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "분류표에 I63처럼 세 자리 범위가"
+        },
+        {
+          "t": "적혀 있다면 I63.9도 그 안에 들어가요."
+        },
+        {
+          "t": "점 뒤 숫자까지 정한 약관도 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 코드만이 아니라 약관이 정한",
+          "s": "red"
+        },
+        {
+          "t": "진단 기준도 함께 보니 둘 다 확인해요.",
+          "s": "red"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "분류표에 없는 코드라면"
+        },
+        {
+          "t": "진단비 대상이 아닐 수 있어요."
+        },
+        {
+          "t": "이건 상세불명이라서가 아니라 범위 문제예요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "진단서 받을 때 확인할 것"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "n": 4,
+      "lines": [
+        {
+          "t": "병원 접수대 위에 놓인 서류 봉투와 볼펜"
+        }
+      ]
+    },
+    {
+      "type": "bubble",
+      "lines": [
+        {
+          "t": "\"상세불명이면 다시 떼어야 하나요?\""
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "꼭 그렇지는 않아요."
+        },
+        {
+          "t": "검사 결과가 더 나왔다면"
+        },
+        {
+          "t": "그때 담당 의사에게 코드를 물어봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "✔ 코드 옆 병명에 상세불명이 붙었는지",
+          "s": "green"
+        },
+        {
+          "t": "✔ 약관 분류표에 그 세 자리가 있는지",
+          "s": "green"
+        },
+        {
+          "t": "✔ 약관이 정한 진단 기준을 채웠는지",
+          "s": "green"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단서 코드는 의사가 진료 기록을 보고"
+        },
+        {
+          "t": "정하는 거라 내가 고를 수는 없어요."
+        },
+        {
+          "t": "궁금한 건 진료받은 날 바로 묻는 게 편해요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 상세불명이 자주 보이는 때"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명은 기록에 세부 정보가"
+        },
+        {
+          "t": "아직 없을 때 쓰는 자리예요."
+        },
+        {
+          "t": "그래서 검사 전 첫 진료에서 보일 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "예를 들어 폐렴이라는 건 알았지만"
+        },
+        {
+          "t": "어떤 균 때문인지 검사가 안 나왔다면"
+        },
+        {
+          "t": "상세불명의 폐렴으로 적는 식이에요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명은 정보가 덜 나온 때의 자리라",
+          "s": "yellow"
+        },
+        {
+          "t": "검사가 끝나면 더 자세한 코드가 붙기도 해요.",
+          "s": "yellow"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "실손보험은 코드보다 실제로 낸"
+        },
+        {
+          "t": "진료비를 보고 보상하는 쪽이에요."
+        },
+        {
+          "t": "코드 걱정은 주로 진단비 쪽 이야기예요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 상세불명 Q&A"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명을 찾다 보면"
+        },
+        {
+          "t": "같이 나오는 두 가지예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q1: 진단서에 코드가 두 개 적혀 있어요."
+        },
+        {
+          "t": "A1: 주된 병과 함께 있는 병을"
+        },
+        {
+          "t": "같이 적은 거예요. 진단비는 그중"
+        },
+        {
+          "t": "분류표에 있는 코드가 있는지 봐요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "Q2: 점 뒤 숫자가 없는 코드도 있어요?"
+        },
+        {
+          "t": "A2: 네, 세 자리로 끝나는 코드도 있어요."
+        },
+        {
+          "t": "뇌졸중 I64처럼 더 나누지 않은 묶음이에요."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "lines": [
+        {
+          "t": "질병코드 상세불명 정리"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명은 앞 세 자리 병 묶음 안에서"
+        },
+        {
+          "t": "더 나누지 않았다는 표시예요."
+        },
+        {
+          "t": "9는 대개 상세불명, 8은 대개 기타예요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "진단비는 약관 분류표의 범위와"
+        },
+        {
+          "t": "진단 기준으로 정해져요."
+        },
+        {
+          "t": "점 뒤 숫자 하나로 결론 내지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "여러분 진단서 코드 끝은"
+        },
+        {
+          "t": "몇 번이었나요?"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 이름은 분류 판이 바뀌면"
+        },
+        {
+          "t": "조금씩 달라질 수 있어요."
+        },
+        {
+          "t": "내 코드는 진단서 원본과 약관 분류표로 맞춰 봐요."
+        },
+        {
+          "t": "(2027년 1월 기준)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "lines": [
+        {
+          "t": "질병코드 상세불명, 진단서 병명 끝 말부터 읽어 봐요."
+        }
+      ]
+    }
+  ],
+  "html": "<blockquote data-ke-style=\"style1\">진단서 코드 소수점 뒤 숫자는<br>그 병을 한 번 더 잘게 나눈 자리예요.</blockquote>\n<p data-ke-size=\"size16\">진단서를 받아 들고 병명 끝에<br>'상세불명'이라는 말이 붙어 있으면<br>괜히 불안해지는 분이 많아요.<br>&quot;확실하지 않다는 뜻인가?&quot; 싶거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">이건 병이 애매하다는 말이 아니에요.<br>앞 세 자리로 병의 묶음은 이미 정해졌고,<br>그 안에서 더 나누지 않았다는 뜻이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>질병코드 상세불명은 병이 없다는 뜻이 아니라</b></span><br><span style=\"background-color: #ffe94d;\"><b>더 잘게 나누지 않았다는 표시예요.</b></span></p>\n<p data-ke-size=\"size16\">[이미지 1] 병원 대기실 의자에 앉아 빈 진단서를 들고 놀란 표정을 짓는 40대 남성 (대표사진)</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드, 앞 세 자리와 점 뒤 숫자</h2>\n<p data-ke-size=\"size16\">[이미지 2] 질병코드 상세불명이 뜻하는 것과 아닌 것을 견준 비교 카드</p>\n<p data-ke-size=\"size16\">질병코드는 알파벳 하나와 숫자 두 개,<br>그리고 점 뒤 숫자로 이뤄져요.<br>예를 들어 I63.9 같은 모양이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">앞 세 자리 <span style=\"color: #0078cb;\"><b>I63</b></span>은 뇌경색증이라는<br>병의 묶음이에요. 점 뒤 숫자는<br>그 묶음 안을 다시 나눈 자리예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">⭕ 병의 묶음은 앞 세 자리로 정해짐<br>⭕ 점 뒤 숫자는 그 안을 다시 나눈 자리</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">❌ 상세불명이 병이 없다는 뜻은 아님<br>❌ 상세불명이 검사를 안 했다는 뜻도 아님</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">우리나라 질병코드는 세계보건기구의<br>국제질병분류를 바탕으로 만들어요.<br>그래서 점 뒤 숫자 쓰는 방식도 비슷해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>9는 대개 상세불명, 8은 기타</h2>\n<p data-ke-size=\"size16\">점 뒤 숫자가 <span style=\"color: #0078cb;\"><b>9</b></span>이면 대개<br>'상세불명'이라는 이름이 붙어요.<br>I63.9는 상세불명의 뇌경색증이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">폐렴도 같아요. <span style=\"color: #0078cb;\"><b>J18.9</b></span>는<br>상세불명의 폐렴이라는 코드예요.<br>폐렴이라는 진단은 그대로 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">점 뒤 숫자가 <span style=\"color: #0078cb;\"><b>8</b></span>이면 대개<br>'기타'가 붙어요. 이름 붙은 세분류에는<br>없지만 무엇인지는 적힌 경우예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>9는 대개 상세불명, 8은 대개 기타 —</b></span><br><span style=\"background-color: #ffe94d;\"><b>둘 다 앞 세 자리 묶음 안의 자리예요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">늘 9에만 상세불명이 붙는 건 아니에요.<br>위염은 <span style=\"color: #0078cb;\"><b>K29.7</b></span>이 상세불명의 위염이에요.<br>그 묶음은 9 자리를 다른 데 썼거든요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">그래서 점 뒤 숫자만 보고<br>&quot;9니까 상세불명&quot;이라고 단정하지 말고<br>코드 옆에 적힌 병명을 같이 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">솔직히 헷갈려요.<br>그래도 병명 끝의 말을 읽으면<br>어느 쪽인지 바로 보여요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>점 뒤 숫자만 보지 말고 코드 옆 병명까지</b></span><br><span style=\"color: #ff0010;\"><b>함께 읽어야 질병코드 상세불명인지 알 수 있어요.</b></span></p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>진단비, 상세불명이어도 받을까</h2>\n<p data-ke-size=\"size16\">[이미지 3] 진단비 청구 전에 스스로 세어 보는 자가 체크 카드</p>\n<p data-ke-size=\"size16\">진단비는 보험 약관 뒤쪽 분류표에<br>적힌 코드로 대상을 정해요.<br>분류표가 어떤 모양인지가 먼저예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">분류표에 I63처럼 세 자리 범위가<br>적혀 있다면 I63.9도 그 안에 들어가요.<br>점 뒤 숫자까지 정한 약관도 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"color: #ff0010;\"><b>진단비는 코드만이 아니라 약관이 정한</b></span><br><span style=\"color: #ff0010;\"><b>진단 기준도 함께 보니 둘 다 확인해요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">분류표에 없는 코드라면<br>진단비 대상이 아닐 수 있어요.<br>이건 상세불명이라서가 아니라 범위 문제예요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>진단서 받을 때 확인할 것</h2>\n<p data-ke-size=\"size16\">[이미지 4] 병원 접수대 위에 놓인 서류 봉투와 볼펜</p>\n<blockquote data-ke-style=\"style3\">&quot;상세불명이면 다시 떼어야 하나요?&quot;</blockquote>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">꼭 그렇지는 않아요.<br>검사 결과가 더 나왔다면<br>그때 담당 의사에게 코드를 물어봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 코드 옆 병명에 상세불명이 붙었는지</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 약관 분류표에 그 세 자리가 있는지</b></span><br><span style=\"background-color: #dff3e4; color: #0f5a3c;\"><b>✔ 약관이 정한 진단 기준을 채웠는지</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">진단서 코드는 의사가 진료 기록을 보고<br>정하는 거라 내가 고를 수는 없어요.<br>궁금한 건 진료받은 날 바로 묻는 게 편해요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 상세불명이 자주 보이는 때</h2>\n<p data-ke-size=\"size16\">질병코드 상세불명은 기록에 세부 정보가<br>아직 없을 때 쓰는 자리예요.<br>그래서 검사 전 첫 진료에서 보일 수 있어요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">예를 들어 폐렴이라는 건 알았지만<br>어떤 균 때문인지 검사가 안 나왔다면<br>상세불명의 폐렴으로 적는 식이에요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\"><span style=\"background-color: #ffe94d;\"><b>질병코드 상세불명은 정보가 덜 나온 때의 자리라</b></span><br><span style=\"background-color: #ffe94d;\"><b>검사가 끝나면 더 자세한 코드가 붙기도 해요.</b></span></p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">실손보험은 코드보다 실제로 낸<br>진료비를 보고 보상하는 쪽이에요.<br>코드 걱정은 주로 진단비 쪽 이야기예요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 상세불명 Q&amp;A</h2>\n<p data-ke-size=\"size16\">질병코드 상세불명을 찾다 보면<br>같이 나오는 두 가지예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q1: 진단서에 코드가 두 개 적혀 있어요.<br>A1: 주된 병과 함께 있는 병을<br>같이 적은 거예요. 진단비는 그중<br>분류표에 있는 코드가 있는지 봐요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">Q2: 점 뒤 숫자가 없는 코드도 있어요?<br>A2: 네, 세 자리로 끝나는 코드도 있어요.<br>뇌졸중 I64처럼 더 나누지 않은 묶음이에요.</p>\n<h2 data-ke-size=\"size26\" style=\"text-align: center; font-size: 1.3em; line-height: 1.5; padding: 4px 8px 12px; margin: 8px 0 4px; border-bottom: 2px solid #4a3a30;\"><span style=\"display: block; font-size: 1.6em; line-height: 1; color: #b8a99a;\">“</span>질병코드 상세불명 정리</h2>\n<p data-ke-size=\"size16\">질병코드 상세불명은 앞 세 자리 병 묶음 안에서<br>더 나누지 않았다는 표시예요.<br>9는 대개 상세불명, 8은 대개 기타예요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">진단비는 약관 분류표의 범위와<br>진단 기준으로 정해져요.<br>점 뒤 숫자 하나로 결론 내지 않아요.</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">여러분 진단서 코드 끝은<br>몇 번이었나요?</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">질병코드 이름은 분류 판이 바뀌면<br>조금씩 달라질 수 있어요.<br>내 코드는 진단서 원본과 약관 분류표로 맞춰 봐요.<br>(2027년 1월 기준)</p>\n<p data-ke-size=\"size16\">&nbsp;</p>\n<p data-ke-size=\"size16\">질병코드 상세불명, 진단서 병명 끝 말부터 읽어 봐요.</p>"
+}
